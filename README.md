@@ -4,7 +4,7 @@ An interactive map of 2027 UNSW undergraduate course prerequisites. Choose a deg
 
 ## Put it online
 
-`public/index.html` is the whole site. Upload the `public` folder to any static host (GitHub Pages, Netlify, Cloudflare Pages, Vercel). There is no server or database.
+The site is at https://collegeflow-au.github.io/unsw/. `public/index.html` is all of it, with no server or database. GitHub Pages publishes the `public` folder after every push to `main` in the public repository, once the checks pass (`.github/workflows/check.yml`). Any other static host works too.
 
 The page loads the Mermaid library (jsDelivr) and its fonts (Google Fonts) from the internet.
 
@@ -121,10 +121,10 @@ Everything is kept in each visitor's own browser (`localStorage`), so it doesn't
 
 Renaming one of these, or changing the shape of what it holds, loses what visitors have saved there.
 
-## Before going public
+## Keep in mind
 
 - Course data was read from the 2027 UNSW Handbook on 23 December 2026 and needs refreshing each year.
-- The side panel quotes the Handbook's enrolment wording. Check UNSW's terms on reusing it.
+- The side panel quotes the Handbook's enrolment wording. Keep it exact and credited to UNSW.
 - The page uses UNSW-style colours but no logo, and says it isn't an official UNSW page. Keep that line.
 
 ## Licence

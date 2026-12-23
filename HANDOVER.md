@@ -7,7 +7,7 @@ Read this with README.md before changing anything. It covers what was decided an
 - 2,613 courses from the 2027 UNSW Handbook, and all 173 undergraduate degrees and double degrees of UNSW Sydney that can be taken on their own, with their 174 majors, 133 honours years and 102 minors.
 - A visitor chooses a degree, then up to 2 majors for each of its programs, and minors where the degree allows them. New visitors see an empty chart until they choose.
 - `src/faculties/` holds the whole 2027 Handbook for undergraduates, read on 23 December 2026. The page takes from it everything that `src/courses/` and `src/degrees/` don't have. It holds 3,504 courses, 207 degrees, 352 majors and honours years, and 122 minors, with one folder for each faculty. 164 of the courses are ones that aren't in the undergraduate list but that undergraduate degrees ask for.
-- `public/index.html` works as a standalone site. No host or domain has been chosen.
+- `public/index.html` is the whole site. It has been live since 24 December 2026 at https://collegeflow-au.github.io/unsw/, on GitHub Pages. The public repository gets clean copies of this project, with no private history.
 - The code was split into `src/logic/`, `src/ui/` and `src/styles/` on 23 December 2026, without moving anything on the chart.
 
 ## Design decisions to keep
@@ -79,10 +79,9 @@ These come from `src/faculties/`. Everything else the scripts couldn't read was 
 - `README.md` says how to read the whole Handbook again for another year.
 - Each Handbook course page holds its data in a `__NEXT_DATA__` script tag, under `pageContent`: `enrolment_rules`, `offering_detail.offering_terms`, `credit_points`, `exclusion` and `eqivalents` (spelled that way). The last two make `src/degrees/exclusions.txt`. `/sitemap.xml` leads to the full course list.
 - The Handbook started refusing requests after about 260 quick ones. One every 2 seconds worked.
-- Check the Handbook's terms before collecting it for a public site.
 
 ## Ideas not done
 
-- Choose a host and domain.
+- A domain of its own.
 - Save to a file, or a link to share a chart.
 - Sync marks between devices, which needs accounts and a database.
