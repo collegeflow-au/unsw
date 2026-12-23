@@ -19,6 +19,13 @@
   stroke: var(--own-colour) !important;
 }
 
+/* Without light-dark() there is only the light look: see tokens.css. */
+@supports not (color: light-dark(currentcolor, currentcolor)) {
+  .chart-arrow--alternative {
+    --own-colour: var(--alternative-colour);
+  }
+}
+
 .chart-arrow--same-term {
   stroke: var(--colour-arrow-same-term) !important;
   stroke-dasharray: none !important;

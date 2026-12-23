@@ -1,0 +1,46 @@
+// Faults that only show on some phones, checked through what causes them.
+import { test, expect } from "./fixtures.js";
+import { chooseDegree, openPage, openView } from "./chart.js";
+
+// Safari's engine, which every browser on an iPhone uses, draws HTML inside an SVG in the drawing's
+// top left corner when it has a layer of its own. Chrome doesn't, so this looks for the layers.
+test("nothing inside a box on the chart has a layer of its own", async ({ page }) => {
+  await page.addInitScript(() =>
+    localStorage.setItem("prereq-marks", JSON.stringify({ ECON1101: "done", ECON1102: "plan" })),
+  );
+  await openView(page, { degree: "3543", majors: ["FINSA1", "MATHC2"] });
+  await page.locator('#chart [id*="flowchart-ECON1101-"]').click();
+  const layered = await page.locator("#chart foreignObject *").evaluateAll((elements) => {
+    const PLAIN = {
+      position: "static",
+      opacity: "1",
+      transform: "none",
+      filter: "none",
+      willChange: "auto",
+      mixBlendMode: "normal",
+    };
+    return elements.flatMap((element) => {
+      const style = getComputedStyle(element);
+      return Object.entries(PLAIN)
+        .filter(([property, plain]) => style[property] !== plain)
+        .map(([property]) => `${element.getAttribute("class")}: ${property} ${style[property]}`);
+    });
+  });
+  expect([...new Set(layered)]).toEqual([]);
+});
+
+test("the boxes can be read in a browser without light-dark()", async ({ page }) => {
+  // An unknown name stands in for a browser that has never heard of it.
+  await page.route("/", async (route) => {
+    const response = await route.fetch();
+    const body = (await response.text()).replaceAll("light-dark(", "not-known-yet(");
+    await route.fulfill({ response, body });
+  });
+  await page.emulateMedia({ colorScheme: "dark" });
+  await openPage(page);
+  await chooseDegree(page, "3543");
+  const card = page.locator("#chart .chart-box--course").first();
+  await expect(card.locator("> rect")).toHaveCSS("fill", "rgb(255, 255, 255)");
+  await expect(card.locator(".course-card")).toHaveCSS("color", "rgb(24, 23, 22)");
+  await expect(page.locator("#dark-mode")).toBeHidden();
+});

@@ -119,6 +119,13 @@
   text-decoration: underline;
 }
 
+/* There is no dark look without light-dark(): see tokens.css. */
+@supports not (color: light-dark(currentcolor, currentcolor)) {
+  #dark-mode {
+    display: none;
+  }
+}
+
 @media (min-width: 821px) {
   .chart-controls__button--phone-only {
     display: none;

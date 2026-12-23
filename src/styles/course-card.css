@@ -1,8 +1,11 @@
 /* What is inside a course's box on the chart. Mermaid measures it to size the box, so a change here
-   moves the chart. */
+   moves the chart.
+
+   Nothing inside a box on the chart may use position, opacity, transform or anything else that gives
+   it a layer of its own: Safari, and so every browser on an iPhone, then draws it in the chart's
+   top left corner instead of in its box. */
 
 .course-card {
-  position: relative;
   width: var(--size-card-width);
   min-height: var(--size-card-height);
   padding: var(--card-padding);
@@ -15,11 +18,10 @@
 }
 
 .course-card__icon {
-  position: absolute;
-  top: 12px;
-  left: 12px;
+  float: left;
   width: var(--size-icon);
   height: var(--size-icon);
+  margin: var(--card-icon-margin);
   font-style: normal;
 }
 

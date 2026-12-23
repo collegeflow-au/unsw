@@ -107,6 +107,7 @@
   /* ---------- Boxes on the chart ----------
      These set the size of each box, so changing one moves the chart. */
   --card-padding: 10px 8px 10px 44px; /* the wide left side holds the icon */
+  --card-icon-margin: 2px 8px 0 -32px; /* pulls the icon into that side, so it takes no room */
   --card-code-line-height: 1.3;
   --card-tag-gap: 5px;
   --card-tag-padding: 1px 6px;
@@ -133,4 +134,23 @@
   --shadow-floating: 0 8px 28px #0005;
   --opacity-faded: 0.2;
   --opacity-header-art: 0.75;
+}
+
+/* Browsers from before 2024 don't know light-dark(), and would draw dark text on dark boxes. They get
+   the light look only. */
+@supports not (color: light-dark(#fff, #000)) {
+  :root {
+    color-scheme: light !important; /* over the choice that src/ui/look.js makes */
+
+    --colour-link: #3f61c4;
+    --colour-remaining: #e8eaee;
+    --colour-text: #181716;
+    --colour-text-soft: #5c5b59;
+    --colour-page: #fff;
+    --colour-level-column: #f4f4f4;
+    --colour-card: #fff;
+    --colour-line: #cfcfcf;
+    --colour-arrow: #8b8a87;
+    --colour-arrow-faded: #e2e2e2;
+  }
 }

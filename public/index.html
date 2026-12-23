@@ -123,6 +123,7 @@
   /* ---------- Boxes on the chart ----------
      These set the size of each box, so changing one moves the chart. */
   --card-padding: 10px 8px 10px 44px; /* the wide left side holds the icon */
+  --card-icon-margin: 2px 8px 0 -32px; /* pulls the icon into that side, so it takes no room */
   --card-code-line-height: 1.3;
   --card-tag-gap: 5px;
   --card-tag-padding: 1px 6px;
@@ -149,6 +150,25 @@
   --shadow-floating: 0 8px 28px #0005;
   --opacity-faded: 0.2;
   --opacity-header-art: 0.75;
+}
+
+/* Browsers from before 2024 don't know light-dark(), and would draw dark text on dark boxes. They get
+   the light look only. */
+@supports not (color: light-dark(#fff, #000)) {
+  :root {
+    color-scheme: light !important; /* over the choice that src/ui/look.js makes */
+
+    --colour-link: #3f61c4;
+    --colour-remaining: #e8eaee;
+    --colour-text: #181716;
+    --colour-text-soft: #5c5b59;
+    --colour-page: #fff;
+    --colour-level-column: #f4f4f4;
+    --colour-card: #fff;
+    --colour-line: #cfcfcf;
+    --colour-arrow: #8b8a87;
+    --colour-arrow-faded: #e2e2e2;
+  }
 }
 /* The page as a whole, and how buttons and focus look everywhere. */
 
@@ -549,6 +569,13 @@ summary::-webkit-details-marker {
   text-decoration: underline;
 }
 
+/* There is no dark look without light-dark(): see tokens.css. */
+@supports not (color: light-dark(currentcolor, currentcolor)) {
+  #dark-mode {
+    display: none;
+  }
+}
+
 @media (min-width: 821px) {
   .chart-controls__button--phone-only {
     display: none;
@@ -626,10 +653,13 @@ summary::-webkit-details-marker {
   font-size: var(--font-size-icon-number-long);
 }
 /* What is inside a course's box on the chart. Mermaid measures it to size the box, so a change here
-   moves the chart. */
+   moves the chart.
+
+   Nothing inside a box on the chart may use position, opacity, transform or anything else that gives
+   it a layer of its own: Safari, and so every browser on an iPhone, then draws it in the chart's
+   top left corner instead of in its box. */
 
 .course-card {
-  position: relative;
   width: var(--size-card-width);
   min-height: var(--size-card-height);
   padding: var(--card-padding);
@@ -642,11 +672,10 @@ summary::-webkit-details-marker {
 }
 
 .course-card__icon {
-  position: absolute;
-  top: 12px;
-  left: 12px;
+  float: left;
   width: var(--size-icon);
   height: var(--size-icon);
+  margin: var(--card-icon-margin);
   font-style: normal;
 }
 
@@ -833,6 +862,13 @@ summary::-webkit-details-marker {
 
   display: none;
   stroke: var(--own-colour) !important;
+}
+
+/* Without light-dark() there is only the light look: see tokens.css. */
+@supports not (color: light-dark(currentcolor, currentcolor)) {
+  .chart-arrow--alternative {
+    --own-colour: var(--alternative-colour);
+  }
 }
 
 .chart-arrow--same-term {
