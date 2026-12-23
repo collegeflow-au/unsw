@@ -90,3 +90,30 @@ test("a course belongs to the faculty that teaches it", () => {
   assert.ok(!isInFaculty("3502", "ARTS1190"));
   assert.ok(isInFaculty("3409", "ARTS1190"));
 });
+
+test("the business degrees offer the languages and other minors that the Handbook lists", () => {
+  // Commerce and Commerce (Co-op): one optional choice in all. A language is one of them.
+  assert.ok(allows("3502", "ACCTA1", "KOREF2"));
+  assert.ok(!allows("3502", "ACCTA1 KOREF2", "FINSA2"));
+  assert.ok(allows("3554", "FINSD1", "CHINE1"));
+  assert.ok(!allows("3554", "FINSD1 CHINE1", "KOREF2"));
+  assert.ok(!allows("3554", "FINSD1 CHINE2", "ACCTA2"));
+  // Economics: two from business and the other faculties together.
+  assert.ok(allows("3543", "ECONT1 HISTD2", "FINSA2"));
+  assert.ok(!allows("3543", "ECONT1 HISTD2 FINSA2", "POLSG2"));
+});
+
+test("Commerce (International): one international choice, and one more from commerce", () => {
+  assert.ok(allows("3558", "ACCTA1 JAPNF2", "FINSA2"));
+  assert.ok(!allows("3558", "ACCTA1 JAPNF1", "ASIAB2"));
+  assert.ok(!allows("3558", "ACCTA1 MARKA1", "FINSA2"));
+  // The 24 UOC of international studies are part of the major, not on top of it.
+  assert.equal(fit("3558", "ACCTA1 JAPNF1").over, 0);
+});
+
+test("a mathematics major in Actuarial Studies uses the maths that the degree already has", () => {
+  for (const major of ["MATHM1", "MATHT1"]) {
+    const { tags } = collectRequirements(data, { degree: "3586", majors: [major] });
+    assert.ok(!tags.has("MATH1141") && !tags.has("MATH1241"), major);
+  }
+});

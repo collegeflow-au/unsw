@@ -31,6 +31,8 @@ swap|degree:3154|ANATA1 BIOCC1 BIOCM1 BIOPA1 BIOSM1 BIOSO1 BIOTA1 CHEMA1 GEOGG1 
 note|degree:3154|MATH1151 and MATH1251 count towards the science side, so take 12 more UOC of Business School electives to reach 96 UOC of business courses.
 swap|3586/3587|COMPZ1 MATHE1|MATH1131|MATH1151|MATH1151 counts as MATH1141, so it stands in for MATH1131 in a data science major.
 swap|3586/3587|MATHE1|MATH1231|MATH1251|MATH1251 counts as MATH1241, so it stands in for MATH1231 in a data science major.
+swap|degree:3586/3587|MATHM1 MATHT1|MATH1141|MATH1151|MATH1151 counts as MATH1141 in a major from the School of Mathematics and Statistics.
+swap|degree:3586/3587|MATHM1 MATHT1|MATH1241|MATH1251|MATH1251 counts as MATH1241 in a major from the School of Mathematics and Statistics.
 swap|3586/3587|ACCTA1|COMM1140|COMM1240|For Accounting, COMM1240 counts in place of COMM1140.
 tag|3586/3587 ACCTA1|ACTL2111|Counts to degree and major|ACTL2111 can count towards both the actuarial degree and the Accounting major.
 swap|3586/3587|INFSA1|COMM1190|MATH1151 MATH1251|For Information Systems, take MATH1151 or MATH1251 instead of COMM1190.
@@ -80,6 +82,7 @@ separate|MARKD2|MARKD2|majors|The Handbook says the Marketing Analytics minor �
 separate|IBUSA2|IBUSA2|majors|The Handbook says courses in the International Business minor aren’t part of a nominated major, so none are counted towards yours here.
 separate|degree:3584|INFSG2|3979|The Handbook doesn’t let courses count towards both the Cybersecurity Management minor and the information systems half. INFS1701 and INFS2701 go to the minor, and you take two more information systems electives.
 reserve|3558|24|
+credit|3558 ASIAB1/CHINE1/CHINF1/COMDF1/EUROC1/FRENF1/FRENG1/GERSF1/HISTD1/JAPNF1/JAPNG1/KOREF1/KOREG1/POLSG1/SPANI1/ASIAB2/CHINE2/CHINF2/COMDF2/EUROC2/FRENF2/FRENG2/GERSF2/HISTD2/JAPNF2/JAPNG2/KOREF2/KOREG2/POLSG2/SPANI2|24|Your international studies major or minor also covers the 24 UOC that this degree asks for in one international studies area.
 faculty|degree:3154/3529/3593/3523/3564/3589|
 outside|INFSG2|COMP6441|
 level-one|degree:3502/3543/3586/3979/3970/3962/3956/3959/3435/3632/3965/3981/3521/3584/3155/3588/3671|72|

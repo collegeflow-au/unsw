@@ -250,4 +250,11 @@ export const FACULTY_VIEWS = [
   { degree: "3706", majors: "SOLAD1" },
   { degree: "3706", majors: "TELEE1" },
   { degree: "3341", majors: "MDIAO1 MDIAN2" },
+  // The languages and other minors that the business degrees offer.
+  { degree: "3502", majors: "ACCTA1 KOREF2" },
+  { degree: "3543", majors: "ECONT1 HISTD2 SPANI2" },
+  { degree: "3554", majors: "FINSD1 CHINE1" },
+  { degree: "3558", majors: "ACCTA1 JAPNF1 FINSA2" },
+  { degree: "3586", majors: "MATHM1" },
+  { degree: "3587", majors: "MATHT1" },
 ].map(nameView);

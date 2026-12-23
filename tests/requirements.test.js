@@ -216,10 +216,11 @@ test("a major's search box offers only what can still be added", () => {
   for (const query of ["markets macro", "macro finance", "econv"])
     assert.deepEqual(search("3566", "3543", [], query), [["Economics majors", ["ECONV1"]]], query);
   assert.deepEqual(search("3566", "3543", [], "physics"), []);
-  // One co-op major at most, then one from the other list.
+  // One co-op major at most, then one from the other lists together.
   const names = (chosen) => search("3554", "3554", chosen).map(([name]) => name);
-  assert.deepEqual(names([]), ["Co-op majors", "Optional second major"]);
-  assert.deepEqual(names(["FINSD1"]), ["Optional second major"]);
+  assert.deepEqual(names([]), ["Co-op majors", "Optional second major", "Language majors"]);
+  assert.deepEqual(names(["FINSD1"]), ["Optional second major", "Language majors"]);
+  assert.deepEqual(names(["FINSD1", "ACCTA1"]), []);
 });
 
 test("every course that can stand in for another says so, whichever one the major asks for", () => {

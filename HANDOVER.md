@@ -41,7 +41,6 @@ Read this with README.md before changing anything. It covers what was decided an
 - Courses that exclude each other aren't drawn. They only count when working out how a minor fits.
 - "All connected courses" shows every course that leads into a listed one, but "Counts towards entry to" in a course's details only knows the 2,613 courses on the page.
 - Left out: UNSW Canberra, UNSW Bengaluru, UNSW College, preparation programs, Science International (7012), and four programs that exist only as half of a double degree. `src/degrees/left-out.txt` says why for each. The Italian and Indonesian minors are left out because their courses are taken at the University of Sydney.
-- The language minors that Commerce (Co-op) and Commerce (International) allow aren't offered yet.
 - Two minors that degrees list, MGMTA2 and TABLA2, have no 2027 page. The Statistics minor's Level 5 courses are left out.
 - How far majors go over a degree's UOC is the page's own working, with the fewest courses that could do. Many pairs of science majors go over.
 - How a minor fits is the page's own working. It doesn't know which terms courses run in, and it checks only whether a compulsory course's prerequisites are somewhere in the degree or the minor.
