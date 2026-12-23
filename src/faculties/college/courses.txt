@@ -1,0 +1,63 @@
+DPBS1001|Managing Organisations and People||Prerequisite: 6 UOC of any DPGE, DPST, DPBS and enrolled in a UNSW Diploma program||UNSW College Diplomas
+DPBS1002|Global Business Environment||Prerequisite: 6 UOC of any DPGE, DPST, DPBS and enrolled in a UNSW Diploma program||UNSW College Diplomas
+DPBS1012|Marketing Fundamentals||Prerequisite: 6 UOC of any DPGE, DPST, DPBS and enrolled in a UNSW Diploma program||UNSW College Diplomas
+DPBS1100|Business Decision Making|123|UNSW Diplomas only (7001, 7002, 7003, 7004)||UNSW College Diplomas
+DPBS1101|Microeconomics 1||UNSW Diplomas only (7001, 7002, 7003, 7004)||UNSW College Diplomas
+DPBS1102|Macroeconomics 1||Prerequisite: DPBS1101 + 6UOC GLDIP + enrolment in a UNSW Diploma program||UNSW College Diplomas
+DPBS1110|Evidence Based Problem Solving|123|Prerequisite: 6 UOC of any DPGE, DPST, DPBS and enrolled in a UNSW Diploma program||UNSW College Diplomas
+DPBS1120|Collaboration and Innovation in Business|123|Prerequisite: 6 UOC of any DPGE, DPST, DPBS and enrolled in a UNSW Diploma program||UNSW College Diplomas
+DPBS1140|Financial Management|123|UNSW Diplomas only (7001, 7002, 7003, 7004)||UNSW College Diplomas
+DPBS1150|Global Business Environments|123|Prerequisite: DPBS1100 or DPBS1101, 6UoC GLDIP + enrolment in a UNSW Diploma program||UNSW College Diplomas
+DPBS1170|Organisational Resources|123|Prerequisite: DPBS1140 6UOC GLDIP + enrolment in a UNSW Diploma program||UNSW College Diplomas
+DPBS1180|Value Creation|123|Prerequisite: DPBS1140 6UOC GLDIP + enrolment in a UNSW Diploma program||UNSW College Diplomas
+DPBS1190|Data, Insights and Decisions|123|Prerequisite: DPBS1110 or DPBS1203, 6 UOC GLDIP + enrolment in a UNSW Diploma program||UNSW College Diplomas
+DPBS1203|Business and Economic Statistics||UNSW Diplomas only (7001, 7002, 7003, 7004)||UNSW College Diplomas
+DPBS1501|Accounting and Financial Management 1A||Prerequisite: 6 UOC of any DPGE, DPST, DPBS and enrolled in a UNSW Diploma program||UNSW College Diplomas
+DPBS1511|Accounting and Financial Management 1B||Prerequisite: DPBS1501 + 6UOC GLDIP + enrolment in a UNSW Diploma program||UNSW College Diplomas
+DPBS1602|Digital Transformation in Business||Prerequisite: 6 UOC of any DPGE, DPST, DPBS and enrolled in a UNSW Diploma program||UNSW College Diplomas
+DPBS1603|Introduction to Business Databases||Prerequisite: 6 UOC of any DPGE, DPST, DPBS and enrolled in a UNSW Diploma program||UNSW College Diplomas
+DPBS1609|Fundamentals of Business Programming||Prerequisite: 6 UOC of any DPGE, DPST, DPBS and enrolled in a UNSW Diploma program||UNSW College Diplomas
+DPBS1613|Business Finance||Prerequisite: 6 UOC of any DPGE, DPST, DPBS and enrolled in a UNSW Diploma program||UNSW College Diplomas
+DPBS1710|Business and the Law||Prerequisite: 6 UOC of any DPGE, DPST, DPBS and enrolled in a UNSW Diploma program||UNSW College Diplomas
+DPDE1001|Practical Design Studio 1|123|Enrolment in 7006 UNSW Diploma in Architecture Program.||UNSW College Diplomas
+DPDE1002|Communication in the Built Environment|123|Enrolment in 7006 UNSW Diploma in Architecture Program.||UNSW College Diplomas
+DPDE1003|Design History and Theory|123|Enrolment in 7006 UNSW Diploma in Architecture Program||UNSW College Diplomas
+DPDE1004|Practical Design Studio 2|123|Prerequisites: DPDE1001 and DPDE1005 Enrolment in 7006 UNSW Diploma in Architecture Program.||UNSW College Diplomas
+DPDE1005|Architectural Composition and Modelling|123|Prerequisite: DPDE1002 Enrolment in 7006 UNSW Diploma in Architecture Program.||UNSW College Diplomas
+DPDE1006|Building Environments and Technics 1|123|Enrolment in 7006 UNSW Diploma in Architecture Program.||UNSW College Diplomas
+DPDE1007|Architectural Science and Environment|123|Enrolment in 7006 UNSW Diploma in Architecture Program.||UNSW College Diplomas
+DPDE1008|Interior Architecture Critical Perspectives|123|Enrolment in 7006 UNSW Diploma in Architecture Program. Prerequisite: DPDE1003||UNSW College Diplomas
+DPDE1009|Industrial Design Studio||Enrolment in 7006 UNSW Diploma in Architecture Program. Prerequisite: DPDE1001||UNSW College Diplomas
+DPDE1010|Introduction to Landscape Architecture and Analysis|23|Enrolment in 7006 UNSW Diploma in Architecture Program.||UNSW College Diplomas
+DPDE1011|Digital Technologies and Computational Design||Enrolment in 7006 UNSW Diploma in Architecture Program. Prerequisite: DPDE1001 and DPDE1005.||UNSW College Diplomas
+DPGE1001|Communication and Academic Literacy 1|123|UNSW Diplomas only (7001, 7002, 7003, 7004, 7005, 7006)|4|UNSW College Diplomas
+DPGE1002|Communication and Academic Literacy 2|123|Prerequisite: DPGE1001|1|UNSW College Diplomas
+DPGE1003|Communication and Academic Literacy 3|123|Prerequisite: DPGE1002|1|UNSW College Diplomas
+DPGE1004|Communication and Academic Literacy - Standard|123|UNSW Diplomas only (7001, 7002, 7003, 7004, 7005, 7006)||UNSW College Diplomas
+DPHU1001|Journalistic Voices and Values|123|Enrolment in 7005 UNSW Diploma in Media and Communication Program.||UNSW College Diplomas
+DPHU1002|Public Relations and Advertising Foundations|123|Enrolment in 7005 UNSW Diploma in Media and Communication Program.||UNSW College Diplomas
+DPHU1003|News Fundamentals|123|Enrolment in 7005 UNSW Diploma in Media and Communication Program.||UNSW College Diplomas
+DPHU1004|Digital Entrepreneurship|123|Enrolment in 7005 UNSW Diploma in Media and Communication Program.||UNSW College Diplomas
+DPHU1005|Introduction to Film Studies|123|Enrolment in 7005 UNSW Diploma in Media and Communication Program.||UNSW College Diplomas
+DPHU1006|Screen Production 1|123|Enrolment in 7005 UNSW Diploma in Media and Communication Program.||UNSW College Diplomas
+DPHU1007|Media, Society and Politics|123|Enrolment in 7005 UNSW Diploma in Media and Communication Program.||UNSW College Diplomas
+DPHU1008|Data in our World|123|Enrolment in 7005 UNSW Diploma in Media and Communication Program.||UNSW College Diplomas
+DPST1012|Fundamentals of Mathematics B|123|UNSW Diplomas only (7001, 7002, 7003, 7004)||UNSW College Diplomas
+DPST1013|Mathematics 1A|123|UNSW Diplomas only (7001, 7002, 7003, 7004)||UNSW College Diplomas
+DPST1014|Mathematics 1B|123|UNSW Diplomas only (7001, 7002, 7003, 7004) and prerequisite DPST1013||UNSW College Diplomas
+DPST1021|Physics 1A|123|UNSW Diplomas only (7001, 7002, 7003, 7004) and corequisite DPST1013 or DPST1012||UNSW College Diplomas
+DPST1022|Physics 1B|13|UNSW Diplomas only (7001, 7002, 7003, 7004), prerequisite DPST1021 OR DPST1023 and corequisite DPST1014||UNSW College Diplomas
+DPST1023|Higher Physics 1A|123|UNSW Diplomas only (7001, 7002, 7003, 7004) and corequisite DPST1013 or DPST1012||UNSW College Diplomas
+DPST1024|Higher Physics 1B|13|UNSW Diplomas only (7001, 7002, 7003, 7004) prerequisite DPST1023 OR a credit (≥65%) in DPST1021 and corequisite DPST1014||UNSW College Diplomas
+DPST1031|Chemistry A: Atoms, Molecules, and Energy|123|||UNSW College Diplomas
+DPST1032|Chemistry B: Elements, Compounds and Life|123|UNSW Diplomas only (7001, 7002, 7003, 7004) and DPST1031||UNSW College Diplomas
+DPST1041|Evolutionary and Functional Biology|3|UNSW Diplomas only (7001, 7002, 7003, 7004)||UNSW College Diplomas
+DPST1051|Molecules, Cells and Genes|123|UNSW Diplomas only (7001, 7002, 7003, 7004)||UNSW College Diplomas
+DPST1052|Applied Biomolecular Sciences|12|UNSW Diplomas only (7001, 7002, 7003, 7004)||UNSW College Diplomas
+DPST1061|Design in Application of Materials in Science and Engineering|123|UNSW Diplomas only (7001, 7002, 7003, 7004)||UNSW College Diplomas
+DPST1071|Introduction to Engineering Design and Innovation|23|UNSW Diplomas only (7001, 7002, 7003, 7004)||UNSW College Diplomas
+DPST1072|Engineering Mechanics 1|12|UNSW Diplomas only (7001, 7002, 7003, 7004), DPST1013 and DPST1021 OR DPST1023||UNSW College Diplomas
+DPST1081|Electrical Circuit Fundamentals|13|UNSW Diplomas only (7001, 7002, 7003, 7004)||UNSW College Diplomas
+DPST1091|Introduction to Programming|123|UNSW Diplomas only (7001, 7002, 7003, 7004)||UNSW College Diplomas
+DPST1092|Computer Systems Fundamentals|123|UNSW Diplomas only (7001, 7002, 7003, 7004) and DPST1091||UNSW College Diplomas
+DPST1093|Software Engineering Fundamentals|123|Prerequisite: DPST1091||UNSW College Diplomas

@@ -1,0 +1,51 @@
+[4400] Arts|144
+4400|HASS Majors|1-2|AHISA1 AINDB1 APOLA1
+4400|Other Majors|0-1|AGOCA1 ZBUSA1
+
+[4405] Business|144
+4405
+
+[4406] Business (Bengaluru)|144
+4406
+
+[4410] Science|144
+4410|Majors|1-2|ACHMA1 AGOCA1 AGOCB1 AMATA1 APHYA1 ZEITS1 ZITEK1 ZPEMN1
+
+[4418] War Studies|144
+4418|Majors|2-2|ZHSSW1 ZHSSX1
+
+[4427] Computing and Cyber Security|144
+4427
+
+[4430] Technology (Aeronautical Eng)|144
+4430
+
+[4471] Electrical Engineering (Honours)|192
+4471
+
+[4472] Aeronautical Engineering (Honours)|192
+4472
+
+[4473] Civil Engineering (Honours)|192
+4473
+
+[4474] Mechanical Engineering (Honours)|192
+4474
+
+[4484] Naval Architecture (Honours)|192
+4484
+
+[4490] Cyber Security (Canberra City)|144
+4490
+
+[4511] Arts (Honours)|48
+4511|Specialisation Requirements|1-1|ZHSSBH ZHSSEH ZHSSGH ZHSSHH ZHSSPH
+
+[4512] Business (Honours)|48
+4512
+
+[4513] Science (Honours)|48
+4513|Specialisation Requirements|1-1|ZEITSH ZPEMAH ZPEMGH ZPEMMH ZPEMOH ZPEMPH
+
+[4517] Computing and Cyber Security (Honours)|48
+4517

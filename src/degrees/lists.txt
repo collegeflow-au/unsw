@@ -1,0 +1,59 @@
+3061|major|Majors|Food Science majors
+3061|minor|Minors|Food Science minors
+3131|major|Specialisation Requirements|Specialisation
+3325|major|Specialisation Requirement|Social Sciences majors
+3325|major|Majors|Optional second major
+3325|minor|Social Sciences Minors|Social Sciences minors|with Optional second major + Language minors + Other minors
+3325|minor|Language Minors|Language minors|with Optional second major + Social Sciences minors + Other minors
+3325|minor|Other Minors|Other minors|with Optional second major + Social Sciences minors + Language minors
+3341|major|Specialisation Requirement|Media majors
+3341|minor|Media Minors|Media minors|with Other Arts, Design & Architecture minors + Minors from other faculties
+3341|minor|Other Minors within the Faculty of Arts, Design & Architecture|Other Arts, Design & Architecture minors|with Media minors + Minors from other faculties
+3341|minor|Other Minors external to the Faculty of Arts, Design & Architecture|Minors from other faculties|with Media minors + Other Arts, Design & Architecture minors
+3409|major|Majors|Arts majors
+3409|major|Optional Specialisations offered outside Arts, Design & Architecture|Optional majors from other faculties|with Other Arts, Design & Architecture minors + Minors from other faculties
+3409|minor|Minors|Arts minors|or a second from Arts majors
+3409|minor|Optional Minors offered by Arts, Design & Architecture|Other Arts, Design & Architecture minors|with Optional majors from other faculties + Minors from other faculties
+3409|minor|Optional Specialisations offered outside Arts, Design & Architecture|Minors from other faculties|with Optional majors from other faculties + Other Arts, Design & Architecture minors
+3478|major|Majors|Optional major
+3502|major|Commerce Majors|Commerce majors
+3502|minor|Optional Minor|Commerce minors
+3543|major|Optional Economics Major|Economics majors
+3586|major|Actuarial Studies Majors|Actuarial majors
+3586|major|Other Majors / Minors|Other business majors
+3586|minor|Other Majors / Minors|Actuarial Studies minors|with Other business majors
+3706|major|Specialisation Requirements|Specialisation
+3707|major|Majors|Specialisation
+3707|minor|Optional Minor|Engineering minors
+3768|major|Engineering (Honours) Specialisation Requirements|Specialisation
+3778|major|Majors|Computer Science majors
+3778|minor|Optional Minor|Computer Science minors
+3779|major|Advanced Computer Science (Honours) Specialisations|Specialisation
+3779|minor|Optional Minor|Advanced Computer Science minors
+3831|major|Honours Specialisations|Honours specialisation
+3956|major|Major Specialisation Requirements|Advanced Mathematics majors
+3956|major|Honours Specialisation Requirements|Honours year
+3959|major|Majors|Data Science majors
+3962|major|Majors|Advanced Science majors
+3962|major|Honours Specialisations|Honours year
+3962|minor|Minors|Science minors|instead of a second from Advanced Science majors
+3962|unlisted|Science minors|0-2|CHINF2 FRENG2 JAPNG2 KOREG2 ANATB2 PHYSI2 BIOSI2 BIOPA2 CHEMD2 CHINE2 CLIMB2 MDIAO2 MATHG2 AVIAF2 BIOSM2 ENVPE2 FRENF2 GEOLF2 GERSF2 COMDF2 MICRJ2 JAPNF2 KOREF2 MSCIK2 MATHC2 BIOCD2 ENGGF2 PATHB2 PHARB2 GEOGH2 PHYSC2 PHSLB2 SOSSC2 POLSG2 SCIFC2 PSYCM2 SPANI2 MATHD2 VISNB2|instead of a second from Advanced Science majors|ask This double degree’s page lets the science half have up to two minors, but doesn’t say which. These are the ones the Handbook lists for science degrees on their own, so ask UNSW before planning on one.
+3965|major|Specialisation Requirements|Environmental Management majors
+3970|major|Majors|Science majors
+3970|minor|Minors|Science minors|instead of a second from Science majors
+3970|unlisted|Science minors|0-2|CHINF2 FRENG2 JAPNG2 KOREG2 ANATB2 PHYSI2 BIOSI2 BIOPA2 CHEMD2 CHINE2 CLIMB2 MDIAO2 MATHG2 AVIAF2 BIOSM2 ENVPE2 FRENF2 GEOLF2 GERSF2 COMDF2 MICRJ2 JAPNF2 KOREF2 MSCIK2 MATHC2 BIOCD2 ENGGF2 PATHB2 PHARB2 GEOGH2 PHYSC2 PHSLB2 SOSSC2 POLSG2 SCIFC2 PSYCM2 SPANI2 MATHD2 VISNB2|instead of a second from Science majors|ask This double degree’s page lets the science half have up to two minors, but doesn’t say which. These are the ones the Handbook lists for science degrees on their own, so ask UNSW before planning on one.
+3417|major|Specialisation Requirements|Languages
+4500|major|Honours Specialisations|Honours specialisation
+4501|major|Specialisation Requirements|Honours specialisation
+4502|major|Specialisation Requirements|Honours specialisation
+4504|major|Specialisations|Honours specialisation
+4510|major|Specialisations|Honours specialisation
+4515|major|Specialisation Requirements|Honours specialisation
+4518|major|Specialisation Requirements|Honours specialisation
+4522|major|Specialisation Requirements|Honours specialisation
+4825|major|Specialisation Component|Design majors
+4825|minor|Design Minors|Design minors|with Other minors
+4825|minor|Other Minors|Other minors|with Design minors
+4830|major|Specialisation Requirement|Fine Arts majors
+4830|minor|Fine Arts Minors|Fine Arts minors|with Other minors
+4830|minor|Other Minors|Other minors|with Fine Arts minors

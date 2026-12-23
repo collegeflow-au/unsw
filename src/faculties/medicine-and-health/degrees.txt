@@ -1,0 +1,38 @@
+[3181] Vision Science|144
+3181
+
+[3182] Vision Science / Clinical Optometry|240
+3182
+
+[3805] Medicine|288
+3805
+
+[3831] Science (Medicine) Honours|48
+3831|Honours Specialisations|1-1|MDCNAH MDCNBH MDCNCH MDCNDH MDCNEH MDCNFH MDCNGH MDCNHH MDCNIH MDCNJH MDCNKH MDCNLH MDCNMH MDCNNH MDCNOH MDCNPH MDCNQH MDCNRH MDCNSH MDCNTH MDCNUH MDCNVH MDCNWH MDCNXH MDCNYH PHCMAH PHCMBH PHCMCH SOMSGH SOMSHH SOMSIH SOMSJH SOMSKH
+
+[3890] Applied Exercise Science|144
+3890
+
+[3891] Nutrition|144
+3891
+
+[3892] Pharmaceutical Medicine|144
+3892
+
+[3893] Exercise Science|144
+3893
+
+[3894] Nutrition / Dietetics and Food Innovation|240
+3894
+
+[3895] Pharmaceutical Medicine / Pharmacy|240
+3895
+
+[3896] Exercise Science / Physiotherapy and Exercise Physiology|240
+3896
+
+[3897] Applied Exercise Science / Clinical Exercise Physiology|216
+3897
+
+[3899] Pharmaceutical Medicine / Pharmacy|240
+3899

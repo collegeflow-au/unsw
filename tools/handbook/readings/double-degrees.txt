@@ -1,0 +1,137 @@
+# Notes on double degrees that name courses or majors, as a person read them. After "from|" are the
+# Handbook's words, and below them the rules that say the same (README.md describes them).
+# "degree:*" is the degree the note is on. "keep" shows the Handbook's words as they are.
+
+from|3134 - Subsitution and Economics Course Requirements: 1. Students enrolled in the dual BE (Hons)/BCom program are not required to undertake either Quantitative Analysis for Business and Economics (ECON1202) or Evidence-Based Problem Solving (COMM1110) as part of their Commerce component. Completion of the Maths courses in the Engineering component of the dual degree satisfies these requirements. 2. Only courses in the BE (Hons) in Materials Science and Engineering will count towards the honours calculation. 3. Students may substitute up to 12 UOC of Advanced Disciplinary courses (Level 5) in place of Disciplinary Knowledge courses from a school specified stream list of courses with the approval of the Program or Stream Authority.
+drop|degree:*|3502|COMM1110|You don’t need COMM1110. Your engineering maths courses cover it.
+drop|degree:*|ECONF1 ECONO1|ECON1202|You don’t need ECON1202. Your engineering maths courses cover it.
+note|degree:*|Only the engineering courses count towards the honours calculation. With approval, up to 12 UOC of Advanced Disciplinary courses (Level 5) can replace Disciplinary Knowledge courses.
+
+from|3154 Actuarial Studies / Science Specific Information: MATH1151 & MATH1251 are compulsory core courses that count towards the Bachelor of Science. Students must complete an additional 12 UOC of UNSW Business School electives to complete the requirement for 96 UOC of Business School courses. 1. MATH1151 Mathematics for Actuarial Studies and Finance 1A (6 UOC) replaces MATH1141 Higher Mathematics 1A (6 UOC) 2. MATH1251 Mathematics for Actuarial Studies and Finance 1B (6 UOC) replaces MATH1241 Higher Mathematics 1B This applies to any stream that requires either of these courses. If MATH1041 Statistics for Life and Social Sciences (6 UOC) is a requirement in a stream, it is replaced by one of the following three courses: - ACTL2131 Probability and Mathematical Statistics (6 UOC) - MATH2801Theory of Statistics (6 UOC) - MATH2901 Higher Theory of Statistics (6 UOC) If you wish to count MATH2901 and MATH2931 toward the Bachelor of Science degree, you must complete more Business elective courses to meet the minimum Business School Course requirement.
+swap|degree:*|ANATA1 BINFE1 BIOPA1 CHEMA1 CLIME1 MATHM1 MATHN1 MATHT1 MATSB1 MICRJ1 PATHA1 PHARA1 PHSLA1 PHYSL1 VISNA1|MATH1141|MATH1151|MATH1151 replaces MATH1141 in your science major.
+swap|degree:*|BINFE1 CHEMA1 MATHM1 MATHN1 MATHT1 MATSB1 PHYSL1|MATH1241|MATH1251|MATH1251 replaces MATH1241 in your science major.
+swap|degree:*|ANATA1 BIOCC1 BIOCM1 BIOPA1 BIOSM1 BIOSO1 BIOTA1 CHEMA1 GEOGG1 GEOLS1 MICRB1 MICRJ1 MSCIM1 NEURS1 PATHA1 PHARA1 PHSLA1|MATH1041|ACTL2131 MATH2801 MATH2901|ACTL2131, MATH2801 or MATH2901 replaces MATH1041 in your science major.
+note|degree:*|MATH1151 and MATH1251 count towards the science side, so take 12 more UOC of Business School electives to reach 96 UOC of business courses. You need more again if you count MATH2901 and MATH2931 towards science.
+
+from|3155 - Major Requirements: For any majors that require ECON1202, MATH1151 will act as substitute of ECON1202, hence students will need to complete the remaining major courses to meet the major requirements. Note that, for some majors, additional study of courses above the minimum stipulated for the double degree program may be required.
+swap|degree:*|ECONF1 ECONO1|ECON1202|MATH1151|MATH1151 counts in place of ECON1202 in your major.
+
+from|Exemptions from Integrated First Year Courses: A number of level 1 core courses are shared between the Bachelor of Commerce and the Bachelor of Actuarial Studies. Students only need to take these courses once even though they are listed twice in these rules. However, also note that students will need to complete COMM1900 for the Bachelor of Commerce, and will be exempt from completing COMM1100, COMM1110, COMM1140, COMM1150 and COMM1190.
+swap|degree:*|3502|COMM1100|COMM1900|You take COMM1900 in place of COMM1100.
+drop|degree:*|3502|COMM1110 COMM1140 COMM1150 COMM1190|You don’t need COMM1100, COMM1110, COMM1140, COMM1150 or COMM1190. Your actuarial courses cover them.
+
+from|Exemptions from Integrated First Year Courses: A number of level 1 core courses are shared between the Bachelor of Commerce and the Bachelor of Economics. Students only need to take these courses once even though they are listed twice in these rules. However, also note that students will be exempt from completing COMM1100, COMM1110, and COMM1150 as these courses are satisfied by completion of Level 1 Economics courses. COMM1900 must also be taken in place of COMM1100 and COMM1150.
+swap|degree:*|3502|COMM1100|COMM1900|You take COMM1900 in place of COMM1100 and COMM1150.
+drop|degree:*|3502|COMM1110 COMM1150|You don’t need COMM1100, COMM1110 or COMM1150. Your Level 1 economics courses cover them.
+
+from|3523 - Course Substitution: Students enrolled in the dual BSc(AdvMath)(Hons)/BCom program are not required to undertake either Evidence-Based Problem Solving (COMM1110) or Quantitative Analysis for Business and Economics (ECON1202) as part of their Commerce component. Completion of the Maths courses in the Science component of the dual degree satisfies these requirements.
+drop|degree:*|3502|COMM1110|You don’t need COMM1110. Your science maths courses cover it.
+drop|degree:*|ECONF1 ECONO1|ECON1202|You don’t need ECON1202. Your science maths courses cover it.
+
+from|3529 - Major Course Substitution: For any majors that require ECON1202, MATH1011/MATH1031/MATH1131/MATH1141/MATH1151 completed under the Science component will act as a substitute so in these cases a student should not do ECON1202 but instead complete another Major elective to meet the 48UOC requirement. Students should select the MATH or PSYC course required for their Science major. If a Science major does not require an equivalent MATH course (for example the Pathology major) students should complete COMM1110. MATH and PSYC count towards Science and COMM1110 count towards Commerce. If you have completed a Science course that excludes COMM1110, then you will need to study another 6UOC of UNSW Business School elective in order to meet the 96UOC from the Business School requirement.
+covers|degree:*|3502|COMM1110|MATH1041 MATH1231 MATH1241 MATH1251 PSYC1111|You don’t need COMM1110 if your science major has MATH1041, MATH1231, MATH1241, MATH1251 or PSYC1111. Take another Business School elective if you need it to reach 96 UOC of business courses.
+covers|degree:*|ECONF1 ECONO1|ECON1202|MATH1011 MATH1031 MATH1131 MATH1141 MATH1151|Your science major’s first maths course counts in place of ECON1202. Don’t take ECON1202 as well: take one more elective from the economics major instead.
+
+from|3593 - Major Course Substitution: Students should select the MATH course required for their Science major. If a Science major does not require a MATH course (for example the Pathology and Psychology majors) students should complete COMM1100. MATH count towards Science and COMM1110 count towards Commerce. If you have completed a Science course that excludes COMM1110, then you will need to study another 6UOC of UNSW Business School elective in order to meet the 96UOC from the Business School requirement.
+covers|degree:*|3502|COMM1110|MATH1031 MATH1041 MATH1131 MATH1141|You don’t need COMM1110 if your science major has MATH1031, MATH1041, MATH1131 or MATH1141. Take another Business School elective if you need it to reach 96 UOC of business courses.
+
+from|3563 Economics / Science - Special arrangements for Mathematics and Economics Courses: Bachelor of Science students should note that they are, in most, instances required to complete two Level 1 MATH courses to meet the requirements for the BEc core quantitative courses ECON1202 and ECON1203. Students should do the MATH courses which are required in the Bachelor of Science specialisations they choose. In a few of the BSc specialisations only one MATH course is required, in which case students should complete an appropriate second MATH course or its equivalent ECON course (ECON1202 or ECON1203). Specifically: - Any one of the following courses is an acceptable substitute for ECON1202: MATH1031 or MATH1131 or MATH1141 or MATH1151. - Any one of the following courses is an acceptable substitute for ECON1203: MATH1041 or MATH2089 or MATH2099 or MATH2801 or MATH2841 or MATH2901 or ACTL2002 or ACTL2131. - ECON1203 may be substituted by PSYC2001 for those students who also do a major in Psychology.
+covers|degree:*|3543|ECON1202|MATH1031 MATH1131 MATH1141 MATH1151|MATH1031, MATH1131, MATH1141 or MATH1151 counts in place of ECON1202.
+covers|degree:*|3543|ECON1203|MATH1041 MATH2089 MATH2099 MATH2801 MATH2901 ACTL2131|MATH1041, MATH2089, MATH2099, MATH2801, MATH2901 or ACTL2131 counts in place of ECON1203.
+covers|degree:* PSYCA1|3543|ECON1203|PSYC2001|PSYC2001 counts in place of ECON1203 when you also major in Psychology.
+note|degree:*|If your science major has only one maths course, also take a second one, or ECON1202 or ECON1203.
+
+from|3566 Economics / Advanced Science (Honours) Special arrangements for Mathematics and Economics courses: Students should do the MATH courses which are required in the Advanced Science (Honours) specialisations they choose – eg. Mathematics and Statistics specialisations specify MATH1131/MATH1231 or MATH1141/MATH1241 rather than MATH1031/MATH1041. With a few of the Advanced Science (Honours) specialisations only one MATH course is required, in which case students will be required to complete one of either ECON1202 or ECON1203. For ECON1202, the substitute courses are: MATH1031 or MATH1131 or MATH1141. For ECON1203, the substitute courses are: MATH 1041 or MATH1231 or MATH1241. The ECON courses are not substitutes for these MATH courses. No credit will be given if students also complete the ECON courses. ECON1203 may be substituted by PSYC2001 for those students who also do a major in Psychology. The courses ECON1202 and ECON1203 can only count towards the BEc component of the degree.
+covers|degree:*|3543|ECON1202|MATH1031 MATH1131 MATH1141|MATH1031, MATH1131 or MATH1141 counts in place of ECON1202. You get no credit for taking ECON1202 as well.
+covers|degree:*|3543|ECON1203|MATH1041 MATH1231 MATH1241|MATH1041, MATH1231 or MATH1241 counts in place of ECON1203. You get no credit for taking ECON1203 as well.
+covers|degree:* PSYCA1|3543|ECON1203|PSYC2001|PSYC2001 counts in place of ECON1203 when you also major in Psychology.
+note|degree:*|If your science major has only one maths course, also take ECON1202 or ECON1203. These count towards the economics side only, and can’t replace a maths course on the science side.
+
+from|3589 Actuarial Studies / Advanced Mathematics (Hons) specific information: MATH1151 & MATH1251 are compulsory core courses that count towards the Bachelor of Science (Advanced Mathematics)(Honours). Students must complete an additional 12 UOC of UNSW Business School electives to complete the requirement for 96 UOC of Business School courses. 1. MATH1151 Mathematics for Actuarial Studies and Finance 1A (6 UOC) replaces MATH1141 Higher Mathematics 1A (6 UOC) 2. MATH1251 Mathematics for Actuarial Studies and Finance 1B (6 UOC) replaces MATH1241 Higher Mathematics 1B This applies to any stream that requires either of these courses. If you wish to count MATH2901 and MATH2931 toward the Advanced Mathematics (Hons) degree, you must complete more Business elective courses to achieve meet the minimum Business School Course requirement.
+swap|degree:*|MATHA1 MATHP1 MATHU1|MATH1141|MATH1151|MATH1151 replaces MATH1141 in your mathematics major.
+swap|degree:*|MATHA1 MATHP1 MATHU1|MATH1241|MATH1251|MATH1251 replaces MATH1241 in your mathematics major.
+note|degree:*|MATH1151 and MATH1251 count towards the science side, so take 12 more UOC of Business School electives to reach 96 UOC of business courses. You need more again if you count MATH2901 and MATH2931 towards science.
+
+from|3674 Actuarial Studies / Computer Science Specific Information: MATH1151 & MATH1251 are compulsory core courses that count towards the Bachelor of Computer Science. Students must complete an additional 12 UOC of UNSW Business School electives to complete the requirement for 96 UOC of Business School courses. 1. MATH1151 Mathematics for Actuarial Studies and Finance 1A (6 UOC) replaces the Computer Science requirement to complete MATH1131 Mathematics 1A or MATH1141 Higher Mathematics 1A (6 UOC) 2. MATH1251 Mathematics for Actuarial Studies and Finance 1B (6 UOC) replaces the Computer Science requirement to complete MATH1231 Mathematics 1B or MATH1241 Higher Mathematics 1B This applies to any stream that requires either of these courses.
+swap|degree:*|COMPA1 COMPD1 COMPI1 COMPJ1 COMPN1 COMPS1 COMPY1|MATH1141|MATH1151|MATH1151 replaces MATH1131 or MATH1141 in your computer science major.
+swap|degree:*|COMPA1 COMPD1 COMPI1 COMPJ1 COMPN1 COMPS1 COMPY1|MATH1241|MATH1251|MATH1251 replaces MATH1231 or MATH1241 in your computer science major.
+drop|degree:*|COMPA1 COMPD1 COMPI1 COMPJ1 COMPN1 COMPS1 COMPY1|MATH1131 MATH1231|
+note|degree:*|MATH1151 and MATH1251 count towards the computer science side, so take 12 more UOC of Business School electives to reach 96 UOC of business courses.
+
+from|3734 Economics Course Requirements: Students who complete Mathematics 1A and 1B towards the Engineering Science component of the dual degree are not required to undertake either Evidence-Based Problem Solving (COMM1110) or Quantitative Analysis for Business and Economics (ECON1202) as part of their Commerce component. The combination of Math 1A and 1B courses will satisfy this requirement.
+drop|degree:*|3502|COMM1110|You don’t need COMM1110. Mathematics 1A and 1B on the engineering side cover it.
+drop|degree:*|ECONF1 ECONO1|ECON1202|You don’t need ECON1202. Mathematics 1A and 1B on the engineering side cover it.
+
+from|3764 - Economics Course Requirements: Students enrolled in the double BE (Hons)/BCom program are not required to undertake either Evidence-Based Problem Solving (COMM1110) or Quantitative Analysis for Business and Economics (ECON1202) as part of their Commerce component. Completion of the MATH courses in the Engineering component of the double degree satisfies these requirements.
+drop|degree:*|3502|COMM1110|You don’t need COMM1110. Your engineering maths courses cover it.
+drop|degree:*|ECONF1 ECONO1|ECON1202|You don’t need ECON1202. Your engineering maths courses cover it.
+
+from|3784 - Major Course Substitution: For any majors that require ECON1202, MATH1011/MATH1031/MATH1131/MATH1141/MATH1151 completed under the Computer Science component will act as substitute so student should not do ECON1202 but instead complete another Major elective to meet the 48 UOC requirement. Students taking a combination of majors and/or minors that require both COMM1822 or INFS1603 and COMP3311 as core courses, should take only COMP3311, and replace COMM1822/INFS1603 with an additional major or minor elective.
+covers|degree:*|ECONF1 ECONO1|ECON1202|MATH1011 MATH1031 MATH1131 MATH1141 MATH1151|Your computer science maths course counts in place of ECON1202. Don’t take ECON1202 as well: take one more elective from the commerce major instead.
+covers|degree:*|INFSA1|INFS1603|COMP3311|If you take COMP3311 for computer science, don’t take INFS1603. Take one more elective from the Information Systems major instead.
+
+from|3835 - Course Substitution: Students in this program should not take MATH1041. Students must take COMM1110 for their Commerce program to be counted towards satisfying the requirements to take MATH1041 in the Aviation program; If MATH1031 or equivalent is completed under Aviation (Management) and the Commerce major requires ECON1202, then count MATH1031 under Aviation (Management) and complete another Commerce major elective to meet the 48uoc major requirement.
+drop|degree:*|3981|MATH1041|Don’t take MATH1041. COMM1110 on the commerce side covers it.
+covers|degree:*|ECONF1 ECONO1|ECON1202|MATH1031|MATH1031 on the aviation side counts in place of ECON1202. Take one more elective from the commerce major instead.
+
+from|3761 - Level 1 Core Course Requirement: Students taking program 3761 Bachelor of Advanced Mathematics (Honours)/Bachelor of Engineering (Honours) must take DESN1000 Introduction to Engineering Design and Innovation (6 UOC) instead of SCIF1131.
+keep
+
+from|3961 - Mathematics for Engineers minor: The Mathematics for Engineers minor (MATHB2) is only available in this program. Students must complete 24 units of credit of MATH courses, with at least 12 units of credit at level 2. For the purpose of this minor one of CVEN2002 or CVEN2702 will count as a level 2 Mathematics course where this course is required in the student's chosen Engineering major.
+keep
+
+from|Mathematics for Engineers Minor: The Mathematics for Engineers minor (MATHB2) is only available in this program (3732) and program 3961. Students must complete 24 units of credit of MATH courses, with at least 12 units of credit at level 2. For the purpose of this minor one of CVEN2002 or CVEN2702 will count as a level 2 Mathematics course where this course is required in the student's chosen Engineering major.
+keep
+
+from|4733 - TABL Course Restrictions: Law students are NOT permitted to take TABL2710 and TABL2741, as part of the Commerce component of their program. TABL2751 cannot be taken under the Commerce component if LAWS3751 was/will be completed under Law. Law students are NOT permitted to complete any other TABL courses which do not belong to the Taxation major unless special permission has been granted by the Head of the School of Accounting, Auditing and Taxation. Students must complete another 6 UOC of UNSW Business School electives to fulfil the requirement for 96 UOC of UNSW Business School courses within this double degree program.
+drop|degree:*|TABLC1|TABL2710 TABL2741|Law students can’t take TABL2710 or TABL2741 on the commerce side.
+keep
+
+from|4737 Actuarial Studies / Law Specific Information: Law students are permitted to complete any TABL course offered in the Taxation major, with the exception of TABL1710 and TABL2741, as part of the Actuarial Studies component of their program but are NOT permitted to complete any other TABL course.
+drop|degree:*|TABLC1|TABL2741|Law students can’t take TABL2741.
+keep
+
+from|4782 - Criminology major/minor: If you choose Criminology as your major or minor, you are excluded from enrolling in the two core courses CRIM2020 Criminal Law and Justice 1 and CRIM2021 Criminal Law and Justice 2 as these are based on the compulsory core Law courses LAWS1021 Crime and Criminal Process and LAWS1022 Criminal Laws. You should instead enrol in substitute Criminology electives at Level 2.
+drop|degree:*|CRIMC1 CRIMC2|CRIM2020 CRIM2021|Don’t take CRIM2020 or CRIM2021. LAWS1021 and LAWS1022 cover them. Take other Level 2 criminology electives in their place.
+
+from|4787 - Course exclusions: If you are enrolled in the Social Work (Hons)/Law degree you are excluded from enrolling in the core course SOCW3006 Socio-Legal practice in Social Work Settings as there is overlap in content with Law courses. You should instead enrol in any Level 3 Criminology prescribed elective offered in program 3422 Bachelor of Criminology & Criminal Justice.
+drop|degree:*|4033|SOCW3006|Don’t take SOCW3006. Your law courses cover it. Take a Level 3 criminology elective from the Criminology & Criminal Justice degree (3422) in its place.
+
+from|Course Substitution: A further 6 UOC core course in Social Sciences, SOSS3006 has similar content to the Social Work placements. Therefore students in Social Work (Hons)/Social Sciences will substitute this course with SOSS3003.
+swap|degree:*|3325|SOSS3006|SOSS3003|SOSS3003 takes the place of SOSS3006, which is close to your social work placements.
+
+from|Double Counting: Four of the core courses (24 UOC) in Social Science, SOSS1000, SOSS1001, ARTS2871 and SOSS3008 also part of the core for Social Work (Honours). Therefore these four courses will be double counted towards this double degree.
+tag|degree:*|SOSS1000 SOSS1001 ARTS2871 SOSS3008|Counts to both degrees|SOSS1000, SOSS1001, ARTS2871 and SOSS3008 (24 UOC) are core in both degrees and count towards both.
+
+from|Engineering Science Specialisations: The Engineering Science specialisation component requires completion of 96 UOC of Engineering courses, chosen from those listed in the relevant BE (Hons) discipline specialisation. At least 24 UOC of these courses must be from Level 3 or above. For CVENJ1, the Civil Engineering Science specialisation, at least 36 UOC of the courses must be from Level 3 or above.
+keep
+
+from|Exemption from Business Core Courses: Students are not required to complete COMM1100, COMM1110 and COMM1190 listed below as the content is covered by the Economics and Mathematics courses taken in the first year of the Actuarial Studies program. Also COMM1240 (which is equivalent to COMM1140) and COMM1180 are completed as part of the Actuarial Studies program and also count towards meeting this rule. Students therefore are not required to enrol in any additional Business Core Courses listed in the rule below to meet this requirement.
+drop|degree:*|3979|COMM1100 COMM1110 COMM1190|You don’t need COMM1100, COMM1110 or COMM1190. Your first-year economics and maths courses cover them.
+swap|degree:*|3979|COMM1140|COMM1240|COMM1240 counts in place of COMM1140 on the information systems side.
+drop|degree:*|3979|COMM1120|COMM1180 counts towards both sides of the degree.
+
+from|FINS1612, MGMT1002 and COMM1822 completed within a major/minor may count as level 2 courses for the purpose of not exceeding the level 1 limit within the BCom program.
+keep
+
+from|Maximum Level 1 UOC Students may complete up to a maximum of 72 UOC of any Level 1 courses in the overall double degree. FINS1612, MGMT1002 and COMM1822 completed within a major/minor may count as level 2 courses for the purpose of not exceeding the level 1 limit within the BCom program.
+keep
+
+from|Students may complete up to a maximum of 60 UOC of any level 1 courses for the Commerce component of the double degree. FINS1612, MGMT1002 and COMM1822 completed within a major/minor may count as level 2 courses for the purpose of not exceeding the level 1 limit within the BCom program.
+keep
+
+from|Prescribed Education Methods: Only the below Education Method courses are available in this program. Other method courses are excluded. Music : EDST6727 Music Method 1, EDST6728 Extension Music Method 1, EDST6757 Music Method 2, EDST6758 Extension Music Method 2 Visual Arts: EDST6775 Visual Arts Method 1, EDST6776 Visual Arts Method 2, EDST6777 Extension Visual Arts Method 1, EDST6778 Visual Arts Method 2 Graphics and Multimedia Technology: EDST6771 Graphics and Multimedia Technology Method 1, EDST6772 Graphics and Multimedia Technology Method 2
+keep
+
+from|Special Arrangements for Mathematics and Economics Courses: Students should do the MATH courses which are required in the Computer Science specialisation , ie MATH1131/MATH1141 & MATH1231/MATH1241. These courses will substitute for Economics courses in your major as follows:- MATH1131/MATH1141 will substitute for ECON1202. MATH1231/MATH1241 will substitute for ECON1203. Students have the option of counting the MATH pair of courses towards the Computer Science component and must complete 2 additional Economics electives (4 in total); OR towards the Economics component and must complete 2 additional Computer Science electives.
+covers|degree:*|3543|ECON1202|MATH1131 MATH1141|MATH1131 or MATH1141 counts in place of ECON1202.
+covers|degree:*|3543|ECON1203|MATH1231 MATH1241|MATH1231 or MATH1241 counts in place of ECON1203.
+note|degree:*|The two maths courses count towards one side only. If they count towards computer science, take two more economics electives. If they count towards economics, take two more computer science electives.
+
+from|Special arrangements for Mathematics and Economics Courses: Students should do the MATH courses which are required in the Advanced Maths (Honours) specialisations , ie MATH1141 & MATH1241. These courses will substitute for Economics courses in your major as follows:- MATH1141 will substitute for ECON1202. MATH1241 will substitute for ECON1203. Students must count the MATH courses towards the Advanced Maths (Honours) component of the degree.Additional Economics courses will be required to ensure a minimum of 78 UOC of Economics courses are completed.
+covers|degree:*|3543|ECON1202|MATH1141|MATH1141 counts in place of ECON1202.
+covers|degree:*|3543|ECON1203|MATH1241|MATH1241 counts in place of ECON1203.
+note|degree:*|MATH1141 and MATH1241 count towards the mathematics side, so take more economics courses to reach at least 78 UOC of them.
+
+from|Specialisation Requirements: Students must complete the specialisation below. Note that students must take 12 UOC Biomedical Engineering Thesis courses BIOM4951, BIOM4952 & BIOM4953 in place of thesis courses offered in their Material Science and Engineering (Hons) specialisation.
+drop|degree:*|MATSM1|MATS4020 MATS4022 MATS4025 MATS4026 MATS4027|Take the Biomedical Engineering thesis (BIOM4951, BIOM4952 and BIOM4953) in place of the one in Materials Science and Engineering.

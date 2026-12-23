@@ -1,0 +1,251 @@
+[ACCTA1] Accounting|Accounting|48
+core|30|Core Courses|ACCT2511 ACCT2522 ACCT2542 ACCT3563 COMM1140|Students completing a Bachelor of Actuarial Studies and completing a major in Accounting should take COMM1240 instead of COMM1140.
+elective|12 to 18|Accounting Electives|ACCT2562 ACCT3672 ACCT3583 ACCT3601 ACCT3610 ACCT3625 ACCT3708 ACCT3861 ACCT3995 ACTL2111 FINS3626 TABL2741
+elective|up to 6|Work Integrated Learning and Final Year Synthesis Electives|COMM2222 COMM2233 COMM2244 COMM3020 COMM3030 COMM3060 COMM3101 COMM3202 COMM3900 TABL3033 TABL3333|For students in the Bachelor of Commerce degree these courses may satisfy the Work Integrated Learning and/or Final Year Synthesis requirements of your degree.
+note|Prescribed Electives: 18 UOC in all, from Accounting Electives; Work Integrated Learning and Final Year Synthesis Electives.
+note|Prescribed Electives: Students must take 18 UOC of the following courses with at least 12 UOC being at Level 3 (e.g. ACCT3XXX). Please Note: - Students with a major in Accounting and Finance may count FINS3626 towards the Accounting major AND the Finance major. - Students completing a Bachelor of Actuarial Studies can count ACTL2111 in both the Actuarial Studies program and accounting major. - Students enrolled in 4733 Commerce/Law cannot take TABL2741 from the below elective list. - Students may count ONE (6 UOC) of the Work Integrated Learning or any Final Year Synthesis course towards their Accounting major.
+note|CAANZ/CPA Accreditation Requirements
+
+[ACCTAH] Accounting|Accounting|48
+honours-core|24|Core Courses|ACCT4809 ACCT4851 ACCT4852 ACCT4897
+honours-core|24|Thesis|ACCT4796 ACCT4797 ACCT4798
+
+[ACCTB1] Accounting Co-op|Accounting Co-op|84
+core|30|Core Courses|ACCT2511 ACCT2522 ACCT2542 ACCT3563 COMM1140
+core|36|Industry Placement|ACCT2101 ACCT3202 ACCT3303|Students enrol in ACCT3202 Industry Placement 2 in two terms for a total of 12 units of credit, and ACCT3303 Industry Placement 3 in two terms for a total of 12 units of credit.
+elective|18|Prescribed Electives|ACCT3583 ACCT3601 ACCT3610 ACCT3625 ACCT3708 FINS3626 TABL2741
+note|CAANZ/CPA Accreditation Requirements: Students enrolled in Bachelor of Commerce programs, should complete the following courses if they wish to seek accreditation after graduation: - COMM1100 - COMM1150 - COMM1110 (or one of ECON1203, MATH1041, MATH1151, MATH2081, MATH2901, PSYC2001) - COMM1140 - COMM1170 - COMM1180 - COMM1190 - ACCT2511 - ACCT2522 - ACCT2542 - ACCT3563 - ACCT3583 - ACCT3708 - TABL2741 - TABL2751
+
+[ACTLAH] Actuarial Studies|Actuarial Studies|48
+honours-core|30|Core Courses|ACTL4003 ACTL4010 ACTL4011 ACTL4012
+honours-elective|up to 18|Prescribed Electives|ACTL4001 ACTL4002 ACTL5301 ACTL5302|any level 4 Economics course, any level 5 Economics course, any level 6 Economics course, any level 4 Finance course, any level 5 Finance course, any level 5 Mathematics course, any level 6 Mathematics course, any level 5 Risk Management course. Any relevant course at Honours or Masters level in, e.g., RISK, ECON, FINS or MATH are also possible choices. Elective courses selected must be relevant to the honours topic and approved by the proposed supervisor(s) when they sign off the EOI Form. Any alteration to this study plan is subject to approval by the Honours Coordinator after consultation with the supervisor(s). Note that students should not be enrolled in more than two elective courses in Semester 2.
+
+[ACTLE1] Actuarial Risk Management and Analytics|Actuarial Risk Management and Analytics|48
+core|12|Core Courses|ACTL3142 RISK2001
+elective|36|Prescribed Electives|ACTL3141 ACTL3143 ACTL3162 ACTL3182 ACTL3191 ACTL3192 ACTL4001 ACTL4002 ACTL3301 ACTL4305 ACTL4306 ACTL4307 RISK2002 RISK3003 RISK3005|Note that enrolment in the optional electives ACTL4001 and ACTL4002 requires satisfactory performance in courses associated with the professional "Part 1" courses from the Actuaries Institute - detailed information can be found from the School of Risk and Actuarial Studies.
+
+[ACTLF1] Actuarial Studies Co-op|Actuarial Studies Co-op|90
+core|36|Industry Placement Requirements|ACTL2101 ACTL3202 ACTL3303|Placement courses must align with the student's designated Co-op industry experience area, and follow the prescribed sequence: ACTL2101 before ACTL3202, and ACTL3202 before ACTL3303. Students enrol in ACTL3202 in two terms for a total of 12 UOC, and ACTL3303 in two terms for a total of 12 UOC.
+core|36|Level 3 Core Courses|ACTL3141 ACTL3142 ACTL3151 ACTL3162 ACTL3182 ACTL3301
+core|18|Level 4 Core Courses|ACTL4001 ACTL4002 ACTL4305|Students must complete Level 3 courses before commencing Level 4 core courses.
+
+[COMMG1] Business Sustainability and Social Impact|Business Sustainability and Social Impact|48
+core|24|Core Courses|ACCT2562 ACCT3625 COMM2000 COMM3001
+pick|6|One of the following|COMM1150 COMM1900
+elective|12 to 18|Major Electives|ACCT3861 FINS3644 MGMT2726 ECON2103 TABL2793
+elective|up to 6|Work Integrated Learning and Final Year Synthesis Electives|COMM2222 COMM2233 COMM2244 COMM3020 COMM3030 COMM3060 COMM3101 COMM3900
+note|Prescribed Electives: 18 UOC in all, from Major Electives; Work Integrated Learning and Final Year Synthesis Electives.
+note|Prescribed Electives: At least one (1) of the elective courses completed must be at Level 3. Students may only count one course (6 UOC) from the Work Integrated Learning and Final Year Synthesis course list towards their BSSI major.
+
+[COMMI1] AI in Business and Society|AI in Business and Society|48
+core|18|Core Courses|ARTS2115 INFS2604 LAWJ2000
+elective|6 or more|Elective List A|ACTL3142 ACTL4306 COMP3411 COMM3614 DDES1050 INFS3822 MARK3086 MATH3856
+elective|up to 18|Elective list B|ACTL3143 ACTL4305 ACTL4307 ARTS3367 BENV0021 COMM3050 COMM3501 COMP1010 COMP2020 COMP3431 COMP4418 COMP4920 COMP6713 COMP9417 COMP9418 COMP9444 COMP9491 COMP9517 COMP9727 DART2252 DART2331 ECON3203 FINS3657 INFS2822 INFS3873 MARK3096 MATH3821 MATH3831 MATH3841 MATH3852 MATH3871 MDIA1092 MDIA2014 MDIA2097 MDIA3091 MGMT2005
+pick|6|Elective List C|COMM2244 COMM3624
+note|Elective Lists A and B: 24 UOC in all, from Elective List A; Elective list B.
+note|Elective Lists A and B: Students must complete 24 UOC from the following courses, with at least 6 UOC from Elective List A. At least two courses (12 UOC) must be at Level 2 or above.
+
+[COMMJ1] Business Analytics|Business Analytics|48
+core|30|Core Course|COMM1190 COMM2501 COMM2822 COMM3050 COMM3501|Students in Comm/Actl should complete MATH1151 or MATH1251 instead of COMM1190. All other students should complete COMM1190.
+elective|up to 12|Elective List A|ECON2206 ECON2209 INFS2608 INFS2822 RISK2001
+elective|6 or more|Elective List B|COMM3614 ECON3206 ECON3210 INFS3300 INFS3822 INFS3830 INFS3873 MARK3054 MARK3087 MARK3088 MGMT3730 RISK3003
+elective|up to 6|Elective List C|ACTL3192 ACCT3583 COMM2222 COMM2233 COMM2244 COMM3000 COMM3020 COMM3030 COMM3060 COMM3101 COMM3202 MGMT3004
+note|Prescribed Electives: 18 UOC in all, from Elective List A; Elective List B; Elective List C.
+
+[ECONA1] Economics|Economics|48
+core|24|Prescribed Core Courses|ECON1101 ECON1102 ECON1202 ECON1203|Please note, for students completing a second major in Mathematics or statistics or in the following combined programs: Economics/Actuarial Studies, Economics/Adv Math (Hons), Economics/Science and Economics/Adv Science (Hons) - if you complete any of the sequences MATH1131/MATH1231 or MATH1141/MATH1241 or MATH1151/MATH1251, then the completion of ECON1202 and ECON1203 is not required for the major. With a few of the Science specialisations only one MATH course is required, in which case students will be required to complete one of either ECON1202 or ECON1203. Bachelor of Politics, Philosophy and Economics (Program 3478) students will be able to substitute ECON2403 (Empirical Methods) for ECON1203.
+elective|12|Flexible Core|ECON2206 ECON2101 ECON2112 ECON2102 ECON2209|only one of ECON2101, ECON2112 counts. only one of ECON2102, ECON2209 counts. Select one course from two of the options listed below.
+elective|up to 6|Level 2 Economics Courses|ECON2101 ECON2102 ECON2103 ECON2107 ECON2111 ECON2112 ECON2126 ECON2206 ECON2209 ECON2403
+elective|6 to 12|Level 3 Economics Courses|ECON3101 ECON3104 ECON3106 ECON3107 ECON3110 ECON3116 ECON3121 ECON3123 ECON3124 ECON3125 ECON3127 ECON3202 ECON3203 ECON3206 ECON3208 ECON3209 ECON3210
+note|Prescribed Electives: 12 UOC in all, from Level 2 Economics Courses; Level 3 Economics Courses.
+note|Prescribed Electives: Students must complete 12 UOC of the following courses with a minimum of 6 UOC from level 3 Economics courses.
+
+[ECONAH] Economics|Economics|48
+honours-core|12|Core Courses|ECON4100 ECON4103
+honours-core|24|Thesis Courses|ECON4160 ECON4161 ECON4162
+honours-pick|6|One of the following|ECON4106 ECON4201 ECON4205
+honours-pick|6|Prescribed Electives|ECON4106 ECON4201 ECON4205 ECON4301 ECON4302 ECON4303 ECON4307 ECON4309 ECON4310 ECON4350|Students must complete 6 UOC from the following list of courses. Note: In certain circumstances and with the permission of the Head of School, one Level 3 course from the Economics disciplinary stream may be substituted for one of the Level 4 Options
+
+[ECONEH] Econometrics|Econometrics|48
+honours-core|18|Core Courses|ECON4100 ECON4103 ECON4202
+honours-core|24|Thesis Course|ECON4170 ECON4171 ECON4172
+honours-pick|6|Prescribed Electives|ECON4106 ECON4201 ECON4205 ECON4301 ECON4302 ECON4303 ECON4307 ECON4309 ECON4310 ECON4350|Students must complete 6 UOC from the following list of courses. Note; In certain circumstances and with the permission of the Head of School, one Level 3 course from the Economics disciplinary stream may be substituted for one of the Level 4 Options.
+
+[ECONF1] Business Economics|Business Economics|48
+core|12|Compulsory Core Courses|COMM1100 ECON1202|Students in Comm/Actl should take COMM1900 instead of COMM1100. Students in Actl should take ECON1101. All other students should complete COMM1100.
+pick|6|Flexible Core Courses|ECON2101 ECON2112
+elective|up to 12|Level 2 Economics Courses|ECON2101 ECON2102 ECON2103 ECON2107 ECON2111 ECON2112 ECON2126 ECON2206 ECON2209 ECON2403
+elective|12 to 30|Level 3 Economics Courses|ECON3101 ECON3104 ECON3106 ECON3107 ECON3110 ECON3116 ECON3121 ECON3123 ECON3124 ECON3125 ECON3127 ECON3202 ECON3203 ECON3206 ECON3208 ECON3209 ECON3210
+elective|up to 6|Work Integrated Learning and other course options|ACCT3563 ACTL3191 ACTL3192 COMM2222 COMM2233 COMM2244 COMM3020 COMM3030 COMM3060 COMM3101 COMM3202 COMM3900 MGMT3004|Students may take a maximum of 6 UOC from the following courses as substitutes for Economics electives. Note: For students in the Bachelor of Commerce degree these courses may satisfy the Work Integrated Learning and/or Final Year Synthesis requirements of your degree.
+note|Prescribed Electives: 30 UOC in all, from Level 2 Economics Courses; Level 3 Economics Courses; Work Integrated Learning and other course options.
+note|Prescribed Electives: Students must take 30 UOC of the following courses with at least 18 UOC of Level 3 Economics courses.
+note|Double Major Accounting & Business Economics: ACCT3563 is included for the benefit of students undertaking majors in both Accounting and Business Economics to allow compliance with the requirements of the professional Accounting bodies. Students with majors in Accounting and Business Economics may count this course towards the Business Economics major AND the Accounting major.
+
+[ECONFH] Business Economics|Business Economics|48
+honours-core|18|Core Courses|ECON4100 ECON4103 ECON4301
+honours-core|24|Thesis|ECON4150 ECON4151 ECON4152
+honours-pick|6|Prescribed Elective|ECON4106 ECON4201 ECON4205 ECON4208 ECON4302 ECON4303 ECON4307 ECON4309 ECON4310 ECON4350
+
+[ECONL1] Business Data Science|Business Data Science|72
+core|6|Level 1 Core Courses|ECON1101|Students completing Data Science and Decisions (3959) will complete these courses as part of their core program requirements.
+pick|6|One of the following|MATH1131 MATH1141
+pick|6|One of the following|MATH1231 MATH1241
+core|12|Level 2 Core Courses|ECON2112 ECON2209|Students completing Data Science and Decisions (3959) will complete ECON2112 as part of their core program requirements.
+pick|6|One of the following|ECON2206 MATH2831 MATH2931
+elective|6 or more|Level 3 Flexible Core Courses|ECON3208 ECON3210|If students would like to complete both courses they will only be required to complete an additional 24 UOC of prescribed electives from the list below to satisfy major requirements.
+elective|24 to 30|Prescribed Electives|ACTL3141 ACTL3142 COMP2041 COMP9313 COMP9417 ECON1102 ECON2101 ECON2102 ECON2103 ECON2107 ECON2111 ECON3107 ECON3202 ECON3206 INFS3603 MARK2012 MARK3054 MARK3085 MATH1081 MATH2011 MATH2871 MATH3161 MATH3191 MATH3801 MATH3821 MATH3841 MATH3852 MATH3871 MATH3901 MATH3911 MATH3945|Students must take 24-30 UOC of the following courses subject to whether both ECON3208 and ECON3210 are taken as Level 3 Flexible Core Courses. At least three of the elective courses must be at level 3 or above (3XXX). Additionally, at least 3 of the electives must be selected from Business School subject areas ACTL, ECON, INFS, MARK and MGMT. A Level 3 Business course will fulfill both of these requirements.
+
+[ECONO1] Behavioural Economics|Behavioural Economics|48
+pick|6|Flexible Level 1 Core|COMM1100 ECON1101
+pick|6|Quantitative Core|ECON1202 MATH1031 MATH1131 MATH1141 MATH1151
+core|18|Level 2 and 3 Core|ECON2126 ECON2206 ECON3124
+pick|6|Flexible Level 2 Core|ECON2101 ECON2112
+elective|6 to 12|Level 3 Economics courses|ECON3101 ECON3104 ECON3106 ECON3107 ECON3110 ECON3116 ECON3121 ECON3123 ECON3125 ECON3127 ECON3202 ECON3203 ECON3206 ECON3208 ECON3209 ECON3210
+elective|up to 6|Work Integrated Learning and Other Courses|ACCT3563 ACTL3192 COMM2222 COMM2233 COMM2244 COMM3020 COMM3030 COMM3060 COMM3101 COMM3202 COMM3900 FINS3655 MGMT3004|Note: For students in the Bachelor of Commerce degree these courses may satisfy the Work Integrated Learning and/or Final Year Synthesis requirements of your degree.
+note|Level 3 Prescribed Elective: 12 UOC in all, from Level 3 Economics courses; Work Integrated Learning and Other Courses.
+note|Level 3 Prescribed Elective: Students must take 12 UOC of the following courses including at least 6 UOC of Level 3 Economics courses.
+note|Recommended Additional Elective Choices: Students completing a major in Behavioural Economics may be interested in considering the following courses as free electives as part of meeting their program requirements:- PSYC1011: Psychology 1B PSYC1001: Psychology 1A PSYC1111: Measuring mind and behaviour PSYC1022 Psychology of Addiction PSYC1025 Psychology of Work PSYC1062 Science of Wellbeing PSYC1028 Psychology of Human Centred Design
+
+[ECONT1] Data Analytics and Econometrics|Data Analytics and Econometrics|48
+core|36|Core Courses|ECON1101 ECON1102 ECON2101 ECON2206 ECON3203 ECON3209
+elective|12|Prescribed Elective Courses|COMM3000 ECON2209 ECON3206 ECON3208 ECON3210
+
+[ECONU1] Economic Policy and Society|Economic Policy and Society|48
+core|24|Core Courses|ECON1101 ECON1102 ECON2101 ECON2206
+pick|6|Prescribed Level 2 Elective Courses|ECON2103 ECON2112
+pick|6|Prescribed Level 3 Elective Courses - Methods|ECON3101 ECON3121 ECON3208 ECON3210|Student must take 6 OUC of the following courses.
+elective|6 to 12|Level 3 Economics courses|COMM3000 ECON3127 ECON3106 ECON3110 ECON3116 ECON3123 ECON3124 ECON3125
+elective|up to 6|Actuarial Studies Option|ACTL3191 ACTL3192
+note|Prescribed Level 3 Elective Courses - Applications: 12 UOC in all, from Level 3 Economics courses; Actuarial Studies Option.
+
+[ECONV1] Macroeconomics and Financial Markets|Macroeconomics and Financial Markets|48
+core|24|Core Courses|ECON1101 ECON1102 ECON2101 ECON2206
+pick|6|Prescribed Level 2 Elective Courses|ECON2107 ECON2209
+pick|6|Prescribed Level 3 Elective Courses - Methods|ECON3206 ECON3208 ECON3210
+elective|6 to 12|Level 3 Economics Courses|COMM3000 ECON3104 ECON3107 ECON3116
+elective|up to 6|Actuarial Studies Options|ACTL3191 ACTL3192
+note|Prescribed level 3 Elective Courses - Applications: 12 UOC in all, from Level 3 Economics Courses; Actuarial Studies Options.
+
+[FINSA1] Finance|Finance|48
+core|24|Core Courses|COMM1180 FINS2615 FINS2618 FINS2624|Students in 3543 Bachelor of Economics should take COMM1140 and ECON1102 instead of COMM1180. All other students, including Comm/Econ, should complete COMM1180.
+elective|up to 18|Finance Electives|ACCT3563 FINS2622 FINS2643 FINS3610 FINS3611 FINS3612 FINS3614 FINS3616 FINS3623 FINS3625 FINS3626 FINS3630 FINS3631 FINS3633 FINS3635 FINS3636 FINS3637 FINS3640 FINS3641 FINS3644 FINS3650 FINS3655 FINS3666
+elective|up to 6|Financial Technology Electives|FINS3645 FINS3646 FINS3647 FINS3648 FINS3657
+elective|up to 6|Work Integrated Learning and Final Year Synthesis Electives|ACCT3583 ACTL3192 COMM2222 COMM2233 COMM2244 COMM3000 COMM3020 COMM3030 COMM3060 COMM3101 COMM3202 COMM3900 MGMT3004|For students in the Bachelor of Commerce degree these courses may satisfy the Work Integrated Learning and/or Final Year Synthesis requirements of your degree.
+note|Prescribed Electives: 24 UOC in all, from Finance Electives; Financial Technology Electives; Work Integrated Learning and Final Year Synthesis Electives.
+note|Prescribed Electives: Please note: - At least two (2) of the elective courses must be at level 3 (e.g. FINS3XXX). This is regardless of whether you are doing a single major or taking Finance as a second major. - Students may count ONE (6 UOC) of ACCT3563 or any Work Integrated Learning or any Final Year Synthesis course towards their major in Finance. - Students may only count ONE Financial Technology course (FINS3645, FINS3646, FINS3647 or FINS3648) towards their major in Finance.
+note|DOUBLE MAJOR ACCOUNTING & FINANCE: ACCT3563 is included for the benefit of students undertaking majors in both Accounting and Finance to allow compliance with the requirements of the professional Accounting bodies. Students with majors in Accounting and Finance may count this course towards the Finance major AND the Accounting major.
+note|Professional Recognition: Students interested in pursuing the CFA examinations of the CFA Institute will find the electives FINS2643, FINS3635, FINS3640 and FINS3641 very helpful.
+note|Honours: Honours Level study is also available in Finance. Students interested in studying at Honours Level should refer to the relevant Honours specialisation record for entry requirements.
+
+[FINSAH] Finance|Finance|48
+honours-core|18|Core Courses|FINS4774 FINS4776 FINS4779
+honours-core|24|Thesis|FINS4796 FINS4797 FINS4799
+honours-pick|6|Prescribed Electives|FINS4777 FINS4792
+
+[FINSBH] Finance Co-op Honours|Finance Co-op Honours|96
+core|30|Core Courses|COMM1180 FINS2618 FINS2615 FINS2624 FINS3616
+pick|6|One of the following|ECON3203 FINS3646
+core|42|Year 4 Core Courses|FINS4774 FINS4776 FINS4777 FINS4796 FINS4797 FINS4799
+pick|6|One of the following|FINS4779 FINS4792
+elective|12|Elective Courses|ACCT3563 COMM3020 COMM3030 FINS2622 FINS2643 FINS3611 FINS3612 FINS3623 FINS3625 FINS3626 FINS3630 FINS3631 FINS3633 FINS3635 FINS3636 FINS3637 FINS3639 FINS3640 FINS3641 FINS3644 FINS3645 FINS3646 FINS3647 FINS3648 FINS3650 FINS3655 FINS3666
+
+[FINSD1] Finance Co-op|Finance Co-op|84
+core|24|Core Courses|COMM1180 FINS2615 FINS2618 FINS2624
+pick|6|One of the following:-|FINS3646 ECON3203
+core|36|Industry Placement|FINS2101 FINS3202 FINS3303|Students enrol in FINS3202 Industry Placement 2 in two terms for a total of 12 units of credit, and FINS3303 Industry Placement 3 in two terms for a total of 12 units of credit.
+elective|18|Prescribed Electives|ACCT3563 COMM3020 COMM3030 FINS2622 FINS2643 FINS3611 FINS3612 FINS3616 FINS3623 FINS3625 FINS3626 FINS3630 FINS3631 FINS3633 FINS3635 FINS3636 FINS3637 FINS3639 FINS3640 FINS3641 FINS3644 FINS3645 FINS3646 FINS3647 FINS3648 FINS3650 FINS3655 FINS3666|Note: ACCT3563 is included for the benefit of students undertaking majors in both Accounting and Finance to allow compliance with the requirements of the professional Accounting bodies. Students with majors in Accounting and Finance may count this course towards the Finance major AND the Accounting major. Students can count a maximum of 6 UOC from COMM3020 and COMM3030 towards their Finance major.
+
+[FINSR1] Financial Technology|Financial Technology|48
+core|36|Core Courses|COMM1190 FINS2618 FINS3645 FINS3646 FINS3647 FINS3648|Students in Comm/Actl should complete MATH1151 or MATH1251 instead of COMM1190. All other students should complete COMM1190.
+pick|6|One of the following|FINS2615 FINS2624 FINS3623 FINS3630 FINS3657
+elective|up to 6|Prescribed Electives|ACCT3563 FINS2622 FINS2624 FINS2643 FINS3610 FINS3611 FINS3612 FINS3614 FINS3623 FINS3625 FINS3630 FINS3631 FINS3633 FINS3635 FINS3636 FINS3637 FINS3640 FINS3641 FINS3644 FINS3650 FINS3655 FINS3666|6 UOC in all, from Prescribed Electives; Work Integrated Learning and Final Year Synthesis Electives. Students may count ONE (6 UOC) of the Work Integrated Learning or any Final Year Synthesis course towards their Financial Technology major.
+elective|up to 6|Work Integrated Learning and Final Year Synthesis Electives|ACTL3192 COMM2222 COMM2233 COMM2244 COMM3000 COMM3020 COMM3030 COMM3060 COMM3101 COMM3202 COMM3900 MGMT3004|For students in the Bachelor of Commerce degree these courses may satisfy the Work Integrated Learning and/or Final Year Synthesis requirements of your degree.
+
+[IBUSA1] International Business|International Business|48
+core|30|Core Courses|COMM1150 MGMT2101 MGMT2102 MGMT3101 MGMT3102|Students in Comm/Econ and Comm/Actl should take COMM1900 instead of COMM1150. Students in Econ and Actl should take ECON1102. All other students should complete COMM1150. Please note: students in the Bachelor of Commerce (International) (Program 3558) need to complete one additional elective course, i.e. a total of four (4), because MGMT2102 Managing Across Cultures is a compulsory course in the international depth component.
+elective|6 or more|Elective List 1|MGMT3004 MGMT3702 MGMT3720 MGMT3721
+elective|up to 12|Elective List 2|INFS1602 INFS2702 MARK2053 MARK2071 MARK3081 MGMT2002 MGMT2005 MGMT2010 MGMT2106 MGMT2725 MGMT2726
+elective|up to 6|Elective List 3|ACTL3192 COMM2222 COMM2233 COMM2244 COMM3020 COMM3030 COMM3060 COMM3101 COMM3202 COMM3900
+note|Prescribed Electives: 18 or more UOC in all, from Elective List 1; Elective List 2; Elective List 3.
+note|Prescribed Electives: Please note: Students may count ONE (6 UOC) of the Work Integrated Learning or any Final Year Synthesis course towards their International Business major. For students in the Bachelor of Commerce degree these courses (in addition to MGMT3004) may satisfy the Work Integrated Learning and/or Final Year Synthesis requirements of your degree.
+
+[INFSA1] Information Systems|Information Systems|48
+core|30|Core Courses|COMM1190 INFS1602 INFS1603 INFS2603 INFS3604|Students taking Actuarial degrees should complete MATH1151 or MATH1251 instead of COMM1190. All other students should complete COMM1190.
+elective|12 to 18|Prescribed Electives|ACCT3563 COMM3614 INFS1701 INFS2604 INFS2608 INFS2631 INFS2701 INFS2702 INFS2822 INFS3020 INFS3300 INFS3603 INFS3700 INFS3701 INFS3703 INFS3822 INFS3830 INFS3873|18 UOC in all, from Prescribed Electives; Work Integrated Learning and Final Year Synthesis electives. At least two (2) of these elective courses must be at level 3 (e.g. INFS3XXX). This is regardless of whether you are doing a single major or taking Information Systems as a second major. Students may count ONE (6 UOC) of ACCT3563, or any Work Integrated Learning or any Final Year Synthesis course towards their major in Information Systems.
+elective|up to 6|Work Integrated Learning and Final Year Synthesis electives|COMM2222 COMM2233 COMM2244 COMM3020 COMM3030 COMM3060 COMM3101 COMM3202 COMM3900|For students in the Bachelor of Commerce degree these courses may satisfy the Work Integrated Learning and/or Final Year Synthesis requirements of your degree.
+note|SAS Certification and SAS Academic Digital Badge Requirements: Students who complete any four of the following five courses at UNSW will be eligible for an SAS Certificate in Business Analytics (awarded jointly by UNSW and SAS) and an SAS Academic Digital Badge. Please note that for any of the listed Business Analytics courses, being awarded Recognition of Prior Learning (RPL) will not count as part of the four required courses for the SAS Certificate and Digital Badge. · INFS2608 Database Management & Big Data Infrastructures (6 UOC) · INFS3603 Introduction to Business Analytics (6 UOC) · INFS3822 Artificial Intelligence for Business Analytics (6 UOC) · INFS3830 Social Media Analytics (6 UOC) · INFS3873 Business Analytics Methods (6 UOC) For more information about certification and digital badges, please see the Additional Information section below. Note: Students enrolled in the COMPD1 Computer Science (Database Systems) major who choose to replace INFS2608 with COMP9313 AND COMP9315 should complete INFS3603, INFS3822, INFS3830 and INFS3873 to meet the SAS Certification requirements.
+note|REQUIREMENTS: DOUBLE MAJOR ACCOUNTING & INFORMATION SYSTEMS: ACCT3563 is included for the benefit of students undertaking majors in both Accounting and Information Systems to allow compliance with the requirements of the professional Accounting bodies. Students with majors in Accounting and Information Systems may count this course towards the Information Systems major AND the Accounting major.
+
+[INFSAH] Information Systems|Information Systems|48
+honours-core|12|Core Courses|INFS4886 INFS4887
+honours-core|24|Thesis|INFS4800 INFS4801 INFS4802
+honours-elective|12|Prescribed Electives|INFS4777 INFS4831 INFS4854
+
+[INFSB1] Information Systems Co-op|Information Systems Co-op|84
+core|30|Core Courses|COMM1190 INFS1602 INFS1603 INFS2603 INFS3604
+core|36|Industry Placement|INFS2101 INFS3202 INFS3303|Students enrol in INFS3202 Industry Placement 2 in two terms for a total of 12 units of credit (T1 and T2), and INFS3303 Industry Placement 3 in two terms for a total of 12 units of credit (T2 and T3).
+elective|18 or more|Prescribed Electives|INFS1701 INFS2608 INFS2631 INFS2701 INFS2702 INFS2822 INFS3020 INFS3300 INFS3603 INFS3700 INFS3701 INFS3703 INFS3822 INFS3830 INFS3873|At least two (2) of the elective courses must be at Level 3 (i.e. INFS3XXX).
+
+[INFSG1] Cybersecurity Management|Cybersecurity Management|48
+core|24|Core Courses|COMM1190 INFS1701 INFS2701 INFS3929|Students in Comm/Actl should complete MATH1151 or MATH1251 instead of COMM1190. All other students should complete COMM1190.
+pick|6|One of the following|COMP6441 COMP6841|Students enrolled in the double-degree program 3784 Bachelor of Commerce/Bachelor of Science (Computer Science) may take either COMP6441 or COMP6841. Please also see information section below for further guidance for 3784 students. In all other cases, students will take COMP6441.
+elective|12 to 18|Cybersecurity Management Electives|ACCT3708 COMM3050 COMP4337 COMP6443 COMP6445 COMP6447 COMP6448 COMP6843 COMP6845 COMP9302 COMP9447 ECON2112 FINS3630 INFS2822 INFS3701 INFS3922 INFS3959 MARK3085 MGMT2002
+elective|up to 6|Work Integrated Learning and Final Year Synthesis Electives|COMM2222 COMM2233 COMM2244 COMM3020 COMM3030 COMM3060 COMM3101 COMM3202 COMM3900|For students in the Bachelor of Commerce degree these courses may satisfy the Work Integrated Learning and/or Final Year Synthesis requirements of your degree.
+note|Prescribed Elective Courses: 18 UOC in all, from Cybersecurity Management Electives; Work Integrated Learning and Final Year Synthesis Electives.
+note|Prescribed Elective Courses: A minimum of two (2) elective courses must be level 3 INFS courses (i.e., INFS3XXX). This criterion applies regardless of whether students are pursuing a single major or choosing Cybersecurity Management as the second major. Students may count ONE (6 UOC) of ACCT3708, FINS3630, MARK3085, MGMT2002, ECON2112, any Work Integrated Learning, or any Final Year Synthesis course towards their major in Cybersecurity Management. For students in the Bachelor of Commerce degree these courses (except ACCT3708, FINS3630, MARK3085, and MGMT2002) may satisfy the Work Integrated Learning and/or Final Year Synthesis requirements of your degree.
+note|Arrangements for 3584 Commerce / Information Systems Students: Students may choose INFSG1 as their major for the Bachelor of Commerce component. However, all overlapping courses cannot be applied to both INFSG1 and the Bachelor of Information Systems (BIS) program. INFS1701 and INFS2701 must be counted towards INFSG1, and students must complete two additional level 2/3 Prescribed Information Systems Electives to replace INFS1701 and INFS2701 in the BIS program. INFS2822 and INFS3701 must be counted towards BIS requirements and so cannot be chosen as INFSG1 electives. Students must complete three other courses (2 of which must be INFS3XXX courses) from the INFSG1 Prescribed Electives list.
+note|Arrangements for 3784 Commerce / Computer Science Students: For students enrolled in the double-degree program Bachelor of Commerce/Bachelor of Science (Computer Science, non-Security Engineering major), COMP6441/COMP6841 is counted as a Business school course. Additionally, students must choose three INFSG1 Prescribed Electives offered by the Business School to fulfil the 96 UOC Business School disciplinary requirement. Students cannot count COMP electives towards INFSG1 requirements. For students enrolled in the double degree program Bachelor of Commerce/Bachelor of Science (Computer Science- Security Engineering major), COMP6441/COMP6841 and completed COMPXXXX courses from the INFSG1 Prescribed Electives list must be counted towards the Computer Science - Security Engineering major. Therefore, students must complete additional INFSG1 electives offered by the Business School to fulfil the 48 UOC major requirement and 96 UOC Business School disciplinary requirement.
+
+[MARKA1] Marketing|Marketing|48
+core|36|Core Courses|COMM1100 MARK2012 MARK2051 MARK2052 MARK3082 MARK3092|Students in Comm/Econ and Comm/Actl should take COMM1900 instead of COMM1100. Students in Econ and Actl should take ECON1101. All other students should complete COMM1100. It is highly recommended that Marketing Major students study MARK2012 before other marketing courses.
+elective|up to 12|Marketing Electives|MARK2053 MARK2055 MARK2060 MARK2071 MARK2085 MARK3054 MARK3081 MARK3085 MARK3091 MARK3096
+elective|up to 6|Other Electives|ACCT3563 ACTL3192 COMM3000 MGMT3004
+elective|up to 6|Work Integrated Learning (WIL) and/or Final Year Synthesis (FYS) Options|COMM2222 COMM2233 COMM2244 COMM3020 COMM3030 COMM3060 COMM3101 COMM3202 COMM3900|For students in the Bachelor of Commerce degree these courses may satisfy the Work Integrated Learning and/or Final Year Synthesis requirements of your degree.
+note|Prescribed Electives: 12 UOC in all, from Marketing Electives; Other Electives; Work Integrated Learning (WIL) and/or Final Year Synthesis (FYS) Options.
+note|Prescribed Electives: At least 6 UOC must be taken from level 3 courses. Students may count at most 6 UOC of ‘Other Electives’ or ‘Work Integrated/Final Year Synthesis Options’ as a major elective.
+note|Requirements: Double major Accounting & Marketing: ACCT3563 Issues in Financial Reporting is included for the benefit of students undertaking majors in both Accounting and Marketing to allow compliance with the requirements of the professional Accounting bodies. Students with majors in Accounting and Marketing may count this course towards the Accounting major AND the Marketing major.
+note|Honours: Honours level study is available for Marketing students. Students interested in studying at Honours Level should refer to the relevant Honours plan within 4501 Bachelor of Commerce (Honours) for entry requirements.
+
+[MARKAH] Marketing|Marketing|48
+honours-core|24|Core Courses|MARK4210 MARK4211 MARK4212 MARK4214
+honours-core|24|Thesis|MARK4300 MARK4301 MARK4302
+
+[MARKB1] Marketing Co-op|Marketing Co-op|84
+core|36|Core Courses|COMM1100 MARK2012 MARK2051 MARK2052 MARK3082 MARK3092
+core|36|Industry Placement|MARK2101 MARK3202 MARK3303|Students enrol in MARK3202 Industry Placement 2 in two terms for a total of 12 UOC, and MARK3303 Industry Placement 3 in two terms for a total of 12 UOC.
+elective|12|Prescribed Electives|ACCT3563 COMM3020 COMM3030 MARK2053 MARK2055 MARK2060 MARK2071 MARK2085 MARK3054 MARK3081 MARK3085 MARK3086 MARK3087 MARK3088 MARK3089 MARK3091 MARK3096|Students must complete 12 UOC of prescribed electives. At least one of these courses must be at level 3. Please note: Students may only count ONE of COMM3020, COMM3030, or ACCT3563 towards their major in Marketing.
+note|Requirement: Major in Accounting and Marketing: ACCT3563 Issues in Financial Reporting is included for the benefit of students undertaking majors in both Accounting and Marketing to allow compliance with the requirements of the professional Accounting bodies. Students with majors in Accounting and Marketing may count this course towards the Accounting major AND the Marketing major.
+
+[MARKD1] Marketing Analytics|Marketing Analytics|48
+core|42|Core Courses|COMM1190 MARK2012 MARK3054 MARK3085 MARK3086 MARK3087 MARK3088|It is highly recommended that Marketing Analytics Major students study MARK2012 before other marketing courses. Students in Comm/Actl should complete MATH1151 or MATH1251 instead of COMM1190. All other students should complete COMM1190.
+elective|up to 12|Marketing Electives|MARK2052 MARK3082 MARK3089
+elective|up to 6|Other Electives|ACCT3610 ACCT3672 ACTL3143 ECON2209 ECON3210 FINS2615 FINS3645 INFS1602 INFS3822 MATH2871 MGMT2002 MGMT2726 RISK3003
+elective|up to 6|Work Integrated Learning (WIL) and/or Final Year Synthesis (FYS) Options|COMM2222 COMM2233 COMM2244 COMM3020 COMM3030 COMM3060 COMM3101 COMM3501 COMM3900|For students in the Bachelor of Commerce degree these courses may satisfy the Work Integrated Learning and/or Final Year Synthesis requirements of your degree.
+note|Prescribed Electives: 6 UOC in all, from Marketing Electives; Other Electives; Work Integrated Learning (WIL) and/or Final Year Synthesis (FYS) Options.
+note|Prescribed Electives: Students may count at most 6 UOC of ‘Other Electives’ or ‘Work Integrated/Final Year Synthesis Options’ as a major elective.
+
+[MGMTH1] Human Resource Management|Human Resource Management|48
+pick|6|Core Course (COMM)|COMM1100 COMM1170 COMM1900
+core|18|Core Courses (MGMT)|MGMT2004 MGMT2718 MGMT3701
+elective|6 to 12|Elective Core Course (MGMT)|MGMT3724 MGMT3730
+elective|up to 18|Prescribed Electives|MGMT2002 MGMT2005 MGMT2705 MGMT2725 MGMT3702 MGMT3720 MGMT3721 MGMT3728 MGMT3729|18 UOC in all, from Prescribed Electives; any one of the following. Students must take 12-18 UOC of electives depending on whether both MGMT3724 and MGMT3730 are taken as elective core courses.
+elective|up to 6|any one of the following|ACTL3192 COMM2222 COMM2233 COMM2244 COMM3020 COMM3030 COMM3060 COMM3101 COMM3202 COMM3900 MGMT3004|For students in the Bachelor of Commerce degree these courses may satisfy the Work Integrated Learning and/or Final Year Synthesis requirements of your degree.
+
+[MGMTJ1] Innovation, Strategy and Entrepreneurship|Innovation, Strategy and Entrepreneurship|48
+core|6|Gateway Core Course|COMM1120
+core|24|Specialisation Core Courses|COMM1040 MGMT2001 MGMT2010 MGMT3001
+elective|up to 18|Elective Courses|COMM2000 DART2190 MARK2012 MGMT2002 MGMT2005 MGMT2721 MGMT2725 MGMT2726 MGMT3004 MGMT3721 PSYC1028|18 UOC in all, from Elective Courses; Work Integrated Learning and Final Year Synthesis Electives. Students must take 18 UOC of the following courses with at least 12 UOC at level 3. Students may count ONE (6 UOC) of the Work Integrated Learning or any Final Year Synthesis course towards their Innovation, Strategy and Entrepreneurship major.
+elective|up to 18|Work Integrated Learning and Final Year Synthesis Electives|ACTL3192 COMM2222 COMM2233 COMM2244 COMM3020 COMM3030 COMM3060 COMM3101 COMM3202 COMM3900
+
+[TABLAH] Taxation|Taxation|48
+honours-core|24|Core Courses|ACCT4897 TABL4722 TABL5805 TABL5810
+honours-core|24|Thesis|TABL4600 TABL4601 TABL4602
+
+[TABLC1] Taxation|Taxation|48
+core|18|Core Courses|COMM1150 TABL2710 TABL2751|Students in Comm/Econ and Comm/Actl should take COMM1900 instead of COMM1150. Students in Econ and Actl should take ECON1102. All other students should complete COMM1150.
+elective|24 to 30|Taxation Electives|TABL2741 TABL2756 TABL2793 TABL3033 TABL3333 TABL3755 TABL3757 TABL3766 TABL4722
+elective|up to 6|Work Integrated Learning and Final Year Synthesis Electives|COMM2222 COMM2233 COMM2244 COMM3020 COMM3030 COMM3060 COMM3101 COMM3202 COMM3900
+elective|up to 6|Work Integrated Learning and Final Year Synthesis Electives|COMM2222 COMM2233 COMM2244 COMM3020 COMM3030 COMM3060 COMM3101 COMM3202 COMM3900|For students in the Bachelor of Commerce degree these courses may satisfy the Work Integrated Learning and/or Final Year Synthesis requirements of your degree. For students in the Bachelor of Commerce degree these courses may satisfy the Work Integrated Learning and/or Final Year Synthesis requirements of your degree.
+note|Prescribed Electives: 30 UOC in all, from Taxation Electives; Work Integrated Learning and Final Year Synthesis Electives.
+note|Prescribed Electives: At least three (3) of the elective courses completed must be at level 3 (i.e. TABL3XXX) or 4 (i.e. TABL4XXX). Students may count ONE (6 UOC) of TABL3033 or TABL3333 towards their Taxation major. Students who want to complete both TABL3033 and TABL3333 need to count TABL3033 as their Work Integrated Learning (WIL) or Final Year Synthesis (FYS) course. Other Taxation courses may be taken from the list of courses offered by the School of Accounting, Auditing and Taxation, with prior permission of the Deputy Head of School (Education).
+note|In Commerce / Law (4733) there are no core courses. All 48 UOC are electives, from COMM1150 TABL2751 TABL2756 TABL2793 TABL3033 TABL3755 TABL3757 TABL3766 TABL4722, with up to 6 UOC of work integrated learning or final year synthesis courses. A major in Taxation consists of 48 UOC (8 courses) all of them elective for Commerce/Law candidates. The eight (8) courses are chosen from the list below. At least three (3) of the elective courses completed must be at level 3 (i.e. TABL3XXX) or level 4 (TABL4XXX). This is regardless of whether you are doing a single major or taking Taxation as a second major. Students enrolled in Program 4733 will not study TABL2741 (as this material is covered elsewhere in the 4733 program). Students who have already completed LAWS3751, will not study TABL2751 but will instead choose another TABL course from the list. Students may count ONE (6 UOC) of the Work Integrated Learning or any Final Year Synthesis course towards their Taxation major

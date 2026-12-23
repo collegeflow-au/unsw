@@ -1,0 +1,14 @@
+UC School of Humanities and Social Sciences|degrees|4400 4418 4511
+UC School of Business|degrees|4405 4406 4512
+UC Science|degrees|4410 4513
+School of Systems and Computing|degrees|4427 4517
+School of Engineering and Technology|degrees|4430 4471 4472 4473 4474 4484
+Canberra School of Professional Studies|degrees|4490
+UC Science|majors|ACHMA1 AGOCA1 AGOCB1 AMATA1 APHYA1 ZPEMAH ZPEMGH ZPEMMH ZPEMN1 ZPEMOH ZPEMPH
+UC School of Humanities and Social Sciences|majors|AHISA1 AINDB1 APOLA1 ZHSSBH ZHSSEH ZHSSGH ZHSSHH ZHSSPH ZHSSW1 ZHSSX1
+UC School of Business|majors|ZBUSA1
+School of Engineering and Technology|majors|ZEITS1 ZEITSH ZITEK1
+UC Science|minors|ACHMB2 AGOCD2 AGOCE2 AMATC2 APHYB2 ZEITS2 ZITEK2 ZPEMN2
+UC School of Humanities and Social Sciences|minors|AHISB2 AINDB2 APOLC2
+UC School of Business|minors|ZBUSA2
+Canberra School of Professional Studies|minors|ZSPSA2 ZSPSB2

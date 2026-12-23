@@ -1,0 +1,91 @@
+ATOM2000|Introduction to Atomic Energy|2|Prerequisites: MATS1110 and (PHYS1121 or PHYS1131)||
+ATOM3002|Neutronics||Prerequisites: (ATOM2000 or ENGG3741 or ENGG9741) and (MATH2018 or MATH2019) and ENGG1811 and PHYS2117||
+BABS1201|Molecules, Cells and Genes|13|||
+BIOM1500|Musculoskeletal Biomechanics|3|Prerequisite: PHYS1121 or PHYS1131||
+CEIC2000|Material and Energy Systems|1|Prerequisite: (PHYS1121 OR PHYS1131 OR DPST1021 OR DPST1023) AND (MATH1231 OR MATH1241 OR MATH1251 OR DPST1014)||
+CEIC2001|Fluid and Particle Mechanics|1|Prerequisite: (PHYS1121 OR PHYS1131 OR DPST1021 OR DPST1023) AND (MATH1231 OR MATH1241 OR MATH1251 OR DPST1014)||
+CHEM1011|Chemistry 1A: Atoms, Molecules and Energy|123|||
+CHEM1021|Chemistry 1B: Elements, Compounds and Life|123|Prerequisite: CHEM1011 or CHEM1031.||
+CHEM1031|Higher Chemistry 1A: Atoms, Molecules and Energy|1|||
+CHEM1041|Higher Chemistry 1B: Elements, Compounds and Life|2|Prerequisite: CHEM1031, or CHEM1011 with a credit or above. // Prerequisite: Must be enrolled in a program with the option of a CHEM major||
+CHEM1051|Higher Chemistry 1A (Medicinal): Atoms, Molecules and Energy|1|Prerequisite: Enrolment in the Bachelor of Medicinal Chemistry (3999 or 3992) or Bachelor of Medicinal Chemistry/Law program||
+CHEM1061|Higher Chemistry 1B (Medicinal): Elements, Compounds and Life|2|Prerequisite: Enrolment in the Bachelor of Medicinal Chemistry (3992 or 3999) program and completion of either CHEM1051 or CHEM1031 or CHEM1011 with a credit or above.||
+CHEM1811|Engineering Chemistry 1A|1|||
+CHEM1821|Engineering Chemistry 1B|2|Prerequisite: CHEM1811 Exclusion: CHEM1021 or DPST1032 and CHEM1041 and CHEM1061 and CEIC1001 and MATS1101||
+CHEM2011|Physical Chemistry: Molecules, Energy and Change|2|Prerequisite: CHEM2041||
+CHEM2041|Analytical Chemistry: Essential Methods|13|Prerequisite: (CHEM1011 or CHEM1031 or CHEM1051 or CHEM1811 or DPST1031) and (CHEM1021 or CHEM1041 or CHEM1061 or CHEM1821 or DPST1032) and (MATH1031 or MATH1041 or MATH1131 or MATH1141 or MATH1151 or MATH1231 or MATH1241 or MATH1251 or DPST1013 or DPST1014).||
+CHEM3011|Quantum Nature of Molecules|3|Prerequisite: CHEM2011 or NANO2002 or PHYS2111||
+ELEC3115|Electromagnetic Engineering|1|Pre-requisite: (MATH2069 or MATH2018 or MATH2019) and (PHYS1231 or PHYS1221 or DPST1022 or DPST1024)||
+ELEC3705|Fundamentals of Quantum Engineering|3|Prerequisite: MATH2099 and (PHYS1231 or DPST1024 or PHYS1221)||
+ENGG1300|Engineering Mechanics|S23|Prerequisite: (MATH1131 OR DPST1013 OR MATH1141) AND (PHYS1121 OR PHYS1131 OR PHYS1141 OR DPST1021 OR DPST1023)||
+ENGG2500|Fluid Mechanics for Engineers|13|Prerequisite: (MATH1131 OR DPST1013 OR MATH1141) AND (PHYS1121 OR PHYS1131 OR PHYS1141 OR DPST1021 OR DPST1023)||
+ENGG3741|Introduction to Nuclear Engineering|1|Prerequisite: Completion of 96 UOC||
+GEOS1111|Investigating Earth and Its Evolution|3|||
+GEOS1701|Environmental Systems, Processes and Issues|2|||
+GEOS2711|Australian Climate and Vegetation|2|Prerequisite: GEOS1701||
+MATS1110|Introduction to Materials for Engineering Applications|23|||
+MATS2001|Physical Properties of Materials|1|Prerequisite: MATH1131 or DPST1013 or MATH1141 and MATH1231 or DPST1014 or MATH1241 and PHYS1121 or PHYS1131 or DPST1023 and CHEM1011 or CHEM1031 or DPST1031 or CHEM1811||
+MERE2001|Sedimentary and Energy Resources Geology||||
+MERE2002|Energy Resource Geology & Geophysics|2|||
+MERE2810|Mineral Resource Geology & Geophysics|2|Prerequsite: GEOS1111 or enrolled in MINEAH||
+MERE3001|Formation Evaluation|1|Prerequisite: (PHYS1121 or PHYS1131) and (MERE2810 or MERE2001 or MERE2002)||
+MERE3002|Drilling and Completion Engineering|2|Prerequisite: (PHYS1121 or PHYS1131) and (MERE2810 or MERE2001 or MERE2002)||
+MERE3003|Reservoir Engineering|2|Prerequisite: (PHYS1121 or PHYS1131) and (MERE2810 or MERE2001 or MERE2002)||
+MMAN2600|Fluid Mechanics||Prerequisite: (MATH1131 or DPST1013 or MATH1141) and (PHYS1121 or PHYS1131 or DPST1023 or PHYS1141)||
+MMAN2700|Thermodynamics|13|Prerequisite: (MATH1131 or DPST1013 or MATH1141) and (PHYS1121 or PHYS1131 or DPST1021 or DPST1023 or PHYS1141)||
+BIOP2001|Principles of Biophysics|3|Prerequisite: BABS1201, CHEM1011 or CHEM1031, PHYS1121 or PHYS1131 or PHYS1141, MATH1031 or MATH1041 or MATH1131 or MATH1141||
+BIOP3001|Biophysics of Cellular and Molecular Systems|2|Prerequisite: BIOP2001||
+CLIM1001|Introduction to Climate Change|23|||
+CLIM2001|Fundamentals of Atmospheric Science|1|PHYS1111 or PHYS1121 or PHYS1131 or DPST1023 or PHYS1141 or PHYS1211 and MATH1011 or MATH1031 or MATH1131 or DPST1013 or MATH1141 or MATH1151||
+CLIM2002|Risks and Impacts of a Changing Climate|13|||
+CLIM3001|Climate Systems Science|2|Prerequisite: CLIM2001 or PHYS2801 or GEOS2711 or MATH2241||
+PHYS1110|Everyday Physics|123|||
+PHYS1111|Fundamentals of Physics|13|||
+PHYS1116|Astrophysics|3|PHYS1121/1131/1141 or DPST1021/1023 Physics 1A as co-requisite or pre-requisite.||
+PHYS1121|Physics 1A|123|Corequisite: MATH1131 or DPST1013 or MATH1141 or MATH1151 or MATH1011 or MATH1031||
+PHYS1131|Higher Physics 1A|123|Corequisite: MATH1131 or DPST1013 or MATH1141 or MATH1151 or MATH1011 or MATH1031||
+PHYS1141|Higher Physics 1A (Special)|1|Corequisite: MATH1131 or DPST1013 or MATH1141 or MATH1151 or MATH1011 or MATH1031||
+PHYS1160|Introduction to Astronomy|S123|||
+PHYS1200|Step into Research|123|||
+PHYS1211|Energy and Environmental Physics||||
+PHYS1221|Physics 1B|13|Prerequisite: PHYS1121 or PHYS1131 or DPST1021 or DPST1023 or PHYS1141; Corequisite: MATH1231 or DPST1014 or MATH1241 or MATH1251||
+PHYS1231|Higher Physics 1B|13|Prerequisite: PHYS1131 or DPST1023 or PHYS1141 or PHYS1121 Corequisite: MATH1231 or DPST1014 or MATH1241 or MATH1251||
+PHYS1241|Higher Physics 1B (Special)|2|Prerequisites: PHYS1131 or DPST1023 or PHYS1141; Co-requisites: MATH1231 or DPST1014 or MATH1241 or MATH1251||
+PHYS2111|Quantum Physics|1|Prerequisite: DPST1022 or PHYS1221 or DPST1021 or PHYS1231 or PHYS1241 and MATH1231 or DPST1014 or MATH1241||
+PHYS2113|Classical Mechanics and Special Relativity|2|Prerequisite: PHYS1221 or PHYS1231 or DPST1024 or PHYS1241 and MATH1231 or DPST1014 or MATH1241||
+PHYS2114|Electromagnetism|2|Prerequisite: PHYS1221 or PHYS1231 or DPST1024 or PHYS1241 and MATH2069 or MATH2011 or MATH2111||
+PHYS2116|Stellar and Planetary Physics|1|Prerequisite: (MATH1131 or MATH1141), (MATH1231 or MATH1241).||
+PHYS2117|Introduction to Nuclear Physics|2|Prequisites: (PHYS1121 or PHYS1131 or PHYS1141) and (MATH1231 or MATH1241)||
+PHYS2801|Fundamentals of Atmospheric Science|1|PHYS1111 or PHYS1121 or PHYS1131 or DPST1023 or PHYS1141 or PHYS1211 and MATH1011 or MATH1031 or MATH1131 or DPST1013 or MATH1141 or MATH1151||
+PHYS3111|Quantum Mechanics|2|Prerequisite: (MATH2069 or MATH2521 or MATH2621) and PHYS2111||
+PHYS3112|Experimental and Computational Physics|1|Prerequisite: (PHYS2111 or PHYS2113 or PHYS2114) and (MATH2089 or (MATH2301 and (MATH2801 or MATH2901)))||
+PHYS3113|Thermal Physics and Statistical Mechanics|1|Prerequisite: PHYS2111||
+PHYS3114|Electrodynamics|3|Prerequisite: PHYS2114 and PHYS2113.||
+PHYS3115|Particle Physics and the Early Universe|3|Prerequisite: PHYS2111 and PHYS2113 and PHYS2114||
+PHYS3116|Galaxies and Cosmology|3|Prerequisite: (MATH1131 or MATH1141) and (MATH1231 or MATH1241)||
+PHYS3117|Physics Laboratory|3|Prerequisite: PHYS3112 or SCIF2001||
+PHYS3118|Quantum Physics of Solids and Devices|2|Prerequisite: PHYS2111 OR ELEC3705 if enrolment in ELECCH Quantum Engineering||
+PHYS3199|Physics Work Placement 1|S123|Prerequisite: enrolled in a Science program (single or dual) and completing a Physics major. Must pass Preparation for WIL modules prior to enrolment. Placement must be related to the student’s major, and approved by the School of Physics prior to enrolment. Pre-requisite: 48 units of credit and a minimum 65 WAM. It is the student’s responsibility to check if they have space in their program for this elective. This course cannot be taken during an Honours year.||
+PHYS3299|Physics Work Placement 2|S123|Must complete PHYS3199 Physics Work Placement 1 as a co-requisite or pre-requisite. It is the student’s responsibility to check if they have space in their program for this elective. This course cannot be taken during an Honours year.||
+PHYS4141|Quantum Mechanics (Honours)|1|Prerequisite: Enrolment in Physics Honours||
+PHYS4142|Statistical Physics (Honours)|1|Prerequisite: Enrolment in Physics Honours||
+PHYS4143|Topics in Contemporary Physics|2|Prerequisite: PHYS4141 and PHYS4142|12|
+PHYS4144|Physics Honours Research A|13|Prerequisite: Enrolment in Physics Honours||
+PHYS4145|Physics Honours Research B|2|Prerequisite: Enrolment in Physics Honours||
+PHYS4146|Physics Honours Research C|3|Prerequisite: Enrolment in Physics Honours|12|
+PHYS4200|Physics Research Project|123|||
+PHYS6143|Contemporary Physics A|2|Prerequisite: PHYS4141 and PHYS4142||
+SCIF0000|Introduction to University|123||0|
+SCIF1000|Skills in Science|3|Prerequisite: Minimum 24UOC of any combination of courses taken||
+SCIF1001|Advancing Science|3|Prerequisite: Minimum 24UOC of any combination of courses taken||
+SCIF1004|Science and the Cinema|S2|||
+SCIF1111|Perspectives in Medical Science|3|Enrolment in the Bachelor of Medical Science (3991)||
+SCIF1680|Improving Communication Skills for STEMM||Exclusions : BEES6800 and BEES2680||
+SCIF2001|Level 2 Research Skills|3|Prerequisite: SCIF1001||
+SCIF2002|Professional Practice||Prerequisite: SCIF1000 or SCIF1001||
+SCIF2041|Research Internship A|S123|Pre: Minimum 48 UoC completed and 70 WAM||
+SCIF3000|Science Industry Project|3|Prerequisite: Enrolled in a science program (single or dual). Good standing. 60 units of credit. WAM requirement of 65.||
+SCIF3010|Graduation Portfolio|123|Prerequisite: SCIF1000 or SCIF1001 and completion of 114 UOC|0|
+SCIF3041|Research Internship B|S123|Pre: 72UOC completed 70WAM||
+SCIF3199|Science Work Placement||Prerequisite: Completion of 48 UOC AND minimum WAM of 65||
+SCIF3900|Sustainable Tourism in Regional Australia|S|Minimum completion of 72 UoC||

@@ -1,0 +1,63 @@
+[ATSIAH] Australian Indigenous Studies|Australian Indigenous Studies|48
+honours-core|18|Core Courses|ATSI4001 ATSI4003|Note: ATSI4003 is a 12 UOC course. You will enrol in 6 UOC in each of two successive terms with a result reported by a single grade at the end of the second 6 UOC course.
+honours-core|30|Thesis Core Courses|ATSI4101 ATSI4103
+
+[ATSIC1] Indigenous Studies|Indigenous Studies|48
+core|12|Level 1 Core Courses|ATSI1011 ATSI1012
+core|6|Level 3 Core Courses|ATSI3008
+elective|12 or more|Level 2 Prescribed Electives|ARTS2331 ATSI2003 ATSI2004 ATSI2011 ATSI2014 ATSI2017
+elective|12 or more|Level 3 Prescribed Electives|ATSI3002 ATSI3003 ATSI3005 ATSI3017
+note|Level 2 and 3 Prescribed Electives: 30 UOC in all, from Level 2 Prescribed Electives; Level 3 Prescribed Electives.
+note|Level 2 and 3 Prescribed Electives: You must take 30 UOC of the following courses, including at least 12 UOC at Level 2 and at least 12 UOC at Level 3.
+note|Students must have completed 30 UOC before taking any of the following courses. ATSI2003 - Indigenous Material Culture-Objects and Their Journey ATSI2004 - Popular Culture of Indigenous Australia ATSI2011 - Indigenous Australian Political History ATSI2014 - Indigenous People and Policy
+
+[HUMSA1] Arts & Soc Sc (Indigenous)|Arts & Soc Sc (Indigenous)|48
+core|24|Core Courses|ATSI0001 ATSI0002 ATSI1011 ATSI1012
+note|Prescribed Electives, 24 UOC: any level 1 Arts and Social Sciences course.
+
+[HUMSC1] Law|Law|48
+core|48|Core Courses|ATSI0001 ATSI0002 ATSI1011 ATSI1012 LAWS1121 LAWS1122 LAWS1123 LAWS1124
+
+[REGZA1] Arts, Design, Architecture and Criminology (UPP)|Arts, Design, Architecture and Criminology (UPP)|36
+core|18|Core courses|REGZ9000 REGZ9077 REGZ9255
+elective|18|Arts, Design, Architecture or Criminology Courses|ARTS1011 ARTS1031 ARTS1062 ARTS1122 ARTS1190 ARTS1211 ARTS1241 ARTS1362 ARTS1451 ARTS1453 ARTS1481 ARTS1511 ARTS1541 ARTS1570 ARTS1631 ARTS1661 ARTS1691 ARTS1753 ARTS1780 ARTS1811 ARTS1900 ATSI1012 BENV0021 CRIM1010 CRIM1011 DART1110|Students must take 18 UOC of elective courses in Arts, Design, Architecture or Criminology. A final list of courses will be provided to UPP students during the year.
+note|Students must take REGZ9000 in their first study period.
+note|Students must pass REGZ9000 before they can take a Faculty course.
+
+[REGZB1] Science (UPP)|Science (UPP)|36
+core|24|Core Courses|REGZ9000 REGZ9070 REGZ9072 REGZ9255
+elective|12|Science Electives|BABS1201 BIOS1101 BIOS1301 BIOS2500 CHEM1001 CHEM1011 MATH1011 MATH1031 MATH1041 PHYS1111 PSYC1001 PSYC1011|Students must take 12 UOC of Science electives as recommended by the Faculty of Science. The following are recommended electives.
+note|Students must take REGZ9000 in their first study period.
+note|Students must pass REGZ9000 before they can take a Faculty course.
+
+[REGZC1] Engineering (UPP)|Engineering (UPP)|36
+core|36|Core Courses|REGZ9000 ENGG0360 REGZ9070 REGZ9072 REGZ9073 ENGG1811
+note|Students must take REGZ9000 in their first study period.
+note|Students must pass REGZ9000 before they can take a Faculty course.
+
+[REGZD1] UNSW Prep Program 17-19 Arts, Design & Architecture|UNSW Prep Program 17-19 Arts, Design & Architecture|36
+core|24|Core Courses|REGZ9075 REGZ9076 REGZ9077 REGZ9078
+elective|up to 12|Art and Design|DART1110 DART1120 DART1130 DART1140 DART1150 DART1210 DART1220 DART1230 DART1240 DDES1150 DDES1170
+elective|up to 12|Art and Media|ARTS1011 ARTS1031 ARTS1062 MDIA1091
+elective|up to 12|Education|EDST1101 EDST2094
+elective|up to 12|Humanities and Languages|ARTS1691 ARTS1190 ARTS1211 ARTS1570 ARTS1900 ARTS1241 ARTS1481 ARTS1511 ARTS1541 ARTS1631 ARTS1661 ARTS1451 ARTS1453
+elective|up to 12|Social Sciences|ARTS1753 ARTS1811 SOSS1001
+elective|up to 6|Built Environment|BENV0021
+note|ADA Gateway Course for UNSW Prep Students: 12 UOC in all, from Art and Design; Art and Media; Education; Humanities and Languages; Social Sciences; Built Environment.
+note|ADA Gateway Course for UNSW Prep Students: Choose two ADA Gateway elective courses (12 UOC) from the prescribed Term 3 list
+
+[REGZE1] UNSW Prep Program17-19 Science|UNSW Prep Program17-19 Science|36
+core|30|Science Specialisation Core Courses|REGZ9075 REGZ9076 REGZ9070 REGZ9072 REGZ9073|Note: If you already have completed Year 12 Mathematics at the standard expected of 1st Year, you are able to substitute Mathematics Skills courses with selected first year Science courses. You must contact the program co-ordinator before Orientation Week to discuss how alternative courses are approved
+pick|6|Science Specialisation Electives|BABS1201 BIOS1101 BIOS1301 CHEM1001 CHEM1011 CHEM1021 MATH1011 MATH1031 MATH1041 MATH1131 MATH1231 PHYS1111 PHYS1121 PHYS1221 PSYC1001 PSYC1011|Students should seek advice as to the appropriateness of courses to their intended area of study in a degree program.
+
+[REGZF1] UNSW Prep Program 17-19 Engineering|UNSW Prep Program 17-19 Engineering|36
+elective|36 to 48|Core Courses|ENGG0360 ENGG1811 MATH1011 PHYS1111 REGZ9070 REGZ9072 REGZ9073 REGZ9075|Students complete 36- 48 UOC of the following courses, depending on their existing knowledge of Mathematics. Note: If you already have completed Year 12 Mathematics at the standard expected of 1st Year, you are able to substitute Mathematics Skills courses with selected first year Engineering courses. You must contact the program co-ordinator before Orientation Week to discuss how alternative courses are approved
+
+[REGZG1] UNSW Prep Prog 17-19 Business|UNSW Prep Prog 17-19 Business|36
+core|36|Core Courses|COMM1100 REGZ9070 REGZ9072 REGZ9073 REGZ9075 REGZ9076|Note: If you already have completed Year 12 Mathematics at the standard expected of 1st Year, you are able to substitute Mathematics Skills courses with selected first year Business courses. You must contact the program co-ordinator before Orientation Week to discuss how alternative courses are approved.
+
+[REGZH1] Business (UPP)|Business (UPP)|36
+core|24|Core Courses|REGZ9000 REGZ9070 REGZ9072 REGZ9255
+core|12|Business Electives|COMM1100 COMM1120|Students must take 12 UOC of the Business electives as recommended by UNSW School of Business. The following are recommended electives.
+note|Students must take REGZ9000 in their first study period.
+note|Students must pass REGZ9000 before they can take a Faculty course.

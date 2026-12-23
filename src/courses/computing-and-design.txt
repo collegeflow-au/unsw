@@ -1,0 +1,49 @@
+ARTS3367|Philosophy of Mind and Psychology|3|Prerequisite: 24 units of credit overall
+BENV0021|Sustainable Urbanism and Design|3|
+CDEV3000|Interdisciplinary Partner Project|S123|
+CDEV3012|WIL Experience Term (Multi-Term)|123|Prerequisite: 30 Units of Credit
+CDEV3300|Global Practice of Work||
+CDEV3500|Sustainability and Innovation Lab|S123|
+COMP1911|Computing 1A|23|Prerequisite: Enrolment in a non-CSE major (no BINF, COMP, or SENG)
+COMP2020|Foundations of Artificial Intelligence||Prerequisite: COMP1010 or COMP1511 or COMP1911 or ENGG1811
+COMP2041|Software Construction: Techniques and Tools|12|Prerequisite: COMP1511 OR DPST1091 OR COMP1917 OR COMP1921
+COMP3121|Algorithm Design and Analysis|123|Prerequisite: (MATH1081 or enrolment in 3785) and (COMP1927 or COMP2521)
+COMP3331|Computer Networks and Applications|123|Prerequisite: COMP1927 or COMP2521 or MTRN2500
+COMP3431|Robotic Software Architecture|3|Prerequisite: COMP2521 or COMP1927, and a WAM of at least 70
+COMP3821|Extended Algorithm Design and Analysis|3|Prerequisite: (Min mark of 70 in COMP1927 or COMP2521) and (min mark of 70 in MATH1081 or enrolment in 3785)
+COMP4121|Advanced Algorithms||Prerequisite: COMP3121 or COMP3821.
+COMP4337|Securing Fixed and Wireless Networks|1|Prerequisite: COMP3331.
+COMP4418|Knowledge Representation and Reasoning|2|Prerequisite: COMP3411
+COMP4920|Professional Issues and Ethics in Information Technology|13|Prerequisite: Completion of 18 UOC of COMP**** courses
+COMP6441|Security Engineering and Cyber Security|3|Prerequisite: Completion of 30 UOC
+COMP6443|Web Application Security and Testing|1|Prerequisite: COMP6441 or COMP6841 or COMP3441
+COMP6445|Digital Forensics|3|Prerequisite: COMP3441 or COMP6441 or COMP6841
+COMP6447|System and Software Security Assessment|3|Prerequisite: A mark of at least 65 in COMP6841, or a mark of at least 75 in COMP6441, or COMP3441, or COMP1337
+COMP6448|Security Engineering Masterclass||Prerequisite: COMP6841 or COMP6441 or COMP1337
+COMP6713|Natural Language Processing|1|Prerequisite: COMP3411
+COMP6714|Information Retrieval and Web Search|3|Prerequisite: (MATH1081 and (COMP1531 or COMP2041)) or (COMP1927 or COMP2521)
+COMP6771|Advanced C++ Programming|2|Prerequisite: COMP2511 or COMP2911
+COMP6841|Extended Security Engineering and Cyber Security|3|Prerequisite: Completion of 30 UOC, and COMP1927 or COMP2521
+COMP6843|Extended Web Application Security and Testing|1|Prerequisite: COMP6441 or COMP6841 or COMP3441 or COMP1337
+COMP6845|Extended Digital Forensics and Incident Response|3|Prerequisite: COMP3441 or COMP6441 or COMP6841 or COMP1337
+COMP9302|Cyber Security Project B|123|For undergrad: (COMP6441 OR COMP6841 or COMP1337) AND (COMP6443, or COMP6843, or COMP6445, or COMP6845, or COMP6447) AND enrolled in final year of program.|12
+COMP9313|Big Data Management|23|Prerequisite: COMP1927 or COMP2521, and COMP3311
+COMP9315|Database Systems Implementation|1|Prerequisite: COMP1927 or COMP2521, and COMP3311
+COMP9319|Web Data Compression and Search|2|Prerequisite: COMP2521 or COMP1927
+COMP9417|Machine Learning|123|Prerequisite: (MATH1081 and (COMP1531 or COMP2041)) or (COMP1927 or COMP2521)
+COMP9418|Advanced Machine Learning|2|Prerequisite: MATH5836 or COMP9417
+COMP9444|Neural Networks and Deep Learning|23|Prerequisite: COMP1927 or COMP2521 or MTRN3500
+COMP9447|Security Engineering Workshop|3|Prerequisite: COMP6441 or COMP6841 or COMP3441
+COMP9491|Applied Artificial Intelligence||Two prerequisite conditions: 1. Students have taken: 6 UOC from the following: COMP3411; and 12 UOC from the following: COMP9444/COMP9417/COMP9517/COMP4418 2. Students must have a WAM of 70 or higher
+COMP9517|Computer Vision|123|Prerequisite: COMP2521 or COMP1927
+COMP9727|Recommender Systems|2|Prerequisite: COMP1927 or COMP2020 or COMP2521
+DART2190|Creative Experimentation|S|
+DART2252|Art and Computation|3|
+DART2331|AI, Culture and Aesthetics|1|
+MDIA1092|Data in Our World|2|
+MDIA2014|Creating with Generative AI|1|Prerequisite: 24 units of credit overall
+MDIA2097|Media and Artificial Intelligence|2|24 units of credit overall, or 18 units of credit if enrolled in 4873 Social Sciences/Law
+MDIA3091|Media Futures|3|Prerequisite: 48 UOC overall, including 6 UOC from level 2 Media Studies or Media, Culture and Technology courses
+MTRN2500|Computing for Mechatronic Engineers|3|Prerequisite: COMP2521
+MTRN3500|Computing Applications in Mechatronics Systems|3|Prerequisite: MTRN2500
+PSYC1028|Psychology of Human Centred Design|3|

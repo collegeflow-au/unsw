@@ -1,0 +1,53 @@
+[ANATB2] Anatomy|Anatomy|42
+core|18|Core Courses|ANAT2111 BABS1201 BIOS1101
+pick|6|One of the following|MATH1031 MATH1041 MATH1131 MATH1141 MATH1151
+elective|6 or more|Level 2 Prescribed Electives|ANAT2241 ANAT2341 ANAT2521
+elective|6 or more|Level 2/3 Prescribed Electives|ANAT2111 ANAT2241 ANAT2341 ANAT2452 ANAT2511 ANAT2521 ANAT3121 ANAT3131 ANAT3141 ANAT3411
+elective|6 or more|Level 3 Prescribed Electives|ANAT3121 ANAT3131 ANAT3141 ANAT3411 SOMS3232
+
+[BIOPA2] Biophysics|Biophysics|42
+core|6|Level 1 Core Courses|BABS1201
+pick|6|One of the following|CHEM1011 CHEM1031
+pick|6|One of the following|MATH1031 MATH1041 MATH1131 MATH1141
+pick|6|One of the following|PHYS1121 PHYS1131 PHYS1141
+core|6|Level 2 Core Courses|BIOP2001
+pick|6|One of the following|BABS2202 BIOC2101 BIOC2201
+pick|6|Level 3 Prescribed Electives|BABS3041 BABS3121 BABS3200 BABS3281 BIOC3111 BIOC3271 BIOC3671 BIOP3001 NEUR3121 PATH3210 SOMS3232
+
+[MICRJ2] Immunology|Immunology|48
+core|6|Level 1 Core Courses|BABS1201
+pick|6|One of the following|CHEM1011 CHEM1031
+pick|6|One of the following|CHEM1021 CHEM1041
+pick|6|One of the following|MATH1031 MATH1041 MATH1131 MATH1141 MATH1151
+core|6|Level 2 Core Courses|MICR2011
+pick|6|One of the following|BIOC2101 BIOC2181
+core|12|Level 3 Core Courses|BABS3041 PATH3209
+elective|up to 24|Recommended Electives|BABS3081 BINF3010 MICR3061 PATH3205|The following courses are recommended electives for students enrolled in this minor but are not required as part of the minor.
+
+[PATHB2] Pathology|Pathology|48
+core|18|Core Courses|ANAT2241 BABS1201 PATH2201
+pick|6|One of the following|CHEM1011 CHEM1031
+pick|6|One of the following|CHEM1021 CHEM1041
+pick|6|One of the following|MATH1031 MATH1041 MATH1131 MATH1141 MATH1151
+pick|6|Prescribed Electives List 1|PATH3205 PATH3206
+pick|6|Prescribed Electives List 2|ANAT2111 PHSL2101 BIOC2101 BIOC2181|only one of BIOC2101, BIOC2181 counts.
+note|Recommended Electives: The following courses are not required for this minor but are recommended as good complementary courses. - PATH3207 Musculoskeletal Diseases (6 UOC) - PATH3209 Clinical Immunology - PATH3210 Visualising Disease - MICR2011 Microbiology 1 (6 UOC) - SOMS3232 Cellular Mechanisms of Health and Disease (6 UOC)
+
+[PHARB2] Pharmacology|Pharmacology|42
+core|6|Level 1 Core Courses|BABS1201
+pick|6|One of the following|CHEM1011 CHEM1031
+pick|6|One of the following|CHEM1021 CHEM1041
+pick|6|One of the following|MATH1031 MATH1041 MATH1131 MATH1141 MATH1151
+core|12|Level 2 Core Courses|PHAR2011 PHSL2101
+pick|6|Level 3 Prescribed Electives|PHAR3101 PHAR3102 PHAR3202 PHAR3251
+
+[PHSLB2] Physiology|Physiology|42
+core|6|Level 1 Core Courses|BABS1201
+pick|6|One of the following|CHEM1011 CHEM1031
+pick|6|One of the following|CHEM1021 CHEM1041
+pick|6|One of the following|MATH1031 MATH1041 MATH1131 MATH1141 MATH1151
+core|12|Level 2 Core Course|PHSL2101 PHSL2201
+pick|6|Level 3 Prescribed Electives|NEUR3101 NEUR3121 NEUR3221 PHSL3211 PHSL3221
+
+[VISNB2] Vision Science|Vision Science|36
+core|36|Core Courses|VISN1101 VISN1111 VISN2111 VISN2211 VISN2222 VISN3311

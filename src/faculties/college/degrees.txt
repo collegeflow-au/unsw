@@ -1,0 +1,17 @@
+[7001] Science|48
+7001
+
+[7002] Engineering|48
+7002
+
+[7003] Computer Science|48
+7003
+
+[7004] Business|54
+7004
+
+[7005] Media and Communication|48
+7005
+
+[7006] Architecture|48
+7006

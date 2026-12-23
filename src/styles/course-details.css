@@ -1,0 +1,78 @@
+/* One course in the side panel: its mark buttons, and its conditions as a tree. */
+
+.mark-buttons {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-6);
+}
+
+.mark-buttons__button {
+  display: flex;
+  gap: var(--space-8);
+  align-items: center;
+  padding: 0 var(--space-8);
+  border-color: var(--colour-line);
+  background: var(--colour-card);
+  font-size: var(--font-size-15);
+  text-align: left;
+}
+
+.mark-buttons__button:hover {
+  border-color: var(--colour-text);
+  background: var(--colour-card);
+  color: var(--colour-text);
+}
+
+.mark-buttons__button[aria-pressed="true"] {
+  border-color: var(--colour-text);
+  outline: var(--border-strong) solid var(--colour-yellow);
+  outline-offset: calc(-1 * var(--border-strong));
+  font-weight: var(--font-weight-medium);
+}
+
+.course-chip {
+  display: inline-flex;
+  gap: var(--space-8);
+  align-items: center;
+  min-height: var(--size-course-chip);
+  margin: var(--space-3) var(--space-6) var(--space-3) 0;
+  padding: var(--space-3) var(--space-10) var(--space-3) var(--space-6);
+  border: var(--border-thin) solid var(--colour-line);
+  background: var(--colour-card);
+  font: var(--font-weight-medium) var(--font-size-15) / var(--line-height-label) var(--font-code);
+  text-align: left;
+}
+
+/* A course that isn't on the chart, so there is nothing to open */
+.course-chip--unlisted {
+  padding-left: var(--space-10);
+  border-style: dashed;
+  background: none;
+  color: var(--colour-text-soft);
+  font-family: inherit;
+  font-weight: var(--font-weight-regular);
+}
+
+.condition {
+  display: flex;
+  gap: var(--space-8);
+  align-items: flex-start;
+  padding: var(--space-6) 0;
+  font-size: var(--font-size-15);
+}
+
+.condition-group {
+  margin: var(--space-10) 0;
+  padding: var(--space-2) 0 var(--space-4) var(--space-12);
+  border-left: var(--border-strong) solid var(--colour-text);
+}
+
+.condition-group--any {
+  border-left-style: dashed;
+}
+
+.condition-group__title {
+  display: block;
+  font-size: var(--font-size-14);
+  font-weight: var(--font-weight-medium);
+}

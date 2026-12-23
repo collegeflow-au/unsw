@@ -1,0 +1,53 @@
+/* What is inside an "Any 1 of" box on the chart. Mermaid measures it to size the box, so a change
+   here moves the chart. */
+
+.list-box {
+  padding: var(--list-box-padding);
+  color: var(--colour-text);
+  font-size: var(--font-size-14);
+  line-height: var(--list-box-line-height);
+  text-align: left;
+  white-space: nowrap;
+}
+
+.list-box--two-columns {
+  display: grid;
+  grid-template-columns: auto auto;
+  column-gap: var(--space-14);
+}
+
+.list-box__title {
+  display: block;
+  grid-column: 1 / -1;
+  font: var(--font-weight-bold) var(--font-size-14) / var(--list-box-title-line-height)
+    var(--font-body);
+}
+
+/* !important because Mermaid sets its own dark grey, which can't be read in the dark look. */
+.list-box__option {
+  display: block;
+  color: var(--colour-text) !important;
+}
+
+.list-box__course {
+  cursor: pointer;
+  font: var(--font-weight-medium) var(--font-size-14) / var(--list-box-line-height) var(--font-code);
+  text-decoration: none;
+}
+
+.list-box__course:hover {
+  text-decoration: underline;
+}
+
+.list-box__course--selected {
+  background: var(--colour-yellow);
+  color: var(--colour-black);
+}
+
+.list-box__course--done {
+  box-shadow: inset 0 calc(-1 * var(--line-strong)) var(--colour-done);
+}
+
+.list-box__course--planned {
+  box-shadow: inset 0 calc(-1 * var(--line-strong)) var(--colour-planned);
+}

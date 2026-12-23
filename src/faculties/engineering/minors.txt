@@ -1,0 +1,14 @@
+[ENGGA2] Humanitarian Engineering|Humanitarian Engineering|24
+core|18|Core Courses|ARTS2755 ENGG3001 ENGG4102|Note: - With approval of the minor stream authority, a student may substitute ENGG4102 Humanitarian Engineering Project only with another suitable humanitarian project/thesis topic completed elsewhere (e.g. Thesis or Project Course). Where a 12uoc Thesis is substituted, only 6uoc counts towards the minor, in place of ENGG4102. Please contact the Humanitarian Engineering minor coordinator to seek approval for a substitution. - ENGG3001 Fundamentals of Humanitarian Engineering is considered to be an interdisciplinary course in this minor
+elective|up to 6|Electives|CEIC4000 CVEN4701 ENGG4103 FOOD4104 MINE3910 SOLA5056
+
+[ENGGF2] Nuclear Engineering|Nuclear Engineering|24
+core|12|Core Courses|ENGG3741 ARTS3100
+pick|6|One of the following|ATOM9910 ENGG9742 ENGG9743 ENGG9744
+pick|6|One of the following|ATOM9910 AVIA1401 AVIA3011 AVIA3401 CLIM1001 ENGG2600 ENGG3600 ENGG4600 ENGG9742 ENGG9743 ENGG9744 GENS0401
+note|Prescribed Elective Courses: NOTE: 2 UOC courses are run over consecutive terms for a total of 6 UOC. Approval must be sought from the program coordinator if selecting these courses.
+
+[FOODA2] Humanitarian Science and Technology|Humanitarian Science and Technology|24
+core|12|Core Courses|ENGG3001 ENGG4102|Note: With approval of the minor stream authority, a student may substitute ENGG4102 Humanitarian Engineering Project with other suitable humanitarian project/thesis topic completed elsewhere (e.g. thesis topic within CEIC4007 and CEIC4008). Please contact the Humanitarian Engineering minor coordinator to seek approval for a substitution.
+pick|6|One of the following|ARTS2248 ARTS2751 ARTS2752 ARTS2755
+elective|up to 6|Electives|FOOD4104 SOLA5056

@@ -1,0 +1,8 @@
+# Made by build.mjs
+public/
+
+# A piece of page text, copied into the page exactly as written
+src/text/
+
+# Written by npm
+package-lock.json

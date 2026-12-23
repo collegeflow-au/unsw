@@ -1,0 +1,362 @@
+[ACCTA1] Accounting|Accounting|48
+core|30|Core courses|COMM1140 ACCT2511 ACCT2522 ACCT2542 ACCT3563
+elective|18|Accounting electives|ACCT2562 ACTL2111 TABL2741 ACCT3583 ACCT3601 ACCT3610 ACCT3625 ACCT3672 ACCT3708 ACCT3861 ACCT3995 FINS3626|At least 12 UOC must be at Level 3.
+elective|up to 6|Work Integrated Learning and Final Year Synthesis|COMM2222 COMM2233 COMM2244 COMM3020 COMM3030 COMM3060 COMM3101 COMM3202 COMM3900 TABL3033 TABL3333
+
+[ACCTB1] Accounting Co-op|Accounting|84
+core|30|Core courses|COMM1140 ACCT2511 ACCT2522 ACCT2542 ACCT3563
+core|36|Industry placements|ACCT2101 ACCT3202 ACCT3303
+elective|18|Electives|TABL2741 ACCT3583 ACCT3601 ACCT3610 ACCT3625 ACCT3708 FINS3626
+
+[ACTLE1] Actuarial Risk Management and Analytics|Actuarial risk|48
+core|12|Core courses|RISK2001 ACTL3142
+elective|36|Electives|RISK2002 ACTL3141 ACTL3143 ACTL3162 ACTL3182 ACTL3191 ACTL3192 ACTL3301 RISK3003 RISK3005 ACTL4001 ACTL4002 ACTL4305 ACTL4306 ACTL4307
+
+[COMMG1] Business Sustainability and Social Impact|Sustainability|48
+core|24|Core courses|ACCT2562 COMM2000 ACCT3625 COMM3001
+pick|6|One of the following|COMM1150 COMM1900
+elective|18|Sustainability electives|ECON2103 MGMT2726 TABL2793 ACCT3861 FINS3644|At least one must be at Level 3.
+elective|up to 6|Work Integrated Learning and Final Year Synthesis|COMM2222 COMM2233 COMM2244 COMM3020 COMM3030 COMM3060 COMM3101 COMM3900
+
+[COMMI1] AI in Business and Society|AI in society|48
+core|18|Core courses|ARTS2115 INFS2604 LAWJ2000
+elective|6 or more|Elective list A|DDES1050 ACTL3142 COMM3614 COMP3411 INFS3822 MARK3086 MATH3856 ACTL4306
+elective|up to 18|Elective list B|BENV0021 COMP1010 MDIA1092 COMP2020 DART2252 DART2331 INFS2822 MDIA2014 MDIA2097 MGMT2005 ACTL3143 ARTS3367 COMM3050 COMM3501 COMP3431 ECON3203 FINS3657 INFS3873 MARK3096 MATH3821 MATH3831 MATH3841 MATH3852 MATH3871 MDIA3091 ACTL4305 ACTL4307 COMP4418 COMP4920 COMP6713 COMP9417 COMP9418 COMP9444 COMP9491 COMP9517 COMP9727|Lists A and B together make up 24 UOC, at least 12 of them at Level 2 or above.
+elective|6|Elective list C|COMM2244 COMM3624
+
+[COMMJ1] Business Analytics|Analytics|48
+core|30|Core courses|COMM1190 COMM2501 COMM2822 COMM3050 COMM3501
+elective|up to 12|Elective list A|ECON2206 ECON2209 INFS2608 INFS2822 RISK2001|Lists A, B and C together make up 18 UOC.
+elective|6 or more|Elective list B|COMM3614 ECON3206 ECON3210 INFS3300 INFS3822 INFS3830 INFS3873 MARK3054 MARK3087 MARK3088 MGMT3730 RISK3003
+elective|up to 6|Elective list C|COMM2222 COMM2233 COMM2244 ACCT3583 ACTL3192 COMM3000 COMM3020 COMM3030 COMM3060 COMM3101 COMM3202 MGMT3004
+
+[COMPZ1] Computational Data Science|Computational data|66
+core|18|Level 1 core courses|COMP1511 MATH1081 MATH1131
+core|12|Level 2 core courses|COMP2041 COMP2521
+core|18|Level 3 core courses|COMP3121 COMP9313 COMP9417
+elective|18|Electives|ECON1102 INFS1602 ECON2101 ECON2103 ECON2107 ECON2111 ECON2206 ECON2209 MARK2012 MATH2011 MATH2111 MATH2831 MATH2871 MATH2931 ACTL3142 ACTL3143 COMP3411 ECON3107 ECON3123 ECON3206 ECON3208 INFS3603 MARK3054 MARK3085 MATH3041 MATH3161 MATH3411 MATH3821 MATH3871 ACTL4305 ACTL4306 ACTL4307 COMP4121 COMP4418 COMP6441 COMP6713 COMP6714 COMP6841 COMP9315 COMP9319 COMP9418 COMP9444 COMP9517 COMP9727
+note|The Handbook also lists MATH5836 as an elective, which is a postgraduate course.
+
+[ECONF1] Business Economics|Business econ|48
+core|12|Core courses|COMM1100 ECON1202
+pick|6|One of the following|ECON2101 ECON2112
+elective|up to 12|Level 2 economics electives|ECON2101 ECON2102 ECON2103 ECON2107 ECON2111 ECON2112 ECON2126 ECON2206 ECON2209 ECON2403|Electives make up 30 UOC in all.
+elective|18 or more|Level 3 economics electives|ECON3101 ECON3104 ECON3106 ECON3107 ECON3110 ECON3116 ECON3121 ECON3123 ECON3124 ECON3125 ECON3127 ECON3202 ECON3203 ECON3206 ECON3208 ECON3209 ECON3210
+elective|up to 6|Work experience and other options|COMM2222 COMM2233 COMM2244 ACCT3563 ACTL3191 ACTL3192 COMM3020 COMM3030 COMM3060 COMM3101 COMM3202 COMM3900 MGMT3004
+
+[ECONO1] Behavioural Economics|Behavioural|48
+pick|6|One of the following|COMM1100 ECON1101
+pick|6|One of the following|ECON1202 MATH1031 MATH1131 MATH1141 MATH1151
+pick|6|One of the following|ECON2101 ECON2112
+core|18|Level 2 and 3 core courses|ECON2126 ECON2206 ECON3124
+elective|6 or more|Level 3 economics electives|ECON3101 ECON3104 ECON3106 ECON3107 ECON3110 ECON3116 ECON3121 ECON3123 ECON3125 ECON3127 ECON3202 ECON3203 ECON3206 ECON3208 ECON3209 ECON3210|Electives make up 12 UOC in all.
+elective|up to 6|Work experience and other options|COMM2222 COMM2233 COMM2244 ACCT3563 ACTL3192 COMM3020 COMM3030 COMM3060 COMM3101 COMM3202 COMM3900 FINS3655 MGMT3004
+
+[ECONT1] Data Analytics and Econometrics|Econometrics|48
+core|36|Core courses|ECON1101 ECON1102 ECON2101 ECON2206 ECON3203 ECON3209
+elective|12|Electives|ECON2209 COMM3000 ECON3206 ECON3208 ECON3210
+
+[ECONU1] Economic Policy and Society|Policy|48
+core|24|Core courses|ECON1101 ECON1102 ECON2101 ECON2206
+elective|6|Level 2 electives|ECON2103 ECON2112
+elective|6|Level 3 electives: methods|ECON3101 ECON3121 ECON3208 ECON3210
+elective|12|Level 3 electives: applications|COMM3000 ECON3106 ECON3110 ECON3116 ECON3123 ECON3124 ECON3125 ECON3127
+elective|up to 6|Actuarial options that count as applications|ACTL3191 ACTL3192
+
+[ECONV1] Macroeconomics and Financial Markets|Macro finance|48
+core|24|Core courses|ECON1101 ECON1102 ECON2101 ECON2206
+elective|6|Level 2 electives|ECON2107 ECON2209
+elective|6|Level 3 electives: methods|ECON3206 ECON3208 ECON3210
+elective|12|Level 3 electives: applications|COMM3000 ECON3104 ECON3107 ECON3116
+elective|up to 6|Actuarial options that count as applications|ACTL3191 ACTL3192
+
+[FINSA1] Finance|Finance|48
+core|24|Core courses|COMM1180 FINS2615 FINS2618 FINS2624
+elective|up to 24|Finance electives|FINS2622 FINS2643 ACCT3563 FINS3610 FINS3611 FINS3612 FINS3614 FINS3616 FINS3623 FINS3625 FINS3626 FINS3630 FINS3631 FINS3633 FINS3635 FINS3636 FINS3637 FINS3640 FINS3641 FINS3644 FINS3650 FINS3655 FINS3666|Electives make up 24 UOC in all, with at least two courses at Level 3.
+elective|up to 6|Financial technology electives|FINS3645 FINS3646 FINS3647 FINS3648 FINS3657
+elective|up to 6|Work Integrated Learning and Final Year Synthesis|COMM2222 COMM2233 COMM2244 ACCT3583 ACTL3192 COMM3000 COMM3020 COMM3030 COMM3060 COMM3101 COMM3202 COMM3900 MGMT3004
+
+[FINSBH] Finance Co-op Honours|Finance|96
+core|30|Core courses|COMM1180 FINS2615 FINS2618 FINS2624 FINS3616
+pick|6|One of the following|ECON3203 FINS3646
+elective|12|Electives|FINS2622 FINS2643 ACCT3563 COMM3020 COMM3030 FINS3611 FINS3612 FINS3623 FINS3625 FINS3626 FINS3630 FINS3631 FINS3633 FINS3635 FINS3636 FINS3637 FINS3639 FINS3640 FINS3641 FINS3644 FINS3645 FINS3646 FINS3647 FINS3648 FINS3650 FINS3655 FINS3666
+honours-core|42|Year 4 core courses|FINS4774 FINS4776 FINS4777 FINS4796 FINS4797 FINS4799
+honours-pick|6|One of the following|FINS4779 FINS4792
+
+[FINSD1] Finance Co-op|Finance|84
+core|24|Core courses|COMM1180 FINS2615 FINS2618 FINS2624
+pick|6|One of the following|ECON3203 FINS3646
+core|36|Industry placements|FINS2101 FINS3202 FINS3303
+elective|18|Electives|FINS2622 FINS2643 ACCT3563 COMM3020 COMM3030 FINS3611 FINS3612 FINS3616 FINS3623 FINS3625 FINS3626 FINS3630 FINS3631 FINS3633 FINS3635 FINS3636 FINS3637 FINS3639 FINS3640 FINS3641 FINS3644 FINS3645 FINS3646 FINS3647 FINS3648 FINS3650 FINS3655 FINS3666|At most 6 UOC can come from COMM3020 and COMM3030.
+
+[FINSR1] Financial Technology|Fintech|48
+core|36|Core courses|COMM1190 FINS2618 FINS3645 FINS3646 FINS3647 FINS3648
+pick|6|One of the following|FINS2615 FINS2624 FINS3623 FINS3630 FINS3657
+elective|6|Finance electives|FINS2622 FINS2624 FINS2643 ACCT3563 FINS3610 FINS3611 FINS3612 FINS3614 FINS3623 FINS3625 FINS3630 FINS3631 FINS3633 FINS3635 FINS3636 FINS3637 FINS3640 FINS3641 FINS3644 FINS3650 FINS3655 FINS3666
+elective|up to 6|Work Integrated Learning and Final Year Synthesis|COMM2222 COMM2233 COMM2244 ACTL3192 COMM3000 COMM3020 COMM3030 COMM3060 COMM3101 COMM3202 COMM3900 MGMT3004|Can take the place of a finance elective.
+
+[IBUSA1] International Business|International|48
+core|30|Core courses|COMM1150 MGMT2101 MGMT2102 MGMT3101 MGMT3102
+elective||Elective list 1|MGMT3004 MGMT3702 MGMT3720 MGMT3721|Lists 1, 2 and 3 together make up 18 UOC.
+elective|up to 12|Elective list 2|INFS1602 INFS2702 MARK2053 MARK2071 MGMT2002 MGMT2005 MGMT2010 MGMT2106 MGMT2725 MGMT2726 MARK3081
+elective|up to 6|Elective list 3|COMM2222 COMM2233 COMM2244 ACTL3192 COMM3020 COMM3030 COMM3060 COMM3101 COMM3202 COMM3900|Work Integrated Learning and Final Year Synthesis courses.
+
+[INFSA1] Information Systems|Info systems|48
+core|30|Core courses|COMM1190 INFS1602 INFS1603 INFS2603 INFS3604
+elective|18|Information systems electives|INFS1701 INFS2604 INFS2608 INFS2631 INFS2701 INFS2702 INFS2822 ACCT3563 COMM3614 INFS3020 INFS3300 INFS3603 INFS3700 INFS3701 INFS3703 INFS3822 INFS3830 INFS3873|At least two must be at Level 3.
+elective|up to 6|Work Integrated Learning and Final Year Synthesis|COMM2222 COMM2233 COMM2244 COMM3020 COMM3030 COMM3060 COMM3101 COMM3202 COMM3900
+
+[INFSB1] Information Systems Co-op|Info systems|84
+core|30|Core courses|COMM1190 INFS1602 INFS1603 INFS2603 INFS3604
+core|36|Industry placements|INFS2101 INFS3202 INFS3303
+elective|18|Electives|INFS1701 INFS2608 INFS2631 INFS2701 INFS2702 INFS2822 INFS3020 INFS3300 INFS3603 INFS3700 INFS3701 INFS3703 INFS3822 INFS3830 INFS3873|At least two must be at Level 3.
+
+[INFSG1] Cybersecurity Management|Cybersecurity|48
+core|24|Core courses|COMM1190 INFS1701 INFS2701 INFS3929
+pick|6|One of the following|COMP6441 COMP6841|Take COMP6441 unless you are told otherwise.
+elective|18|Cybersecurity electives|ECON2112 INFS2822 MGMT2002 ACCT3708 COMM3050 FINS3630 INFS3701 INFS3922 INFS3959 MARK3085 COMP4337 COMP6443 COMP6445 COMP6447 COMP6448 COMP6843 COMP6845 COMP9302 COMP9447|At least two must be INFS courses at Level 3.
+elective|up to 6|Work Integrated Learning and Final Year Synthesis|COMM2222 COMM2233 COMM2244 COMM3020 COMM3030 COMM3060 COMM3101 COMM3202 COMM3900
+
+[MARKA1] Marketing|Marketing|48
+core|36|Core courses|COMM1100 MARK2012 MARK2051 MARK2052 MARK3082 MARK3092|UNSW recommends MARK2012 first.
+elective|up to 12|Marketing electives|MARK2053 MARK2055 MARK2060 MARK2071 MARK2085 MARK3054 MARK3081 MARK3085 MARK3091 MARK3096|Electives make up 12 UOC in all, at least 6 of them at Level 3.
+elective|up to 6|Other electives|ACCT3563 ACTL3192 COMM3000 MGMT3004
+elective|up to 6|Work Integrated Learning and Final Year Synthesis|COMM2222 COMM2233 COMM2244 COMM3020 COMM3030 COMM3060 COMM3101 COMM3202 COMM3900
+
+[MARKB1] Marketing Co-op|Marketing|84
+core|36|Core courses|COMM1100 MARK2012 MARK2051 MARK2052 MARK3082 MARK3092|UNSW recommends MARK2012 first.
+core|36|Industry placements|MARK2101 MARK3202 MARK3303
+elective|12|Electives|MARK2053 MARK2055 MARK2060 MARK2071 MARK2085 ACCT3563 COMM3020 COMM3030 MARK3054 MARK3081 MARK3085 MARK3086 MARK3087 MARK3088 MARK3089 MARK3091 MARK3096|At least one must be at Level 3, and only one can be COMM3020, COMM3030 or ACCT3563.
+
+[MARKD1] Marketing Analytics|Marketing data|48
+core|42|Core courses|COMM1190 MARK2012 MARK3054 MARK3085 MARK3086 MARK3087 MARK3088|UNSW recommends MARK2012 first.
+elective|6|Marketing electives|MARK2052 MARK3082 MARK3089
+elective|up to 6|Other electives|INFS1602 ECON2209 FINS2615 MATH2871 MGMT2002 MGMT2726 ACCT3610 ACCT3672 ACTL3143 ECON3210 FINS3645 INFS3822 RISK3003
+elective|up to 6|Work Integrated Learning and Final Year Synthesis|COMM2222 COMM2233 COMM2244 COMM3020 COMM3030 COMM3060 COMM3101 COMM3501 COMM3900
+
+[MATHE1] Quantitative Data Science|Quantitative data|66
+core|12|Level 1 core courses|MATH1131 MATH1231
+pick|6|One of the following|MATH2801 MATH2901
+core|12|Level 2 core courses|MATH2831 MATH2871
+core|12|Level 3 core courses|MATH3821 MATH3871
+elective|24|Electives|ECON1102 INFS1602 MATH1081 COMP2041 COMP2511 ECON2101 ECON2102 ECON2103 ECON2107 ECON2111 ECON2112 ECON2206 ECON2209 MARK2012 MATH2011 MATH2111 ACTL3141 ACTL3142 COMP3121 COMP3411 ECON3107 ECON3121 ECON3123 ECON3202 ECON3206 ECON3208 INFS3603 MARK3054 MARK3085 MATH3041 MATH3161 MATH3191 MATH3411 MATH3801 MATH3811 MATH3831 MATH3841 MATH3852 MATH3856 MATH3881 MATH3901 MATH3911 MATH3945 COMP4121 COMP4418 COMP6441 COMP6771 MATH6781 COMP9313 COMP9315 COMP9319 COMP9417 COMP9418
+note|The Handbook also lists MATH5836 as an elective, which is a postgraduate course.
+
+[MGMTH1] Human Resource Management|HR|48
+pick|6|One of the following|COMM1100 COMM1170 COMM1900
+core|18|Core courses|MGMT2004 MGMT2718 MGMT3701
+pick|6 or 12|At least one of the following|MGMT3724 MGMT3730
+elective|12 to 18|Management electives|MGMT2002 MGMT2005 MGMT2705 MGMT2725 MGMT3702 MGMT3720 MGMT3721 MGMT3728 MGMT3729
+elective|up to 6|Work Integrated Learning and Final Year Synthesis|COMM2222 COMM2233 COMM2244 ACTL3192 COMM3020 COMM3030 COMM3060 COMM3101 COMM3202 COMM3900 MGMT3004
+
+[MGMTJ1] Innovation, Strategy and Entrepreneurship|Innovation|48
+core|6|Level 1 core courses|COMM1120
+core|24|Core courses|COMM1040 MGMT2001 MGMT2010 MGMT3001
+elective|18|Electives|PSYC1028 COMM2000 DART2190 MARK2012 MGMT2002 MGMT2005 MGMT2721 MGMT2725 MGMT2726 MGMT3004 MGMT3721|At least 12 UOC must be at Level 3.
+elective|up to 6|Work Integrated Learning and Final Year Synthesis|COMM2222 COMM2233 COMM2244 ACTL3192 COMM3020 COMM3030 COMM3060 COMM3101 COMM3202 COMM3900
+note|The Handbook also lists DESN3000 as an elective, but it has no 2027 page.
+
+[PHYSC1] Physics|Physics|84
+core|18|Level 1 core courses|MATH1141 MATH1241 MATH2069
+pick|6|One of the following|PHYS1131 PHYS1141
+pick|6|One of the following|PHYS1231 PHYS1241
+core|24|Level 2 core courses|MATH2089 PHYS2111 PHYS2113 PHYS2114
+core|18|Level 3 core courses|PHYS3111 PHYS3113 PHYS3114
+elective|12 or more|Electives|PHYS2116 PHYS2801 PHYS3115 PHYS3116 PHYS3117 PHYS3118 PHYS3199
+note|SCIF2001 covers PHYS3112, so you don’t need PHYS3112.
+
+[PHYSL1] Physics|Physics|78
+core|6|Level 1 core courses|MATH2069
+pick|6|One of the following|MATH1131 MATH1141
+pick|6|One of the following|MATH1231 MATH1241
+pick|6|One of the following|PHYS1121 PHYS1131 PHYS1141
+pick|6|One of the following|PHYS1221 PHYS1231 PHYS1241
+core|18|Level 2 core courses|MATH2089 PHYS2111 PHYS2114
+core|18|Level 3 core courses|PHYS3111 PHYS3112 PHYS3113
+elective|12 or more|Electives|PHYS2113 PHYS2116 PHYS2801 PHYS3114 PHYS3115 PHYS3116 PHYS3117 PHYS3118
+
+[TABLC1] Taxation|Tax|48
+core|18|Core courses|COMM1150 TABL2710 TABL2751
+elective|30|Taxation electives|TABL2741 TABL2756 TABL2793 TABL3033 TABL3333 TABL3755 TABL3757 TABL3766 TABL4722|At least three must be at Level 3 or 4.
+elective|up to 6|Work Integrated Learning and Final Year Synthesis|COMM2222 COMM2233 COMM2244 COMM3020 COMM3030 COMM3060 COMM3101 COMM3202 COMM3900
+
+[ACCTA2] Accounting|Accounting minor|30
+core|12|Core Courses|ACCT2511 COMM1140|Students completing a Bachelor of Actuarial Studies and completing a minor in Accounting should take COMM1240 instead of COMM1140.
+elective|18|Prescribed Electives|ACCT2522 ACCT2542 ACCT3563 ACCT3583 ACCT3601 ACCT3610 ACCT3625 ACCT3672 ACCT3708 ACCT3861 ACCT3995 TABL2741|Students must complete 18 UOC (3 courses) from the following list.
+
+[COMMG2] Business Sustainability and Social Impact|Business Sustainability and Social Impact minor|30
+core|24|Core Courses|ACCT2562 ACCT3625 COMM2000 COMM3001
+pick|6|One of the following|COMM1150 COMM1900
+
+[COMMI2] AI in Business and Society|AI in Business and Society minor|24
+core|18|Core Courses|ARTS2115 INFS2604 LAWJ2000
+pick|6|One of the following|ACTL3142 ACTL4306 COMP3411 DDES1050 COMM3614 INFS3822 MARK3086 MATH3856
+
+[COMMJ2] Business Analytics|Business Analytics minor|30
+core|24|Compulsory Core|COMM1190 COMM2822 COMM3050 COMM2501|Students in Comm/Actl should complete MATH1151 or MATH1251 instead of COMM1190. All other students should complete COMM1190. Students in the Bachelor of Commerce/Information Systems program should complete INFS1603 instead of COMM1822/COMM2822 to meet major/minor requirements. Students should complete an additional 6 UOC course in the prescribed elective list for the major/minor.
+elective|6 or more|Modelling Electives|ACCT3672 ECON2206 ECON2209 ECON3210 INFS2822 MARK3054 MGMT3730 RISK2002 RISK3003
+
+[ECONF2] Business Economics|Business Economics minor|30
+core|12|Core Courses|COMM1100 ECON1202|Students in Comm/Actl should take COMM1900 instead of COMM1100. Students in Actl should take ECON1101. All other students should complete COMM1100.
+pick|6|Prescribed Electives List 1|ECON2101 ECON2112 ECON2126 ECON3127 ECON2206
+pick|6|Prescribed Electives List 2|ECON2102 ECON2103 ECON2107 ECON2111 ECON2209
+elective|6 or more|Prescribed Electives List 3|ECON3101 ECON3104 ECON3106 ECON3107 ECON3110 ECON3116 ECON3121 ECON3123 ECON3124 ECON3125 ECON3127 ECON3202 ECON3203 ECON3206 ECON3208 ECON3209 ECON3210|Any Level 3 course offered by the School of Economics.
+
+[ECONO2] Behavioural Economics|Behavioural Economics minor|30
+pick|6|Flexible Level 1 Core|COMM1100 ECON1101|Note: Students in Economics and Actuarial Studies programs should complete ECON1101
+pick|6|Quantitative Core|ECON1202 MATH1031 MATH1131 MATH1141 MATH1151|Note: Students not in Actuarial Studies, Engineering and Science programs are recommended to complete ECON1202
+pick|6|Level 2 Elective|ECON2101 ECON2112
+elective|12|Level 2 and 3 Electives|ECON2126 ECON2206 ECON3124
+
+[FINSA2] Finance|Finance minor|30
+core|18|Core Courses|COMM1180 FINS2618 FINS2615
+elective|12 or more|Prescribed Electives|FINS2622 FINS2624 FINS2643 FINS3610 FINS3611 FINS3612 FINS3614 FINS3616 FINS3623 FINS3625 FINS3626 FINS3630 FINS3631 FINS3633 FINS3635 FINS3636 FINS3637 FINS3640 FINS3641 FINS3644 FINS3645 FINS3646 FINS3647 FINS3648 FINS3650 FINS3655 FINS3657 FINS3666|Students must take at least 12UOC of the following courses and may only count ONE Financial Technology course (FINS3645, FINS3646, FINS3647, FINS3648 or FINS3657) towards their minor in Finance.
+most|6|FINS3645 FINS3646 FINS3647 FINS3648 FINS3657|Financial Technology
+
+[FINSR2] Financial Technology|Financial Technology minor|30
+core|12|Core Courses|COMM1190 FINS2618|Students in Comm/Actl should complete MATH1151 or MATH1251 instead of COMM1190. All other students should complete COMM1190.
+elective|6 to 18|Prescribed Electives List 1|FINS3645 FINS3646 FINS3647 FINS3648 FINS3657
+elective|up to 12|Prescribed Electives List 2|FINS2615 FINS2624 FINS2643 FINS3610 FINS3611 FINS3612 FINS3614 FINS3623 FINS3630 FINS3631 FINS3633 FINS3637 FINS3640 FINS3641 FINS3650 FINS3666
+
+[IBUSA2] International Business|International Business minor|30
+core|30|Core Courses|COMM1150 MGMT2101 MGMT2102 MGMT3101 MGMT3102|Students in Comm/Econ and Comm/Actl should take COMM1900 instead of COMM1150. Students in Econ and Actl should take ECON1102. All other students should complete COMM1150. Please note: courses completed under the minor do not form of a nominated major.
+
+[INFSA2] Information Systems|Information Systems minor|30
+core|30|Core Courses|COMM1190 INFS1602 INFS1603 INFS2603 INFS3604|Students in Actuarial degrees should complete MATH1151 or MATH1251 instead of COMM1190. All other students should complete COMM1190. Please note: Courses completed under a minor cannot form part of a nominated major.
+
+[INFSG2] Cybersecurity Management|Cybersecurity Management minor|30
+core|30|Core Courses|COMM1190 INFS1701 INFS2701 INFS3929 COMP6441
+note|COMP6441 can’t also count as general education in a single business degree.
+
+[MARKA2] Marketing|Marketing minor|30
+core|18|Core Course|COMM1100 MARK2012 MARK2051
+elective|12|Prescribed Electives|MARK2052 MARK2053 MARK2055 MARK2060 MARK2071 MARK2085 MARK3054 MARK3081 MARK3082 MARK3085 MARK3091 MARK3092 MARK3096|At least one of the elective courses must be at level 3 (i.e. MARK3XXX). The minor does not form part of the nominated major.
+least|6|MARK3054 MARK3081 MARK3082 MARK3085 MARK3091 MARK3092 MARK3096|at Level 3 or above
+
+[MARKD2] Marketing Analytics|Marketing Analytics minor|30
+elective|18 or more|Core Courses|COMM1190 MARK2012 MARK3054 MARK3086
+elective|12|Prescribed Elective Courses|COMM1190 MARK2012 MARK3054 MARK3086 MARK2052 MARK3082 MARK3085 MARK3087 MARK3088 MARK3089|Students must take 12 UOC from the following courses, or may take the remaining core course as one of the prescribed electives. At least one of the elective courses must be at level 3 (i.e. MARK3XXX). The minor does not form part of the nominated major.
+least|6|MARK3054 MARK3086 MARK3082 MARK3085 MARK3087 MARK3088 MARK3089|at Level 3 or above
+
+[MATHC2] Mathematics|Mathematics minor|36
+pick|6|One of the following|MATH1131 MATH1141
+pick|6|One of the following|MATH1231 MATH1241
+elective|24 or more|Mathematics Electives|MATH2011 MATH2019 MATH2069 MATH2089 MATH2099 MATH2111 MATH2121 MATH2221 MATH2241 MATH2301 MATH2400 MATH2501 MATH2521 MATH2601 MATH2621 MATH2701 MATH3041 MATH3051 MATH3101 MATH3121 MATH3161 MATH3171 MATH3201 MATH3261 MATH3311 MATH3371 MATH3411 MATH3431 MATH3511 MATH3531 MATH3560 MATH3570 MATH3611 MATH3701 MATH3711 MATH6781|Please Note: Students must complete a minimum of 6 UOC of either any Level 3 or Level 6 MATH6781 Biomathematics course as listed below. Students must complete a minimum of 6 UOC of the following courses. any level 3 Mathematics (MATH) course any level 6 Mathematics (MATH) course
+least|6|MATH3041 MATH3051 MATH3101 MATH3121 MATH3161 MATH3171 MATH3201 MATH3261 MATH3311 MATH3371 MATH3411 MATH3431 MATH3511 MATH3531 MATH3560 MATH3570 MATH3611 MATH3701 MATH3711 MATH6781|at Level 3 or above
+
+[MATHD2] Statistics|Statistics minor|36
+pick|6|One of the following|MATH1131 MATH1141
+pick|6|One of the following|MATH1231 MATH1241
+elective|18|Level 2/3 Prescribed Statistics Electives|MATH2801 MATH2831 MATH2859 MATH2871 MATH2901 MATH2931 MATH3801 MATH3811 MATH3821 MATH3831 MATH3841 MATH3856 MATH3871 MATH3901 MATH3911
+elective|6|Level 3 or Higher Prescribed Statistics Electives|MATH3801 MATH3811 MATH3821 MATH3831 MATH3841 MATH3856 MATH3871 MATH3901 MATH3911
+note|The Handbook also lists Level 5 statistics courses for this minor. They aren’t on this page.
+
+[MGMTH2] Human Resource Management|Human Resource Management minor|30
+pick|6|Core Course (COMM)|COMM1100 COMM1170 COMM1900
+core|18|Core Courses (MGMT)|MGMT2004 MGMT2718 MGMT3701
+pick|6|Elective Core Course (MGMT)|MGMT3724 MGMT3730
+
+[MGMTJ2] Innovation, Strategy and Entrepreneurship|Innovation, Strategy and Entrepreneurship minor|30
+core|6|Gateway Core Course|COMM1120
+core|24|Specialisation Core Courses|COMM1040 MGMT2001 MGMT2010 MGMT3001
+
+[PHYSC2] Physics|Physics minor|48
+pick|6|One of the following|PHYS1121 PHYS1131 PHYS1141
+pick|6|One of the following|PHYS1221 PHYS1231 PHYS1241
+pick|6|One of the following|MATH1131 MATH1141
+pick|6|One of the following|MATH1231 MATH1241
+core|6|Level 2 Core Courses|PHYS2111
+elective|18|Prescribed Electives|MATH2069 PHYS2113 PHYS2114 PHYS2801 PHYS3111 PHYS3113 PHYS3114 PHYS3115 PHYS3116 PHYS3118
+
+[TABLC2] Taxation|Taxation minor|30
+core|18|Core Courses|COMM1150 TABL2710 TABL2751
+elective|12|Prescribed Electives|TABL2741 TABL2756 TABL2793 TABL3033 TABL3755 TABL3757 TABL3766 TABL4722
+
+[MATHG2] Data Analysis|Data minor|36
+core|6|Level 1 Core Courses|DATA1001
+pick|6|One of the following|COMP1511 ECON1101 MATH1131 MATH1141 MATH1231 MATH1241
+elective|24|Prescribed Elective Courses|BEES3041 COMM2501 COMP2521 COMP3311 COMP9313 COMP9417 ECON2206 ECON3210 MATH2501 MATH2601 MATH2801 MATH2831 MATH2871 MATH2901 MATH2931 MATH3821 MATH3856 MATH3871|At least two of them at Level 2 or above that no other major or minor uses.
+least|6|BEES3041 COMP3311 COMP9313 COMP9417 ECON3210 MATH3821 MATH3856 MATH3871|at Level 3 or above
+
+[MATSM1] Materials Engineering|Materials eng|168
+core|36|Level 1 Core Courses|DESN1000 ENGG1811 MATH1131 MATH1231 MATS1192 PHYS1121
+pick|6|One of the following|CHEM1011 CHEM1811
+pick|6|One of the following|CHEM1021 CHEM1821
+core|42|Level 2 Core Courses|MATH2019 MATH2089 MATS2001 MATS2003 MATS2004 MATS2008 MATS2009
+core|42|Level 3 Core Courses|MATS3001 MATS3002 MATS3004 MATS3005 MATS3006 MATS3007 MATS3008
+core|12|Level 4 Core Courses|MATS4014 MATS4015
+elective|12|Honours project or thesis|MATS4020 MATS4022 MATS4025 MATS4026 MATS4027|Either the project (MATS4025, MATS4026 and MATS4027) or the thesis (MATS4020 and MATS4022), one part a term.
+elective|12|Level 4 Discipline Elective Courses|MATS4004 MATS4007 MATS4016 MATS4017 MATS4018 MATS4019
+
+[CRIMC1] Criminology|Criminology|48
+core|12|Level 1 Core Courses|CRIM1010 CRIM1011
+core|18|Level 2 Core Courses|CRIM2020 CRIM2021 CRIM2042
+pick|6|Level 2 Prescribed Electives|CRIM2014 CRIM2031 CRIM2032 CRIM2034 CRIM2037 CRIM2038 CRIM2041
+core|6|Level 3 Core Courses|CRIM3000
+pick|6|Level 3 Prescribed Electives|CRIM3011 CRIM3012 CRIM3015 CRIM3017 CRIM3019 CRIM3020 CRIM3022 CRIM3024 CRIM3025 CRIM3028 CRIM3030 CRIM3040
+
+[LINGC1] Linguistics|Linguistics|48
+core|12|Level 1 Core Courses|ARTS1690 ARTS1691
+core|12|Level 2 Core Courses|ARTS2692 ARTS2694
+elective|12|Level 2 and 3 Prescribed Electives|ARTS2331 ARTS2690 ARTS2693 ARTS2696 ARTS2698 HUMS1012 LING6000
+core|12|Level 3 Core Courses|ARTS3690 ARTS3695
+
+[PHILE1] Philosophy|Philosophy|48
+elective|12|Level 1 Prescribed Electives|ARTS1360 ARTS1361 ARTS1362
+elective|12 or more|Level 2 Prescribed Electives|ARTS2105 ARTS2110 ARTS2115 ARTS2249 ARTS2360 ARTS2362 ARTS2363 ARTS2367 ARTS2374 ARTS2375 ARTS2383 ARTS2384 ARTS2389 ARTS2757
+elective|18 or more|Level 3 Prescribed Electives|ARTS3360 ARTS3367 ARTS3368 ARTS3373 ARTS3377 ARTS3378 ARTS3380
+note|Level 2 and 3 Prescribed Electives: 36 UOC in all, from Level 2 Prescribed Electives; Level 3 Prescribed Electives.
+note|Level 2 and 3 Prescribed Electives: You must take 36 UOC from the following courses, including at least 12 UOC at level 2 and at least 18 UOC at level 3.
+
+[ENVPE2] Environmental Humanities|Env humanities minor|36
+core|12|Level 1 Core Courses|ARTS1240 ARTS1241
+core|6|Level 2 Core Courses|ARTS2242
+pick|6|Level 2 Prescribed Electives|ARTS2240 ARTS2243 ARTS2244 ARTS2248 ARTS2249
+core|6|Level 3 Core Courses|ARTS3241
+pick|6|Level 3 Prescribed Electives|ARTS3242 ARTS3243 ARTS3245
+
+[GERSF2] German Studies|German minor|36
+elective|up to 12|Introductory Language Core Courses|ARTS1510 ARTS1511|If you commence at Introductory Level you must take 12 UOC of the following courses.
+elective|up to 12|Intermediate Language Core Courses|ARTS2510 ARTS2511|If you commence at Introductory or Intermediate Level you must take 12 UOC of the following courses.
+elective|up to 12|Advanced Language Core Courses|ARTS3510 ARTS3511|If you commence at Introductory Level you must take at least 6 UOC, including German 5, and up to 12 UOC of the following courses. If you commence at Intermediate or Advanced Level you must take 12 UOC of the following courses.
+elective|up to 6|Upper-Level Core Course|ARTS3780|If you commence at Introductory Level you may take the following course. If you commence at Intermediate or Advanced Level you must take the following course.
+elective|up to 18|Upper-Level Prescribed Electives|ARTS2285 ARTS2550 ARTS2785 ARTS3295 ARTS3786|If you commence at Intermediate Level you must take 6 UOC of the following courses. If you commence at Advanced Level you must take 18 UOC of the following courses.
+note|Cross-Institutional Prescribed Electives: Students in the intermediate and advanced sequences who will complete some components of their sequence via cross-institutional study are advised that they are responsible for enrolling themselves before the appropriate UNSW and partner university deadlines for cross-institutional enrolment, which fall well before the beginning of regular UNSW teaching periods. See: https://www.student.unsw.edu.au/cross-institutional-study. Each course of cross-institutional study requires approval from the German Studies convenor, with whom students must consult at an early stage to discuss the selection of courses. Students who successfully complete German Studies courses cross-institutionally will have their results reported as transfer credits at UNSW, i.e. specific grades will not appear on their transcript. If in a given term you are unable to take appropriate courses cross-institutionally you may be eligible to apply for an individual variation of program.
+note|If you are admitted in your first year of study to ARTS2510 or higher on the grounds of ability and/or previous study, such courses will be counted as Level 1 courses in terms of degree requirements.
+
+[COMDF2] Global Development|Development minor|36
+core|12|Level 1 Core Courses|ARTS1750 ARTS1753
+elective|12|Level 2 Prescribed Electives|ARTS2751 ARTS2752 ARTS2754 ARTS2755 ATSI2017
+elective|12|Level 3 Prescribed Electives|ARTS3750 ARTS3755 ARTS3756
+
+[POLSG2] Politics and International Relations|Politics minor|36
+core|6|Level 1 Core Course|ARTS1810
+core|6|Level 2 Core Course|ARTS2821
+elective|up to 6|Level 1 Prescribed Electives|ARTS1811 ARTS1846
+elective|up to 18|Level 2 and 3 Prescribed Electives|ARTS2813 ARTS2815 ARTS2816 ARTS2817 ARTS2818 ARTS2819 ARTS2820 ARTS2845 ARTS2849 ARTS2852 SOSS2005 ARTS3783 ARTS3812 ARTS3814 ARTS3818 ARTS3819 ARTS3820 ARTS3821 ARTS3822 ARTS3823 ARTS3850
+note|Prescribed Electives: 24 UOC in all, from Level 1 Prescribed Electives; Level 2 and 3 Prescribed Electives.
+
+[SOSSC2] Policy, Power and Government|Policy minor|36
+core|6|Level 1 Core Course|SOSS1000
+pick|6|Level 1 Prescribed Electives|ARTS1241 ARTS1810 ARTS1811 ECON1101 MDIA1091 SOSS1001
+core|6|Level 2 Core Course|SOSS2005
+pick|6|Level 2 Prescribed Electives|ARTS2242 ARTS2751 ARTS2755 ARTS2815 ARTS2816 ARTS2817 ARTS2818 ARTS2845 ARTS2871 ATSI2012 ATSI2014 CRIM2034 ECON2103 GENL2021 PHCM2006
+core|6|Level 3 Core Course|SOSS3003
+pick|6|Level 3 Prescribed Electives|ARTS3292 ARTS3814 ARTS3886 SOSS3007 SOSS3008
+
+[ENGGF1] Nuclear Engineering|Nuclear eng|96
+elective|18 or more|Level 1 Courses|DESN1000 ENGG1811 MATS1110 MMAN1130 MATH1131 MATH1141 MATH1231 MATH1241 PHYS1121 PHYS1131|only one of MATH1131, MATH1141 counts. only one of MATH1231, MATH1241 counts. only one of PHYS1121, PHYS1131 counts.
+elective|18 or more|Level 2 Courses|ATOM2000 DESN2000 ENGG2500 MATH2089 MMAN2700 PHYS2117 MATH2018 MATH2019|only one of MATH2018, MATH2019 counts.
+elective|24 or more|Level 3 and 4 Prescribed Electives|ARTS3100 ATOM3001 ATOM3002 ATOM3003 ATOM4001 ATOM4100 ENGG9743 ENGG9744 MMAN3000
+note|Course Substitution: A student may be able to substitute a maximum of 12 UOC of core courses subject to the approval of their School and the Associate Dean (Academic Programs) of the Faculty of Engineering. Students who have transferred to 3706 from a single or dual Bachelor of Engineering (Hons) may count courses not listed here towards the requirements of their major if they are considered equivalent or have been superseded by other courses. This is only possible if the course(s) were listed in the handbook for their Engineering major, and they are completing an Engineering Science major in the same discipline.
+
+[ELECC1] Quantum Engineering|Quantum|96
+elective|18 or more|Level 1 Core Courses|COMP1511 ELEC1111 DESN1000 PHYS1231 MATH1131 MATH1141 MATH1231 MATH1241 PHYS1121 PHYS1131|only one of MATH1131, MATH1141 counts. only one of MATH1231, MATH1241 counts. only one of PHYS1121, PHYS1131 counts.
+elective|18 or more|Level 2 Core Courses|DESN2000 ELEC2133 ELEC2134 ELEC2141 MATH2069 MATH2099
+elective|24 or more|Level 3 or Level 4 Prescribed Electives|COMP2041 COMP3211 COMP3231 ELEC3104 ELEC3106 ELEC3114 ELEC3115 ELEC3117 ELEC3145 ELEC3705 ELEC4122 ELEC4123 ELEC4605 ENGG3001 MATH3101 MATH3121 MATH3161 MATH3201 MATH3411 PHYS3118 TELE3113 TELE3118 TELE9757
+note|Course Substitution: A student may be able to substitute a maximum of 12 UOC of core courses subject to the approval of their School and the Associate Dean (Academic Programs) of the Faculty of Engineering. Students who have transferred to 3706 from a single or dual Bachelor of Engineering (Hons) may count courses not listed here towards the requirements of their major if they are considered equivalent or have been superseded by other courses. This is only possible if the course(s) were listed in the handbook for their Engineering major, and they are completing an Engineering Science major in the same discipline.
+
+[MATHB2] Mathematics for Engineers|Maths for eng minor|24
+elective|24|Mathematics courses|MATH1011 MATH1031 MATH1041 MATH1081 MATH1131 MATH1141 MATH1151 MATH1231 MATH1241 MATH1251 MATH2011 MATH2018 MATH2019 MATH2069 MATH2089 MATH2099 MATH2111 MATH2121 MATH2221 MATH2241 MATH2301 MATH2501 MATH2521 MATH2601 MATH2621 MATH2701 MATH2801 MATH2831 MATH2871 MATH2901 MATH2931 MATH2991 MATH3001 MATH3041 MATH3051 MATH3101 MATH3121 MATH3161 MATH3171 MATH3191 MATH3201 MATH3231 MATH3261 MATH3311 MATH3361 MATH3371 MATH3411 MATH3431 MATH3511 MATH3531 MATH3599 MATH3611 MATH3699 MATH3701 MATH3711 MATH3801 MATH3811 MATH3821 MATH3831 MATH3841 MATH3852 MATH3856 MATH3871 MATH3881 MATH3901 MATH3911 MATH3945 MATH3965 CVEN2002|Any Mathematics (MATH) courses. CVEN2002 counts as a Level 2 one where your engineering specialisation asks for it.
+least|12|MATH2011 MATH2018 MATH2019 MATH2069 MATH2089 MATH2099 MATH2111 MATH2121 MATH2221 MATH2241 MATH2301 MATH2501 MATH2521 MATH2601 MATH2621 MATH2701 MATH2801 MATH2831 MATH2871 MATH2901 MATH2931 MATH2991 CVEN2002|from Level 2 mathematics courses
+note|The Handbook also names CVEN2702, which has no 2027 page.

@@ -1,0 +1,75 @@
+[ACHMB2] Chemistry|Chemistry|36
+core|12|Level 1 Core Courses|ZPEM1101 ZPEM1102
+core|18|Level 2 Core Courses|ZPEM2102 ZPEM2113 ZPEM2114
+pick|6|Level 3 Core Courses|ZPEM3103 ZPEM3121
+note|Level 1 Mathematics: Students must complete Level One Mathematics courses (ZPEM1301 and ZPEM1302) or their Engineering equivalents (ZPEM1303 and ZPEM1304) if they choose to fulfil the Level 3 Core Course requirement by completing ZPEM3103 Quantum Theory and Applications in Spectroscopy.
+
+[AGOCD2] Geography|Geography|36
+core|12|Level 1 Core Courses|ZPEM1201 ZPEM1202
+elective|12|Level 2 Core Courses|ZPEM2207 ZPEM2213 ZPEM2214
+core|6|Level 3 Core Courses|ZPEM3208
+pick|6|Level 3 Electives|ZPEM3202 ZPEM3204 ZPEM3222
+
+[AGOCE2] Oceanography|Oceanography|36
+core|6|Level 1 Core Course|ZPEM1501
+elective|0 or 6|Level 1 Core for Coastal focus|ZPEM1201 ZPEM1202
+elective|0 or 6|Level 1 Core for Deep Ocean focus|ZPEM1502
+core|18|Level 2 Core Courses|ZPEM2401 ZPEM2405 ZPEM2506
+pick|6|Level 3 Core Courses|ZPEM3222 ZPEM3401|Students must take 6 UOC from either the Coastal focus or Deep Ocean focus course lists.
+note|Level 1 Core Courses: 12 UOC in all, from Level 1 Core Course; Level 1 Core for Coastal focus; Level 1 Core for Deep Ocean focus.
+note|Level 1 Core Courses: Students must take ZPEM1501 and 6 UOC from either the Coastal focus or Deep Ocean focus course lists.
+
+[AHISB2] History|History|36
+core|12|Core Courses|ZHSS1201 ZHSS1202
+elective|24|Level 2 and 3 Electives|ZHSS2224 ZHSS2229 ZHSS2230 ZHSS2231 ZHSS2234 ZHSS2235 ZHSS2236 ZHSS2237 ZHSS2238 ZHSS2425 ZHSS3202 ZHSS3204 ZHSS3211 ZHSS3212 ZHSS3217 ZHSS3231 ZHSS3233 ZHSS3234 ZHSS3238 ZHSS3240 ZHSS3241 ZHSS3412 ZHSS3425 ZHSS3427 ZHSS3750|Students must complete 24 UOC from Level 2 and 3 courses, with at least 6 UOC at Level 3.
+
+[AINDB2] Indo-Pacific Studies|Indo-Pacific Studies|36
+core|12|Core Courses|ZHSS1501 ZHSS1502
+elective|up to 18|Level 2 Courses|ZHSS2403 ZHSS2505 ZHSS2507 ZHSS2509|Students must take a minimum of 2 courses (12 UOC) from the following level 2 courses.
+elective|up to 12|Level 3 Courses|ZHSS3414 ZHSS3416 ZHSS3506 ZHSS3508|Students must take a minimum of 1 course (6 UOC) from the following level 3 courses.
+elective|up to 6|Level 2 or 3 Elective Courses|ZHSS2235 ZHSS2236 ZHSS2238 ZHSS2506 ZHSS2510 ZHSS2511 ZHSS3204 ZHSS3233 ZHSS3412 ZHSS3438 ZHSS3505|Students must take an additional 1 course (6 UOC) from the following elective courses or from the courses above in any combination.
+note|Prescribed Elective Courses: 24 UOC in all, from Level 2 Courses; Level 3 Courses; Level 2 or 3 Elective Courses.
+
+[AMATC2] Mathematics and Statistics|Mathematics and Statistics|36
+core|12|Level 1 Core Courses|ZPEM1301 ZPEM1302
+core|18|Level 2 Core Courses|ZPEM2302 ZPEM2311 ZPEM2313
+pick|6|Level 3 Core Courses|ZPEM3301 ZPEM3306 ZPEM3311
+
+[APHYB2] Physics|Physics|36
+core|12|Level 1 Core Courses|ZPEM1501 ZPEM1502
+core|18|Level 2 Core Courses|ZPEM2502 ZPEM2506 ZPEM2509
+pick|6|Level 3 Core Courses|ZPEM3503 ZPEM3528
+note|Elective Selection: The following courses should be taken as electives to meet program level requirements. Level I Mathematics (ZPEM1301 Mathematics 1A and ZPEM1302 Mathematics 1B or the equivalent in engineering mathematics courses) is a prerequisite for students enrolling in Level II and Level III Physics. ZPEM2302 Mathematical Tools for Science is a prerequisite for the Level II course ZPEM2502 Physics 2B: Electrons, Photons and Matter and Level III Physics.
+
+[APOLC2] International and Political Studies|International and Political Studies|36
+core|12|Core Courses|ZHSS1401 ZHSS1402
+elective|24|Level 2 and Level 3 Electives|ZHSS2230 ZHSS2236 ZHSS2403 ZHSS2410 ZHSS2423 ZHSS2424 ZHSS2425 ZHSS2427 ZHSS2428 ZHSS2506 ZHSS2600 ZHSS2601 ZHSS3104 ZHSS3202 ZHSS3217 ZHSS3238 ZHSS3412 ZHSS3414 ZHSS3417 ZHSS3421 ZHSS3425 ZHSS3427 ZHSS3431 ZHSS3433 ZHSS3434 ZHSS3435 ZHSS3436 ZHSS3437 ZHSS3438 ZHSS3501 ZHSS3508 ZHSS3750|Students must complete 24 UOC from Level 2 and Level 3 courses, with at least 6 UOC at Level 3.
+
+[ZBUSA2] Business|Business|36
+core|6|Level 1 Core Courses|ZBUS1104
+pick|6|Level 1 Electives|ZBUS1101 ZBUS1102
+elective|24|Upper Level Electives|ZBUS2101 ZBUS2202 ZBUS2206 ZBUS2207 ZBUS2208 ZBUS2302 ZBUS2333 ZBUS2401 ZBUS2820 ZHSS2601 ZBUS3101 ZBUS3102 ZBUS3103 ZBUS3106 ZBUS3107 ZBUS3108 ZBUS3203 ZBUS3207 ZBUS3208 ZBUS3302 ZBUS3303 ZBUS3310 ZBUS3378|Students must complete 24 UOC from Level 2 and Level 3 courses, with at least 12 UOC at Level 3.
+
+[ZEITS2] Aviation|Aviation|36
+core|12|Level 1 Core Courses|ZEIT1800 ZEIT1803
+core|12|Level 2 Core Courses|ZEIT2802 ZEIT2805
+core|12|Level 3 Core Courses|ZEIT3801 ZEIT3803
+
+[ZITEK2] Computer Science|Computer Science|36
+core|12|Level 1 Core Courses|ZEIT1102 ZEIT1307
+core|18|Level 2 Core Courses|ZEIT2102 ZEIT2103 ZEIT2105
+core|6|Level 3 Core Courses|ZEIT3118
+
+[ZPEMN2] Maritime|Maritime|36
+core|12|Core Courses|ZEIT1503 ZEIT1504
+core|12|Level 2 Core Courses|ZEIT2504 ZPEM2401
+core|12|Level 3 Core Courses|ZEIT3750 ZPEM3404
+note|Elective Selection: The following electives are required as pre-requisites for particular courses on the Maritime minor and should therefore be taken. ZPEM1301 (Mathematics 1A) ZPEM1302 (Mathematics 1B) ZPEM1501 (Physics 1A) ZPEM1502 (Physics 1B)
+
+[ZSPSA2] Cyber Security Industry Application|Cyber Security Industry Application|24
+core|6|Core Courses|ZSPS2119
+elective|18|Prescribed Electives|ZSPS2116 ZSPS2117 ZSPS3117 ZSPS3118
+
+[ZSPSB2] Intelligent Cyber Security|Intelligent Cyber Security|24
+core|6|Core Courses|ZSPS2119
+elective|18|Prescribed Electives|ZSPS2118 ZSPS2121 ZSPS2122 ZSPS3117

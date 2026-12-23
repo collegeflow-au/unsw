@@ -1,0 +1,11 @@
+/* How a minor fits the degree, in the side panel. */
+
+.minor-fit {
+  margin-bottom: var(--space-12);
+}
+
+.minor-fit__heading {
+  margin: var(--space-10) 0 var(--space-6);
+  font-size: var(--font-size-15);
+  font-weight: var(--font-weight-bold);
+}

@@ -1,0 +1,143 @@
+[4400] Arts|BA|120
+core|36|Level 1 Core Courses|ZHSS1201 ZHSS1202 ZHSS1401 ZHSS1402 ZHSS1501 ZHSS1502|Students who major or minor in History, International and Political Studies, and/or Indo-Pacific Studies (AHISA1, AHISB2, APOLA1, APOLC2, AINDB1, AINDB2) may double count up to 24 UOC of the following courses towards this requirement.
+core|12|Level 2 Core Courses|ZINT2100 ZPEM2312|Students who complete ZPEM1301 Mathematics 1A or ZPEM1303 Engineering Mathematics 1A are exempt from ZPEM2312 and must instead complete any Level 2 or Level 3 course. Note: ZPEM2312 is only offered in Semester 1 and students are advised to complete this course in their 2nd year.
+pick|6|One of the following|ZGEN2222 ZGEN2801 ZHSS2425 ZPEM2400
+pick|6|One of the following|ZGEN2215 ZGEN2240
+note|Majors and Minors: Students must complete two of the following specialisations, including at least one HASS major (AHISA1, AINDB1, or APOLA1).
+note|Upper-level Arts Electives, up to 12 UOC: any level 2 ZHSS course, any level 3 ZHSS course.
+note|Upper-level Arts Electives: Students who complete a minor must complete 12 UOC of the following courses.
+note|Language Major: Enrolment in a language major at another ACT Tertiary Institution is subject to approval by UNSW Canberra at ADFA and Defence. A language major at another ACT Tertiary Institution must satisfy the UNSW Canberra 4400 Bachelor of Arts major requirements and consist of 48 UOC, with 36 UOC from Level 2 and 3 and with at least 18 UOC at Level 3.
+note|Program Rules and Dictionary: Maximum Level 1 UOC Student may only undertake 48 UOC of Level 1 courses. Minimum Upper Level UOC Students must complete a minimum of 96 UOC of Level 2/3 courses. Maturity Requirements Students must complete 36 UOC of Level 1 courses before undertaking Level 2/3 courses. Program Rules Dictionary - “Level 1” means courses at an introductory level, normally taken at Stage 1. - “Level 2” means courses at an upper level, normally taken at Stage 2. - “Level 3” means courses at an upper level, normally taken at Stage 3. Undergraduate courses are classified by Level e.g. Level 1 courses are usually undertaken in the first stage of a program, Level 2 in the second stage etc. In many cases the first digit of the four-digit numeric suffix of the course code indicates the level of the course e.g. ZPEM1201 is a Level 1 course, usually taken in Stage 1, whereas ZPEM3208 is a Level 3 course, usually undertaken in Stage 3.
+
+[4405] Business|BBus|120
+core|36|Level 1 Core Courses|ZBUS1101 ZBUS1102 ZBUS1103 ZBUS1104 ZBUS2101 ZPEM2312
+core|24|Level 2 Core Courses|ZBUS2302 ZHSS2601 ZBUS2820 ZBUS3102
+core|24|Level 3 Core Courses|ZBUS3103 ZBUS3104 ZBUS3207 ZBUS3303
+elective|30|Prescribed Electives|ZBUS2202 ZBUS2206 ZBUS2207 ZBUS2208 ZBUS2333 ZBUS2401 ZBUS2902 ZBUS3101 ZBUS3106 ZBUS3107 ZBUS3108 ZBUS3203 ZBUS3302 ZBUS3310 ZBUS3378 ZHSS3434 ZHSS3238 ZBUS3208
+core|6|Faculty Prescribed Elective|ZINT2100
+pick|6|One of the following|ZGEN2222 ZGEN2801 ZHSS2425 ZPEM2400
+pick|6|One of the following|ZGEN2215 ZGEN2240
+note|120 UOC: any course offered by UNSW Canberra at ADFA.
+
+[4406] Business (Bengaluru)|BBus|120
+core|36|Level 1 Core Courses|WCAN1000 WCAN1001 WCAN1002 WCAN1003 WCAN2000 WCAN1100
+core|24|Level 2 Core Courses|WCAN2005 WCAN2200 WCAN2003 WCAN3008
+core|24|Level 3 Core Courses|WCAN3000 WCAN3001 WCAN3003 WCAN3007
+core|30|Prescribed Electives|WCAN2006 WCAN3004 WCAN3006 WCAN2002 WCAN2004
+core|6|Faculty Prescribed Elective|WCAN2300
+
+[4410] Science|BSc|96
+elective|12|Upper-level Science Electives|ZEIT3759 ZPEM2508 ZPEM2513|Students who do not complete a second Major specialisation must complete 12 UOC of Upper-level Science Electives (level 2 and level 3 courses) from the above Science Majors (not already completed as part of their Major / Minor), or from the following courses.
+pick|6|One of the following|ZGEN2222 ZGEN2801 ZHSS2425 ZPEM2400
+pick|6|One of the following|ZGEN2215 ZGEN2240
+note|Majors: Students must select at least one Science discipline area in which they will complete a Major. The Major consists of courses totalling 48 UOC, with at least 36 UOC from Level 2 and 3, and with at least 18 UOC at Level 3.
+note|Minors: Students must select one Science discipline area in which they will complete a Minor, or a second Major specialisation listed above (48 UOC). The Minor consists of courses totalling 36 UOC, with at least 24 UOC from Level 2 and 3, and with at least 6 UOC at Level 3.
+
+[4418] War Studies|BWarStudies|96
+note|96 UOC: any course offered by UNSW Canberra.
+
+[4427] Computing and Cyber Security|BCompCybSec|120
+core|36|Level 1 Core Courses|ZEIT1102 ZEIT1110 ZINT2100 ZPEM1301 ZPEM1306 ZEIT1307
+core|30|Level 2 Core Courses|ZEIT2102 ZEIT2103 ZEIT2104 ZEIT2105 ZPEM2312
+core|30|Level 3 Core Courses|ZEIT3103 ZEIT3101 ZEIT3118 ZEIT3119 ZEIT3121
+elective|24 or more|Discipline Electives|ZBUS3102 ZBUS3303 ZEIT3102 ZEIT3113 ZEIT3120 ZEIT3404 ZEIT4151 ZEIT4154 ZEIT4160 ZEIT4161 ZEIT4226 ZHSS2601 ZPEM2213 ZEIT2120
+pick|6|One of the following|ZGEN2222 ZGEN2801 ZHSS2425 ZPEM2400
+pick|6|One of the following|ZGEN2215 ZGEN2240
+note|Level 1 Maximum UOC: Students may only undertake a maximum of 48 UOC of the following courses. any level 1 course
+note|Level 2 & Level 3 Minimum UOC: Students must complete a minimum of 96 UOC of upper level courses. any level 2 course any level 3 course
+
+[4430] Technology (Aeronautical Eng)|BTech|132
+core|48|Level 1 Core Courses|ZEIT1102 ZEIT1501 ZEIT1503 ZEIT1504 ZPEM1303 ZPEM1304 ZEIT1307 ZPEM1503
+core|48|Level 2 Core Courses|ZEIT2500 ZEIT2501 ZEIT2502 ZEIT2503 ZEIT2504 ZINT2501 ZPEM2309 ZPEM2310
+core|30|Level 3 Core Courses|ZEIT3500 ZEIT3501 ZEIT3503 ZEIT3802 ZINT2100
+elective|6|Technical Electives|ZEIT3300 ZEIT3502 ZEIT4508 ZEIT3505 ZEIT4003 ZEIT4007 ZEIT4008 ZEIT4013 ZEIT4607 ZEIT4702 ZEIT4760|Note: Upper level courses from BEng (Aero) or other programs may be substituted with the Undergraduate Coordinator's approval although such choices may add time to a subsequent articulation to a BE degree.
+pick|6|One of the following|ZGEN2222 ZGEN2801 ZHSS2425 ZPEM2400
+pick|6|One of the following|ZGEN2215 ZGEN2240
+note|Program Rules and Dictionary: Maximum Level 1 UOC Student may only undertake 48 UOC of Level 1 courses. Minimum Upper Level UOC Students must complete a minimum of 96 UOC of Level 2/3 courses. Maturity Requirements - Students must complete 36 UOC of Level 1 courses before undertaking Level 2 courses. - Student must complete 72 UOC of Level 1/2 courses before undertaking Level 3 courses. Program Rules Dictionary - “Level 1” means courses at an introductory level, normally taken at Stage 1. - “Level 2” means courses at an upper level, normally taken at Stage 2. - “Level 3” means courses at an upper level, normally taken at Stage 3. Undergraduate courses are classified by Level e.g. Level 1 courses are usually undertaken in the first stage of a program, Level 2 in the second stage etc. In many cases the first digit of the four-digit numeric suffix of the course code indicates the level of the course e.g. ZPEM1201 is a Level 1 course, usually taken in Stage 1, whereas ZPEM3208 is a Level 3 course, usually undertaken in Stage 3.
+
+[4471] Electrical Engineering (Honours)|BE (Hons)|180
+core|48|Level 1 Core Courses|ZEIT1102 ZEIT1206 ZEIT1208 ZPEM1303 ZPEM1304 ZEIT1307 ZPEM1503 ZPEM1504
+core|42|Level 2 Core Courses|ZEIT2207 ZEIT2208 ZEIT2209 ZINT2100 ZPEM2309 ZPEM2310 ZPEM2502
+core|42|Level 3 Core Courses|ZEIT3215 ZEIT3218 ZEIT3220 ZEIT3221 ZEIT3223 ZEIT3224 ZEIT3506
+core|24|Level 4 Core Courses|ZEIT4230 ZEIT4232 ZEIT4500 ZEIT4501
+elective|up to 18|Space Stream|ZEIT4225 ZEIT4506 ZEIT4507
+elective|up to 24|Maritime Stream|ZEIT3750 ZEIT4504 ZEIT4760 ZHSS3750
+elective|up to 24|Artificial Intelligence and Robotics and Autonomous Systems Stream|ZEIT4150 ZEIT4151 ZEIT4152 ZEIT4153 ZEIT4154 ZEIT4160 ZEIT4161 ZEIT4162
+elective|up to 24|Environmental Engineering Stream|ZEIT3601 ZEIT4004 ZEIT4231 ZEIT4603
+elective|up to 24|Other Technical Electives|ZEIT2103 ZEIT2502 ZEIT3102 ZEIT3113 ZEIT3300 ZEIT3404 ZEIT4508 ZEIT4216 ZEIT4217 ZEIT4218 ZEIT4226 ZEIT4227 ZEIT4297 ZEIT4607
+pick|6|One of the following|ZGEN2222 ZGEN2801 ZHSS2425 ZPEM2400
+pick|6|One of the following|ZGEN2215 ZGEN2240
+note|Technical Electives: 24 UOC in all, from Space Stream; Maritime Stream; Artificial Intelligence and Robotics and Autonomous Systems Stream; Environmental Engineering Stream; Other Technical Electives.
+note|Technical Electives: Students can choose to take 18 UOC from an available stream, or can choose to take a mixed set of electives. Student can take the additional 6 UOC from any of the following technical electives.
+
+[4472] Aeronautical Engineering (Honours)|BE (Hons)|180
+core|48|Level 1 Core Courses|ZEIT1102 ZEIT1501 ZEIT1503 ZEIT1504 ZPEM1303 ZPEM1304 ZEIT1307 ZPEM1503
+core|48|Level 2 Core Courses|ZEIT2500 ZEIT2501 ZEIT2502 ZEIT2503 ZEIT2504 ZINT2501 ZPEM2309 ZPEM2310
+core|42|Level 3 Core Courses|ZEIT3500 ZEIT3501 ZEIT3503 ZEIT3505 ZEIT3506 ZEIT3507 ZINT2100
+core|24|Level 4 Core Courses|ZEIT4508 ZEIT4500 ZEIT4501 ZEIT4502
+elective|up to 18|Space Stream|ZEIT4225 ZEIT4506 ZEIT4507
+elective|up to 18|Maritime Stream|ZEIT3750 ZEIT4504 ZEIT4760 ZHSS3750
+elective|up to 18|Artificial Intelligence and Robotics and Autonomous Systems Stream|ZEIT4150 ZEIT4151 ZEIT4152 ZEIT4153 ZEIT4154 ZEIT4160 ZEIT4161 ZEIT4162
+elective|up to 18|Environmental Engineering Stream|ZEIT3601 ZEIT4004 ZEIT4231 ZEIT4603
+elective|up to 18|Other Technical Electives|ZEIT3300 ZEIT3502 ZEIT4003 ZEIT4006 ZEIT4007 ZEIT4008 ZEIT4011 ZEIT4012 ZEIT4013 ZEIT4014 ZEIT4607 ZEIT4702
+pick|6|One of the following|ZGEN2222 ZGEN2801 ZHSS2425 ZPEM2400
+pick|6|One of the following|ZGEN2215 ZGEN2240
+note|Technical Electives: 18 UOC in all, from Space Stream; Maritime Stream; Artificial Intelligence and Robotics and Autonomous Systems Stream; Environmental Engineering Stream; Other Technical Electives.
+note|Technical Electives: Students can choose to take 18 UOC from an available stream, or can choose to take a mixed set of electives. Note: Enrolment in ZEIT4011 and ZEIT4012 require the approval of the SEIT Director of Undergraduate Studies. Upper Level courses from other programs may be taken with approval from the SEIT Director of Undergraduate Studies. Not all electives may be offered in any year.
+
+[4473] Civil Engineering (Honours)|BE (Hons)|180
+core|48|Level 1 Core Courses|ZEIT1102 ZEIT1503 ZEIT1600 ZINT2100 ZPEM1102 ZPEM1303 ZPEM1304 ZPEM1503
+core|42|Level 2 Core Courses|ZEIT2500 ZEIT2504 ZEIT2601 ZEIT2602 ZEIT2603 ZPEM2309 ZPEM2310
+core|42|Level 3 Core Courses|ZEIT3600 ZEIT3601 ZEIT3602 ZEIT3603 ZEIT3605 ZEIT3606 ZEIT3607
+core|30|Level 4 Core Courses|ZEIT4500 ZEIT4501 ZEIT4600 ZEIT4601 ZEIT4604
+elective|up to 18|Space Stream|ZEIT4225 ZEIT4506 ZEIT4507
+elective|up to 18|Maritime Stream|ZEIT3750 ZEIT4504 ZEIT4760 ZHSS3750
+elective|up to 18|Artificial Intelligence and Robotics and Autonomous Systems Stream|ZEIT4150 ZEIT4151 ZEIT4152 ZEIT4153 ZEIT4154 ZEIT4160 ZEIT4161 ZEIT4162
+elective|up to 18|Environmental Engineering Stream|ZEIT4004 ZEIT4231 ZEIT4603
+elective|up to 18|Other Technical Electives|ZEIT3300 ZEIT4014 ZEIT4216 ZEIT4217 ZEIT4218 ZEIT4607
+pick|6|One of the following|ZGEN2222 ZGEN2801 ZHSS2425 ZPEM2400
+pick|6|One of the following|ZGEN2215 ZGEN2240
+
+[4474] Mechanical Engineering (Honours)|BE (Hons)|180
+core|48|Level 1 Core Courses|ZEIT1102 ZEIT1501 ZEIT1503 ZEIT1504 ZPEM1303 ZPEM1304 ZEIT1307 ZPEM1503
+core|48|Level 2 Core Courses|ZEIT2500 ZEIT2501 ZEIT2503 ZEIT2504 ZEIT2700 ZINT2501 ZPEM2309 ZPEM2310
+core|36|Level 3 Core Courses|ZEIT3500 ZEIT3501 ZEIT3502 ZEIT3506 ZEIT3701 ZINT2100
+core|24|Level 4 Core Courses|ZEIT4706 ZEIT4500 ZEIT4501 ZEIT4707
+elective|up to 18|Space Stream|ZEIT4225 ZEIT4506 ZEIT4507
+elective|up to 24|Maritime Stream|ZEIT3750 ZEIT4504 ZEIT4760 ZHSS3750
+elective|up to 24|Artificial Intelligence and Robotics and Autonomous Systems Stream|ZEIT4150 ZEIT4151 ZEIT4152 ZEIT4153 ZEIT4154 ZEIT4160 ZEIT4161 ZEIT4162
+elective|up to 24|Environmental Engineering Stream|ZEIT3601 ZEIT4004 ZEIT4231 ZEIT4603
+elective|up to 24|Other Technical Electives|ZEIT3300 ZEIT4003 ZEIT4005 ZEIT4006 ZEIT4007 ZEIT4008 ZEIT4011 ZEIT4012 ZEIT4014 ZEIT3507 ZEIT4603 ZEIT4607 ZEIT4702 ZEIT4703
+pick|6|One of the following|ZGEN2222 ZGEN2801 ZHSS2425 ZPEM2400
+pick|6|One of the following|ZGEN2215 ZGEN2240
+note|Technical Electives: 24 UOC in all, from Space Stream; Maritime Stream; Artificial Intelligence and Robotics and Autonomous Systems Stream; Environmental Engineering Stream; Other Technical Electives.
+note|Technical Electives: Students can choose to take 18 UOC from an available stream, or can choose to take a mixed set of electives. Student can take the additional 6 UOC from any of the following technical electives.
+
+[4484] Naval Architecture (Honours)|BE(Hons)|180
+core|48|Level 1 Core Courses|ZEIT1102 ZEIT1501 ZEIT1503 ZEIT1504 ZPEM1303 ZPEM1304 ZEIT1307 ZPEM1503
+core|42|Level 2 Core Courses|ZEIT2500 ZEIT2501 ZEIT2503 ZEIT2504 ZINT2501 ZPEM2309 ZPEM2310
+core|42|Level 3 Core Courses|ZEIT3501 ZEIT3506 ZEIT3750 ZEIT3754 ZEIT3755 ZEIT3756 ZINT2100
+core|36|Level 4 Core Courses|ZEIT4500 ZEIT4501 ZEIT4753 ZEIT4754 ZEIT4755 ZEIT4756
+elective|12|Technical Electives|ZEIT3300 ZEIT3502 ZEIT3701 ZEIT4003 ZEIT4006 ZEIT4014 ZEIT3507 ZEIT4504 ZEIT4603 ZEIT4607 ZEIT4702 ZEIT4760 ZHSS3750
+pick|6|One of the following|ZGEN2222 ZGEN2801 ZHSS2425 ZPEM2400
+pick|6|One of the following|ZGEN2215 ZGEN2240
+note|Students must take 180 UOC of the Disciplinary Component to satisfy the core requirements of this degree.
+
+[4490] Cyber Security (Canberra City)|BCybSec|120
+core|66|Core Courses|ZSPS1110 ZSPS1111 ZSPS1112 ZSPS1113 ZSPS1337 ZSPS2110 ZSPS2113 ZSPS2114 ZSPS2115 ZSPS3110 ZSPS3115
+elective|30|Cyber Electives|ZSPS2111 ZSPS2112 ZSPS3111 ZSPS3112 ZSPS3113 ZSPS3114 ZSPS3116
+
+[4511] Arts (Honours)|BA (Hons)|48
+
+[4512] Business (Honours)|BBus (Hons)|48
+core|12|Core Courses|ZBUS4001 ZBUS4002
+core|36|Research Project|ZBUS4101 ZBUS4102
+
+[4513] Science (Honours)|BSc (Hons)|48
+
+[4517] Computing and Cyber Security (Honours)|BCompCybSec (Hons)|48
+core|24|Research Project|ZEIT4115 ZEIT4116
+elective|up to 24|Artificial Intelligence Stream|ZEIT4150 ZEIT4151 ZEIT4152 ZEIT4153 ZEIT4154
+elective|up to 24|Cyber Security Stream|ZEIT4117 ZEIT4118 ZEIT4119 ZEIT4120
+note|Technical Electives: 24 UOC in all, from Artificial Intelligence Stream; Cyber Security Stream.
+note|Technical Electives: Students can choose to take 18 UOC from an available stream, or can choose to take a mixed set of electives. Students can take the additional 6 UOC from any of the following technical electives.

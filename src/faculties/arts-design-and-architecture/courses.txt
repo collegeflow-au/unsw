@@ -1,0 +1,1071 @@
+ADAD3000|Work Integrated Learning|123|Prerequisite: One of the following courses, DART3203, DDES2102, DART3100, or DART3310.||School of Art & Design
+ADAD4020|Art and Design in Practice|2|Must be enrolled in an Honours program in the School of Art & Design (program codes 4516, 4526, 4527, 4528, 4814, 4816, 4809).||School of Art & Design
+ADAD4100|Honours Professional Experience Program|123|Students must be enrolled in an Art & Design Honours Year. Programs 4526, 4527, 4528||School of Art & Design
+ARCH0006|Special Program (Architecture)||||School of Built Environment
+ARCH1000|Architectural History and Theory 1|1|||School of Built Environment
+ARCH1080|Introduction to Architecture and Enabling Skills||||School of Built Environment
+ARCH1101|Architectural Design Studio 1|1|Prerequisite: enrolment in program 3261 Architectural Studies or 3635 Civil Engineering (Civil Engineering with Architecture).||School of Built Environment
+ARCH1102|Architectural Design Studio 2|2|Prerequisite: ARCH1101||School of Built Environment
+ARCH1105|Architectural Design Studio 3A|3|Prerequisite: ARCH1102||School of Built Environment
+ARCH1162|Construction and Structures 1|3|||School of Built Environment
+ARCH1201|Architectural Design Studio 3B|1|Prerequisite: ARCH1102, or completion of the UNSW College Diploma of Architecture||School of Built Environment
+ARCH1203|Architectural Design Studio 4|3|Prerequisite: ARCH1201|12|School of Built Environment
+ARCH1205|Architectural Design Studio 5||ARCH1105||School of Built Environment
+ARCH1206|Architectural Design Studio 6||ARCH1205||School of Built Environment
+ARCH1222|Architectural History and Theory 2|2|||School of Built Environment
+ARCH1261|Construction and Structures 2|2|Prerequisite: ARCH1162, or completion of the UNSW College Diploma of Architecture||School of Built Environment
+ARCH1300|Architectural Design Studio 7||ARCH1206|12|School of Built Environment
+ARCH1302|Architectural Design Studio 6|2|Prerequisite: ARCH1311|12|School of Built Environment
+ARCH1311|Architectural Design Studio 5|1|Prerequisite: ARCH1203||School of Built Environment
+ARCH1322|Architectural History and Theory 3|3|Prerequisite: 96 UOC||School of Built Environment
+ARCH1331|Architectural Fabrication|1|Pre-requisites ARCH1261||School of Built Environment
+ARCH1361|Architectural Science and Building Environment|2|Prerequisite: ARCH1161 or BENV1161 or completion of the UNSW College Diploma of Architecture||School of Built Environment
+ARCH1481|Critical Review of Literature|1||12|School of Built Environment
+ARCH1483|Honours Thesis|3||18|School of Built Environment
+ARCH2170|Building Information Modelling for Sustainable Design: Lifecycle Carbon Analysis|1|||School of Built Environment
+ARCH7213|Performance over Time of Building Systems|2|||School of Built Environment
+ARCH7214|Architecture and Politics||||School of Built Environment
+ARCH7215|Advanced Themes in Australian Architecture||||School of Built Environment
+ARCH7220|Architecture and Urbanism in Asia|2|||School of Built Environment
+ARCH7304|Architecture and the City|2|||School of Built Environment
+ARTS1009|Creative Writing|1|||School of the Arts and Media
+ARTS1011|Inventing the Self: Creative Writing in the Digital Age|3|||School of the Arts and Media
+ARTS1030|The Literary Imagination: Introduction to English|1|||School of the Arts and Media
+ARTS1031|Reading Through Time|3|||School of the Arts and Media
+ARTS1032|The Literature Laboratory: Writing Beyond Limits|2|||School of the Arts and Media
+ARTS1060|Introduction to Film Studies|1|||School of the Arts and Media
+ARTS1062|Hollywood Film: Industry, Technology, Aesthetics|3|||School of the Arts and Media
+ARTS1064|Screen Production I|2|||School of the Arts and Media
+ARTS1120|Experiencing Theatre|1|||School of the Arts and Media
+ARTS1121|Performance and Popular Culture|2|||School of the Arts and Media
+ARTS1122|Creativity|3|||School of the Arts and Media
+ARTS1190|Sydney: History, Landscapes, People|23|||School of Humanities and Languages
+ARTS1210|Concepts of Asia|2|||School of Humanities and Languages
+ARTS1211|Australia's Asian Context|3|||School of Humanities and Languages
+ARTS1240|Environment and Society|2|||School of Humanities and Languages
+ARTS1241|Environmental Advocacy and Activism|3|||School of Humanities and Languages
+ARTS1250|Human Geography: Society, Space and Territory|1|||School of Humanities and Languages
+ARTS1270|Global History: Exploring the First Globalization, 15th-19th Century|1|||School of Humanities and Languages
+ARTS1271|History of the Present: The World since 1900|2|||School of Humanities and Languages
+ARTS1360|Truth and Human Existence: Introduction to Philosophy|2|||School of Humanities and Languages
+ARTS1361|Mind, Ethics, and Freedom: Introduction to Philosophy|1|||School of Humanities and Languages
+ARTS1362|Critical Thinking for Today's World|3|||School of Humanities and Languages
+ARTS1450|Chinese 1 for Non-Background Speakers|12|||School of Humanities and Languages
+ARTS1451|Chinese 2 for Non-Background Speakers|3|Prerequisite: ARTS1450 or Language level Assessment approval||School of Humanities and Languages
+ARTS1452|Chinese 1 for Background Speakers|12|||School of Humanities and Languages
+ARTS1453|Chinese 2 for Background Speakers|3|Prerequisite: ARTS1452 or language level assessment approval||School of Humanities and Languages
+ARTS1480|French 1|12|Excluded: HSC Beginners, Continuers or Extension French, FREN1000, FREN1101, GENT0425||School of Humanities and Languages
+ARTS1481|French 2|3|Prerequisite: ARTS1480 or language level assessment approval||School of Humanities and Languages
+ARTS1510|German 1|12|||School of Humanities and Languages
+ARTS1511|German 2|3|Prerequisite: ARTS1510 or language level assessment approval||School of Humanities and Languages
+ARTS1540|Modern Greek 1|1|||School of Humanities and Languages
+ARTS1541|Modern Greek 2|2|Prerequisite: ARTS1540 or language placement approval||School of Humanities and Languages
+ARTS1570|Spanish 1|13|||School of Humanities and Languages
+ARTS1571|Spanish 2|2|Prerequisite: ARTS1570 or language level assessment approval||School of Humanities and Languages
+ARTS1630|Japanese 1|S12|||School of Humanities and Languages
+ARTS1631|Japanese 2|3|Prerequisite: ARTS1630 or language level assessment approval||School of Humanities and Languages
+ARTS1660|Korean 1|12|||School of Humanities and Languages
+ARTS1661|Korean 2|3|Prerequisite: ARTS1660 or Language Level Assessment||School of Humanities and Languages
+ARTS1690|The Structure of Language|1|||School of Humanities and Languages
+ARTS1691|The Use of Language|3|||School of Humanities and Languages
+ARTS1720|Game Studies|3|||School of Social Sciences
+ARTS1750|Introduction to Global Development and Policy|1|||School of Social Sciences
+ARTS1753|Culture, Experience and Change|3|||School of Social Sciences
+ARTS1780|Concepts of Europe|3|||School of Humanities and Languages
+ARTS1782|Contemporary Europe in Crisis: Power and Culture|2|||School of Humanities and Languages
+ARTS1810|Foundations of Politics and International Relations|1|||School of Social Sciences
+ARTS1811|Contemporary Issues in Government and Global Politics|3|||School of Social Sciences
+ARTS1846|Politics, Peace and Prosperity|2|||School of Social Sciences
+ARTS1870|Rethinking the Social|12|||School of Social Sciences
+ARTS1900|Gendered Worlds: Introduction to Gender Studies|3|||School of Humanities and Languages
+ARTS2019|Writing Short Stories|3|Prerequisite: 24 units of credit overall||School of the Arts and Media
+ARTS2021|Creative Writing Project|2|Prerequisite: 24 UOC overall, including 6 UOC at level 1 in the following specialisation, Creative Writing||School of the Arts and Media
+ARTS2022|Writing, Publishing, and Literary Culture|1|Prerequisite: 24 units of credit overall||School of the Arts and Media
+ARTS2031|Australian Literature|2|Prerequisite: 24 units of credit overall||School of the Arts and Media
+ARTS2033|Poetry and Poetics|2|Prerequisite: 24 units of credit overall||School of the Arts and Media
+ARTS2034|Shakespearean Drama|1|Prerequisite: 24 units of credit overall||School of the Arts and Media
+ARTS2035|American Literature: Past and Present|3|Prerequisite: 24 units of credit overall||School of the Arts and Media
+ARTS2036|Modernism|3|Prerequisite: 24 units of credit overall||School of the Arts and Media
+ARTS2040|Global Literature Now: Reading the Literary Present|1|Prerequisite: 24 units of credit overall||School of the Arts and Media
+ARTS2042|The Hidden Life of Literature|3|Prerequisite: 24 units of credit overall||School of the Arts and Media
+ARTS2050|Academic Writing for the Humanities||Prerequisite: 12 UOC at Level 1, and enrolment in an Arts, Design and Architecture program||School of the Arts and Media
+ARTS2061|Contemporary Approaches to Cinema|1|Prerequisite: 24 units of credit overall||School of the Arts and Media
+ARTS2062|Australian Cinema|2|Prerequisite: 24 units of credit overall||School of the Arts and Media
+ARTS2063|Cinema and Nation|3|Prerequisite: 24 units of credit overall||School of the Arts and Media
+ARTS2064|A Case Study of Film Genre|2|Prerequisite: 24 units of credit overall||School of the Arts and Media
+ARTS2065|Screen Production II|3|Prerequisite: 24 units of credit overall, including ARTS1064 and ARTS1060||School of the Arts and Media
+ARTS2066|Writing for the Screen|1|Prerequisite: 24 units of credit overall||School of the Arts and Media
+ARTS2068|Doing Film Festivals|2|Prerequisite: 24 units of credit overall||School of the Arts and Media
+ARTS2101|Greek Theatre||Prerequisite: 24 units of credit overall||School of Humanities and Languages
+ARTS2105|Happiness and Philosophy|2|||School of Humanities and Languages
+ARTS2110|Love, Friendship, and Philosophy||||School of Humanities and Languages
+ARTS2115|Philosophy of Artificial Intelligence|12|At least 24 UOC completed||School of Humanities and Languages
+ARTS2120|Writing for Performance|3|Prerequisite: 24 units of credit overall||School of the Arts and Media
+ARTS2121|Theatre in Our Times|1|Prerequisite: 24 units of credit overall||School of the Arts and Media
+ARTS2122|Performance Production|1|Prerequisite: 24 units of credit overall||School of the Arts and Media
+ARTS2125|Acting and Performing|3|Prerequisite: 24 units of credit overall||School of the Arts and Media
+ARTS2126|Reviewing the Arts|2|Prerequisite: 24 units of credit overall||School of the Arts and Media
+ARTS2127|Great Plays|1|Prerequisite: 24 units of credit overall||School of the Arts and Media
+ARTS2150|A House Divided: The Making of Modern America|3|Prerequisite: 24 units of credit overall||School of Humanities and Languages
+ARTS2201|Australia Through Visitors' Eyes|1|Prerequisite: 24 units of credit overall||School of Humanities and Languages
+ARTS2211|East Asia|1|Prerequisite: 24 units of credit overall||School of Humanities and Languages
+ARTS2212|Southeast Asia|3|Prerequisite: 24 units of credit overall||School of Humanities and Languages
+ARTS2213|Asian Popular Culture|3|Prerequisite: 24 units of credit overall||School of Humanities and Languages
+ARTS2240|Environment, Sustainability and Development|1|Prerequisite: 24 units of credit overall||School of Humanities and Languages
+ARTS2242|The Politics of Climate Change|3|Prerequisite: 24 units of credit overall||School of Humanities and Languages
+ARTS2243|Waste and Society|3|Prerequisite: 24 units of credit overall||School of Humanities and Languages
+ARTS2244|The Animal: Worker, Wild, Extinct?||Prerequisite: 24 units of credit overall||School of Humanities and Languages
+ARTS2248|Disasters and Society|2|Prerequisite: 24 units of credit overall||School of Humanities and Languages
+ARTS2249|Environmental Philosophy|1|Prerequisite: 24 units of credit overall||School of Humanities and Languages
+ARTS2270|The Australian Experiment and the Nineteenth-Century World||Prerequisite: 24 units of credit overall||School of Humanities and Languages
+ARTS2271|Inventing Modern Australia: 1900 to Now||Prerequisite: 24 units of credit overall||School of Humanities and Languages
+ARTS2272|The European World, 1500-1800|3|Prerequisite: 24 units of credit overall||School of Humanities and Languages
+ARTS2278|Slavery and its Legacies|3|Prerequisite: 24 units of credit overall||School of Humanities and Languages
+ARTS2279|Recording the Past: From Oral History to Documentary Making|2|Prerequisite: 24 units of credit overall||School of Humanities and Languages
+ARTS2281|Ancient Egypt and Western Asia|S|Prerequisite: 24 units of credit at Level 1||School of Humanities and Languages
+ARTS2282|Rome|2|Prerequisite: 24 units of credit overall||School of Humanities and Languages
+ARTS2283|Classical Greece|1|Prerequisite: 24 units of credit overall||School of Humanities and Languages
+ARTS2285|The Holocaust: Origins, Implementation, Aftermath|2|Prerequisite: 24 units of credit overall||School of Humanities and Languages
+ARTS2289|From Rasputin to Putin: History of Modern Russia|3|Prerequisite: 24 units of credit overall||School of Humanities and Languages
+ARTS2290|European Empires, from Conquest to Collapse to the Present Day|2|Prerequisite: 24 units of credit overall||School of Humanities and Languages
+ARTS2331|Learning an Indigenous Australian Language: Dharawal||Prerequisite: 24 units of credit overall||School of Humanities and Languages
+ARTS2360|Knowledge and Reality|1|Prerequisite: 24 units of credit overall||School of Humanities and Languages
+ARTS2362|Alienation and Social Critique|2|Prerequisite: 24 units of credit overall||School of Humanities and Languages
+ARTS2363|Chinese Philosophy|3|Prerequisite: 24 units of credit overall||School of Humanities and Languages
+ARTS2367|Thinking Through Art|3|Prerequisite: 24 units of credit overall||School of Humanities and Languages
+ARTS2374|Ways of Reasoning|S|Prerequisite: 24 units of credit overall||School of Humanities and Languages
+ARTS2375|Philosophical Logic|2|Prerequisite: 24 units of credit overall||School of Humanities and Languages
+ARTS2383|Ethics: Theory and Practice|3|Prerequisite: 24 units of credit overall||School of Humanities and Languages
+ARTS2384|Political Philosophy|2|Prerequisite: 24 units of credit overall||School of Humanities and Languages
+ARTS2389|Philosophy as a Way of Life|S|Prerequisite: 24 units of credit overall||School of Humanities and Languages
+ARTS2390|The Making of the Modern Middle East|3|Prerequisite: 24 units of credit overall||School of Humanities and Languages
+ARTS2450|Chinese 3 for Non-Background Speakers|1|Prerequisite: ARTS1451 or language level assessment approval||School of Humanities and Languages
+ARTS2451|Chinese 4 for Non-Background Speakers|3|Prerequisite: ARTS2450 or language level assessment approval||School of Humanities and Languages
+ARTS2453|Chinese Cinema|1|Prerequisite: 24 units of credit overall||School of Humanities and Languages
+ARTS2455|Gender, Intimacy and Social Change in China|3|Prerequisite: 24 units of credit overall||School of Humanities and Languages
+ARTS2457|China Imagined and Perceived||Prerequisite: 24 units of credit overall||School of Humanities and Languages
+ARTS2458|Along the Silk Road: Conquerors, Traders and Explorers|S|Prerequisite: 24 units of credit overall||School of Humanities and Languages
+ARTS2461|Chinese 3 for Background Speakers|1|Prerequisite: ARTS1453 or language level assessment approval||School of Humanities and Languages
+ARTS2462|Chinese 4 for Background Speakers|3|Prerequisite: ARTS2461 or language level assessment approval||School of Humanities and Languages
+ARTS2464|Chinese Ideas of Beauty and Erotica: Ancient to Modern|1|Prerequisite: 24 units of credit overall||School of Humanities and Languages
+ARTS2465|Classical Chinese Language and Culture||Prerequisite: 24 units of credit overall||School of Humanities and Languages
+ARTS2466|Chinese Science Fiction|3|Prerequisite: 24 units of credit overall||School of Humanities and Languages
+ARTS2469|Islam in Asia and the Pacific|3|||School of Humanities and Languages
+ARTS2480|French 3|1|Prerequisite: ARTS1481 or language level assessment approval||School of Humanities and Languages
+ARTS2481|French 4|2|Prerequisite: ARTS2480 or language level assessment approval||School of Humanities and Languages
+ARTS2482|French Cinema and Society||Prerequisite: 24 units of credit overall||School of Humanities and Languages
+ARTS2485|Exploring French Linguistics||Prerequisite: 24 units of credit overall||School of Humanities and Languages
+ARTS2486|The French Speaking World|2|Prerequisite: 24 units of credit overall||School of Humanities and Languages
+ARTS2487|French Popular Culture||Prerequisite: 24 units of credit overall||School of Humanities and Languages
+ARTS2488|French Food and Society|1|Prerequisite: 24 units of credit overall||School of Humanities and Languages
+ARTS2510|German 3|1|Prerequisite: ARTS1511 or language level assessment approval||School of Humanities and Languages
+ARTS2511|German 4|2|Prerequisite: ARTS2510 or language level assessment approval||School of Humanities and Languages
+ARTS2542|Gods, Heroines and Heroes in Greek Myth|S|Prerequisite: 24 units of credit overall||School of Humanities and Languages
+ARTS2550|German Culture Through Film|3|||School of Humanities and Languages
+ARTS2570|Spanish 3|3|Prerequisite: ARTS1571 or language level assessment approval||School of Humanities and Languages
+ARTS2571|Spanish 4|1|Prerequisite: ARTS2570 or ARTS2576 or language level assessment approval||School of Humanities and Languages
+ARTS2576|Beyond Words: Spanish Language and Cultural Immersion||Prerequisite: ARTS1571 or language level assessment approval||School of Humanities and Languages
+ARTS2630|Japanese 3|1|Prerequisite: ARTS1631 or language level assessment approval||School of Humanities and Languages
+ARTS2631|Japanese 4|3|Prerequisite: ARTS2630 or language level assessment approval||School of Humanities and Languages
+ARTS2633|A Cultural Survey of Japan: From Gods to Gadgets|2|Prerequisite: 24 units of credit overall||School of Humanities and Languages
+ARTS2639|From Fiction to Destination: Content Tourism in Japan|S|Prerequisite: 24 UOC overall||School of Humanities and Languages
+ARTS2660|Korean 3|1|Prerequisite: ARTS1661 or language placement approval||School of Humanities and Languages
+ARTS2661|Korean 4|3|Prerequisite: ARTS2660 or language placement approval||School of Humanities and Languages
+ARTS2662|Korea at a Glance|2|Prerequisite: 24 units of credit at Level 1||School of Humanities and Languages
+ARTS2663|Korea and Japan: Chinese Cultural Transmission||Prerequisite: 24 units of credit at Level 1||School of Humanities and Languages
+ARTS2690|Language and Meaning|3|Prerequisite: 24 units of credit overall||School of Humanities and Languages
+ARTS2692|Syntax|2|Prerequisite: 24 units of credit overall||School of Humanities and Languages
+ARTS2693|Psycholinguistics|2|Prerequisite: 24 units of credit overall||School of Humanities and Languages
+ARTS2694|Phonology: Theory and Description|1|Prerequisite: 24 units of credit overall||School of Humanities and Languages
+ARTS2696|The Grammar of English|1|Prerequisite: 24 units of credit overall||School of Humanities and Languages
+ARTS2698|The Social Life of Language|1|Prerequisite: 24 units of credit overall||School of Humanities and Languages
+ARTS2720|Contemporary Issues in Africa and the Middle East||Prerequisite: 24 units of credit overall||School of Humanities and Languages
+ARTS2721|The Politics of Gaming|2|Prerequisite: 24 units of credit overall||School of Social Sciences
+ARTS2751|International Development|3|Prerequisite: 24 units of credit overall||School of Social Sciences
+ARTS2752|Local Politics of Humanitarian and Development Action|3|Prerequisite: 24 units of credit overall||School of Social Sciences
+ARTS2754|Research for Impact in Global Development|2|Prerequisite: 24 units of credit overall or 18 units of credit if enrolled in 4873 Social Sciences/Law||School of Social Sciences
+ARTS2755|Inclusive Development: Gender and Intersectionality|1|Prerequisite: 24 units of credit overall||School of Social Sciences
+ARTS2757|Ancient Greek Philosophy|1|Prerequisite: 24 units of credit overall||School of Humanities and Languages
+ARTS2781|Britain, Europe and the World Since 1945: From Empire to Brexit||Prerequisite: 24 units of credit overall||School of Humanities and Languages
+ARTS2785|Europe's Age of Catastrophe, 1914-1945|1|Prerequisite: 24 units of credit overall||School of Humanities and Languages
+ARTS2813|International Security: Dilemmas and Debates in Contemporary Global Politics|3|Prerequisite: 24 units of credit overall||School of Social Sciences
+ARTS2815|Politics and Security in the Indo-Pacific|2|Prerequisite: 24 units of credit overall or 18 units of credit if enrolled in 4873 Social Sciences/Law||School of Social Sciences
+ARTS2816|Who Gets What? The Global Politics of Inequality|1|Prerequisite: 24 units of credit overall||School of Social Sciences
+ARTS2817|Diplomacy and Statecraft: Past, Present, Futures|3|Prerequisite: 24 units of credit overall||School of Social Sciences
+ARTS2818|Australian Politics|3|Prerequisite: 24 units of credit at Level 1||School of Social Sciences
+ARTS2819|Globalisation and Governance|2|Prerequisite: 24 units of credit overall or 18 units of credit if enrolled in 4873 Social Sciences/Law||School of Social Sciences
+ARTS2820|Justice|1|Prerequisite: 24 units of credit overall||School of Social Sciences
+ARTS2821|Colonialism: Resistance, Justice, and Transition|1|Prerequisite: 24 units of credit overall||School of Social Sciences
+ARTS2845|Sex, Human Rights and Justice|3|Prerequisite: 24 units of credit overall or 18 units of credit if enrolled in 4873 Social Sciences/Law||School of Social Sciences
+ARTS2849|Popular Culture and World Politics|2|Prerequisite: 24 units of credit overall||School of Social Sciences
+ARTS2852|Qualitative Research for Political and Social Problems|2|Prerequisite: 24 units of credit overall, and enrolment in a Politics, Philosophy, and Economics program or a Politics and International Relations specialisation; OR 18 units of credit overall if enrolled in 4873 Social Sciences/Law||School of Social Sciences
+ARTS2870|Citizens, Action and Dissent|1|Prerequisite: 24 units of credit overall||School of Social Sciences
+ARTS2871|Power and Powerlessness|3|Prerequisite: 24 units of credit overall||School of Social Sciences
+ARTS2874|Culture and Emotion|3|Prerequisite: 24 units of credit overall||School of Social Sciences
+ARTS2876|Understanding the Self|1|Prerequisite: 24 units of credit overall||School of Social Sciences
+ARTS2877|Technologies, Culture, Society|2|Prerequisite: 24 units of credit overall or 18 units of credit if enrolled in 4873 Social Sciences/Law||School of Social Sciences
+ARTS2900|Global Feminisms: Competing Visions, Varying Histories|2|Prerequisite: 24 units of credit overall||School of Humanities and Languages
+ARTS2904|Dressed to Kill: Dress and Identity in History|2|Prerequisite: 24 units of credit overall||School of Humanities and Languages
+ARTS2906|History of Sexuality|1|Prerequisite: 24 units of credit overall||School of Humanities and Languages
+ARTS2908|Sex and Power in Early Modern China and Japan|1|Prerequisite: 24 units of credit overall||School of Humanities and Languages
+ARTS2909|Gender in South Asia and Southeast Asia||Prerequisite: 24 units of credit overall||School of Humanities and Languages
+ARTS3013|Performing Arts Industry Experience||Prerequisite: 48 UOC overall, including 6 UOC at level 1 and 6 UOC at level 2 in the following declared specialisation, Theatre and Performance Studies. Or 96 UOC overall and enrolment in a Bachelor of Music. Students must have a WAM of at least 65.||School of the Arts and Media
+ARTS3015|Media and Arts Internship|123|Prerequisite: 48 units of credit overall||School of the Arts and Media
+ARTS3022|Narrative: The Art and Science of Storytelling|1|Prerequisite: 48 UOC overall, including 6 UOC at level 1 and 6 UOC at level 2 in one of the following specialisations, Creative Writing or English||School of the Arts and Media
+ARTS3023|Fiction Writing|2|Prerequisite: 48 UOC overall, including 6 UOC at level 1 and 6 UOC at level 2 in one of the following specialisations, Creative Writing or English||School of the Arts and Media
+ARTS3025|The Art of Nonfiction|3|Prerequisite: 48 UOC overall, including 6 UOC at level 1 and 6 UOC at level 2 in one of the following specialisations, Creative Writing or English||School of the Arts and Media
+ARTS3030|Seeing Australia: Australian Literature and Art||Prerequisite: 48 UOC, including 6 UOC at Level 1 in an English Major or Minor||School of the Arts and Media
+ARTS3037|Is This a Joke? Laughter and Literature|1|||School of the Arts and Media
+ARTS3039|Jane Austen in Context|3|Prerequisite: 48 UOC overall, including 6 UOC at level 1 and 6 UOC at level 2 in one of the following specialisations, English||School of the Arts and Media
+ARTS3040|Writing After Empire|2|Prerequisite: 48 UOC overall, including 6 UOC at level 1 and 6 UOC at level 2 in one of the following specialisations, English||School of the Arts and Media
+ARTS3047|Adventures in Literary Theory|3|Prerequisite: 48 UOC overall, including 6 UOC at level 1 and 6 UOC at level 2 in one of the following specialisations, English||School of the Arts and Media
+ARTS3048|Gothic Cultures: Literature and Screen|2|Prerequisite: 48 UOC overall, including 6 UOC at level 1 and 6 UOC at level 2 in one of the following specialisations, English||School of the Arts and Media
+ARTS3049|Literary Animals, Monsters and Machines||Prerequisite: 48 UOC overall, including 6 UOC at level 1 and 6 UOC at level 2 in one of the following specialisations, English||School of the Arts and Media
+ARTS3054|Coming of Age: Youth, Education, Narrative|1|Prerequisite: 48 UOC overall, including 6 UOC at level 1 and 6 UOC at level 2 in one of the following specialisations, English||School of the Arts and Media
+ARTS3060|Film in the Media Landscape|1|Prerequisite: 48 UOC overall, including 6 UOC at level 1 and 6 UOC at level 2 in one of the following specialisations, Cinema Studies or Film Studies||School of the Arts and Media
+ARTS3061|Screen Production III (Video Project)|1|Prerequisite: 48 UOC overall, including ARTS1060 or ARTS1064, and ARTS2065||School of the Arts and Media
+ARTS3062|Cinematic Thinking|3|Prerequisite: 48 UOC overall, including 6 UOC at level 1 and 6 UOC at level 2 in one of the following specialisations, Cinema Studies or Film Studies||School of the Arts and Media
+ARTS3063|Cinemas and Cultures|2|Prerequisite: 48 UOC overall, including 6 UOC at level 1 and 6 UOC at level 2 in one of the following specialisations, Cinema Studies or Film Studies||School of the Arts and Media
+ARTS3064|Issues in Film Styles and Aesthetics|3|Prerequisite: 48 UOC overall, including 6 UOC at level 1 and 6 UOC at level 2 in one of the following specialisations, Cinema Studies or Film Studies||School of the Arts and Media
+ARTS3065|Screen Emotions: Affect and Cinema|2|Prerequisite: 48 UOC overall, including 6 UOC at level 1 and 6 UOC at level 2 in one of the following specialisations, Cinema Studies or Film Studies||School of the Arts and Media
+ARTS3066|Documentary and Non-Fiction Cinemas|3|Prerequisite: 48 UOC overall, including one of the following, ARTS1060 or ARTS1062 or ARTS1064, and 6 UOC at level 2 in one of the following specialisations, Cinema Studies or, Film Studies, or Screen Production||School of the Arts and Media
+ARTS3100|Science, Technology and Responsibility: Ethics and the Nuclear Age|3|||School of Humanities and Languages
+ARTS3102|Philip II and Alexander III (the Great)||Prerequisite: At least one previous ancient history unit (ARTS2101, ARTS2281, ARTS2282, ARTS2283, ARTS3283)||School of Humanities and Languages
+ARTS3122|Working in the Performing Arts|3|Prerequisites: 48 UOC overall, including 6 UOC at level 1 and 6 UOC at level 2 in one of the following specialisations, Theatre and Performance Studies||School of the Arts and Media
+ARTS3123|Solo Performance Making|2|Prerequisite: 48 UOC overall, including 6 UOC at level 1 and 6 UOC at level 2 in one of the following specialisations, Theatre and Performance Studies||School of the Arts and Media
+ARTS3124|Performance Collaboration|3|Prerequisites: 48 UOC overall, including 6 UOC at level 1 and 6 UOC at level 2 in one of the following specialisations, Theatre and Performance Studies||School of the Arts and Media
+ARTS3125|Experiments in Performance and Media|1|48 UOC overall, including 6 UOC from level 1 and 6 UOC from level 2 Theatre and Performance courses. Or 48 UOC overall, including 6 UOC from level 2 Screen Production or Screen and Sound Production courses||School of the Arts and Media
+ARTS3132|Arts and Health|2|Prerequisites: 48 UOC overall, including 6 UOC at level 1 and 6 UOC at level 2 in one of the following specialisations, Theatre and Performance Studies||School of the Arts and Media
+ARTS3216|Chinese Media: Politics, Culture and Society||Prerequisite: 48 UOC overall, including 6 UOC at level 1 and 6 UOC at level 2 in one of the following specialisations, Asian Studies or International Studies. Or 48 UOC including 12 UOC in Chinese Studies language courses.||School of Humanities and Languages
+ARTS3217|History of Modern China: Contested Visions|3|Prerequisite: 48 UOC overall, including 6 UOC at level 1 and 6 UOC at level 2 in one of the following specialisations, Asian Studies, History, or International Studies. Or 48 UOC including 12 UOC in Chinese Studies language courses.||School of Humanities and Languages
+ARTS3218|Japanese History: Modern Miracles and Mythologies|3|Prerequisite: 48 UOC overall, including 6 UOC at level 1 and 6 UOC at level 2 in one of the following specialisations, Asian Studies, Gender Studies, History, or International Studies. Or 48 UOC including 12 UOC in Japanese Studies language courses.||School of Humanities and Languages
+ARTS3220|Architecture and Urbanism in Asia|2|Prerequisite: 48 UOC overall, including 6 UOC at level 1 and 6 UOC at level 2 in one of the following specialisations, Asian Studies, History, or International Studies||School of Humanities and Languages
+ARTS3240|Environmental Humanities: Methods and Approaches||Prerequisite: 72 uoc overall and enrolment in an Environmental Humanities major or minor||School of Humanities and Languages
+ARTS3241|Environmental Justice|3|Prerequisite: 48 UOC including 6 UOC at level 1 and 6 UOC at level 2 in one of the following specialisations, Environmental Humanities, Geographical Studies, Indigenous Studies, or International Studies||School of Humanities and Languages
+ARTS3242|Environmental History|1|Prerequisite: 48 UOC overall, including 6 UOC at level 1 and 6 UOC at level 2 in one of the following specialisations, Environmental Humanities, Geographical Studies, History, or International Studies||School of Humanities and Languages
+ARTS3243|Remaking Nature: The Politics of Biotechnology||Prerequisite: 48 UOC overall, including 6 UOC at level 1 and 6 UOC at level 2 in one of the following specialisations, Environmental Humanities or Geographical Studies||School of Humanities and Languages
+ARTS3245|Urban Environments|2|Prerequisite: 48 UOC overall, including 6 UOC at level 1 and 6 UOC at level 2 in one of the following specialisations, Environmental Humanities, Geographical Studies, or International Studies||School of Humanities and Languages
+ARTS3250|Advanced Seminar in Political Geography||48 UOC overall, including 6 UOC at Level 1 and 6 UOC at Level 2 in the Geographical Studies specialisation OR completion of IEST5001 in a postgraduate Environmental Management program.||School of Humanities and Languages
+ARTS3270|Reflecting on History and Historians|2|Prerequisite: 48 UOC overall, including 6 UOC at level 1 and 6 UOC at level 2 in one of the following specialisations, History||School of Humanities and Languages
+ARTS3283|Roman Emperors: From Augustus to Nero|1|Prerequisite: 48 UOC overall, including 6 UOC at level 1 and 6 UOC at level 2 in one of the following specialisations, History||School of Humanities and Languages
+ARTS3289|Documentary Film and History|3|Prerequisite: 48 UOC overall, including 6 UOC at level 1 and 6 UOC at level 2 in one of the following specialisations, History||School of Humanities and Languages
+ARTS3290|European Empires, from Conquest to Collapse to the Present Day||Prerequisite: 48 UOC overall, including 6 UOC at level 1 and 6 UOC at level 2 in one of the following specialisations, History||School of Humanities and Languages
+ARTS3292|Migrants and Refugees in Australia and the World|3|Prerequisite: 48 UOC overall, including 6 UOC at level 1 and 6 UOC at level 2 in one of the following specialisations, Australian Studies, History, International Studies, or Policy, Power and Government||School of Humanities and Languages
+ARTS3295|Understanding Nazi Germany: Origins, Structures, Explanation|1|Prerequisite: 48 UOC overall, including 6 UOC at level 1 and 6 UOC at level 2 in one of the following specialisations, European Studies, History, or International Studies. Or 48 UOC overall, including 12 UOC in German Studies language courses.||School of Humanities and Languages
+ARTS3298|A History of Human Trafficking: From Slavery and Indenture to Migrant Smuggling|1|Prerequisite: 48 UOC overall, including 6 UOC at Level 1 and 6 UOC at Level 2 in History.||School of Humanities and Languages
+ARTS3299|Law, Empire, and the Making of the Global Order|2|||School of Humanities and Languages
+ARTS3330|Interpreting and Translation for Advanced Language Learners||Prerequisite: 72 units of credit overall, and a language Major at Intermediate to Advanced level, or equivalent (relevant) language experience in the following languages: Chinese (Mandarin), French, German, Japanese, Korean, or Spanish||School of Humanities and Languages
+ARTS3360|Examining Pivotal Texts|3|Prerequisite: 48 UOC overall, including 6 UOC at level 1 and 6 UOC at level 2 in one of the following specialisations, Philosophy||School of Humanities and Languages
+ARTS3367|Philosophy of Mind and Psychology|3|Prerequisite: 24 units of credit overall||School of Humanities and Languages
+ARTS3368|Modern European Philosophy|3|Prerequisite: 48 UOC overall, including 6 UOC at level 1 and 6 UOC at level 2 in one of the following specialisations, Philosophy||School of Humanities and Languages
+ARTS3373|Topics in Metaphysics, Epistemology, and Philosophy of Language|2|Prerequisite: 48 UOC overall, including 6 UOC at level 1 and 6 UOC at level 2 in one of the following specialisations, Philosophy||School of Humanities and Languages
+ARTS3377|Advanced Topics in Political Philosophy|2|Prerequisite: 48 UOC overall, including 6 UOC at level 1 and 6 UOC at level 2 in one of the following specialisations, Philosophy||School of Humanities and Languages
+ARTS3378|Ethics: Advanced Topics|3|Prerequisite: 48 UOC overall, including 6 UOC at level 1 and 6 UOC at level 2 in one of the following specialisations, Philosophy||School of Humanities and Languages
+ARTS3380|Advanced Topics in Social Philosophy||Prerequisite: 48 UOC overall, including 6 UOC at level 1 and 6 UOC at level 2 in one of the following specialisations, Philosophy||School of Humanities and Languages
+ARTS3450|Chinese 5|1|Prerequisite: ARTS2451 or ARTS2462 or language level assessment approval||School of Humanities and Languages
+ARTS3451|Chinese 6|2|Prerequisite: ARTS3450 or language level assessment approval||School of Humanities and Languages
+ARTS3452|Chinese 7|1|Prerequisite: ARTS3451 or language level assessment approval||School of Humanities and Languages
+ARTS3453|Chinese 8|2|Prerequisite: ARTS3452 or language level assessment approval||School of Humanities and Languages
+ARTS3454|Chinese English Interpreting|3|Prerequisite: One of the following courses, ARTS3451, ARTS3452, ARTS3453, ARTS3455, ARTS3456, ARTS3458, ARTS2452, ARTS3460, ARTS3462, or ARTS3463. Or language level assessment approval.||School of Humanities and Languages
+ARTS3455|Modern and Contemporary Chinese Literature|1|Prerequisite: One of the following courses, ARTS3451, ARTS3452, ARTS3453, ARTS3454, ARTS3456, ARTS3458, ARTS2452, ARTS3460, ARTS3462, or ARTS3463. Or language level assessment approval.||School of Humanities and Languages
+ARTS3456|Classical Chinese Literature|3|Prerequisite: One of the following courses, ARTS3451, ARTS3452, ARTS3453, ARTS3454, ARTS3455, ARTS3458, ARTS2452, ARTS3460, ARTS3462, or ARTS3463. Or language level assessment approval.||School of Humanities and Languages
+ARTS3460|Chinese English Translation|1|Prerequisite: One of the following courses, ARTS3451, ARTS3452, ARTS3453, ARTS3454, ARTS3455, ARTS3456, ARTS3458, ARTS3462, or ARTS3463. Or language level assessment approval.||School of Humanities and Languages
+ARTS3461|Crazy Rich China, Crazy Poor China||Prerequisite: One of the following courses, ARTS3451, ARTS3452, ARTS3453, ARTS3454, ARTS3456, ARTS3458, ARTS2452, ARTS3460, ARTS3462, or ARTS3463. Or language level assessment approval.||School of Humanities and Languages
+ARTS3463|City and Chinese Culture||Prerequisite: One of the following courses, ARTS3451, ARTS3452, ARTS3453, ARTS3454, ARTS3455, ARTS3456, ARTS3458, ARTS2452, ARTS3460, or ARTS3462. Or language level assessment approval.||School of Humanities and Languages
+ARTS3480|French 5|3|Prerequisite: ARTS2481 or Language Assessment approval||School of Humanities and Languages
+ARTS3481|French 6|1|Prerequisite: ARTS3480 or language level assessment approval||School of Humanities and Languages
+ARTS3482|French for Thought||Prerequisite: ARTS3481 or language level assessment approval||School of Humanities and Languages
+ARTS3483|French with a Purpose|2|Prerequisite: ARTS3481 or language level assessment approval||School of Humanities and Languages
+ARTS3487|Key French Texts||Prerequisite: ARTS3481 or ARTS3482 or ARTS3483 or language placement approval||School of Humanities and Languages
+ARTS3490|Advanced French Conversation||Prerequisite: Completion of one of the following - ARTS2481, ARTS3480, ARTS3481, ARTS3482, or ARTS3483, or language level assessment approval||School of Humanities and Languages
+ARTS3491|French Food and Society|1|Prerequisite: ARTS3481 or ARTS3482 or ARTS3483 or language level assessment approval||School of Humanities and Languages
+ARTS3510|German 5|3|Prerequisite: ARTS2511 or language level assessment approval||School of Humanities and Languages
+ARTS3511|German 6|1|Prerequisite: ARTS3510 or language level assessment approval||School of Humanities and Languages
+ARTS3570|Spanish 5|2|Prerequisite: ARTS2571 or language level assessment approval||School of Humanities and Languages
+ARTS3571|Spanish 6|3|Prerequisite: ARTS3570 or language level assessment approval||School of Humanities and Languages
+ARTS3574|Topics in Spanish and Latin American Cinema||Prerequisite: 24 units of credit overall||School of Humanities and Languages
+ARTS3576|The Making of Modern Spain|1|Prerequisite: 24 units of credit overall||School of Humanities and Languages
+ARTS3578|Cultures of Resistance: Latin American Responses to Colonialism|S|Prerequisite: 48 units of credit overall||School of Humanities and Languages
+ARTS3630|Japanese 5|1|Prerequisite: ARTS2631 or language level assessment approval||School of Humanities and Languages
+ARTS3631|Japanese 6|2|Prerequisite: ARTS3630 or language level assessment approval||School of Humanities and Languages
+ARTS3632|Japanese 7|1|Prerequisite: ARTS3631 or language placement approval||School of Humanities and Languages
+ARTS3633|Japanese 8|3|Prerequisite: ARTS3632 or language placement approval||School of Humanities and Languages
+ARTS3634|Contemporary Japanese Literature||Prerequisite: ARTS3632 or language placement approval||School of Humanities and Languages
+ARTS3636|Japan Unveiled: Experiential Learning Project|3|Prerequisite: ARTS3632 or language level assessment approval||School of Humanities and Languages
+ARTS3638|Learning Japanese through Manga and Anime|2|Prerequisite: ARTS3632 or language placement approval||School of Humanities and Languages
+ARTS3639|Japan in Popular Culture|2|Prerequisite: 24 units of credit overall||School of Humanities and Languages
+ARTS3640|Japan and Korea: Cultures in Conflict|1|Prerequisite: 24 units of credit overall||School of Humanities and Languages
+ARTS3641|Exploring advanced communication in Japanese||Prerequisite: ARTS3632 or language level assessment approval||School of Humanities and Languages
+ARTS3643|Learning Japanese through Current Issues||Prerequisite: ARTS3632 or language level assessment approval||School of Humanities and Languages
+ARTS3660|Korean 5|1|Prerequisite: ARTS2661 or Language Assessment approval||School of Humanities and Languages
+ARTS3661|Korean 6|3|Prerequisite: ARTS3660 or Language Assessment approval||School of Humanities and Languages
+ARTS3662|Korean Popular Culture and Language||Prerequisite: Any one of the courses: ARTS3661, ARTS3663, ARTS3664, ARTS3665, ARTS3667 or language assessment approval.||School of Humanities and Languages
+ARTS3663|Advanced Korean Communication||Prerequisite: Any one of the courses: ARTS3661, ARTS3662, ARTS3664, ARTS3665, ARTS3667 or language placement approval||School of Humanities and Languages
+ARTS3664|Korean Translation|1|Prerequisite: Any one of the courses: ARTS3661, ARTS3662, ARTS3663, ARTS3665, ARTS3667 or language placement approval||School of Humanities and Languages
+ARTS3665|Korean Interpreting||Prerequisite: Any one of the courses: ARTS3661, ARTS3662, ARTS3663, ARTS3664, ARTS3667 or Language Assessment approval||School of Humanities and Languages
+ARTS3667|Korean Language and Contemporary Society|3|Prerequisite: Any one of the courses: ARTS3661, ARTS3662, ARTS3663, ARTS3664, ARTS3665 or language level assessment approval||School of Humanities and Languages
+ARTS3690|Language Universals and Linguistic Typology|2|Prerequisite: 48 UOC overall, including 6 UOC at level 1 and 6 UOC at level 2 in one of the following specialisations, Linguistics||School of Humanities and Languages
+ARTS3695|Urban Multilingualism|1|Prerequisite: 48 UOC overall, including 6 UOC at level 1 and 6 UOC at level 2 in one of the following specialisations, Linguistics||School of Humanities and Languages
+ARTS3720|Cultures of Video Game Production and Consumption||Prerequisite: 48 units of credit overall||School of Social Sciences
+ARTS3750|Development, Community and Environment|1|Prerequisite: 48 UOC overall, including 6 UOC at level 1 and 6 UOC at level 2 in one of the following specialisations: Geographical Studies, Global Development, International Studies or Working with Communities.||School of Social Sciences
+ARTS3751|Leadership in International Development|3|Prerequisite: 48 UOC overall, including 6 UOC at level 1 and 6 UOC at level 2 in the Global Development specialisation.||School of Social Sciences
+ARTS3755|Development in Practice: Project Design and Evaluation|2|Prerequisite: 48 UOC overall, including 6 UOC at level 1 and 6 UOC at level 2 in one of the following specialisations: Global Development, International Studies or Working with Communities||School of Social Sciences
+ARTS3756|Current Debates in Global Development|2|Prerequisite: 48 UOC overall, including 6 UOC at level 1 and 6 UOC at level 2 in one of the following specialisations, Geographical Studies, Global Development or International Studies||School of Social Sciences
+ARTS3758|Global Change Internship||Prerequisite: ARTS3759 and enrolment with consent||School of Social Sciences
+ARTS3759|Preparing for and Reflecting on Internships||Prerequisite: Enrolment with consent. ARTS3759 is open to UNSW undergraduate students that are also enrolled in an internship (or international field placement course). This needs to be demonstrated prior to enrolment.||School of Social Sciences
+ARTS3780|Contemporary Germany: History, Politics, Society||Prerequisite: 48 UOC overall, including 6 UOC at level 1 and 6 UOC at level 2 in one of the following specialisations, European Studies, History, or International Studies. Or 48 UOC overall, including 12 UOC in German Studies language courses.||School of Humanities and Languages
+ARTS3783|Great, Emerging and Declining Powers in the Contemporary World|1|Prerequisite: 48 UOC overall, including 6 UOC at level 1 and 6 UOC at level 2 in one of the following specialisations, International Studies, Politics and International Relations, or Security Studies||School of Social Sciences
+ARTS3786|Confronting the Past in Contemporary Europe|3|Prerequisite: 48 UOC overall, including 6 UOC at level 1 and 6 UOC at level 2 in one of the following specialisations, European Studies, History, or International Studies. Or 48 UOC overall, including 12 UOC in German, French or Spanish language courses.||School of Humanities and Languages
+ARTS3810|Politics & International Relations: Theory and Practice|2|Prerequisite: 60 UOC overall, including ARTS1810, ARTS1811, ARTS2821, and 6 UOC Level 2 Politics and International Relations prescribed elective. Students must also have declared a major in Politics and International Relations.||School of Social Sciences
+ARTS3812|Manias, Panics and Crashes: Global Political Economy in an Era of Crisis|3|Prerequisite: 48 UOC overall, including 6 UOC at level 1 and 6 UOC at level 2 in one of the following specialisations, International Political Economy, International Studies, or Politics and International Relations||School of Social Sciences
+ARTS3814|Australian Foreign Policy|3|Prerequisite: 48 UOC overall, including 6 UOC at level 1 and 6 UOC at level 2 in one of the following specialisations, Australian Studies, Policy, Power and Government, Politics and International Relations, or Security Studies||School of Social Sciences
+ARTS3818|Global Environmental Politics|1|Prerequisite: 48 UOC overall, including 6 UOC at level 1 and 6 UOC at level 2 in one of the following specialisations, International Political Economy, Politics and International Relations, or Security Studies||School of Social Sciences
+ARTS3819|Emerging Challenges in International Security|1|Prerequisite: 48 UOC overall, including 6 UOC at level 1 and 6 UOC at level 2 in one of the following specialisations, International Studies, Politics and International Relations, or Security Studies||School of Social Sciences
+ARTS3820|How to start a revolution: activism, social movements and political change|3|Prerequisite: 48 UOC overall, including 6 UOC at level 1 and 6 UOC at level 2 in one of the following specialisations: Politics and International Relations or Working with Communities.||School of Social Sciences
+ARTS3821|The Politics of Identity in the 21st Century|2|Prerequisite: 48 UOC overall, including 6 UOC at level 1 and 6 UOC at level 2 in one of the following specialisations, Politics and International Relations||School of Social Sciences
+ARTS3822|Thinking Like a Social Scientist||Prerequisite: 48 UOC overall, including 6 UOC at level 1 and 6 UOC at level 2 in one of the following specialisations, Politics and International Relations||School of Social Sciences
+ARTS3823|United States Politics|1|Prerequisite: 48 UOC overall, including 6 UOC at level 1 and 6 UOC at level 2 in a specialisation in Politics and International Relations||School of Social Sciences
+ARTS3850|Security in Asia: Politics Meets Economics|2|Prerequisite: 48 UOC overall, including 6 UOC at level 1 and 6 UOC at level 2 in one of the following specialisations, International Political Economy, Politics and International Relations, or Security Studies||School of Social Sciences
+ARTS3870|Intimacy and Relationships: Social Perspectives, Critical Questions|3|Prerequisite: 48 units of credit overall, including ARTS1870 and ARTS2871.||School of Social Sciences
+ARTS3872|Media, Culture and Power|2|Prerequisite: 48 UOC overall, including 6 UOC at level 1 and 6 UOC at level 2 in one of the following specialisations: Digital Social Sciences, International Studies, or Sociology||School of Social Sciences
+ARTS3874|Culture and Human Rights|3|Prerequisite: 48 UOC overall, including 6 UOC at level 1 and 6 UOC at level 2 in one of the following specialisations, Australian Studies, Geographical Studies, Global Development, International Studies, Sociology, or Working with Communities.||School of Social Sciences
+ARTS3876|Health and the Social|1|Prerequisite: 48 UOC overall, including 6 UOC at level 1 and 6 UOC at level 2 in the following specialisations: Sociology, Policy, Power and Government, Global Development, and Working with Communities||School of Social Sciences
+ARTS3885|Violence, Resistance, Change|1|Prerequisites: 48 UOC overall, including 6 UOC at level 1 and 6 UOC at level 2 in one of the following specialisations, International Studies, or Sociology & Anthropology||School of Social Sciences
+ARTS3886|Crisis and the Social|2|Prerequisite: 48 UOC overall, including 6 UOC at level 1 and 6 UOC at level 2 in one of the following specialisations, International Studies, Policy, Power and Government, or Sociology & Anthropology||School of Social Sciences
+ARTS3900|Feminist and Queer Theory: Histories and Debates|3|Prerequisite: 48 UOC overall, including 6 UOC at level 1 and 6 UOC at level 2 in one of the following specialisations, Gender Studies or History.||School of Humanities and Languages
+ARTS3901|Race and Gender||Prerequisite: 48 UOC overall, including 6 UOC at level 1 and 6 UOC at level 2 in one of the following specialisations, Gender Studies||School of Humanities and Languages
+ARTS4100|Honours-level Thesis Writing|1|Prerequisite: Enrolment in a School of the Arts and Media honours program||School of the Arts and Media
+ARTS4202|Uses of Theory: Honours (Research)|12|Prerequisite: Enrolment in a School of the Arts and Media honours program||School of the Arts and Media||12
+ARTS4247|Research Skills in the Humanities|1|Prerequisite: Enrolment in a School of Humanities and Languages honours program or Nura Gili Indigenous program completing honours (ATSIAH specialisation).||School of Humanities and Languages
+ARTS4249|Advances in the Humanities|12|Prerequisite: Enrolment in a School of Humanities and Languages honours program or Nura Gili Indigenous program completing honours (ATSIAH specialisation)||School of Humanities and Languages||12
+ARTS4266|Puzzles, Planning, and Presentation for Honours in the Social Sciences|1|Prerequisite: Enrolment in a School of Social Sciences Honours Program or one of the following Honours Programs: Asian Studies, Australian Indigenous Studies, Criminology, or European Studies.||School of Social Sciences
+ARTS4268|Methodologies in the Social Sciences: Questions and Quandaries|12|Enrolment in a School of Social Sciences Honours Program or one of the following Honours Programs: Asian Studies, Criminology, or European Studies.||School of Social Sciences||12
+ARTS4604|English Honours|123|Prerequisite: Enrolment in the English honours program||School of the Arts and Media
+ARTS4605|English Honours|123|Prerequisite: Enrolment in the English honours program|12|School of the Arts and Media
+ARTS4606|English Honours|123|Prerequisite: Enrolment in the English honours program|18|School of the Arts and Media
+ARTS4608|Film Studies Honours|123|Prerequisite: Enrolment in the Film Studies honours program||School of the Arts and Media
+ARTS4609|Film Studies Honours|123|Prerequisite: Enrolment in the Film Studies honours program|12|School of the Arts and Media
+ARTS4610|Film Studies Honours|123|Prerequisite: Enrolment in the Film Studies honours program|18|School of the Arts and Media
+ARTS4612|Media, Culture and Technology Honours|123|Prerequisite: Enrolment in Media, Culture and Technology honours program||School of the Arts and Media
+ARTS4613|Media, Culture and Technology Honours|123|Prerequisite: Enrolment in Media, Culture and Technology honours program|12|School of the Arts and Media
+ARTS4614|Media, Culture and Technology Honours|123|Prerequisite: Enrolment in Media, Culture and Technology honours program|18|School of the Arts and Media
+ARTS4616|Theatre and Performance Studies Honours|123|Prerequisite: Enrolment in Theatre and Performance Studies honours program||School of the Arts and Media
+ARTS4617|Theatre and Performance Studies Honours|123|Prerequisite: Enrolment in Theatre and Performance Studies honours program|12|School of the Arts and Media
+ARTS4618|Theatre and Performance Studies Honours|123|Prerequisite: Enrolment in Theatre and Performance Studies honours program|18|School of the Arts and Media
+ARTS4620|Creative Writing Honours|123|Prerequisite: Enrolment in a Creative Writing honours program||School of the Arts and Media
+ARTS4621|Creative Writing Honours|123|Prerequisite: Enrolment in a Creative Writing honours program|12|School of the Arts and Media
+ARTS4622|Creative Writing Honours|123|Prerequisite: Enrolment in a Creative Writing honours program|18|School of the Arts and Media
+ARTS4700|Environmental Humanities Honours|123|Prerequisite: Enrolment in Environmental Humanities honours program||School of Humanities and Languages
+ARTS4701|Environmental Humanities Honours|123|Prerequisite: Enrolment in Environmental Humanities honours program|12|School of Humanities and Languages
+ARTS4702|Environmental Humanities Honours|123|Prerequisite: Enrolment in Environmental Humanities honours program|18|School of Humanities and Languages
+ARTS4704|History Honours|123|Prerequisite: Enrolment in the History honours program||School of Humanities and Languages
+ARTS4705|History Honours|123|Prerequisite: Enrolment in the History honours program|12|School of Humanities and Languages
+ARTS4706|History Honours|123|Prerequisite: Enrolment in the History honours program|18|School of Humanities and Languages
+ARTS4712|Philosophy Honours|123|Prerequisite: Enrolment in the Philosophy honours program||School of Humanities and Languages
+ARTS4713|Philosophy Honours|123|Prerequisite: Enrolment in the Philosophy honours program|12|School of Humanities and Languages
+ARTS4714|Philosophy Honours|123|Prerequisite: Enrolment in the Philosophy honours program|18|School of Humanities and Languages
+ARTS4810|Asian Studies Honours|123|Prerequisite: Enrolment in the Asian Studies honours program||School of Humanities and Languages
+ARTS4811|Asian Studies Honours|123|Prerequisite: Enrolment in the Asian Studies honours program|12|School of Humanities and Languages
+ARTS4812|Asian Studies Honours|123|Prerequisite: Enrolment in the Asian Studies honours program|18|School of Humanities and Languages
+ARTS4814|Chinese Studies Honours|123|Prerequisite: Enrolment in the Chinese Studies honours program||School of Humanities and Languages
+ARTS4815|Chinese Studies Honours|123|Prerequisite: Enrolment in the Chinese Studies honours program|12|School of Humanities and Languages
+ARTS4816|Chinese Studies Honours|123|Prerequisite: Enrolment in the Chinese Studies honours program|18|School of Humanities and Languages
+ARTS4818|French Studies Honours|123|Prerequisite: Enrolment in the French Studies honours program||School of Humanities and Languages
+ARTS4819|French Studies Honours|123|Prerequisite: Enrolment in the French Studies honours program|12|School of Humanities and Languages
+ARTS4820|French Studies Honours|123|Prerequisite: Enrolment in the French Studies honours program|18|School of Humanities and Languages
+ARTS4822|Spanish Studies Honours|123|Prerequisite: Enrolment in the Spanish Studies honours program||School of Humanities and Languages
+ARTS4823|Spanish Studies Honours|123|Prerequisite: Enrolment in the Spanish Studies honours program|12|School of Humanities and Languages
+ARTS4824|Spanish Studies Honours|123|Prerequisite: Enrolment in the Spanish Studies honours program|18|School of Humanities and Languages
+ARTS4826|Japanese Studies Honours|123|Prerequisite: Enrolment in the Japanese Studies honours program||School of Humanities and Languages
+ARTS4827|Japanese Studies Honours|123|Prerequisite: Enrolment in the Japanese Studies honours program|12|School of Humanities and Languages
+ARTS4828|Japanese Studies Honours|123|Prerequisite: Enrolment in the Japanese Studies honours program|18|School of Humanities and Languages
+ARTS4830|Korean Studies Honours|123|Prerequisite: Enrolment in the Korean Studies honours program||School of Humanities and Languages
+ARTS4831|Korean Studies Honours|123|Prerequisite: Enrolment in the Korean Studies honours program|12|School of Humanities and Languages
+ARTS4832|Korean Studies Honours|123|Prerequisite: Enrolment in the Korean Studies honours program|18|School of Humanities and Languages
+ARTS4834|Linguistics Honours|123|Prerequisite: Enrolment in the Linguistics honours program||School of Humanities and Languages
+ARTS4835|Linguistics Honours|123|Prerequisite: Enrolment in the Linguistics honours program|12|School of Humanities and Languages
+ARTS4836|Linguistics Honours|123|Prerequisite: Enrolment in the Linguistics honours program|18|School of Humanities and Languages
+ARTS4838|German Studies Honours|123|Prerequisite: Enrolment in the German Studies honours program||School of Humanities and Languages
+ARTS4839|German Studies Honours|123|Prerequisite: Enrolment in the German Studies honours program|12|School of Humanities and Languages
+ARTS4840|German Studies Honours|123|Prerequisite: Enrolment in the German Studies honours program|18|School of Humanities and Languages
+ARTS4904|European Studies Honours|123|Prerequisite: Enrolment in the European Studies honours program||School of Humanities and Languages
+ARTS4905|European Studies Honours|123|Prerequisite: Enrolment in the European Studies honours program|12|School of Humanities and Languages
+ARTS4906|European Studies Honours|123|Prerequisite: Enrolment in the European Studies honours program|18|School of Humanities and Languages
+ARTS4920|Sociology Honours|123|Prerequisite: Enrolment in the Sociology honours program||School of Social Sciences
+ARTS4921|Sociology Honours|123|Prerequisite: Enrolment in the Sociology honours program|12|School of Social Sciences
+ARTS4922|Sociology Honours|123|Prerequisite: Enrolment in the Sociology honours program|18|School of Social Sciences
+ARTS4924|Politics and International Relations Honours|123|Prerequisite: Enrolment in the Politics and International Relations honours program||School of Social Sciences
+ARTS4925|Politics and International Relations Honours|123|Prerequisite: Enrolment in the Politics and International Relations honours program|12|School of Social Sciences
+ARTS4926|Politics and International Relations Honours|123|Prerequisite: Enrolment in the Politics and International Relations honours program|18|School of Social Sciences
+ARTS4927|Global Development Honours|123|Prerequisite: Enrolment in the Global Development honours program||School of Social Sciences
+ARTS4928|Global Development Honours|123|Prerequisite: Enrolment in the Global Development honours program|12|School of Social Sciences
+ARTS4929|Global Development Honours|123|Prerequisite: Enrolment in the Global Development honours program|18|School of Social Sciences
+BEIL0001|Graphic Design for the Built Environment|3|Prerequisite: 96 unit of credits completed||School of Built Environment
+BEIL0003|Built Environment Annual Design Competition||Prerequisite: 96 unit of credits completed||School of Built Environment
+BEIL0005|People, Place and Design||Prerequisite: 48 units of credit||School of Built Environment
+BEIL0006|BE OutThere Elective||Prerequisite: 96 unit of credits completed||School of Built Environment
+BEIL0007|Sustainable Design Thinking||Prerequisite: 96 unit of credits completed||School of Built Environment
+BEIL0008|Design Project Management - Vision to Reality||Prerequisite: 96 units of credit completed in Built Environment||School of Built Environment
+BEIL0009|Exhibition Design: Transforming Temporary Space||Prerequisite: 96 unit of credits completed||School of Built Environment
+BEIL0010|Creating Value for Built Environment Clients|3|Prerequisite: 96 unit of credits completed||School of Built Environment
+BEIL0011|Healthy Planning|3|Prerequisite: 18 units of credit||School of Built Environment
+BEIL0016|Renewing the Urban Environment||Prerequisite: 96 unit of credits completed||School of Built Environment
+BEIL0017|Business Start Up||Prerequisite: 96 unit of credits completed||School of Built Environment
+BEIL6000|Contemporary Issues in Urbanism||Prerequisite: 96 units of credit completed in Built Environment||School of Built Environment
+BEIL6001|International Planning||Prerequisite: 96 unit of credits completed||School of Built Environment
+BEIL6002|Urban and Regional Design||Prerequisite: 96 unit of credits completed||School of Built Environment
+BEIL6003|Cinematic Space|S|Prerequisite: 96 units of credit||School of Built Environment
+BEIL6005|Researching Art, Architecture and Design|1|Prerequisite: 96 unit of credits completed||School of Built Environment
+BEIL6006|Heritage Planning|3|Prerequisite: 96 unit of credits completed||School of Built Environment
+BEIL6007|International Study Tour|3|Prerequisite: 96 unit of credits completed||School of Built Environment
+BEIL6008|International Design Studio||Prerequisite: 96 unit of credits completed||School of Built Environment
+BEIL6009|Sydney Opera House: Designing and Building an Icon||Prerequisite: 48 units of credit completed||School of Built Environment
+BEIL6010|Sydney Urban Lab||96 UOC and enrolment in School of Built Environment program||School of Built Environment
+BEIL6011|Street Life Studies: Cambodia|3|Prerequisite: 96 unit of credits completed||School of Built Environment
+BEIL6013|BE Nomad|3|UG students must be in their third year of study (having completed 96 units of credit) to enroll in this course.||School of Built Environment
+BEIL6014|Designing Exhibitions: Curating for the Built Environment|3|Prerequisite: 96 unit of credits completed||School of Built Environment
+BEIL6020|International Construction Study Trip|3|Prerequisite: 96 unit of credits completed, and permission from Course Convenor and Discipline Director.||School of Built Environment
+BENV0014|Robotic Fabrication|S|||School of Built Environment
+BENV0015|Digital Craft|1|||School of Built Environment
+BENV0021|Sustainable Urbanism and Design|3|||School of Built Environment
+BENV1010|Communication in the Built Environment|1|||School of Built Environment
+BENV1012|Parametric Design and Digital Fabrication|2|||School of Built Environment
+BENV1015|History of Design Thinking||||School of Built Environment
+BENV1043|Multimedia in Design Presentation|3|||School of Built Environment
+BENV1072|Design for Energy Efficiency||Prerequisite: 72 units of credit||School of Built Environment
+BENV1161|Principles of Sustainable Design|2|||School of Built Environment
+BENV1200|Circular Economy and Sustainable Materials in the Built Environment||Prerequisite: 48 UOC overall||School of Built Environment
+BENV2001|Emerging Digital Technologies|3|||School of Built Environment
+BENV2112|Landscape Design for Social Sustainability|2|||School of Built Environment
+BENV2137|Children, Youth and Environments||Prerequisite: 96 unit of credits completed||School of Built Environment
+BENV2255|Architecture in Sydney|3|||School of Built Environment
+BENV2260|Human Machine Interaction|3|||School of Built Environment
+BENV2270|Construction Robotics|2|||School of Built Environment
+BENV2522|Social Robotics|1|||School of Built Environment
+BENV2708|Interior Detailing|3|Prerequisite: 96 units of credit overall||School of Built Environment
+BENV2930|Living Blue and Green Infrastructures||||School of Built Environment
+BENV2938|Transport Planning|3|||School of Built Environment
+BENV2942|Rural Planning|2|||School of Built Environment
+BENV4000|Research Methods in the Built Environment|2|||School of Built Environment
+BENV6713|Architectural Spatialisation|3|Prerequisite: 96 units of credit completed in Built Environment||School of Built Environment
+BENV7307|Writing the City|3|||School of Built Environment
+BENV7504|Digital Cities|1|||School of Built Environment
+BENV7811|Urban Renewal|2|||School of Built Environment
+BLDG1011|Low Rise Building Construction|1|Prerequisite: Enrolment in a Construction Management and Property undergraduate program or minor||School of Built Environment
+BLDG1012|Construction Materials|1|Program 3331 3332||School of Built Environment
+BLDG1013|Introduction to Construction Management & Property|1|Prerequisite: Enrolment in a Construction Management and Property undergraduate program or minor||School of Built Environment
+BLDG1014|Building Measurement 1|2|Program 3331 3332||School of Built Environment
+BLDG1015|Building Measurement 2|3|Prerequisite: BLDG1014||School of Built Environment
+BLDG1016|Modern Methods of Construction|2|||School of Built Environment
+BLDG1021|Industrial & Infrastructure Construction||Prerequisite: BLDG1011||School of Built Environment
+BLDG1022|Building Structures|3|Program 3331 3332||School of Built Environment
+BLDG1023|Construction Project Management Theory||Program 3331 3332||School of Built Environment
+BLDG1024|Construction & Property Economics|3|Prerequisite: Enrolment in a Construction Management and Property undergraduate program or minor||School of Built Environment
+BLDG2011|Building Services|2|||School of Built Environment
+BLDG2012|Construction & Property Law|2|||School of Built Environment
+BLDG2013|Construction Estimating|1|Prerequisite: BLDG1011 and BLDG1015||School of Built Environment
+BLDG2021|High Rise Building Construction|3|Prerequisite: BLDG1011 and either BLDG1021 or BLDG1016||School of Built Environment
+BLDG2022|Procurement & Contract Administration|3|Prerequisite: BLDG2012||School of Built Environment
+BLDG2023|Construction Planning|1|||School of Built Environment
+BLDG3011|Organisational & People Management in Construction||||School of Built Environment
+BLDG3012|Risk, Health & Safety Management|1|Prerequiste: minimum 96 UOC||School of Built Environment
+BLDG3013|Digital Construction|1|Pre: BLDG2013 and BLDG2023||School of Built Environment
+BLDG3014|Strategic Management and Leadership|1|Prerequisite: 84 UOC overall, including BLDG1013 and BLDG1016 OR BLDG1021||School of Built Environment
+BLDG3015|Smart and Sustainable Construction|2|Prerequisite: 84 UOC overall, including BLDG1011, BLDG1012, BLDG1013, BLDG1016 OR BLDG1021||School of Built Environment
+BLDG3021|Property Development|2|Prerequisite: BLDG2013||School of Built Environment
+BLDG3022|Construction Project Management Practice Capstone|3|Prerequisite: BLDG2013, BLDG2022, and BLDG2023||School of Built Environment
+BLDG3023|Construction Business Strategy & Entrepreneurship||||School of Built Environment
+BLDG4018|Building Appraisal & Land Economics|1|Program Prerequisite: 4522||School of Built Environment
+BLDG4019|Property & Asset Management|3|Program Prerequisite: 4522||School of Built Environment
+BLDG4020|Total Building Performance and Management|2|Program Prerequisite: 4522||School of Built Environment
+BLDG4022|Construction Cost Management|2|Program Prerequisite: 4522||School of Built Environment
+BLDG4023|Construction Value Management|3|Program Prerequisite: 4522||School of Built Environment
+BLDG4024|Business Intelligence & Data Analytics|1|Program Prerequisite: 4522||School of Built Environment
+BLDG4501|Thesis Foundation||Program Prerequisite:4522 or Program 3332 with WAM of 65 or over||School of Built Environment
+BLDG4504|Thesis|3|Prerequisite: BLDG4501 or BENV4000|12|School of Built Environment
+CODE1110|Computational Design: Technologies, Concepts and Cases|1|||School of Built Environment
+CODE1161|Design Computing|2|||School of Built Environment
+CODE1210|Future Cities: Technologies, People and Design|2|||School of Built Environment
+CODE1231|Urban Computing|3|||School of Built Environment
+CODE1240|Computational Design 1 (Building)|3|Prerequisite: BENV1012||School of Built Environment
+CODE2120|Computational Design 4 (System)|3|Prerequisite: CODE2132||School of Built Environment
+CODE2121|Computational Design 2 (Structure)|1|Prerequisite: BENV1012 and CODE1240||School of Built Environment
+CODE2132|Computational Design 3 (Urban)|2|Prerequisite: CODE2121||School of Built Environment
+CODE2170|Building Information Modelling|3|||School of Built Environment
+CODE2250|Robotic Computing|1|Prerequisite: CODE1161||School of Built Environment
+CODE2270|Design Information Management||||School of Built Environment
+CODE3100|Digital Collaboration|1|Prerequisite: 72 UOC overall, including CODE2120 and enrolment in an undergraduate Computational Design specialisation or program||School of Built Environment
+CODE3201|Graduation Project Research|2|Prerequisite: CODE3100 Corequisite: CODE3202||School of Built Environment
+CODE3202|Graduation Project: Practice|2|Prerequisite: CODE3100. Corequisite: CODE3201||School of Built Environment
+CODE3234|Computational Design 5 (Data)|1|Prerequisite: CODE2120||School of Built Environment
+CODE4100|Critical Review of the Literature|123||12|School of Built Environment
+CODE4200|Honours Thesis|||18|School of Built Environment
+DART1100|Studio Art Practice 1|12|||School of Art & Design
+DART1101|Studio Art Practice 2|23|Prerequisite: DART1100||School of Art & Design
+DART1110|Drawing 1: Foundations|S123|||School of Art & Design
+DART1111|Life Drawing|3|||School of Art & Design
+DART1120|Painting 1: Foundations|123|||School of Art & Design
+DART1121|Painting and the Body|3|||School of Art & Design
+DART1130|Photography 1: Foundations|123|||School of Art & Design
+DART1131|Experimental Photography|3|||School of Art & Design
+DART1140|Printmaking: Relief and Screen|3|||School of Art & Design
+DART1141|Custom Printing||||School of Art & Design
+DART1142|Printmaking: Lithography|3|||School of Art & Design
+DART1150|Sculpture 1: Foundations|123|||School of Art & Design
+DART1151|Performance Art|3|||School of Art & Design
+DART1191|Ceramics for Artists|3|||School of Art & Design
+DART1192|Fieldwork for Artists|3|||School of Art & Design
+DART1200|Digital Studio 1||||School of Art & Design
+DART1201|Digital Studio 2||Prerequisite: DART1200||School of Art & Design
+DART1210|Animation 1|123|||School of Art & Design
+DART1211|Expanded Animation|3|||School of Art & Design
+DART1220|Visual Effects 1|123|||School of Art & Design
+DART1230|Moving Image 1|S123|||School of Art & Design
+DART1240|Sound 1|23|||School of Art & Design
+DART1260|Game Art 1|123|||School of Art & Design
+DART1270|Game Design 1|123|||School of Art & Design
+DART1300|Histories of Contemporary Art: Part 1|1|||School of Art & Design
+DART1301|Histories of Contemporary Art: Part 2|3|Prerequisite: DART1300||School of Art & Design
+DART1302|Theories of Art History and Culture||||School of Art & Design
+DART1310|Australian Art|2|||School of Art & Design
+DART1340|Contexts for Art|2|||School of Art & Design
+DART1350|Media Arts History|1|||School of Art & Design
+DART1351|Media Arts Theory|3|Prerequisite: DART1350||School of Art & Design
+DART2100|Studio Art Practice 3|1|Prerequisite: DART1101||School of Art & Design
+DART2101|Studio Art Practice 4|2|Prerequisite: DART2100||School of Art & Design
+DART2110|Drawing 2: Studio Processes|12|Prerequisite: DART1110||School of Art & Design
+DART2120|Painting 2: Studio Processes|12|Prerequisite: DART1120||School of Art & Design
+DART2130|Photography 2: Studio Processes|12|Prerequisite: DART1130||School of Art & Design
+DART2140|Printmaking: Etching|1|||School of Art & Design
+DART2150|Sculpture 2: Studio Processes|1|Prerequisite: DART1150||School of Art & Design
+DART2151|Public Art||Must have completed 72 UOC in 4821 Bachelor of Fine Arts or 4814 Bachelor of Fine Arts (Honours)||School of Art & Design
+DART2190|Creative Experimentation|S|||School of Art & Design
+DART2210|Animation 2|1|Prerequisite: DART1210||School of Art & Design
+DART2211|Animation 3|2|Prerequisite: DART2210||School of Art & Design
+DART2212|Rigging for Animation|3|||School of Art & Design
+DART2213|Introduction to Motion Capture|23|Must have completed DART1210 or DDES1110||School of Art & Design
+DART2220|Visual Effects 2|1|Prerequisite: DART1220||School of Art & Design
+DART2221|Visual Effects 3|2|Prerequisite: DART2220||School of Art & Design
+DART2230|Moving Image 2: Studio Processes|1|Prerequisite: DART1230||School of Art & Design
+DART2231|Moving Image 3: Advanced Practice|2|Prerequisite: DART2230||School of Art & Design
+DART2240|Sound 2|1|Prerequisite: DART1240||School of Art & Design
+DART2241|Sound 3|2|Prerequisite: DART2240||School of Art & Design
+DART2251|Virtual Production|3|||School of Art & Design
+DART2252|Art and Computation|3|||School of Art & Design
+DART2260|Game Art 2|1|Prerequisite: DART1260||School of Art & Design
+DART2261|Game Art 3|2|Prerequisite: DART2260||School of Art & Design
+DART2270|Game Design 2|1|Prerequisite: DART1270||School of Art & Design
+DART2271|Game Design 3|2|Prerequisite: DART2270||School of Art & Design
+DART2310|Aboriginal and Torres Strait Islander Art|3|||School of Art & Design
+DART2311|East Asian Contemporary Art|2|||School of Art & Design
+DART2320|Art and the Body|2|||School of Art & Design
+DART2321|Sensing the Arts|1|||School of Art & Design
+DART2331|AI, Culture and Aesthetics|1|||School of Art & Design
+DART2341|Art, Exhibitions, and Institutions|3|||School of Art & Design
+DART3100|Studio Art Practice 5|1|Prerequisite: DART2101||School of Art & Design
+DART3101|Studio Art Practice 6|2|Prerequisite: DART3100||School of Art & Design
+DART3110|Drawing 3: Advanced Practice|12|Prerequisite: DART2110||School of Art & Design
+DART3120|Painting 3: Advanced Practice|12|Prerequisite: DART2120||School of Art & Design
+DART3130|Photography 3: Advanced Practice|2|Prerequisite: DART2130||School of Art & Design
+DART3140|Printmaking: Advanced Studio|2|Prerequisite: One of the following courses, DART1140, DART1141, DART2140, DART2141, DDES1040, or SDES2463||School of Art & Design
+DART3150|Sculpture 3: Advanced Practice|2|Prerequisite: DART2150||School of Art & Design
+DART3200|Major Project 1|1|Prerequisite: 72 UOC overall, including one of the following courses, DART2211, DART2221, DART2231, DART2241, or DDES2111||School of Art & Design
+DART3201|Major Project 2|2|Prerequisite: DART3200||School of Art & Design
+DART3203|Professional Practice|1|Prerequisite: 72 UOC in the Animation and Moving Image major or a Media Arts single or double degree program||School of Art & Design
+DART3310|Global Contemporary Art|1|||School of Art & Design
+DART3320|Art, Gender, and Sexuality|3|||School of Art & Design
+DART3321|Affect in Art|3|||School of Art & Design
+DART3330|Art and Climate|2|||School of Art & Design
+DART3331|Global Visual Cultures|2|||School of Art & Design
+DART3340|Art and Activism|3|||School of Art & Design
+DART3341|Writing as Practice|3|||School of Art & Design
+DART3342|World Biennales: Field Trip|2|Prerequisite: 48 units of credit overall and enrolment in a Fine Arts or Art Theory program||School of Art & Design
+DART4101|Fine Arts Honours Research Project 1|1|Prerequisite: Enrolment in Fine Arts (Honours) program|12|School of Art & Design
+DART4102|Fine Arts Honours Research Project 2|23|Must have completed DART4101|12|School of Art & Design||24
+DART4201|Media Arts Honours Research Project 1|1|Prerequisite: Enrolment in Media Arts (Honours) program|12|School of Art & Design
+DART4202|Media Arts Honours Research Project 2|23|Must have completed DART4201|12|School of Art & Design||24
+DART4300|Contemporary Art Research Methods|1|Prerequisite: Enrolment in Media Arts (Honours), Fine Arts (Honours) or Art Theory (Honours) program||School of Art & Design
+DART4301|Art Theory Honours Research Project|123|Prerequisite: Enrolment in Art Theory (Honours) program|12|School of Art & Design||36
+DDES1000|Design Fieldwork on Country|3|||School of Art & Design
+DDES1020|Ceramic Design: Wheel Throwing|12|||School of Art & Design
+DDES1021|Jewellery Design for Fashion|3|||School of Art & Design
+DDES1022|Object as Architecture: Jewellery and Metal Design|1|||School of Art & Design
+DDES1023|Furniture and Lighting Design|3|||School of Art & Design
+DDES1024|Jewellery: Experimental Wearables|2|||School of Art & Design
+DDES1030|Multi-Modal Experiences||||School of Art & Design
+DDES1031|Small Spaces: Representing Imagination and Experience in Model-Making||||School of Art & Design
+DDES1032|Crisis Spaces: Interventions and Activations||||School of Art & Design
+DDES1033|Playful Spaces: Soft Structures||||School of Art & Design
+DDES1040|Graphics and Print/Making|2|||School of Art & Design
+DDES1041|Illustration and Rendering|1|||School of Art & Design
+DDES1042|Data Visualisation and Wayfinding|3|||School of Art & Design
+DDES1043|Publication Design|3|||School of Art & Design
+DDES1044|Drawing for Design|3|||School of Art & Design
+DDES1045|Introduction to Web Design||||School of Art & Design
+DDES1046|Information Graphics||||School of Art & Design
+DDES1050|Interaction Design for AI|3|||School of Art & Design
+DDES1060|Textiles for Fashion|3|||School of Art & Design
+DDES1061|Textiles: Illustration and Pattern Design|3|||School of Art & Design
+DDES1062|Smart Textiles|3|||School of Art & Design
+DDES1101|Studio 2: Design and Identity|13|Prerequisite: FADA1010 or DDES1100||School of Art & Design
+DDES1110|3D Visualisation 1: 3D Virtual Objects|12|||School of Art & Design
+DDES1120|Object 1: Objects and the Hand|12|||School of Art & Design
+DDES1130|Experience 1: Spaces and Senses|12|||School of Art & Design
+DDES1140|Graphics 1: Image and Type|12|||School of Art & Design
+DDES1150|Interaction 1: Principles and Practices|123|||School of Art & Design
+DDES1160|Textiles 1: Concepts and Context|12|||School of Art & Design
+DDES1170|Fashion 1: Designing Fashion|12|||School of Art & Design
+DDES1200|Design History and Theory 1|23|||School of Art & Design
+DDES2102|Design Professional Practice|2|Prerequisite: 48 UOC overall, and enrolment in the Integrated Design major specialisation in a Bachelor of Design program.||School of Art & Design
+DDES2103|Studio 3: Design and Empathy|12|Prerequisite: DDES1101||School of Art & Design
+DDES2104|Studio 4: Design and Society|3|Prerequisite: DDES2101 or FADA2020 or DDES2103||School of Art & Design
+DDES2110|3D Visualisation 2: Virtual Worlds|13|Prerequisite: DDES1110||School of Art & Design
+DDES2111|3D Visualisation 3: Interactive Environments|23|Prerequisite: DDES2110||School of Art & Design
+DDES2120|Object 2: Objects and Place|13|Prerequisite: DDES1120||School of Art & Design
+DDES2121|Object 3: Objects and the World|23|Prerequisite: DDES2120||School of Art & Design
+DDES2130|Experience 2: Spaces of Exhibition|13|Prerequisite: DDES1130||School of Art & Design
+DDES2131|Experience 3: Spaces for Performance|23|Prerequisite: DDES2130||School of Art & Design
+DDES2140|Graphics 2: Identity and Form|13|Prerequisite: DDES1140||School of Art & Design
+DDES2141|Graphics 3: Place and Space|23|Prerequisite: DDES2140||School of Art & Design
+DDES2150|Interaction 2: Design Methodologies|13|Prerequisite: DDES1150||School of Art & Design
+DDES2151|Interaction 3: Emerging Applications|23|Prerequisite: DDES2150||School of Art & Design
+DDES2160|Textiles 2: Experimental Textiles|13|Prerequisite: DDES1160||School of Art & Design
+DDES2161|Textiles 3: Future Textiles|23|Prerequisite: DDES2160||School of Art & Design
+DDES2170|Fashion 2: Making Fashion|13|Prerequisite: DDES1170||School of Art & Design
+DDES2171|Fashion 3: Forming Fashion|23|Prerequisite: DDES2170||School of Art & Design
+DDES2201|Design History and Theory 2|3|Prerequisite: DDES1200||School of Art & Design
+DDES3100|Studio 5: Graduation Project A|1|Prerequisites: Either DDES2100 or DDES2104, and one of the following DDES2101 or FADA2020 or DDES2103||School of Art & Design
+DDES3101|Studio 6: Graduation Project B|2|Prerequisite: DDES3100||School of Art & Design
+DDES3190|Mapping and Design||||School of Art & Design
+DDES3201|Design History and Theory 3|1|Prerequisite: DDES1201 or DDES2201||School of Art & Design
+DDES4101|Design Honours Studio Research Project 1|1|Prerequisite: Enrolment in Design (Honours) program|12|School of Art & Design
+DDES4102|Design Honours Studio Research Project 2|23|Must have completed DDES4101|12|School of Art & Design||24
+DDES4103|Design Honours Studio Research Project 2||||School of Art & Design||12
+DDES4200|Design Research Methods and Theory|1|Honours Co-requisite||School of Art & Design
+EDST1003|Learning and Teaching: Language, Literacy and Numeracy|2|||School of Education
+EDST1101|Educational Psychology|3|||School of Education
+EDST1104|Social Perspectives in Education|1|||School of Education
+EDST1120|Foundations of Literacy in Education|1|||School of Education
+EDST1143|Foundations of History and Geography in Education|1|||School of Education
+EDST1200|Foundations of Science in Education|2|||School of Education
+EDST1244|Foundations of the Arts in Education|2|||School of Education
+EDST1311|Foundations of Mathematics|3|||School of Education
+EDST2002|Professional Engagement|S23|Prerequisite: 72 UOC overall, including EDST1108 or EDST2009. Students must have passed LANTITE.||School of Education
+EDST2009|Indigenous Perspectives in Education|2|Prerequisites: 24 UOC overall, including EDST1101 and EDST1104, and either EDST1003 or EDST2003.||School of Education
+EDST2032|Critical Issues in Education|1|Prerequisite: 18 units of credit at Level 1||School of Education
+EDST2044|Motivation in Learning and Teaching|2|Prerequisite: 18 units of credit at Level 1||School of Education
+EDST2070|Culture, Identity and Education|3|Prerequisite: 18 units of credit at Level 1||School of Education
+EDST2094|Communication Skills for Teachers|3|Prerequisite: 18 units of credit at Level 1, and enrolment in an Education program. Please contact the School of Education for enrolment||School of Education
+EDST2112|Early Learning of Mathematics|2|Prerequisite: EDST1311||School of Education
+EDST2248|Advanced TESOL Methodology||Prerequisite: EDST3200 and enrolment in program 4072 Education (Primary)||School of Education
+EDST2386|Creative Arts (K-6)|3|Prerequisite: EDST1244 and enrolment in an undergraduate Education (Primary) program||School of Education
+EDST2990|Problem Solving in Mathematics|2|Prerequisite: EDST3380 or EDST6780, and enrolment in program 4072 Education (Primary)||School of Education
+EDST3179|Mathematics 1 (K-2)|1|Prerequisite: EDST2112, and enrolment in an undergraduate Education (Primary) program.||School of Education
+EDST3182|Early Reading Instruction|1|Prerequisite: EDST1120, and enrolment in an undergraduate Education (Primary) program.||School of Education
+EDST3200|Understanding and Responding to Texts (Years 3 - 6)|1|Prerequisite: EDST1120, and either EDST3182 or EDST6782, and enrolment in an undergraduate Education (Primary) program.||School of Education
+EDST3221|Curriculum, Pedagogy and Assessment - Teaching Writing (K-6)|3|Prerequisite: EDST1120, and either EDST3182 or EDST6782, and enrolment in an undergraduate Education (Primary) program||School of Education
+EDST3283|Human Society and its Environment (K-6)|2|Prerequisite: EDST1143, and enrolment in an undergraduate Education (Primary) program.||School of Education
+EDST3284|Science and Technology (K-6)|2|Prerequisite: EDST1200, and enrolment in an undergraduate Education (Primary) program||School of Education
+EDST3380|Mathematics 2 (3-6)|3|Prerequisite: EDST3179 or EDST6779, and enrolment in an undergraduate Education (Primary) program.||School of Education
+EDST4002|Foundations of Primary School Personal Development, Health and Physical Education|2|||School of Education
+EDST4080|Special Education: Inclusive Strategies|3|Prerequisite: 78 units of credit overall, including EDST2002, and enrolment in an Education Secondary program OR Enrolment in Bachelor of Education Primary (Honours) or Bachelor of Education Primary.||School of Education
+EDST4084|Managing the Classroom Environment|1|Prerequisite: 78 UOC overall, including EDST2002, and enrolment in an undergraduate Education (Secondary) program. Or 42 UOC overall, and enrolment in an undergraduate Education (Primary) program.||School of Education
+EDST4096|Responding to Gifted and Talented Students|1|Prerequisite: 78 UOC overall, including EDST6760, and enrolment in an undergraduate Education (Secondary) program or 4072 Education (Primary) program.||School of Education
+EDST4185|Personal Development, Health and Physical Education (K-6)|1|Prerequisite: EDST4002, and enrolment in an undergraduate Education (Primary) program.||School of Education
+EDST4221|Language Awareness for Teaching EAL/D Students|2|Enrolment in 4072 Education (Primary), and completion of EDST3221 and EDST3200||School of Education
+EDST4222|Differentiation in English for Diverse Learners|2|Enrolment in 4072 Education (Primary) and completion of EDST3221 and EDST3200||School of Education
+EDST4223|Multiliteracies Education for the Multimodal Digital World||Prerequisite: EDST3200 and enrolment in 4072 Education (Primary)||School of Education
+EDST4501|Education Honours|123|Prerequisite: Enrolment in the Education honours program||School of Education
+EDST4502|Education Honours|123|Prerequisite: Enrolment in the Education honours program|12|School of Education
+EDST4503|Education Honours|123|Prerequisite: Enrolment in the Education honours program|18|School of Education
+EDST4505|Honours Research Methodology|123|Prerequisite: Enrolment in the Education honours program||School of Education
+EDST4506|Honours Seminar 1|123|Prerequisite: Enrolment in the Education honours program||School of Education
+EDST4507|Honours Seminar 2|123|Prerequisite: Enrolment in the Education honours program||School of Education
+EDST4991|Reimagining Mathematics Education|2|Prerequisite: EDST3380 or EDST6780, and enrolment in 4072 Education (Primary)||School of Education
+EDST5180|Educational Research|1|Prerequisite: 78 UOC overall, including enrolment in an undergraduate Education (Primary) program||School of Education
+EDST5190|Minor Thesis|12|Prerequisite: EDST5180 and 4071 Education (Primary) (Honours). WAM of 75+, successful research proposal and availability of a supervisor.||School of Education||12
+EDST5291|Thesis Writing and Presentation|2|Prerequisite: EDST5180, and enrolment in 4071 Education (Primary) (Honours). Corequisite: EDST5190 must be completed at the same time or prior to this course.||School of Education
+EDST6700|Chinese Method 1|1|Prerequisite: 78 units of credit overall, including EDST2002, and enrolment in program 4053 or 4054||School of Education
+EDST6701|Drama Method 1|1|Prerequisite: 78 units of credit overall, including EDST2002, and enrolment in program 4053 or 4054||School of Education
+EDST6702|English Method 1|1|Prerequisite: 78 units of credit overall, including EDST2002, and enrolment in program 4053 or 4054||School of Education
+EDST6704|English as an Additional Language or Dialect Method 1|1|Prerequisite: 78 units of credit overall, including EDST2002, and enrolment in program 4053 or 4054||School of Education
+EDST6705|French Method 1|1|Prerequisite: 78 units of credit overall, including EDST2002, and enrolment in program 4053 or 4054||School of Education
+EDST6706|Geography Method 1|1|Prerequisite: 78 units of credit overall, including EDST2002, and enrolment in program 4053, 4054, or 4076||School of Education
+EDST6707|German Method 1||Prerequisite: 78 units of credit overall, including EDST2002, and enrolment in program 4053 or 4054||School of Education
+EDST6710|Indonesian Method 1||Prerequisite: 78 units of credit overall, including EDST2002, and enrolment in program 4053 or 4054||School of Education
+EDST6711|Japanese Method 1|1|Prerequisite: 78 units of credit overall, including EDST2002, and enrolment in program 4053 or 4054||School of Education
+EDST6714|Spanish Method 1|1|Prerequisite: 78 units of credit overall, including EDST2002, and enrolment in program 4053 or 4054||School of Education
+EDST6715|Business Studies Method 1|1|Prerequisite: 78 units of credit overall, including EDST2002, and enrolment in program 3462 or 4058||School of Education
+EDST6716|Economics Method 1|1|Prerequisite: 78 units of credit overall, including EDST2002, and enrolment in program 3462, 4054, or 4058||School of Education
+EDST6717|Aboriginal Studies Method 1|1|Prerequisite: 78 units of credit overall, including EDST2002, and enrolment in program 4053 or 4054||School of Education
+EDST6718|Korean Method 1|1|Prerequisite: 78 units of credit overall, including EDST2002, and enrolment in program 4053 or 4054||School of Education
+EDST6719|Legal Studies Method 1|1|Prerequisite: 78 units of credit overall, including EDST2002, and enrolment in program 4053 or 4054||School of Education
+EDST6722|Society and Culture Method 1|1|Prerequisite: 78 units of credit overall, including EDST2002, and enrolment in program 4053 or 4054||School of Education
+EDST6723|Extension English Method 1|1|Prerequisite: 78 units of credit overall, including EDST2002, and enrolment in program 4053 or 4054||School of Education
+EDST6725|Mathematics Method 1|1|Prerequisite: 78 units of credit overall, including EDST2002, and enrolment in program 4076||School of Education
+EDST6726|Extension Mathematics Method 1|1|Prerequisite: 78 units of credit overall, including EDST2002, and enrolment in program 4076||School of Education
+EDST6727|Music Method 1|1|Prerequisite: 78 units of credit overall, including EDST2002, and enrolment in one of the following programs, 3446, 3470, 4053, 4054, or 4068||School of Education
+EDST6728|Extension Music Method 1|1|Prerequisite: 78 units of credit overall, including EDST2002, and enrolment in program 3446, 3470, or 4068||School of Education
+EDST6730|Chinese Method 2|2|Prerequisite: EDST6700. Corerequisite: EDST6760||School of Education
+EDST6731|Drama Method 2|2|Prerequisite: EDST6701. Corerequisite: EDST6760||School of Education
+EDST6732|English Method 2|2|Prerequisite: EDST6702. Corerequisite: EDST6760||School of Education
+EDST6734|English as an Additional Language or Dialect Method 2|2|Prerequisite: EDST6704. Corerequisite: EDST6760||School of Education
+EDST6735|French Method 2|2|Prerequisite: EDST6705. Corerequisite: EDST6760||School of Education
+EDST6736|Geography Method 2|2|Prerequisite: EDST6706. Corerequisite: EDST6760||School of Education
+EDST6737|German Method 2||Prerequisite: EDST6707. Corerequisite: EDST6760||School of Education
+EDST6740|Indonesian Method 2||Prerequisite: EDST6710. Corerequisite: EDST6760||School of Education
+EDST6741|Japanese Method 2|2|Prerequisite: EDST6711. Corerequisite: EDST6760||School of Education
+EDST6744|Spanish Method 2|2|Prerequisite: EDST6714. Corerequisite: EDST6760||School of Education
+EDST6745|Business Studies Method 2|2|Prerequisite: EDST6715. Corerequisite: EDST6760||School of Education
+EDST6746|Economics Method 2|2|Prerequisite: EDST6716. Corerequisite: EDST6760||School of Education
+EDST6747|Aboriginal Studies Method 2|2|Prerequisite: EDST6717. Corerequisite: EDST6760||School of Education
+EDST6748|Korean Method 2|2|Prerequisite: EDST6718. Corerequisite: EDST6760||School of Education
+EDST6749|Legal Studies Method 2|2|Prerequisite: EDST6719. Corerequisite: EDST6760||School of Education
+EDST6752|Society and Culture Method 2|2|Prerequisite: EDST6722. Corerequisite: EDST6760||School of Education
+EDST6753|Extension English Method 2|2|Prerequisite: EDST6723. Corerequisite: EDST6760||School of Education
+EDST6755|Mathematics Method 2|2|Prerequisite: EDST6725. Corerequisite: EDST6760||School of Education
+EDST6756|Extension Mathematics Method 2|2|Prerequisite: EDST6726. Corerequisite: EDST6760||School of Education
+EDST6757|Music Method 2|2|Prerequisite: EDST6727. Corerequisite: EDST6760||School of Education
+EDST6758|Extension Music Method 2|2|Prerequisite: EDST6728. Corerequisite: EDST6760||School of Education
+EDST6760|Professional Experience 1|2|Prerequisite: Enrolment in an undergraduate Education (Secondary) program and EDST2002, EDST4084, and 12 UOC Method 1 courses. Students must have passed LANTITE. See Additional Enrolment Constraints for the subject content knowledge requirements to be eligible for placement. Or enrolment in an undergraduate Education (Primary) program and EDST2002, and either EDST3179 or EDST6779, and either EDST3182 or EDST6782. Students must have passed LANTITE.||School of Education
+EDST6761|Professional Experience 2/Internship||Prerequisite: EDST6760 and 12 units of credit in Teaching Methods courses. Students must have passed the Literacy and Numeracy Test for Initial Teacher Education in order to enrol into this course.||School of Education
+EDST6765|Professional Experience 2/Internship|123|Prerequisite: 180 UOC overall, including EDST4080, EDST4096, EDST6760, 24 UOC Teaching Method courses, and enrolment in an undergraduate Education (Secondary) program. See Additional Enrolment Constraints for the subject content knowledge requirements to be eligible for placement. Or 180 UOC overall, and enrolment in an undergraduate Education (Primary) program.|12|School of Education
+EDST6771|Graphics and Multimedia Technology Method 1|1|Prerequisite: 78 units of credit overall, including EDST2002, and enrolment in program 4059, 4061, 4062, 4063, 4064, 4066, 4067, or 4068||School of Education
+EDST6772|Graphics and Multimedia Technology Method 2|2|Prerequisite: EDST6771. Corerequisite: EDST6760||School of Education
+EDST6775|Visual Arts Method 1|1|Prerequisite: 78 units of credit overall, including EDST2002, and enrolment in program 4059, 4061, 4062, 4063, 4064, 4066, 4067, or 4068||School of Education
+EDST6776|Visual Arts Method 2|2|Prerequisite: EDST6775. Corerequisite: EDST6760||School of Education
+EDST6777|Extension Visual Arts Method 1|1|Prerequisite: 78 units of credit overall, including EDST2002, and enrolment in program 4059, 4061, 4063, 4066, 4067, or 4068||School of Education
+EDST6778|Extension Visual Arts Method 2|2|Prerequisite: EDST6777. Corerequisite: EDST6760||School of Education
+EDST6788|Computing Technology Method 1|1|Prerequisite: 78 units of credit overall, including EDST2002, and enrolment in program 4067||School of Education
+EDST6789|Computing Technology Method 2||Prerequisite: EDST6788. Corerequisite: EDST6760||School of Education
+EDST6790|Design and Technology Method 1|1|Prerequisite: 78 units of credit overall, including EDST2002, and enrolment in program 4067||School of Education
+EDST6791|Design and Technology Method 2||Prerequisite: EDST6790. Corerequisite: EDST6760||School of Education
+EDST6792|Textiles and Design Method 1|1|Prerequisite: 78 units of credit overall, including EDST2002, and enrolment in program 4067.||School of Education
+EDST6793|Textiles and Design Method 2||Prerequisite: EDST6792. Corerequisite: EDST6760||School of Education
+EDST6920|Ancient History Method 1|1|Prerequisite: 78 units of credit overall, including EDST2002, and enrolment in program 4053 or 4054||School of Education
+EDST6921|Modern History Method 1|1|Prerequisite: 78 units of credit overall, including EDST2002, and enrolment in program 4053 or 4054||School of Education
+EDST6922|Science Method 1|1|Prerequisite: 78 units of credit overall, including EDST2002, and enrolment in program 4076||School of Education
+EDST6923|Physics Method 1|1|Prerequisite: 78 units of credit overall, including EDST2002, and enrolment in program 4076||School of Education
+EDST6924|Earth and Environmental Science Method 1|1|Prerequisite: 78 units of credit overall, including EDST2002, and enrolment in program 4076||School of Education
+EDST6925|Chemistry Method 1|1|Prerequisite: 78 units of credit overall, including EDST2002, and enrolment in program 4076||School of Education
+EDST6926|Biology Method 1|1|Prerequisite: 78 units of credit overall, including EDST2002, and enrolment in program 4076||School of Education
+EDST6927|Chemistry/Biology Method 1|1|Prerequisite: 78 units of credit overall, including EDST2002, and enrolment in program 4076||School of Education
+EDST6929|Extension Drama Method 1||Prerequisite: 78 units of credit overall, including EDST2002, and enrolment in program 4053.||School of Education
+EDST6950|Ancient History Method 2|2|Prerequisite: EDST6724 or EDST6920. Corerequisite: EDST6760||School of Education
+EDST6951|Modern History Method 2|2|Prerequisite: EDST6708 or EDST6921. Corerequisite: EDST6760||School of Education
+EDST6952|Science Method 2|2|Prerequisite: EDST6922. Corerequisite: EDST6760||School of Education
+EDST6953|Physics Method 2|2|Prerequisite: EDST6923. Corerequisite: EDST6760||School of Education
+EDST6954|Earth and Environmental Science Method 2|2|Prerequisite: EDST6924. Corerequisite: EDST6760||School of Education
+EDST6955|Chemistry Method 2|2|Prerequisite: EDST6925. Corerequisite: EDST6760||School of Education
+EDST6956|Biology Method 2|2|Prerequisite: EDST6926. Corerequisite: EDST6760||School of Education
+EDST6957|Chemistry/Biology Method 2|2|Prerequisite: EDST6927. Corerequisite: EDST6760||School of Education
+EDST6958|Investigating Science Method|2|Prerequisite: EDST6922. Corerequisite: EDST6760||School of Education
+EDST6959|Extension Drama Method 2||Prerequisite: EDST6929. Corerequisite: EDST6760.||School of Education
+FADA1010|Design Collaboration Studio 1|13|Prerequisite: Enrolment in a Design, Computational Design, or Industrial Design program||School of Art & Design
+FADA6700|ADA Professional Placement|123|Prerequisite: 48 units of credit overall. Student must be in good academic standing||School of Built Environment
+HUMS1005|Personalised English Language Enhancement|S123|||School of Humanities and Languages
+HUMS1006|Presentation and Communication Skills|2|||School of the Arts and Media
+HUMS1007|International Fieldwork||Prerequisite: 24 units of credit overall||School of Humanities and Languages
+HUMS1008|Music on My Mind: Psychology and Music|3|||School of the Arts and Media
+HUMS1009|Sounds Good: Music, Pleasure and Wellbeing|2|||School of the Arts and Media
+HUMS1010|Experiencing the Sydney Opera House|2|||School of the Arts and Media
+HUMS1012|Indigenous Languages of Australia||||School of Humanities and Languages
+HUMS2006|Taste of Research Project: Arts and Social Sciences|123|Prerequisite: 48 units of credit overall||School of Humanities and Languages
+HUMS2007|Taste of Research Project: Arts and Social Sciences|123|Prerequisite: 48 units of credit overall, and a minimum WAM of 75|12|School of Humanities and Languages
+IDES1071|Materials & Tech 1: Physical Principles||||School of Built Environment
+IDES1211|Design Studio 1A||||School of Built Environment
+IDES1212|Design Studio 1B||||School of Built Environment
+IDES1213|Design Studio 1C||||School of Built Environment
+IDES1262|Communications 2 - Sketch Modelling||||School of Built Environment
+IDES1311|Industrial Design Studio 1A: Product Design Fundamentals|2|||School of Built Environment
+IDES1312|Industrial Design Studio 1B: Materials, Form and Meaning|3|Prerequisite: IDES1311 or IDES1212||School of Built Environment
+IDES1314|Industrial Design Communications A: Analogue Visualisation|1|||School of Built Environment
+IDES1315|Industrial Design Communications B: Digital Visualisation|2|||School of Built Environment
+IDES1316|Materials and Manufacturing for Industrial Designers 1|3|||School of Built Environment
+IDES2021|Design Theory 2: Society||||School of Built Environment
+IDES2023|Design Theory 4 : Methods||||School of Built Environment
+IDES2072|Materials & Tech 2: Manufacturing||||School of Built Environment
+IDES2171|Communication 3: 3D CAD Modelling||||School of Built Environment
+IDES2201|Design Theory 3: People||||School of Built Environment
+IDES2221|Design Studio 2A||Prerequisites: IDES1211, IDES1212, IDES1213||School of Built Environment
+IDES2222|Design Studio 2B||IDES1211, IDES1212, and IDES1213||School of Built Environment
+IDES2223|Design Studio 2C||IDES1211, IDES1212, and IDES1213||School of Built Environment
+IDES2321|Industrial Design Studio 2A: Production at Scale|1|Prerequisite: FADA1010 or IDES1211, IDES1311 or IDES1212, and IDES1312 or IDES1213, and IDES1315, and IDES1316||School of Built Environment
+IDES2322|Industrial Design Studio 2B: User-Centred Design|2|Prerequisite: FADA1010 or IDES1211, IDES1311 or IDES1212, and IDES1312 or IDES1213, and IDES1315, and IDES1316||School of Built Environment
+IDES2323|Industrial Design Studio 2C: Sustainable Futures|3|Prerequisite: FADA1010 or IDES1211, IDES1311 or IDES1212, and IDES1312 or IDES1213||School of Built Environment
+IDES2324|Industrial Design Theory D: Society and Environment|3|||School of Built Environment
+IDES2325|Industrial Design Theory A: Human Factors in Product Design|2|||School of Built Environment
+IDES2326|Materials and Manufacturing for Industrial Designers 2|1|Prerequisite: IDES1311, IDES1315 and IDES1316||School of Built Environment
+IDES3021|Design Theory 5: Perspectives||||School of Built Environment
+IDES3231|Computer Aided Product Design||||School of Built Environment
+IDES3235|Industrial Design in the Asian Century||||School of Built Environment
+IDES3321|Design Studio 3A||Pre-requisites: IDES2221, IDES2222, IDES2223||School of Built Environment
+IDES3322|Design Studio 3B||Pre-requisites: IDES2221, IDES2222, IDES2223||School of Built Environment
+IDES3331|Industrial Design Studio 3A: Integrated Product Design|1|Prerequisite: IDES2321 or IDES2221, IDES2322 or IDES2222, and IDES2323 or IDES2223||School of Built Environment
+IDES3332|Industrial Design Studio 3B: Graduation Project|2|Prerequisite: IDES3331 and IDES3333||School of Built Environment
+IDES3333|Industrial Design Theory B: Product Design Research Methods|1|||School of Built Environment
+IDES3334|Industrial Design Theory C: Speculative Product Design||||School of Built Environment
+IDES3335|Industrial Design Theory E: Past, Present, and Future|2|||School of Built Environment
+IDES4100|Capstone Research|1||12|School of Built Environment
+IDES4111|Advanced Studio|1|||School of Built Environment
+IDES4112|Capstone Project||Completion of IDES4100|18|School of Built Environment
+IDES4113|Industrial Design Capstone Project A|2||12|School of Built Environment
+IDES4114|Industrial Design Capstone Project B|3|Prerequisite: IDES4113|12|School of Built Environment
+INST1005|Key Debates in International Studies|1|||School of Humanities and Languages
+INST2003|Research Methods in International Studies||Prerequisite: Enrolment in an International Studies program (pre 2017). Or INST1005 and INST1006 and enrolment in an International Studies program (2017+). Or ARTS1250 and enrolment in a Geographical Studies major or minor||School of Humanities and Languages
+INST2006|The World in Transition|3|Prerequisite: 24 units of credit overall||School of Humanities and Languages
+INST3900|International Studies Advanced Seminar|3|Prerequisite: 72 units of credit overall, and enrolment in an International Studies program or specialisation||School of Humanities and Languages
+INTA1000|Interior Architecture Practice Studio 1|1|||School of Built Environment
+INTA1002|Interior Architecture Composition 2|2|||School of Built Environment
+INTA1003|Interior Architecture Composition 3|2|Prerequisites: BENV1010 or INTA1001, and INTA1002; or completion of the UNSW College Diploma of Architecture||School of Built Environment
+INTA2000|Interior Architecture Practice Studio 2|3|||School of Built Environment
+INTA2001|Interior Architecture Technics 1|1|||School of Built Environment
+INTA2002|Interior Architecture Technics 2|3|||School of Built Environment
+INTA2003|Interior Architecture Technics 3|1|Prerequisites: INTA2001 and INTA2002, or completion of the UNSW College Diploma of Architecture||School of Built Environment
+INTA2004|Interior Architecture Technics 4|3|Prerequisites: INTA2001 and INTA2002, or completion of the UNSW College Diploma of Architecture||School of Built Environment
+INTA2411|Dissertation|3|Prerequisites: INTA3002, INTA3003, INTA3004, and either BENV1015 or INTA3001||School of Built Environment
+INTA3000|Interior Architecture Practice Studio 3|1|Prerequisites: INTA1000 and INTA2000, or completion of the UNSW College Diploma of Architecture||School of Built Environment
+INTA3001|Interior Architecture Critical Perspectives 1||||School of Built Environment
+INTA3002|Interior Architecture Critical Perspectives 2|3|||School of Built Environment
+INTA3003|Interior Architecture Critical Perspectives 3|1|Prerequisite: INTA3002, and either BENV1161 or BENV1015; Or completion of the UNSW College Diploma of Architecture||School of Built Environment
+INTA3004|Interior Architecture Critical Perspectives 4|3|Prerequisite: INTA3002, and either BENV1161 or BENV1015 or INTA3001; OR completion of the UNSW College Diploma of Architecture.||School of Built Environment
+INTA4000|Interior Architecture Practice Studio 4|3|Prerequisites: INTA1000 and INTA2000, or completion of the UNSW College Diploma of Architecture||School of Built Environment
+INTA4004|Practice of Interior Architecture|1|Prerequisites: INTA2003, INTA2004, INTA3000 and INTA4000||School of Built Environment
+INTA5000|Interior Architecture Practice Studio 5|1|Prerequisites: INTA3000 and INTA4000||School of Built Environment
+INTA6000|Interior Architecture Practice Studio 6|2|Prerequisite: INTA5000|12|School of Built Environment
+INTA7000|Interior Architecture Practice Studio 7|1|Prerequisite: INTA6000|12|School of Built Environment
+INTA8000|Interior Architecture Practice Studio 8|2|Prerequisite: INTA7000|12|School of Built Environment
+LAND1421|Thesis Foundation||Prerequisite: LAND1322||School of Built Environment
+LAND1422|Landscape Thesis||||School of Built Environment
+LAND2101|Landscape Studio 1 - Design Fundamentals|2|||School of Built Environment
+LAND2102|Landscape Studio 2 - Design Process|3|||School of Built Environment
+LAND2121|Introduction to Landscape Architecture|1|||School of Built Environment
+LAND2122|History of Landscape Architecture|2|||School of Built Environment
+LAND2142|Landscape Architecture Communication 2|2|Pre-requisite: LAND1141/ BENV1010||School of Built Environment
+LAND2151|Landscape Analysis|1|||School of Built Environment
+LAND2152|Plants and Design|3|||School of Built Environment
+LAND2201|Landscape Studio 3 Landform and Planting|1|Prerequisite: LAND2152 and LAND2102 and LAND2142; or completion of the UNSW College Diploma of Architecture||School of Built Environment
+LAND2202|Landscape Studio 4 Design Detail: Resolution and Representation|2|||School of Built Environment
+LAND2251|Planting Design at the Landscape Scale|1|Prerequisite: LAND2152, or completion of the UNSW College Diploma of Architecture||School of Built Environment
+LAND2271|Landscape Design and Documentation 1|1|Pre-requisite: LAND2102 and LAND2152, or completion of the UNSW College Diploma of Architecture||School of Built Environment
+LAND2272|Landscape Design and Documentation 2|2|||School of Built Environment
+LAND2311|Landscape Studio 5: Landscape Planning and Systems|1|Prequisite: must have completed 78UOC core courses (=years 1+2)||School of Built Environment
+LAND2312|Landscape Studio 6: Design for Landscape Performance|2|||School of Built Environment
+LAND2313|Landscape Studio 7: Design with a Complex Program|||12|School of Built Environment
+LAND2322|Urban Landscape Design Seminar|3|||School of Built Environment
+LAND2333|Landscape Studio 7: Design with a Complex Program|3|Prerequisite: LAND2312||School of Built Environment
+LAND2351|Landscape Performance and Management|1|Prerequisite: must have completed 78UOC core courses (=years 1+2)||School of Built Environment
+LAND2411|Landscape Studio 8: Urban Landscape Design|1|Prerequisite: must have completed 108 UOC core courses (=years 1+2+3)||School of Built Environment
+LAND2412|Landscape Studio 9: Urban Public Domain|2|Pre-requisite: LAND2411 and LAND2421||School of Built Environment
+LAND2413|Landscape Studio 10: Graduation Studio|3|Prerequisite: LAND2412 and LAND2421|12|School of Built Environment
+LAND2421|Contemporary Landscape Theory and Research|1|||School of Built Environment
+LAND2482|Professional Practice for Landscape Architects|2|||School of Built Environment
+LING6000|Linguistics Practicum|123|Prerequisite: 48 UOC overall, including 6 UOC at level 1 and 6 UOC at level 2 in Linguistics. School consent required.||School of Humanities and Languages
+MDIA1002|Journalistic Voices and Values|2|||School of the Arts and Media
+MDIA1003|Public Relations and Advertising Foundations|3|||School of the Arts and Media
+MDIA1004|News Fundamentals|1|||School of the Arts and Media
+MDIA1005|Creative Sound Design|3|||School of the Arts and Media
+MDIA1007|Digital Entrepreneurship|3|||School of the Arts and Media
+MDIA1008|Engaging Audiences|1|||School of the Arts and Media
+MDIA1010|Interactive Media Production|1|||School of the Arts and Media
+MDIA1090|Media, Culture and Everyday Life|1|||School of the Arts and Media
+MDIA1091|Media, Society, Politics|3|||School of the Arts and Media
+MDIA1092|Data in Our World|2|||School of the Arts and Media
+MDIA2000|Animating Media|2|Prerequisite: 24 units of credit overall||School of the Arts and Media
+MDIA2002|Opinion Journalism|3|Prerequisite: 24 units of credit overall||School of the Arts and Media
+MDIA2003|Features Journalism|2|Prerequisite: 24 units of credit overall||School of the Arts and Media
+MDIA2004|The Art and Craft of Post-Production|2|Prerequisite: 24 UOC overall including 6uoc of level 1 courses from the Screen Production (ARTS1064, MDIA1005, MDIA1010) or Film Studies (ARTS1060, ARTS1062) specialisation.||School of the Arts and Media
+MDIA2005|Creative Advertising|3|Prerequisite: 24 units of credit overall||School of the Arts and Media
+MDIA2006|Communication Strategies|1|Prerequisite: 24 units of credit overall||School of the Arts and Media
+MDIA2007|Digital Analytics for Public Relations and Advertising|3|Prerequisite: 24 units of credit overall||School of the Arts and Media
+MDIA2008|Radio and Podcast Journalism|1|Prerequisite: 24 units of credit overall||School of the Arts and Media
+MDIA2009|Video Journalism|2|Prerequisite: 24 units of credit overall||School of the Arts and Media
+MDIA2010|Interactive Science Fictions|2|Prerequisite: 24 units of credit overall||School of the Arts and Media
+MDIA2011|Corporate Communication|2|Prerequisite: 24 units of credit overall||School of the Arts and Media
+MDIA2012|Promotional Cultures|2|Prerequisite: 24 units of credit overall||School of the Arts and Media
+MDIA2013|360 Video Production|1|Prerequisite: 24 units of credit overall||School of the Arts and Media
+MDIA2014|Creating with Generative AI|1|Prerequisite: 24 units of credit overall||School of the Arts and Media
+MDIA2091|Mobile Cultures|2|Prerequisite: 24 units of credit overall or 18 units of credit if enrolled in 4873 Social Sciences/Law||School of the Arts and Media
+MDIA2092|Transnational Media: Markets, Flows and Cultures|2|Prerequisite: 24 units of credit overall or 18 units of credit if enrolled in 4873 Social Sciences/Law||School of the Arts and Media
+MDIA2093|Social Media|3|Prerequisite: 24 units of credit overall or 18 units of credit if enrolled in 4873 Social Sciences/Law||School of the Arts and Media
+MDIA2094|Visual Communication|3|Prerequisite: 24 units of credit overall or 18 units of credit if enrolled in 4873 Social Sciences/Law||School of the Arts and Media
+MDIA2095|The Networked Self|1|Prerequisite: 24 units of credit overall or 18 units of credit if enrolled in 4873 Social Sciences/Law||School of the Arts and Media
+MDIA2096|Media and Social Justice|3|Prerequisite: 24 units of credit overall or 18 units of credit if enrolled in 4873 Social Sciences/Law||School of the Arts and Media
+MDIA2097|Media and Artificial Intelligence|2|24 units of credit overall, or 18 units of credit if enrolled in 4873 Social Sciences/Law||School of the Arts and Media
+MDIA3000|Advertising in Action|2|Prerequisite: 48 UOC overall, including 6 UOC from level 2 Public Relations and Advertising courses||School of the Arts and Media
+MDIA3002|Transmedia Storytelling|3|Prerequisite: 48 UOC overall, including 6 UOC from level 2 Communication and Journalism courses||School of the Arts and Media
+MDIA3003|Professional Portfolio|2|Prerequisite: 48 UOC overall, including 6 UOC from level 2 Communication and Journalism or Public Relations and Advertising courses||School of the Arts and Media
+MDIA3004|Independent Production Project|3|Prerequisite: 48 UOC overall, including 6 UOC from level 2 Screen Production or Screen and Sound Production courses||School of the Arts and Media
+MDIA3005|Promotion for Social Change|3|Prerequisite: 48 UOC overall, including 6 UOC from level 2 Public Relations and Advertising courses||School of the Arts and Media
+MDIA3006|Collaborative Client Project|2|Prerequisite: 48 UOC overall, including 6 UOC from level 2 Screen Production or Screen and Sound Production courses||School of the Arts and Media
+MDIA3008|Issues and Crisis Communication|2|Prerequisite: 48 UOC overall, including 6 UOC from level 2 Public Relations and Advertising courses||School of the Arts and Media
+MDIA3009|Building Brands|1|Prerequisite: 48 UOC overall, including 6 UOC from level 2 Public Relations and Advertising courses||School of the Arts and Media
+MDIA3010|Professional Media Practices: Creating, Publishing and Publicising Digital Journalism|3|Prerequisite: 48 UOC overall, one of the following courses, MDIA2002, MDIA2003, or MDIA2008||School of the Arts and Media
+MDIA3011|Communication Design: Multimodality, Meaning, and Media|1|Prerequisite: 48 UOC overall, including 6 UOC from level 2 Communication and Journalism courses||School of the Arts and Media
+MDIA3012|Public Relations in Practice|1|Prerequisite: 48 UOC overall, including 6 UOC from level 2 Public Relations and Advertising courses||School of the Arts and Media
+MDIA3013|War and Peace Journalism|3|Prerequisite: 48 UOC overall, including 6 UOC from level 2 Communication and Journalism courses||School of the Arts and Media
+MDIA3014|Influencing with Impact|1|Prerequisite: 60 UOC overall||School of the Arts and Media
+MDIA3020|Media Strategy and Implementation|3|48 UOC overall, including 6 UOC form Level 2 Public Relations and Advertising courses||School of the Arts and Media
+MDIA3090|Media Interventions, Activism and Advocacy|2|Prerequisite: 48 UOC overall, including 6 UOC from level 2 Media Studies or Media, Culture and Technology courses||School of the Arts and Media
+MDIA3091|Media Futures|3|Prerequisite: 48 UOC overall, including 6 UOC from level 2 Media Studies or Media, Culture and Technology courses||School of the Arts and Media
+MDIA3092|Media in the Asia-Pacific|3|Prerequisite: 48 UOC overall, including 6 UOC from level 2 Media Studies or Media, Culture and Technology courses||School of the Arts and Media
+MDIA3093|Media Power|1|Prerequisite: 48 UOC overall, including 6 UOC from level 2 Media Studies or Media, Culture and Technology courses||School of the Arts and Media
+MDIA3096|Media, Climate Crisis, and Extinction in the Anthropocene|2|Prerequisite: 48 UOC overall, including 6 UOC from level 2 Media Studies or Media, Culture and Technology courses||School of the Arts and Media
+MDIA3097|Race, Media, Politics|1|Prerequisite: 48 UOC overall, including 6 UOC from level 2 Media Studies or Media, Culture and Technology courses||School of the Arts and Media
+MDIA4000|Media Honours|123|Prerequisite: Enrolment in the Media honours program||School of the Arts and Media
+MDIA4001|Media Honours|123|Prerequisite: Enrolment in the Media honours program|12|School of the Arts and Media
+MDIA4002|Media Honours|123|Prerequisite: Enrolment in the Media honours program|18|School of the Arts and Media
+MUSC1604|Western Music: a Panorama|2|||School of the Arts and Media
+MUSC1801|Music Craft 1|1|Prerequisite: Enrolment in a Music specialisation in a Fine Arts or Music program||School of the Arts and Media
+MUSC1802|Music Craft 2|2|Prerequisite: Enrolment in a Music specialisation in a Fine Arts or Music program||School of the Arts and Media
+MUSC1803|Music Craft 3|3|Prerequisite: Enrolment in a Music specialisation in a Fine Arts or Music program||School of the Arts and Media
+MUSC1804|BA Music Craft 1|1|||School of the Arts and Media
+MUSC1805|BA Music Craft 2|2|||School of the Arts and Media
+MUSC1806|BA Music Craft 3|3|||School of the Arts and Media
+MUSC1807|Music Literacies 1|1|||School of the Arts and Media
+MUSC1808|Music Literacies 2|2|Prerequisite: MUSC1807 or MUSC1602||School of the Arts and Media
+MUSC1901|What's Music About?|1|||School of the Arts and Media
+MUSC2001|Good Sounds Feel Better: Music and Musicians for Wellbeing and Healthcare Settings|2|See constraints, below.||School of the Arts and Media
+MUSC2002|Living Music||Prerequisite: 24 UOC overall||School of the Arts and Media
+MUSC2113|Music for Screens|2|Prerequisite: 24 units of credit overall||School of the Arts and Media
+MUSC2115|Music of the 19th Century|3|Prerequisite: 24 units of credit overall||School of the Arts and Media
+MUSC2116|Sound, Society and Self in World Music|3|Prerequisite: 24 units of credit overall||School of the Arts and Media
+MUSC2117|Popular Music||Prerequisite: 18 units of credit overall||School of the Arts and Media
+MUSC2119|Bollywood Beats: Beyond and Before|3|Prerequisite: 18 units of credit overall||School of the Arts and Media
+MUSC2602|Materials and Structures of Music 3||Prerequisite: MUSC1602 and MUSC1603||School of the Arts and Media
+MUSC2603|Materials and Structures of Music 4||Prerequisite: 24 units of credit at level 1, including MUSC2602||School of the Arts and Media
+MUSC2703|Performance Laboratory B||Prerequisite: Enrolment in a Music program and either MUSC1701 and MUSC1704, or MUSC1702 and MUSC1705, or MUSC1707 (12 uoc).|4|School of the Arts and Media||12
+MUSC2706|Music Ensemble|123|Prerequisite: Enrolment in a Music specialisation in a Fine Arts or Music program||School of the Arts and Media
+MUSC2801|Music Performance Styles and Interpretation|3|Prerequisite: Enrolment in a Music Creative Practice specialisation||School of the Arts and Media
+MUSC2802|Music Studio Teaching|3|Prerequisite: 36 UOC at Level 1 and enrolment in the Music Pedagogy specialisation||School of the Arts and Media
+MUSC2803|Creative Sound Design|3|Prerequisite: 36 units of credit at level 1 and enrolment in a Music program or specialisation||School of the Arts and Media
+MUSC2804|Music at the Edge|2|Prerequisite: 24 units of credit overall||School of the Arts and Media
+MUSC2901|Music Craft 4|1|Prerequisite: MUSC1801, MUSC1802 and MUSC1803. Or MUSC1707 (12 UOC).||School of the Arts and Media
+MUSC2902|Music Craft 5|2|Prerequisite: MUSC1801, MUSC1802 and MUSC1803. Or MUSC1707 (12 UOC).||School of the Arts and Media
+MUSC2903|Music Craft 6|3|Prerequisite: MUSC1801, MUSC1802 and MUSC1803. Or MUSC1707 (12 UOC).||School of the Arts and Media
+MUSC2905|Advanced Musical Literacies|3|||School of the Arts and Media
+MUSC3104|Contemplating Jazz|1|Prerequisite: 24 units of credit overall||School of the Arts and Media
+MUSC3105|Psychology of Music|3|Prerequisite: 24 units of credit in MUSC courses, including 12 UOC at Level 1 and enrolment in a Music specialisation in a Fine Arts or Music program. Or 48 UOC overall, including 6 UOC level 1 Music and 6 UOC level 2 Music and enrolment in a Music specialisation in the Bachelor of Arts||School of the Arts and Media
+MUSC3162|Music Since 1900||Prerequisite: MUSC1602 or MUSC1807, MUSC1603 or MUSC1808, and MUSC1604; or by permission of the course authority.||School of the Arts and Media
+MUSC3302|Musical Transformations: Orchestration, Arrangement, Transcription and Recomposition|1|Prerequisite: MUSC1602 or MUSC1807, MUSC1603 or MUSC1808, and MUSC1604||School of the Arts and Media
+MUSC3705|Performance Laboratory C||Prerequisite: MUSC2702 or MUSC2703 (12 uoc), and enrolment in a Music program.|4|School of the Arts and Media||12
+MUSC3706|Performance Laboratory C (Creative Practice/Music Pedagogy)||Prerequisite: MUSC2702 or MUSC2703 (12 uoc), and enrolment in a Music Creative Practice or Music Pedagogy stream in a Music program.|4|School of the Arts and Media||12
+MUSC3801|Creative Projects in Performance and Composition||Prerequisite: MUSC2801 and enrolment in the Music Creative Practice specialisation in a Music single or double degree||School of the Arts and Media
+MUSC3802|Music Analysis||Prerequisite: 24uoc in MUSC courses and enrolment in one of the following streams, Music Creative Practice, Music Inquiry, Music Pedagogy, Musicology, or Sonic Arts||School of the Arts and Media
+MUSC3804|Educating the Musical Novice|3|Prerequisite: 24 units of credit in MUSC courses, including MUSC2802, and enrolment in a Music Pedagogy specialisation||School of the Arts and Media
+MUSC3805|Electroacoustic Music|2|Prerequisite: 24 UOC in MUSC courses, and enrolment in a Bachelor of Music or a Music Sonic Arts specialisation. Or 48 UOC overall, including MDIA1005 and enrolment in a Media program or a Screen Production specialisation||School of the Arts and Media
+MUSC3806|Immersive Audio|3|Prerequisite: MUSC2803 and enrolment in a Music Sonic Arts specialisation. Or 48 UOC overall, including MDIA1005 and enrolment in a Media program or a Screen Production specialisation||School of the Arts and Media
+MUSC3807|MusiCultures||Prerequisite: 24uoc in MUSC courses, and enrolment in a Music single or dual program||School of the Arts and Media
+MUSC3808|Becoming a Performer|2|Prerequisite: 36 UOC overall||School of the Arts and Media
+MUSC3809|Advanced Music Craft|3|Prerequisites: MUSC2801||School of the Arts and Media
+MUSC4009|Music Honours|123|Prerequisite: Enrolment in program 4508 Music (Honours)||School of the Arts and Media
+MUSC4010|Music Honours|123|Prerequisite: Enrolment in program 4508 Music (Honours)|12|School of the Arts and Media
+MUSC4011|Music Honours|123|Prerequisite: Enrolment in program 4508 Music (Honours)|18|School of the Arts and Media
+MUSC4013|Music Creative Practice Honours Project|123|Prerequisite: Enrolment in a single or double Music (Honours) program||School of the Arts and Media
+MUSC4014|Music Creative Practice Honours Project|123|Prerequisite: Enrolment in a single or double Music (Honours) program|12|School of the Arts and Media
+MUSC4015|Music Honours Thesis|123|Prerequisite: Enrolment in a single or double Music (Honours) program||School of the Arts and Media
+MUSC4016|Music Honours Thesis|123|Prerequisite: Enrolment in a single or double Music (Honours) program|12|School of the Arts and Media
+MUSC4017|Music Honours Thesis|123|Prerequisite: Enrolment in a single or double Music (Honours) program|18|School of the Arts and Media
+MUSC4101|Critical Investigations in Music||Prerequisite: Level 1, 2 and 3 core Music courses and enrolment in a Bachelor of Music. Or 48 UOC overall including MUSC2116, and one of the following, MUSC1602, MUSC1807, or MUSC1604, and enrolment in a Music specialisation in an Arts or Fine Arts program||School of the Arts and Media
+MUSC4102|Critical Practice in Music|2|Prerequisite: MUSC4101 and enrolment in a Bachelor of Music. Or 48 UOC overall, including MUSC2116 and one of the following, MUSC1602, MUSC1604 or MUSC1807, and enrolment in a Music major in the Bachelor of Arts. Or Level 1 and 2 Music core courses and enrolment in a Music specialisation in the Bachelor of Fine Arts.||School of the Arts and Media
+MUSC4103|Advanced Studies in Music History and Culture 1||Prerequisite: 30uoc at level 1 including MUSC1603 and MUSC1604||School of the Arts and Media
+MUSC4104|Advanced Studies in Music History & Culture 2|3|Prerequisite: MUSC4103||School of the Arts and Media
+MUSC4705|Performance Laboratory D (Music Creative Practice)||Prerequisite: MUSC3704 or MUSC3706 (12 uoc), and enrolment in a Music Creative Practice stream in a Music program.|4|School of the Arts and Media||12
+PLAN1001|Introduction to Planning|1|||School of Built Environment
+PLAN1002|Sustainability and Environment|2|||School of Built Environment
+PLAN1003|Urban Society, History, Theory|3|||School of Built Environment
+PLAN1004|City and Regional Economics|1|||School of Built Environment
+PLAN1005|Design and Communication Fundamentals for Planners|1|||School of Built Environment
+PLAN1007|Development Processes: Feasibility and Finance|2|||School of Built Environment
+PLAN1008|Planning Research: Techniques and Analysis|3|||School of Built Environment
+PLAN2001|Strategic Planning|1|||School of Built Environment
+PLAN2002|Geographical Information Systems and Urban Informatics|3|||School of Built Environment
+PLAN2003|Urban Design|2|||School of Built Environment
+PLAN2004|Equitable Cities|2|||School of Built Environment
+PLAN2005|Planning Law & Administration|1|||School of Built Environment
+PLAN2006|Urban Management and Development Assessment|2|||School of Built Environment
+PLAN2007|City Building: Transport and Infrastructure|3|||School of Built Environment
+PLAN2122|History, Heritage and the Built Environment|1|||School of Built Environment
+PLAN3006|Planning Practice: Ethics and Expertise|1|84 units of credit||School of Built Environment
+PLAN3007|Planning Practice: Institutions and Implementation|1|84 units of credit||School of Built Environment
+PLAN3008|Planning Practice: Consultation and Communication|2|84 units of credit||School of Built Environment
+PLAN3009|Planning Practice: Policies and Processes|2|84 units of credit||School of Built Environment
+PLAN3010|Planning Practice: Professional Reflections|3|84 units of credit||School of Built Environment
+PLAN3032|Integrated Planning 3 - Master Planning||Prerequisite: PLAN3031.||School of Built Environment
+PLAN3052|Qualitative Methods||||School of Built Environment
+PLAN4001|Research Design||Prerequisite : 120 unit of credits||School of Built Environment
+PLAN4002|Plan Making Studio|1||12|School of Built Environment
+PLAN4003|Planning Thesis||Pre-requisite: PLAN4001|18|School of Built Environment
+PLAN4004|Planning Thesis: Research Design|2|120 units of credit|12|School of Built Environment
+PLAN4005|Planning Thesis: Dissertation|3|Pre-requisite: PLAN4004|12|School of Built Environment
+PLAN6000|Planning with Indigenous Peoples|3|Pre-requisite: minimum 96 UoC||School of Built Environment
+PLAN7140|Land & Environment Law|2|||School of Built Environment
+PLAN7156|Housing Policy and Finance|1|||School of Built Environment
+PPEC1001|Introduction to Politics, Philosophy and Economics|1|Prerequisite: Enrolment in a Politics, Philosophy and Economics program||Faculty of Arts, Design and Architecture
+PPEC2001|Philosophy and the Market|3|Prerequisite: 24 units of credit overall, including PPEC1001, and enrolment in a Politics, Philosophy and Economics program||Faculty of Arts, Design and Architecture
+PPEC3001|PPE Capstone: Facing Contemporary Challenges|3|Prerequisite: 72 units of credit overall, including PPEC2001, and enrolment in a Politics, Philosophy and Economics program||Faculty of Arts, Design and Architecture
+SDES2405|Ceramics: Space, Structure and Surface||||School of Art & Design
+SDES2410|Object Design Dialogues: Concept to Fabrication||||School of Art & Design
+SDES3404|Ceramics: Form and Context||L2 Ceramics Prerequisite||School of Art & Design
+SDES3801|Special Project|3|||School of Art & Design
+SOCW1001|Introduction to Social Work|12|||School of Social Sciences
+SOCW1004|Lifespan, Health and Resilience|3|||School of Social Sciences
+SOCW2003|Introduction to Social Work Counselling and Assessment|1|Prerequisite: SOCW1001 and SOCW1004, and enrolment in a Social Work program||School of Social Sciences
+SOCW2006|Social Work Practice - Community Work|3|Prerequisite: SOCW1001, and enrolment in either a Social Work program or Working with Communities Minor.||School of Social Sciences
+SOCW2008|Culture, Identity and Diversity|1|Prerequisite: SOCW1001 and SOCW1004, and enrolment in a Social Work program||School of Social Sciences
+SOCW2009|Social Work Counselling with Individuals, Families and Groups|3|Prerequisite: SOCW2003 and enrolment in a Social Work Program||School of Social Sciences
+SOCW2100|First Nations People and Social Work|1|Prerequisite: SOCW1001 and enrolment in a Social Work Program||School of Social Sciences
+SOCW3006|Socio-Legal Practice in Social Work Settings|3|Excluded: Students enrolled in 4787 Social Work (Honours)/Law. Prerequisite: SOCW3009, SOCW3012 and SOCW3013, and enrolment in a Social Work program.||School of Social Sciences
+SOCW3009|Ethics and Reflective Practice|2|Prerequisite: ARTS1753 or ARTS1870, and ARTS2871, PSYC1001, SOCW2006, SOCW2008, SOCW2009, SOCW2100, SOCW3012, SOSS1000, SOSS1001, and enrolment in a Social Work program. Corequisite: SOCW3013||School of Social Sciences
+SOCW3010|Organisational Practice|3|Prerequisite: SOCW3009, SOCW3012 and SOCW3013, and enrolment in a Social Work program.||School of Social Sciences
+SOCW3012|Social Work Practice Level 3 Placement A|1|Prerequisite: ARTS1753 or ARTS1870, and ARTS2871, PSYC1001, SOCW2006, SOCW2008, SOCW2009, SOCW2100, SOSS1000, SOSS1001, and enrolment in a Social Work program. Excluded: SOCW3011.|12|School of Social Sciences
+SOCW3013|Social Work Practice Level 3 Placement B|2|Prerequisite: ARTS1753 or ARTS1870, and PSYC1001, SOCW2006, SOCW2008, SOCW2009, SOCW2100, SOCW3012, SOSS1000, SOSS1001, ARTS2871, and enrolment in a Social Work program. Corequisite: SOCW3009. Excluded: SOCW3011.||School of Social Sciences
+SOCW4003|Advanced Social Work Practice Methods|1|Prerequisite: SOCW3006, SOCW3010, SOSS3008 and enrolment in a Social Work program. Or SOCW3010, SOSS3008 and enrolment in a Social Work/Law program||School of Social Sciences
+SOCW4011|Evidence and Practice Based Research|2|Prerequisite: SOCW4003, SOCW4012, SOCW4013 and enrolment in a Social Work program.||School of Social Sciences
+SOCW4012|Social Work Practice in Mental Health and Trauma|1|Prerequisite: SOCW3006, SOCW3010, SOSS3008 and enrolment in a Social Work program. Or SOCW3010, SOSS3008 and enrolment in a Social Work/Law program||School of Social Sciences
+SOCW4013|Child and Family Welfare Practice|1|Prerequisite: SOCW3006, SOCW3010, SOSS3008 and enrolment in a Social Work program. Or SOCW3010, SOSS3008 and enrolment in a Social Work/Law program||School of Social Sciences
+SOCW4015|Honours Research Thesis|3|Prerequisite: 168 UOC overall, SOCW4003, SOCW4011, SOCW4012, SOCW4013, enrolment in a Social Work program and an overall WAM of 70. Corequisite: SOCW4018||School of Social Sciences
+SOCW4016|Social Work Honours Advanced Practice Portfolio|3|Prerequisite: 168 units of credit overall, including SOCW4003, SOCW4011, SOCW4012, and SOCW4013, and enrolment in Social Work program. Corequisite: SOCW4018||School of Social Sciences
+SOCW4017|Social Work Practice Level 4 Placement A|2|Prerequisite: SOCW4003, SOCW4012, SOCW4013 and enrolment in a Social Work program. Corequisite: SOCW4011. Excluded: SOCW4014.||School of Social Sciences
+SOCW4018|Social Work Practice Level 4 Placement B|3|Prerequisite: SOCW4003, SOCW4011, SOCW4012, SOCW4013 and enrolment in a Social Work program. Corequisite: SOCW4015 or SOCW4016. Excluded: SOCW4014.|12|School of Social Sciences
+SOSS1000|Policy and Society|12|||School of Social Sciences
+SOSS1001|Social Research and Society|3|||School of Social Sciences
+SOSS1510|Digital Cultures in Social Worlds|1|||School of Social Sciences
+SOSS2001|Qualitative Social Research|1|Prerequisite: SOSS1001||School of Social Sciences
+SOSS2002|Quantitative Social Research|2|Prerequisite: SOSS1001||School of Social Sciences
+SOSS2005|Politics and Policy|2|Prerequisite: 24 units of credit at Level 1 or 18 units of credit at Level 1 if enrolled in 4873 Social Sciences/Law||School of Social Sciences
+SOSS2008|Making Your Experience Count: Reflective Leadership and Professional Learning|23|||School of Social Sciences
+SOSS2510|Politics of Digital Governance|3|Prerequisite: 24 UOC overall||School of Social Sciences
+SOSS2822|Anti-Colonial Research Methods|2|Prerequisite: 24 units of credit overall or 18 units of credit if enrolled in 4873 Social Sciences/Law||School of Social Sciences
+SOSS3003|Policy Analysis|3|Prerequisite: 36 UOC overall, including SOSS1000. Excluded: Students in the Bachelor of Social Work (Honours) / Criminology & Criminal Justice double degree program.||School of Social Sciences
+SOSS3006|Social Sciences in the Workplace|23|Prerequisite: 96 UOC overall, including SOSS1000, SOSS2001, and enrolment in a Social Science/s or Social Research and Policy program.||School of Social Sciences
+SOSS3007|Evidence for Policy Making|2|Prerequisite: 36 units of credit overall, including SOSS1001||School of Social Sciences
+SOSS3008|Globalisation and Policy Making|3|Prerequisite: 36 UOC overall, including SOSS1000||School of Social Sciences
+SOSS3025|Social Sciences Internship|13|Prerequisite: 96 UOC overall. Students must have declared a major in Politics and International Relations, Global Development, or Sociology.||School of Social Sciences
+SOSS3510|Big Data and Society|2|Prerequisite: 48 UOC overall||School of Social Sciences
+SOSS3511|Lived Experience in Digital Worlds||Prerequisite: 48 UOC overall, including SOSS2510||School of Social Sciences
+SOSS3822|Anti-Colonial Research Methods in Crime and Justice|2|36 UOC overall including SOSS1001 and CRIM1010 and CRIM1011||School of Social Sciences
+SOSS4051|Social Science Honours|123|Prerequisite: Enrolment in 4529 Social Science (Honours)||School of Social Sciences
+SOSS4052|Social Science Honours|123|Prerequisite: Enrolment in 4529 Social Science (Honours)|12|School of Social Sciences
+SOSS4053|Social Science Honours|123|Prerequisite: Enrolment in 4529 Social Science (Honours)|18|School of Social Sciences
+SUSD0002|Building Ecology and Life Cycle Thinking|2|||School of Built Environment
+SUSD0003|Energy and the Built Environment|3|||School of Built Environment
+SUSD0010|Managing the Sustainable Built Environment|1|||School of Built Environment
+UDES0004|History and Theory of Urban Development and Design|1|||School of Built Environment
+UDES0009|Urban Landscape and Heritage|2|||School of Built Environment
+WADA1100|Public Relations and Advertising Foundations (Bengaluru)||||School of the Arts and Media
+WADA1102|Media, Culture and Everyday Life (Bengaluru)||||School of the Arts and Media
+WADA1103|Data in Our World (Bengaluru)||||School of the Arts and Media
+WADA1104|Engaging Audiences (Bengaluru)||||School of the Arts and Media
+WADA1105|News Fundamentals (Bengaluru)||||School of the Arts and Media
+WADA2100|Creative Advertising (Bengaluru)||Prerequisite: 24 units of credit overall||School of the Arts and Media
+WADA2102|Digital Analytics for Public Relations and Advertising (Bengaluru)||Prerequisite: 24 units of credit overall||School of the Arts and Media
+WADA2104|Corporate Communication (Bengaluru)||Prerequisite: 24 units of credit overall||School of the Arts and Media
+WADA2105|Transnational Media: Markets, Flows and Cultures (Bengaluru)||Prerequisite: 24 units of credit overall||School of the Arts and Media
+WADA2106|Media and Artificial Intelligence (Bengaluru)||24 units of credit overall||School of the Arts and Media
+WADA3100|Advertising in Action (Bengaluru)||Prerequisite: 48 UOC overall, including 6 UOC from level 2 Public Relations and Advertising courses||School of the Arts and Media
+WADA3102|Building Brands (Bengaluru)||Prerequisite: 48 UOC overall, including 6 UOC from level 2 Public Relations and Advertising courses||School of the Arts and Media
+WADA3105|Media Strategy and Implementation (Bengaluru)||Prerequisite: 48 UOC overall, including 6 UOC from Level 2 Public Relations and Advertising courses||School of the Arts and Media
+WADA3106|Issues and Crisis Communication (Bengaluru)||Prerequisite: 48 UOC overall, including 6 UOC from level 2 Public Relations and Advertising courses||School of the Arts and Media
+WADA3107|Professional Portfolio (Bengaluru)||Prerequisite: 48 UOC overall, including 6 UOC from level 2||School of the Arts and Media
+WADA3108|Media Power (Bengaluru)||Prerequisite: 48 UOC overall, including 6 UOC of level 2 courses||School of the Arts and Media

@@ -1,0 +1,252 @@
+# Degrees, majors and minors whose Handbook page doesn't add up by itself, as a person read them.
+# Under the page's code: "- line" is a line the script writes, "+ line" is what to write instead,
+# and "ok|flag" settles a flag. If UNSW changes the page, the reading is dropped and flagged.
+
+# The sentence above the lists asks for at least 18 UOC at Level 3, which the number box next to them contradicts.
+[3543]
+- elective|up to 6|Level 3 Economics course|COMM3000 ECON3101 ECON3104 ECON3106 ECON3107 ECON3110 ECON3116 ECON3121 ECON3123 ECON3124 ECON3125 ECON3127 ECON3202 ECON3203 ECON3206 ECON3208 ECON3209 ECON3210
++ elective|18 or more|Level 3 Economics course|COMM3000 ECON3101 ECON3104 ECON3106 ECON3107 ECON3110 ECON3116 ECON3121 ECON3123 ECON3124 ECON3125 ECON3127 ECON3202 ECON3203 ECON3206 ECON3208 ECON3209 ECON3210
+
+# The second set of lists is only for Commerce / Law, so it can't sit beside the first.
+[TABLC1]
+- elective|42 to 48|Taxation Electives|COMM1150 TABL2751 TABL2756 TABL2793 TABL3033 TABL3755 TABL3757 TABL3766 TABL4722
+- note|Taxation Course List for Commerce/Law (4733) Students: 48 UOC in all, from Taxation Electives; Work Integrated Learning and Final Year Synthesis Electives.
+- note|Taxation Course List for Commerce/Law (4733) Students: A major in Taxation consists of 48 UOC (8 courses) all of them elective for Commerce/Law candidates. The eight (8) courses are chosen from the list below. At least three (3) of the elective courses completed must be at level 3 (i.e. TABL3XXX) or level 4 (TABL4XXX). This is regardless of whether you are doing a single major or taking Taxation as a second major. Students enrolled in Program 4733 will not study TABL2741 (as this material is covered elsewhere in the 4733 program). Students who have already completed LAWS3751, will not study TABL2751 but will instead choose another TABL course from the list. Students may count ONE (6 UOC) of the Work Integrated Learning or any Final Year Synthesis course towards their Taxation major
++ note|In Commerce / Law (4733) there are no core courses. All 48 UOC are electives, from COMM1150 TABL2751 TABL2756 TABL2793 TABL3033 TABL3755 TABL3757 TABL3766 TABL4722, with up to 6 UOC of work integrated learning or final year synthesis courses. A major in Taxation consists of 48 UOC (8 courses) all of them elective for Commerce/Law candidates. The eight (8) courses are chosen from the list below. At least three (3) of the elective courses completed must be at level 3 (i.e. TABL3XXX) or level 4 (TABL4XXX). This is regardless of whether you are doing a single major or taking Taxation as a second major. Students enrolled in Program 4733 will not study TABL2741 (as this material is covered elsewhere in the 4733 program). Students who have already completed LAWS3751, will not study TABL2751 but will instead choose another TABL course from the list. Students may count ONE (6 UOC) of the Work Integrated Learning or any Final Year Synthesis course towards their Taxation major
+- note|The Handbook asks for 48 UOC but lists 96 UOC.
+ok|The Handbook asks for 48 UOC but lists 96 UOC.
+
+# Students who start at Advanced Level take the Advanced courses. Those who start higher take more at Professional Level.
+[FRENG1]
+- note|The Handbook asks for 48 UOC but lists 54 or more UOC.
+ok|The Handbook asks for 48 UOC but lists 54 or more UOC.
+
+# The rest is taken at the University of Sydney, as the notes say.
+[INDOA1]
+ok|The Handbook asks for 48 UOC but lists up to 24 UOC.
+
+# The rest is taken at the University of Sydney, as the notes say.
+[INDOC2]
+ok|The Handbook asks for 36 UOC but lists up to 12 UOC.
+
+# All of it is taken at the University of Sydney, as the notes say.
+[ITALB2]
+ok|The Handbook asks for 36 UOC but lists no courses.
+
+# One of each pair has 12 UOC, taken over two terms, so the lists do hold 18 UOC.
+[ASIABH]
+
+# One of each pair has 12 UOC, taken over two terms, so the lists do hold 18 UOC.
+[EUROBH]
+
+# One of the two has 12 UOC, taken over two terms, so the list does hold 18 UOC.
+[MDIADH]
+
+# The thesis courses are taken over several terms, so the list does hold 30 UOC.
+[ATSIAH]
+ok|Thesis Core Courses asks for 30 UOC but lists 18
+
+# The Handbook leaves one of the two choices without courses.
+[4523]
+- pick|6|One of the following|BEIL6000 BENV7307 BENV7504
++ pick|6|One of the following|BEIL6000 BENV7307 BENV7504
++ note|Prescribed Electives: 12 UOC, from two choices of 6 UOC. The Handbook lists courses for one of them only.
+ok|Prescribed Electives asks for 12 UOC but its lists hold 6
+
+# The other 12 UOC are a gap on the Handbook's own page.
+[3182]
+ok|The Handbook asks for 240 UOC but lists 228 UOC.
+
+# The 24 UOC are one of three options, and the coursework option has two parts.
+[3899]
+- elective|up to 12|Core Course|HLTH5001 PHRM5022
++ elective|0 or 12|Coursework: Core Course|HLTH5001 PHRM5022
+- elective|up to 12|Elective|CHEM4503 PHCM9050 PHCM9129 PHCM9440 PHCM9748 PHCM9788 PHCM9789 PHCM9790 PHCM9791
++ elective|0 or 12|Coursework: Elective|CHEM4503 PHCM9050 PHCM9129 PHCM9440 PHCM9748 PHCM9788 PHCM9789 PHCM9790 PHCM9791
+- elective|up to 24|International Experience / Specialised Placement|HLTH5001 PHRM5022 PHRM5031
++ elective|0 or 24|International Experience / Specialised Placement|HLTH5001 PHRM5022 PHRM5031
+- elective|up to 24|Research Project|HLTH5004
++ elective|0 or 24|Research Project|HLTH5004
+- note|Elective: Other electives can be taken subject to approval.
++ note|Coursework: Elective: Other electives can be taken subject to approval.
+- note|Coursework: choose one of these options: Core Course; Elective.
+- note|Level 5 Options: 24 UOC in all, from Core Course; Elective; International Experience / Specialised Placement; Research Project.
+ok|Level 5 Options asks for 24 UOC but its lists need 48
+
+# The other 48 UOC are a gap on the Handbook's own page.
+[4056]
+ok|The Handbook asks for 144 UOC but lists 96 UOC.
+
+# The other 12 UOC are a gap on the Handbook's own page.
+[4405]
+ok|The Handbook asks for 144 UOC but lists 132 UOC.
+
+# The other 36 UOC are a gap on the Handbook's own page.
+[4418]
+ok|The Handbook asks for 144 UOC but lists 108 UOC.
+
+# ZPEM1501 is for everyone, and then one of the two focuses.
+[AGOCE2]
+- elective|up to 6|Level 1 Core Course|ZPEM1501
++ core|6|Level 1 Core Course|ZPEM1501
+- elective|up to 6|Level 1 Core for Coastal focus|ZPEM1201 ZPEM1202
++ elective|0 or 6|Level 1 Core for Coastal focus|ZPEM1201 ZPEM1202
+- elective|up to 6|Level 1 Core for Deep Ocean focus|ZPEM1502
++ elective|0 or 6|Level 1 Core for Deep Ocean focus|ZPEM1502
+ok|Level 1 Core Courses asks for 12 UOC but its lists need 18
+
+# Both options hold the same number of units. Only one of them is taken, as the note says.
+[7001]
+ok|Physical Oceanography or Physics asks for 42 UOC but its lists need 60
+
+# Commerce, Economics and Information Systems are three streams, and each student takes one.
+[7004]
+- core|48|Integrated First Year Commerce Courses|DPBS1100 DPBS1110 DPBS1120 DPBS1140 DPBS1150 DPBS1170 DPBS1180 DPBS1190
++ elective|0 or 48|Commerce: Integrated First Year Commerce Courses|DPBS1100 DPBS1110 DPBS1120 DPBS1140 DPBS1150 DPBS1170 DPBS1180 DPBS1190
+- core|0|MyBCom|COMM0999 COMM1999
++ core|0|Commerce: MyBCom|COMM0999 COMM1999
+- core|18|Economics Core|DPBS1101 DPBS1102 DPBS1203
++ elective|0 or 18|Economics: Core|DPBS1101 DPBS1102 DPBS1203
+- core|30|Integrated First Year Commerce Courses|DPBS1120 DPBS1140 DPBS1170 DPBS1180 DPBS1190
++ elective|0 or 30|Economics: Integrated First Year Commerce Courses|DPBS1120 DPBS1140 DPBS1170 DPBS1180 DPBS1190
+- core|42|Information Systems Core|DPBS1001 DPBS1101 DPBS1203 DPBS1501 DPBS1602 DPBS1603 DPBS1609
++ elective|0 or 42|Information Systems: Core|DPBS1001 DPBS1101 DPBS1203 DPBS1501 DPBS1602 DPBS1603 DPBS1609
+- pick|6|Information Systems Electives|DPBS1002 DPBS1012 DPBS1511 DPBS1613 DPBS1710
++ elective|0 or 6|Information Systems: Electives|DPBS1002 DPBS1012 DPBS1511 DPBS1613 DPBS1710
++ note|Choose one stream: Commerce; Economics; Information Systems.
+- note|The Handbook asks for 54 UOC but lists 150 UOC.
+ok|The Handbook asks for 54 UOC but lists 150 UOC.
+
+# Five streams, and each student takes one.
+[7005]
+- core|30|Core Courses|DPHU1001 DPHU1002 DPHU1005 DPHU1007 DPHU1008
++ elective|0 or 30|Cinema Studies: Core|DPHU1001 DPHU1002 DPHU1005 DPHU1007 DPHU1008
+- elective|12|Elective Courses|DPHU1003 DPHU1004 DPHU1006
++ elective|0 or 12|Cinema Studies: Electives|DPHU1003 DPHU1004 DPHU1006
+- core|30|Core Courses|DPHU1001 DPHU1002 DPHU1003 DPHU1007 DPHU1008
++ elective|0 or 30|Communication and Journalism: Core|DPHU1001 DPHU1002 DPHU1003 DPHU1007 DPHU1008
+- elective|12|Elective Courses|DPHU1004 DPHU1005 DPHU1006
++ elective|0 or 12|Communication and Journalism: Electives|DPHU1004 DPHU1005 DPHU1006
+- core|24|Core Courses|DPHU1001 DPHU1002 DPHU1007 DPHU1008
++ elective|0 or 24|Media Studies: Core|DPHU1001 DPHU1002 DPHU1007 DPHU1008
+- elective|18|Elective Courses|DPHU1003 DPHU1004 DPHU1005 DPHU1006
++ elective|0 or 18|Media Studies: Electives|DPHU1003 DPHU1004 DPHU1005 DPHU1006
+- core|30|Core Courses|DPHU1001 DPHU1002 DPHU1004 DPHU1007 DPHU1008
++ elective|0 or 30|PR and Advertising: Core|DPHU1001 DPHU1002 DPHU1004 DPHU1007 DPHU1008
+- elective|12|Elective Courses|DPHU1003 DPHU1005 DPHU1006
++ elective|0 or 12|PR and Advertising: Electives|DPHU1003 DPHU1005 DPHU1006
+- core|30|Core Courses|DPHU1001 DPHU1002 DPHU1006 DPHU1007 DPHU1008
++ elective|0 or 30|Screen and Sound Production: Core|DPHU1001 DPHU1002 DPHU1006 DPHU1007 DPHU1008
+- elective|12|Elective Courses|DPHU1003 DPHU1004 DPHU1005
++ elective|0 or 12|Screen and Sound Production: Electives|DPHU1003 DPHU1004 DPHU1005
+- note|The Handbook asks for 48 UOC but lists 216 UOC.
+ok|The Handbook asks for 48 UOC but lists 216 UOC.
+
+# Each broadening discipline is one of many to choose from, so together they hold more than the 36 UOC.
+[3736]
+ok|Human Resource Management asks for 30 UOC but lists 24
+ok|Broadening Discipline Electives asks for 36 UOC but its lists need 252
+
+# CVEN4703 is the only course listed. The rest is a gap on the Handbook's own page.
+[ENGGC1]
+ok|Level 4 Courses asks for 12 UOC but lists 6
+
+# The two research options can stand in for discipline electives. Neither is needed.
+[FOODJH]
+- elective|up to 12|Research Option - 12 UOC|CEIC4951 CEIC4952 CEIC4953
++ elective|0 or 12|Research Option - 12 UOC|CEIC4951 CEIC4952 CEIC4953
+- elective|up to 18|Research Option - 18 UOC|CEIC4951 CEIC4952 CEIC4953 CEIC4954
++ elective|0 or 18|Research Option - 18 UOC|CEIC4951 CEIC4952 CEIC4953 CEIC4954
+ok|Discipline Electives asks for 18 UOC but its lists need 30
+
+# The research courses can stand in for discipline electives. They aren't needed.
+[FOODKH]
+- elective|up to 12|Research-based Discipline Electives|CEIC4951 CEIC4952 CEIC4953
++ elective|0 or 12|Research-based Discipline Electives|CEIC4951 CEIC4952 CEIC4953
+ok|Discipline Electives asks for 12 UOC from more lists than it has room for
+
+# The two GMAT courses are for everyone, with one of the three theses.
+[GMATDH]
+- elective|up to 24|Level 4 Core Courses|GMAT4150 GMAT4400
++ core|12|Level 4 Core Courses|GMAT4150 GMAT4400
+- elective|up to 12|Thesis|CVEN4050 CVEN4051
++ elective|0 or 12|Thesis|CVEN4050 CVEN4051
+- elective|up to 12|Research Thesis|CVEN4951 CVEN4952 CVEN4953
++ elective|0 or 12|Research Thesis|CVEN4951 CVEN4952 CVEN4953
+- elective|up to 24|Higher Honours Research Thesis|CVEN4961 CVEN4962 CVEN4963
++ elective|0 or 24|Higher Honours Research Thesis|CVEN4961 CVEN4962 CVEN4963
+- note|Level 4 Core Courses: 24 UOC in all, from Level 4 Core Courses; Thesis; Research Thesis; Higher Honours Research Thesis.
++ note|Level 4 Core Courses: choose one of these options: Thesis; Research Thesis; Higher Honours Research Thesis.
+- elective|18|Discipline Electives|AVIA2125 AVIA2225 CVEN2101 CVEN3401 CVEN3501 CVEN4206 CVEN4801 ENGG1400 ENGG3001 ENGG4060 ENGG4102 ENGG4103 GEOS3911 GMAT4220 PLAN7140
++ elective|6 or 18|Discipline Electives|AVIA2125 AVIA2225 CVEN2101 CVEN3401 CVEN3501 CVEN4206 CVEN4801 ENGG1400 ENGG3001 ENGG4060 ENGG4102 ENGG4103 GEOS3911 GMAT4220 PLAN7140
+ok|Level 4 Core Courses asks for 24 UOC but its lists need 60
+
+# The page asks for at least 18 UOC from each whole list, so no course in them is compulsory.
+[MTRNJ1]
+- elective|up to 18|Level 1 Core Courses|COMP1511 DESN1000 ELEC1111 ENGG1300 MMAN1130
++ elective|18 or more|Level 1 Core Courses|COMP1511 DESN1000 ELEC1111 ENGG1300 MMAN1130 MATH1131 MATH1141 MATH1231 MATH1241 PHYS1121 PHYS1131
+- elective|up to 6|One of the following|MATH1131 MATH1141
++ note|Level 1 Core Courses: only one of MATH1131, MATH1141 counts.
+- elective|up to 6|One of the following|MATH1231 MATH1241
++ note|Level 1 Core Courses: only one of MATH1231, MATH1241 counts.
+- elective|up to 6|One of the following|PHYS1121 PHYS1131
++ note|Level 1 Core Courses: only one of PHYS1121, PHYS1131 counts.
+- note|Level 1 Core Courses: 18 UOC in all, from Level 1 Core Courses.
+- pick|6|Level 2 Core Courses|COMP2521 DESN2000 ELEC2141 MATH2089 MMAN2300 MTRN2500
++ elective|18 or more|Level 2 Core Courses|COMP2521 DESN2000 ELEC2141 MATH2089 MMAN2300 MTRN2500 MATH2018 MATH2019 ENGG2400 ENGG2500 MMAN2700
+- pick|6|One of the following|MATH2018 MATH2019
++ note|Level 2 Core Courses: only one of MATH2018, MATH2019 counts.
+- pick|6|One of the following|ENGG2400 ENGG2500 MMAN2700
++ note|Level 2 Core Courses: only one of ENGG2400, ENGG2500, MMAN2700 counts.
+ok|Level 1 Core Courses asks for 18 UOC from more lists than it has room for
+
+# The other 12 UOC are General Education, which the page leaves out.
+[3181]
+ok|The Handbook asks for 144 UOC but lists 132 UOC.
+
+# Full-time students take NEUR4442 three times and part-time students NEUR4441 six times.
+[NEURBH]
+- pick|6|One of the following|NEUR4441 NEUR4442
++ pick|36|Research Project Courses|NEUR4441 NEUR4442
+ok|One of the following is a choice between courses of different sizes: 6, 12 UOC
+ok|Research Project Courses asks for 36 UOC but its lists hold 12
+
+# Any combination of the two courses, until 48 UOC are reached.
+[3999]
+- pick|48|Level 4 Honours|CHEM4508 CHEM4516
++ elective|48|Level 4 Honours|CHEM4508 CHEM4516
+
+# The page's own summary says what the 30 UOC may be.
+[7012]
+- note|30 UOC.
++ note|Disciplinary Component: 30 UOC of core or elective courses from one degree or major of Science, Engineering, or Medicine and Health.
++ note|This is only for students who are leaving another degree. Nobody starts in it.
+ok|The page asks for 30 UOC but lists nothing
+
+# Any combination of the two courses, until 48 UOC are reached.
+[CHEMFH]
+- pick|48|Core Courses|CHEM4508 CHEM4516
++ elective|48|Core Courses|CHEM4508 CHEM4516
+
+# The page lists only CVEN2002. The notes hold the rest of the rule.
+[MATHB2]
+- pick|6|One of the following|CVEN2002
++ elective|up to 6|Prescribed Electives|CVEN2002
++ note|Prescribed Electives: 24 UOC of mathematics courses in all.
+ok|Prescribed Electives asks for 24 UOC but its lists hold 6
+
+# MATH3611 has 6 UOC and MATH3570 has 3, which is why the total can be 3 UOC higher.
+[MATHV1]
+ok|One of the following is a choice between courses of different sizes: 3, 6 UOC
+
+# MATS4014 and MATS4015 are for everyone, with either the honours project or the honours thesis.
+[MATSM1]
+- elective|up to 12|Level 4 Core Courses|MATS4014 MATS4015
++ core|12|Level 4 Core Courses|MATS4014 MATS4015
+- elective|up to 12|Honours Project|MATS4025 MATS4026 MATS4027
++ elective|0 or 12|Honours Project|MATS4025 MATS4026 MATS4027
+- elective|up to 12|Honours Thesis|MATS4020 MATS4022
++ elective|0 or 12|Honours Thesis|MATS4020 MATS4022
+- note|Level 4 Core Courses: 24 UOC in all, from Level 4 Core Courses; Honours Project; Honours Thesis.
++ note|Level 4 Core Courses: choose one of these options: Honours Project; Honours Thesis.
+ok|Level 4 Core Courses asks for 24 UOC but its lists need 36

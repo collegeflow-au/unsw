@@ -1,0 +1,120 @@
+[AVIAC2] Aviation Data Analytics|Aviation Data Analytics|24
+core|12|Level 2 Core Courses|AVIA2601 AVIA2610
+core|12|Level 3 Core Courses|AVIA3601 AVIA3610
+
+[AVIAE2] Human Factors and Aviation Safety|Human Factors and Aviation Safety|24
+core|6|Level 2 Core Courses|AVIA2011
+core|18|Level 3 Core Courses|AVIA3011 AVIA3012 AVIA3013
+
+[AVIAF2] Drone Applications|Drone Applications|24
+core|12|Level 2 Core Courses|AVIA2125 AVIA2225
+core|6|Level 3 Core Course|AVIA3125
+pick|6|Prescribed Elective Courses|AVIA1401 AVIA2325 ENGG2600 ENGG3600 ENGG4600 GEOS2821 GMAT9600 MECH4770 MECH9325 MMAN4400
+
+[BIOCD2] Molecular Biology|Molecular Biology|42
+core|18|Core Courses|BABS1201 BABS2202 BIOC2201
+pick|6|One of the following|CHEM1011 CHEM1031
+pick|6|One of the following|CHEM1021 CHEM1041
+pick|6|One of the following|BIOC2101 BIOC2181
+pick|6|Prescribed Electives|MICR2011 BABS2204 BABS2264|only one of BABS2204, BABS2264 counts.
+note|Exclusions: Students completing a major offered by the School of Biotechnology and Biomolecular Science (ie Bioinformatics, Biotechnology, Genetics, Microbiology, or Molecular and Cell Biology) cannot complete this minor in Molecular Biology.
+
+[BIOSD2] Biology|Biology|42
+core|18|Core Courses|BABS1201 BIOS1101 BIOS1301
+elective|24|Prescribed Electives|BABS2204 BIOS2011 BIOS2031 BIOS2051 BIOS2061
+
+[BIOSI2] Biology and Biodiversity|Biology and Biodiversity|30
+core|6|Level 1 Core Courses|BIOS1101
+core|12|Level 2 Core Courses|BIOS3011 BIOS3171
+elective|12|Prescribed Elective Courses|BIOS2011 BIOS2031 BIOS2061 BIOS2500
+
+[BIOSM2] Ecology and Conservation|Ecology and Conservation|30
+core|12|Core Courses|BIOS1301 BIOS6671
+elective|18|Prescribed Elective Courses|BIOS2123 BIOS3123 BIOS6723 GEOS2711
+
+[CHEMD2] Chemistry|Chemistry|48
+pick|6|One of the following|CHEM1011 CHEM1031
+pick|6|One of the following|CHEM1021 CHEM1041
+pick|6|One of the following|MATH1031 MATH1131 MATH1141
+pick|6|One of the following|MATH1041 MATH1231 MATH1241
+core|6|Level 2 Core Course|CHEM2041
+elective|18|Level 2/3 Prescribed Electives|CHEM2011 CHEM2021 CHEM2031 CHEM2041 CHEM2051 CHEM2521 CHEM2701 CHEM2832 CHEM2901 CHEM2921 CHEM2999 CHEM3011 CHEM3021 CHEM3031 CHEM3041 CHEM3051 CHEM3061 CHEM3071 CHEM3199 CHEM3299 CHEM3998
+
+[CLIMA2] Climate Science|Climate Science|42
+core|30|Core Courses|CLIM2001 CLIM3001 GEOS1701 GEOS2711 MSCI3001
+pick|6|One of the following|PHYS1111 PHYS1121 PHYS1131 PHYS1141
+pick|6|One of the following|MATH1011 MATH1031 MATH1041 MATH1131 MATH1141 MATH1151
+
+[CLIMB2] Climate Systems Science|Climate Systems Science|24
+elective|24|Prescribed Elective Courses|CLIM1001 CLIM2001 CLIM2002 CLIM3001 GEOS2241 MSCI3001|Please note: CLIM2001 and CLIM3001 courses require the following prerequisites: PHYS1111 or PHYS1121 or PHYS1131 or DPST1023 or PHYS1141 or PHYS1211 and MATH1011 or MATH1031 or MATH1131 or DPST1013 or MATH1141 or MATH1151
+
+[GEOGH2] Physical Geography|Physical Geography|36
+core|12|Core Courses|GEOS1211 GEOS1701
+elective|12|Prescribed Electives List A|GEOS2711 GEOS2721 GEOS2821
+elective|12|Prescribed Electives List B|GEOS3761 GEOS3821 GEOS3911 GEOS3922
+
+[GEOGS2] Geography|Geography|36
+core|6|Level 1 Core Course|GEOS1701
+elective|12|Level 2 Prescribed Electives|GEOS2711 GEOS2721
+elective|18|Level 3 Prescribed Electives|GEOS3761 GEOS3821 GEOS3911 GEOS3922
+
+[GEOLF2] Geology|Geology|36
+core|36|Core Courses|GEOS1111 GEOS1211 GEOS2131 GEOS2181 GEOS3141 GEOS3171
+
+[MATHB2] Mathematics for Engineers|Mathematics for Engineers|24
+elective|up to 6|Prescribed Electives|CVEN2002|24 UOC of mathematics courses in all.
+note|Minimum Maths Level 2 UOC: Students Must Complete A Minimum Of 12 UOC Of The Following Courses. For The Purpose Of This Minor One Of CVEN2002 Or CVEN2702 Will Count As A Level 2 Mathematics Course Where This Course Is Required In The Student's Chosen Engineering Major. Any Level 2 Mathematics (MATH) Course One Of The Following: (CVEN2002 - Civil and Environmental Engineering Computations OR CVEN2702 - Engineering Computations for Environmental Engineers)
+note|Exclusions: Only students enrolled concurrently in both a Bachelor of Arts and Bachelor of Engineering (Honours) program may take this minor.
+
+[MATHC2] Mathematics|Mathematics|36
+pick|6|One of the following|MATH1131 MATH1141
+pick|6|One of the following|MATH1231 MATH1241
+elective|24 or more|Mathematics Electives|MATH2011 MATH2019 MATH2069 MATH2089 MATH2099 MATH2111 MATH2121 MATH2221 MATH2241 MATH2301 MATH2400 MATH2501 MATH2521 MATH2601 MATH2621 MATH2701 MATH3041 MATH3051 MATH3101 MATH3121 MATH3161 MATH3171 MATH3201 MATH3261 MATH3311 MATH3371 MATH3411 MATH3431 MATH3511 MATH3531 MATH3560 MATH3570 MATH3611 MATH3701 MATH3711 MATH6781|Please Note: Students must complete a minimum of 6 UOC of either any Level 3 or Level 6 MATH6781 Biomathematics course as listed below. Students must complete a minimum of 6 UOC of the following courses. any level 3 Mathematics (MATH) course any level 6 Mathematics (MATH) course
+
+[MATHD2] Statistics|Statistics|36
+pick|6|One of the following|MATH1131 MATH1141
+pick|6|One of the following|MATH1231 MATH1241
+elective|18|Level 2/3 Prescribed Statistics Electives|MATH2801 MATH2831 MATH2859 MATH2871 MATH2901 MATH2931 MATH3801 MATH3811 MATH3821 MATH3831 MATH3841 MATH3856 MATH3871 MATH3901 MATH3911 MATH5805 MATH5806 MATH5816 MATH5825 MATH5835 MATH5836 MATH5845 MATH5846 MATH5856 MATH5885 MATH5895 MATH5905 MATH5906 MATH5945 MATH5960 MATH5965 MATH5975 MATH5985
+pick|6|Level 3 or Higher Prescribed Statistics Electives|MATH3801 MATH3811 MATH3821 MATH3831 MATH3841 MATH3856 MATH3871 MATH3901 MATH3911 MATH5805 MATH5806 MATH5816 MATH5825 MATH5826 MATH5835 MATH5836 MATH5845 MATH5846 MATH5855 MATH5856 MATH5868 MATH5885 MATH5895 MATH5901 MATH5905 MATH5906 MATH5916 MATH5925 MATH5945 MATH5960 MATH5965 MATH5975 MATH5985
+
+[MATHG2] Data Analysis|Data Analysis|36
+core|6|Level 1 Core Courses|DATA1001
+pick|6|One of the following|COMP1511 ECON1101 MATH1131 MATH1141 MATH1231 MATH1241
+elective|24|Prescribed Elective Courses|BEES3041 COMM2501 COMP2521 COMP3311 COMP9313 COMP9417 ECON2206 ECON3210 MATH2501 MATH2601 MATH2801 MATH2831 MATH2871 MATH2901 MATH2931 MATH3821 MATH3856 MATH3871|Please note: when taking the 12 UOC students must take at least 6 UOC at level 3 or above; at least two different course codes at level 2 or above; at least 12 UOC at level 2 or above not counted as part of another Major or Minor.
+note|Information Rule: The following is offered as guidance for selecting Prescribed Electives to align to areas of Data Analysis focus within the Minor: • Commerce focus: MATH1131 or MATH1141, COMM2501, COMM2822, COMM3050 • Computational focus: COMP1521, COMP2521, any other COMP in the list • Economics focus: ECON1101, ECON2206, ECON3210 • Maths focus for Students not completing a Maths or Statistics major: MATH1231, MATH2501/2601, MATH2801/2901, MATH3871 or MATH3856 • Statistics focus for Students not completing a Maths or Statistics major: MATH1231, MATH2801/MATH2901, MATH2831/MATH2931, MATH3821 or MATH3871 or MATH3856.
+
+[MSCIH2] Marine Science|Marine Science|36
+core|30|Core Courses|BIOS1101 BIOS2011 BIOS2091 MSCI1001 MSCI3001
+pick|6|One of the following|MATH1041 MATH1131 MATH1141
+
+[MSCIK2] Marine and Coastal Science|Marine and Coastal Science|24
+core|18|Core Courses|BIOS2091 BIOS3081 MSCI1001
+pick|6|Prescribed Elective Courses|GEOS3922 MSCI3001
+
+[PHYSC2] Physics|Physics|48
+pick|6|One of the following|PHYS1121 PHYS1131 PHYS1141
+pick|6|One of the following|PHYS1221 PHYS1231 PHYS1241
+pick|6|One of the following|MATH1131 MATH1141
+pick|6|One of the following|MATH1231 MATH1241
+core|6|Level 2 Core Courses|PHYS2111
+elective|18|Prescribed Electives|MATH2069 PHYS2113 PHYS2114 PHYS2801 PHYS3111 PHYS3113 PHYS3114 PHYS3115 PHYS3116 PHYS3118
+
+[PHYSI2] Astronomy|Astronomy|48
+pick|6|One of the following|MATH1131 MATH1141
+pick|6|One of the following|MATH1231 MATH1241
+pick|6|One of the following|PHYS1121 PHYS1131 PHYS1141
+pick|6|One of the following|PHYS1221 PHYS1231 PHYS1241
+core|12|Level 2 Core Courses|PHYS2116 PHYS3116
+pick|6|One of the following|PHYS4200 SCIF2001
+pick|6|Prescribed Elective Courses|BEES6741 CHEM2701 COMP2041 MATH2089 MATH3871 PHYS3114 PHYS3115
+note|Course Information Rule: Please note : PHYS1116 is a recommended elective for this Minor.
+
+[PSYCM2] Psychology|Psychology|36
+core|18|Level 1 Core Courses|PSYC1001 PSYC1011 PSYC1111|All three Level 1 core courses must be completed with a pass grade before students can progress to courses from the Prescribed Elective list.
+elective|18|Prescribed Elective|PSYC2001 PSYC2061 PSYC2071 PSYC2081 PSYC2101
+
+[SCIFC2] Professional Workplace Practice|Professional Workplace Practice|24
+core|6|Core Courses|SCIF2002
+pick|6|One of the following|BABS3199 BEES3199 CHEM3199 MATH3599 MATS3199 PHYS3199 PSYC3199 SCIF3199
+pick|6|Data Analysis and Communication|BEES2041 BEES6800
+pick|6|Science in Context|BABS3071 MATS3007 SCIF3000 SOMS3050

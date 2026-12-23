@@ -1,0 +1,11 @@
+[4519] Arts (Honours)|48
+4519|Specialisation Requirements|1-1|ATSIAH
+
+[6114] University Preparation Program|48
+6114|Specialisation Requirements|1-1|REGZA1 REGZB1 REGZC1 REGZH1
+
+[7016] Humanities|48
+7016|Specialisation Requirements|1-1|HUMSA1 HUMSC1
+
+[7019] Indigenous Preparatory Program|12
+7019

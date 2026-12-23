@@ -1,0 +1,102 @@
+MATH1031|Mathematics for Life Sciences|13|||
+MATH1041|Statistics for Life and Social Sciences|123|||
+MATH1081|Discrete Mathematics|123|||
+MATH1131|Mathematics 1A|123|||
+MATH1141|Higher Mathematics 1A|13|||
+MATH1231|Mathematics 1B|123|Prerequisite: MATH1131 or MATH1141 or DPST1013||
+MATH1241|Higher Mathematics 1B|12|Prerequisite: MATH1131 (CR) or MATH1141 (CR) or DPST1013 (CR)||
+MATH2011|Several Variable Calculus|1|Prerequisite: MATH1231 or MATH1241 or MATH1251 or DPST1014||
+MATH2069|Mathematics 2A|3|Prerequisite: MATH1231 or MATH1241 or MATH1251 or DPST1014||
+MATH2089|Numerical Methods and Statistics|13|Prerequisite: MATH1231 or MATH1241 or MATH1251 or DPST1014||
+MATH2111|Higher Several Variable Calculus|1|Prerequisite: MATH1231 or MATH1241 or MATH1251 or DPST1014 each with a mark of at least 70||
+MATH2121|Theory and Applications of Differential Equations|2|Prerequisite: MATH1231 or MATH1241 or MATH1251 or DPST1014||
+MATH2221|Higher Theory and Applications of Differential Equations|2|Prerequisite: MATH1231 or MATH1241 or MATH1251 or DPST1014, each with a mark of 70 or higher.||
+MATH2241|Introduction to Atmosphere and Ocean Dynamics|1|Prerequisite: MATH1231 or DPST1014 or MATH1241 or MATH1251||
+MATH2301|Mathematical Computing|1|Prerequisite: MATH1031(CR) or MATH1231 or MATH1241 or MATH1251 or DPST1014||
+MATH2400|Finite Mathematics|2|Prerequisite: MATH1081 or MATH1231 or DPST1014 or MATH1241 or MATH1251|3|
+MATH2501|Linear Algebra|2|Prerequisite: MATH1231 or MATH1241 or MATH1251 or DPST1014||
+MATH2521|Complex Analysis|3|Prerequisite: MATH1231 or MATH1241 or MATH1251 or DPST1014||
+MATH2601|Higher Linear Algebra|2|Prerequisite: MATH1231 or MATH1241 or MATH1251 or DPST1014, each with a mark of 70 or higher||
+MATH2621|Higher Complex Analysis|3|Prerequisite: MATH1231 or MATH1241 or MATH1251 or DPST1014 each with a mark of at least 70||
+MATH2701|Abstract Algebra and Fundamental Analysis|3|Prerequisite: MATH1231 or DPST1014 or MATH1241 or MATH1251 with at least a CR, enrolment in an advanced maths or advanced science program||
+MATH2801|Theory of Statistics|2|Prerequisite: MATH1231 or MATH1241 or MATH1251 or DPST1014||
+MATH2831|Linear Models|3|Prerequisite: MATH2801 or MATH2901.||
+MATH2859|Probability, Statistics and Information|2|Prerequisite: MATH1231 or MATH1241 or MATH1251 or DPST1014|3|
+MATH2871|Data Management for Statistical Analysis|1|Prerequisite: MATH1041 or ECON1203 or PSY2001 or MATH1231 or MATH1241 or MATH1251 or DPST1014 or equivalent||
+MATH2901|Higher Theory of Statistics|2|Prerequisite: MATH1231 or MATH1241 or MATH1251 or DPST1014||
+MATH2931|Higher Linear Models|3|Prerequisite: MATH2901 or MATH2801(DN)||
+MATH3000|Mathematics/Statistics Project|S123|Prerequisite: 12 units of credit in Level 2 Maths courses.|3|
+MATH3001|Mathematics/Statistics Project|S123|Prerequisite: 12 units of credit in Level 2 Maths courses.||
+MATH3041|Mathematical Modelling for Real World Systems|2|Prerequisite: 12 units of credit in Level 2 Maths courses.||
+MATH3051|Applied Real and Functional Analysis|3|Prerequisite: 12UOC of second year mathematics courses, including MATH2011 or MATH2111 or MATH2069(DN).||
+MATH3101|Computational Mathematics for Science and Engineering|2|Prerequisite: 12 units of credit in Level 2 Math courses including (MATH2011 or MATH2111) and (MATH2121 or MATH2221) or (both MATH2019(DN) and MATH2089) or (both MATH2069(CR) and MATH2099)||
+MATH3121|Mathematical Methods and Partial Differential Equations|1|Prerequisite: 12 units of credit in Level 2 Mathematics courses including (MATH2011 or MATH2111) and (MATH2121 or MATH2221) or (both MATH2019 (DN) and MATH2089) or both (MATH2069 (DN) and MATH2099)||
+MATH3161|Optimization|1|Prerequisite: 12 units of credit in Level 2 Mathematics courses including MATH2011 or MATH2111 or MATH2510, and MATH2501 or MATH2601, or both MATH2019(DN) and MATH2089, or both MATH2069(CR) and MATH2099.||
+MATH3171|Linear and Discrete Optimization Modelling|3|(1) [MATH2011 or MATH2111] and [MATH2501 or MATH2601]; or (2) both MATH2069 (CR) and MATH2099 ; or (3) both [MATH2018 or MATH2019] (DN) and MATH2089 .||
+MATH3191|Mathematical Optimization for Data Science||12 Units of Credit of Level 2 MATH courses, which must include MATH2011 or MATH2111or MATH2018(DN) or MATH2019(DN)||
+MATH3201|Dynamical Systems and Chaos|3|Prerequisite: (MATH2501 or MATH2601 or MATH2089 or MATH2099) and (MATH2011 or MATH2111 or MATH2018 (DN) or MATH2019 (DN) or MATH2069 (CR) or MATH2121 or MATH2221)||
+MATH3261|Fluids, Oceans and Climate|3|Prerequisite: 12 units of credit in Level 2 Math courses including (MATH2011 or MATH2111) or (MATH2121 or MATH2221) or (both MATH2019 (DN) and MATH2089) or (both MATH2069 (DN) and MATH2099)||
+MATH3311|Computational Mathematics for Finance|2|Prerequisite: (MATH2121 or MATH2221 or MATH2111) and (MATH2501 or MATH2601) and (MATH2801 or MATH2901 or MATH2871)||
+MATH3361|Stochastic Differential Equations: Theory, Applications, and Numerical Methods|3|Prerequisite: MATH2011 or MATH2111 or MATH2018 (DN) or MATH2019(DN) or MATH2069(DN) and MATH2801 or MATH2901 or MATH2089(DN) or MATH2099(DN)||
+MATH3371|Numerical Linear Algebra|1|Prerequisite: MATH2501 or MATH2601 or MATH2019(DN) or MATH2099 (CR).||
+MATH3411|Information, Codes and Ciphers|3|Prerequisites: MATH1081 or MATH1231(CR) or DPST1014 (CR) or MATH1241(CR) or MATH1251(CR) or MATH2099.||
+MATH3431|Number Theory|1|Prerequisites: 12 units of credit in Level II Math courses||
+MATH3511|Transformations, Groups and Geometry|3|Prerequisite: 12 units of credit in Level 2 Math courses||
+MATH3531|Topology and Differential Geometry||Prerequisite: 12 units of credit in Level 2 Math courses including MATH2011 or MATH2111 or MATH2069.||
+MATH3560|History of Mathematics|1|Prerequisite: 6 units of credit in Level 2 Math courses.|3|
+MATH3570|Foundations of Calculus|1|Prerequisite: 12 units of credit in Level 2 Math courses.|3|
+MATH3611|Higher Analysis|2|Prerequisite: 12 units of credit of Level 2 Mathematics courses with an average mark of at least 70 or higher, including MATH2111 or MATH2011 (Credit), or permission from Head of Department.||
+MATH3701|Higher Topology and Differential Geometry|3|Prerequisite: 12 UOC of Level 2 Mathematics with an average mark of at least 70, including MATH2111 or MATH2011 (CR) or MATH2510 (CR) and MATH2601 or MATH2501 (CR), or permission from Head of Department.||
+MATH3711|Higher Algebra|1|Prerequisite: 12 UOC of Level 2 Mathematics with an average mark of at least 70, including MATH2601 or MATH2501 (CR), or permission from the Head of Department.||
+MATH3801|Probability and Stochastic Processes|1|Prerequisite: (MATH2501 or MATH2601) and (MATH2011 or MATH2111) and (MATH2801 or MATH2901)||
+MATH3811|Statistical Inference|1|Prerequisite: MATH2831 or MATH2931.||
+MATH3821|Statistical Modelling and Computing|2|Prerequisite: MATH2831 or MATH2931||
+MATH3831|Statistical Methods in Social and Market Research|2|Prerequisite: MATH2801 or MATH2901.||
+MATH3841|Statistical Analysis of Dependent Data|2|Prerequisite: MATH3811 or MATH3911.||
+MATH3852|Experimental Design and Causal Inference|3|Prerequisite: MATH2801 OR MATH2901||
+MATH3856|Introduction to Data and Machine Learning|3|Prerequisite: MATH2801 or MATH2901||
+MATH3871|Bayesian Inference and Computation|3|Prerequisite: MATH2801 or MATH2901||
+MATH3881|Statistical Machine Learning|2|Pre-requisites: MATH2801 or MATH2901||
+MATH3901|Higher Probability and Stochastic Processes|1|Prerequisite: (MATH2901 or MATH2801(DN)) and (MATH2501 or MATH2601) and (MATH2011 or MATH2111)||
+MATH3911|Higher Statistical Inference|1|Prerequisite: MATH2931 or MATH2831(DN).||
+MATH3945|Categorical Data Analysis||||
+MATH4001|Mathematics and Statistics Honours Thesis|123|Prerequisite: Enrolled in MATH Honours stream||
+MATH6781|Biomathematics|2|Prerequisite: 12 units of credit in Level 2 Mathematics courses including: MATH2121 or MATH2221 or both MATH2019 and MATH2089 or both MATH2069 and MATH2099||
+RISK2001|Fundamentals of Risk and Risk Management|1|Prerequisite: (ECON1101 or COMM1100) and (ACCT1501 or COMM1140 or COMM1240)||
+RISK2002|Risk Analytics||Prerequisite: (COMM1140 or COMM1240 or ACCT1501) and (COMM1190 or ECON1203 or RISK2001)||
+RISK3005|Climate Risk Management|2|Prerequisite: RISK2001 or (ACTL1101 and COMM2501) or completed at least 84 UOC and enrolled in a Commerce Program||
+MGMT2001|Managing Innovation and Organisational Change|1|Prerequisite: MGMT1001 or COMM1170 or COMM1100 or COMM1120||
+MGMT2002|Managing Business Communication|23|||
+MGMT2004|Managing Organisational Behaviour|13|Prerequisite: MGMT1001 or COMM1170 or COMM1100 or COMM1120 or COMM1900||
+MGMT2005|Managing Myself and Others in an AI-Enabled Workplace|3|||
+MGMT2010|Innovation and Entrepreneurship|13|||
+MGMT2101|International Business and Multinational Operations|1|Prerequisite or corequisite: MGMT1101 or COMM1150 or COMM1900 or ECON1102.||
+MGMT2102|Managing Across Cultures|13|Prerequisite: 48 UOC||
+MGMT2106|Comparative Management Systems|2|||
+MGMT2705|Industrial Relations|2|||
+MGMT2718|Human Resource Management|2|Prerequisite or Corequisite: MGMT1001 OR MGMT1101 OR MGMT1002/MGMT2004 OR COMM1100 OR COMM1150 OR COMM1170||
+MGMT2721|Managing People|3|||
+MGMT2725|Career Management|12|||
+MGMT2726|Business Ethics and Sustainability|3|||
+MGMT3004|Solving Complex Strategy and Policy Problems|1|Completion of 96 UOC and in good standing.||
+MGMT3101|International Business Strategy|2|Prerequisite: MGMT2001 or MGMT2101||
+MGMT3102|Asia-Pacific Business|2|Prerequisite: MGMT1101or COMM1150||
+MGMT3701|Regulating Work and Employment|3|Prerequisite: MGMT1001 or COMM1100 or COMM1170 or COMM1120 or MGMT2718 or COMM1900||
+MGMT3702|International Human Resource Management|3|Prerequisite: MGMT2101 or MGMT2718||
+MGMT3720|Sustainable and Inclusive HR|3|||
+MGMT3721|Negotiation Skills|23|||
+MGMT3724|Strategic Human Resource Management|3|Prerequisite: MGMT2718||
+MGMT3728|Managing Pay and Performance|2|Prerequisite or Corequisite: MGMT2718||
+MGMT3729|Managing Training and Development|3|Prerequisite: MGMT2718||
+TABL2710|Business and the Law|2|Must not be enrolled in Law single and dual programs and completion of 18UOC||
+TABL2721|Business Law in Action||Prerequisite: LEGT1710 or TABL1710 or TABL2710||
+TABL2731|Competition and Consumer Law||Prerequisite: LEGT1710 or TABL1710 or TABL2710 or 12 UOC offered by the UNSW Business School.||
+TABL2756|International Tax|2|Prerequisite: LEGT1710 or TABL1710 or TABL2710 or LAWS1052 or JURD7152||
+TABL2793|Environmental Sustainability and Taxation|S|||
+TABL3333|UNSW Tax and Business Advisory Clinic: Advanced|123|Prerequisite: TABL3033 and 65+ WAM and Good Academic Standing.||
+TABL3741|Insolvency Law||Prerequisite: LEGT1710 or TABL1710 or TABL2710||
+TABL3755|Advanced Tax Law|1|Prerequisite: LEGT2751 or TABL2751 or LAWS3751||
+TABL3757|Corporate Tax Strategy|3|Prerequisite: LEGT2751 or TABL2751 or LAWS3751||
+TABL3761|Law of Banking and Finance||Prerequisite: LEGT1710 or TABL1710 or TABL2710 or 12 UOC offered by the UNSW Business School.||
+TABL3766|Tax Analytics|3|Prerequisite: TABL2751 or LAWS3751||
+TABL3781|Intellectual Property for Business||Prerequisite: LEGT1710 or TABL1710 or TABL2710 Excluded: TABL3771||

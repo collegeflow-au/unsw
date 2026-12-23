@@ -1,0 +1,380 @@
+[ARTHB2] Art History and Theory|Art History and Theory|36
+core|12|Core Courses|DART1300 DART1301
+elective|12|Level 1 and 2 Prescribed Electives|DART1300 DART1301 DART1302 DART1310 DART1340 DART1350 DART1351 DART2310 DART2311 DART2320 DART2321 DART2331 DART2341
+elective|12|Level 3 Prescribed Electives|DART3310 DART3320 DART3321 DART3330 DART3331 DART3340 DART3341 DART3342
+
+[ASIAB2] Asian Studies|Asian Studies|36
+core|12|Level 1 Core Courses|ARTS1210 ARTS1211
+elective|12|Level 2 Prescribed Electives|ARTS2211 ARTS2212 ARTS2213 ARTS2363 ARTS2455 ARTS2458 ARTS2464 ARTS2466 ARTS2633 ARTS2639 ARTS2662 ARTS2663 ARTS2815 ARTS2908 ARTS2909 DART2311
+elective|12|Level 3 Prescribed Electives|ARTS3216 ARTS3217 ARTS3218 ARTS3220 ARTS3639 ARTS3640
+
+[AUSTB2] Australian Studies|Australian Studies|36
+elective|6 or more|Level 1 Prescribed Electives|ARTS1190 ARTS1211
+elective|12 or more|Level 2 Prescribed Electives|ARTS2031 ARTS2062 ARTS2201 ARTS2270 ARTS2271 ARTS2331 SOSS2822 ARTS2845 ARTS2870 ATSI2004 ATSI2012 BEES6601 GEOS2711 PLAN2122
+elective|12 or more|Level 3 Prescribed Electives|ARTS3292 ARTS3814 ARTS3874 ATSI3017
+note|Arts/Education (Secondary) Students: The minor in Australian Studies can be combined with a major in History as preparation for a double first teaching specialisation.
+
+[BENVE2] Design Robotics|Design Robotics|24
+elective|24|Electives|BENV0014 BENV0015 BENV2001 BENV2260 BENV2270 BENV2522|Note: While there are no prerequisites, students are strongly recommended to take BENV0014 and BENV2001 prior to enrolling in the other listed courses.
+
+[BLDGA2] Construction Management and Property|Construction Management and Property|24
+core|24|Core Courses|BLDG1011 BLDG1013 BLDG1024 BLDG2012|Students choosing to undertake a Construction Management and Property minor must take 24 UOC from the following list.
+
+[CHINE2] Chinese Studies|Chinese Studies|36
+elective|up to 42|Professional Course List|ARTS3452 ARTS3453 ARTS3454 ARTS3455 ARTS3456 ARTS3460 ARTS3463
+elective|up to 78|Contextual Course List|ARTS2213 ARTS2453 ARTS2455 ARTS2457 ARTS2458 ARTS2464 ARTS2465 ARTS2466 ARTS2908 ARTS3216 ARTS3217 ARTS3330 ARTS3461
+note|Chinese 1 Commencement: For students who commence at Chinese 1, you must complete 36 UOC of the following courses.
+note|Chinese 2 Commencement: For students who commence at Chinese 2, you must complete 36 UOC of the following courses.
+note|Chinese 3 Commencement: For students who commence at Chinese 3, you must complete 36 UOC of the following courses.
+note|Chinese 4 Commencement: For students who commence at Chinese 4, you must complete 36 UOC of the following courses.
+note|If you are admitted in your first year of study to ARTS2450 or higher on the grounds of your ability and/or previous study, such courses will be counted as entry level courses in terms of your degree requirements.
+
+[CHINF2] Advanced Chinese Studies|Advanced Chinese Studies|36
+elective|up to 30|Professional Course List|ARTS3454 ARTS3455 ARTS3456 ARTS3460 ARTS3463
+elective|up to 78|Contextual Course List|ARTS2213 ARTS2453 ARTS2455 ARTS2457 ARTS2458 ARTS2464 ARTS2465 ARTS2466 ARTS2908 ARTS3216 ARTS3217 ARTS3330 ARTS3461
+note|Chinese 5 Commencement: For students who commence at Chinese 5, you must complete 36 UOC of the following courses.
+note|Chinese 6 Commencement: For students who commence at Chinese 6, you must complete 36 UOC of the following courses.
+note|Chinese 7 Commencement: For students who commence at Chinese 7, you must complete 36 UOC of the following courses.
+note|Chinese 8 Commencement: For students who commence at Chinese 8, you must complete 36 UOC of the following courses.
+note|Expert Commencement: For students who commence at Expert Level Chinese, you must complete 36 UOC of the following courses.
+note|If you are admitted in your first year of study to ARTS2450 or higher on the grounds of your ability and/or previous study, such courses will be counted as entry level courses in terms of your degree requirements.
+
+[CODEA2] Computational Design|Computational Design|24
+elective|up to 24|Option 1|BENV1012 CODE1231 CODE1240 CODE2121 CODE2132
+elective|up to 24|Option 2|BENV1012 CODE1161 CODE1231 CODE1240 CODE2250
+elective|up to 24|Recommended Option for INTA students|CODE1161 CODE1240 CODE2121 CODE2132
+note|Core Courses: 24 UOC in all, from Option 1; Option 2; Recommended Option for INTA students.
+note|Core Courses: You must complete 24 UOC of courses under one of the following options. The sequence is the recommended order of completion. Please note the prerequisites for each course before enrolling in these minor sequences.
+
+[COMDF2] Global Development|Global Development|36
+core|12|Level 1 Core Courses|ARTS1750 ARTS1753
+elective|12|Level 2 Prescribed Electives|ARTS2751 ARTS2752 ARTS2754 ARTS2755 ATSI2017
+elective|12|Level 3 Prescribed Electives|ARTS3750 ARTS3755 ARTS3756
+note|Arts/Education (Secondary) Students: The minor in Global Development must not be taken as it is not an approved teaching specialisation.
+
+[CRWTA2] Creative Writing|Creative Writing|36
+core|12|Level 1 Core Course|ARTS1009 ARTS1011
+core|6|Level 2 Core Course|ARTS2019
+pick|6|Level 2 Prescribed Electives|ARTS2021 ARTS2022 ARTS2031 ARTS2033 ARTS2040 ARTS2042 ARTS2066 ARTS2120
+elective|12|Level 3 Prescribed Electives|ARTS3015 ARTS3022 ARTS3023 ARTS3025 ARTS3040|You must take 12 UOC of the following courses, including either ARTS3023 or ARTS3025.
+note|Arts/Education (Secondary) Students: The minor in Creative Writing can be combined with a major in English as preparation for a double first teaching specialisation.
+
+[DARTC2] Animation and Moving Image|Animation and Moving Image|36
+elective|up to 18|Animation|DART1210 DART2210 DART2211
+elective|up to 18|Visual Effects|DART1220 DART2220 DART2221
+elective|up to 18|Moving Image|DART1230 DART2230 DART2231
+elective|up to 18|Sound|DART1240 DART2240 DART2241
+elective|up to 18|3D Visualisation|DDES1110 DDES2110 DDES2111
+elective|18|Disciplinary Studio Electives|DART1200 DART1201 DART1210 DART1211 DART1220 DART1230 DART1240 DART1260 DART1270 DART2210 DART2211 DART2212 DART2213 DART2220 DART2221 DART2230 DART2231 DART2240 DART2241 DART2251 DART2252 DART2260 DART2261 DART2270 DART2271 DART3200 DART3201 DART3203
+note|Disciplinary Studios: 18 UOC in all, from Animation; Visual Effects; Moving Image; Sound; 3D Visualisation.
+note|Disciplinary Studios: You must take at least one sequence (18 UOC) in an approved disciplinary studio area, as set out below.
+
+[DARTE2] Visual Arts|Visual Arts|36
+elective|up to 18|Drawing|DART1110 DART2110 DART3110
+elective|up to 18|Painting|DART1120 DART2120 DART3120
+elective|up to 18|Photography|DART1130 DART2130 DART3130
+elective|up to 18|Printmaking|DART1140 DART2140 DART3140
+elective|up to 18|Sculpture|DART1150 DART2150 DART3150
+elective|up to 18|Moving Image|DART1230 DART2230 DART2231
+elective|18|Disciplinary Studio Electives|DART1100 DART1101 DART1110 DART1111 DART1120 DART1121 DART1130 DART1131 DART1140 DART1141 DART1142 DART1150 DART1151 DART1191 DART1192 DART2100 DART2101 DART2110 DART2120 DART2130 DART2140 DART2150 DART2151 DART2190 DART3100 DART3101 DART3110 DART3120 DART3130 DART3140 DART3150
+note|Disciplinary Studios: 18 UOC in all, from Drawing; Painting; Photography; Printmaking; Sculpture; Moving Image.
+note|Disciplinary Studios: You must take at least one sequence (18 UOC) in an approved disciplinary studio area, as set out below.
+
+[DARTG2] Game Art|Game Art|36
+core|18|Core Courses|DART1260 DART2260 DART2261
+elective|18|Prescribed Elective Courses|DDES1110 DDES2110 DDES2111 DDES1150 DDES2150 DDES2151|You must take 18 UOC of Prescribed Electives to be chosen from any of the following courses.
+note|Prescribed Elective Courses, 18 UOC: Any course matching the pattern DART12xx, Any course matching the pattern DART22xx, Any course matching the pattern DART32xx.
+
+[DARTH2] Game Design|Game Design|36
+core|18|Core Courses|DART1270 DART2270 DART2271
+elective|18|Prescribed Elective Courses|DDES1110 DDES2110 DDES2111 DDES1150 DDES2150 DDES2151
+note|Prescribed Elective Courses, 18 UOC: Any course matching the pattern DART12xx, Any course matching the pattern DART22xx, Any course matching the pattern DART32xx.
+
+[DDESB2] Integrated Design|Integrated Design|36
+elective|up to 18|3D Visualisation|DDES1110 DDES2110 DDES2111
+elective|up to 18|Object|DDES1120 DDES2120 DDES2121
+elective|up to 18|Experience|DDES1130 DDES2130 DDES2131
+elective|up to 18|Graphics|DDES1140 DDES2140 DDES2141
+elective|up to 18|Interaction|DDES1150 DDES2150 DDES2151
+elective|up to 18|Textiles|DDES1160 DDES2160 DDES2161
+elective|up to 18|Sustainable Fashion|DDES1170 DDES2170 DDES2171
+elective|up to 18|Additional Elective Options|DDES1000 DDES1020 DDES1021 DDES1022 DDES1023 DDES1024 DDES1030 DDES1031 DDES1032 DDES1033 DDES1040 DDES1041 DDES1042 DDES1043 DDES1044 DDES1045 DDES1046 DDES1050 DDES1060 DDES1061 DDES1062 DDES1101 DDES1110 DDES1120 DDES1130 DDES1140 DDES1150 DDES1160 DDES1170 ADAD3000|If you choose to complete only one approved disciplinary studio sequence (18 UOC) you must complete 18 UOC of the following courses.
+note|Disciplinary Studios: up to 36 UOC in all, from 3D Visualisation; Object; Experience; Graphics; Interaction; Textiles; Sustainable Fashion.
+note|Disciplinary Studios: You must take at least one sequence (18 UOC) in an approved disciplinary studio area, as set out below. You may elect to take two sequences (each 18 UOC).
+
+[DDESC2] Graphic Design|Graphic Design|36
+core|18|Graphics Disciplinary Studio|DDES1140 DDES2140 DDES2141
+elective|18|Prescribed Elective Courses|DDES1040 DDES1041 DDES1042 DDES1043 DDES1044 DDES1045 ADAD3000
+
+[DDESD2] Textiles and Fashion Design|Textiles and Fashion Design|36
+core|18|Textiles Disciplinary Studio|DDES1160 DDES2160 DDES2161|You must complete 18 UOC in the following courses.
+core|18|Fashion Disciplinary Studio|DDES1170 DDES2170 DDES2171|You must complete 18 UOC in the following courses.
+
+[ENGLC2] English|English|36
+elective|12|Level 1 Prescribed Electives|ARTS1030 ARTS1031 ARTS1032
+elective|12|Level 2 Prescribed Electives|ARTS2031 ARTS2033 ARTS2034 ARTS2035 ARTS2036 ARTS2040 ARTS2042
+elective|12|Level 3 Prescribed Electives|ARTS3037 ARTS3039 ARTS3040 ARTS3047 ARTS3048 ARTS3049 ARTS3054 ARTS3015
+note|Arts/Education (Secondary) Students: In order to meet the criteria set by NESA, 4053 Arts/Education (Secondary) students must take ARTS2031 Australian Literature (6 UOC).
+
+[ENVPE2] Environmental Humanities|Environmental Humanities|36
+core|12|Level 1 Core Courses|ARTS1240 ARTS1241
+core|6|Level 2 Core Courses|ARTS2242
+pick|6|Level 2 Prescribed Electives|ARTS2240 ARTS2243 ARTS2244 ARTS2248 ARTS2249
+core|6|Level 3 Core Courses|ARTS3241
+pick|6|Level 3 Prescribed Electives|ARTS3242 ARTS3243 ARTS3245
+note|Arts/Education (Secondary) Students: The minor in Environmental Humanities can be combined with a major in History as preparation for a double first teaching specialisation.
+
+[EUROC2] European Studies|European Studies|36
+core|12|Level 1 Core Courses|ARTS1780 ARTS1782
+pick|6|Level 2 Courses|ARTS2781 ARTS2785
+pick|6|Level 3 Courses|ARTS3780 ARTS3786
+elective|12|Level 2 and 3 Prescribed Electives|ARTS2101 ARTS2272 ARTS2282 ARTS2283 ARTS2285 ARTS2289 ARTS2482 ARTS2487 ARTS2542 ARTS2550 ARTS2781 ARTS2785 ARTS3102 ARTS3295 ARTS3574 ARTS3576 ARTS3780 ARTS3786
+note|Arts/Education (Secondary) Students: The minor in European Studies can be combined with a major in History as preparation for a double first teaching specialisation.
+
+[FILMB2] Film Studies|Film Studies|36
+elective|12|Level 1 Prescribed Electives|ARTS1060 ARTS1062 ARTS1064
+elective|12|Level 2 Prescribed Electives|ARTS2061 ARTS2062 ARTS2063 ARTS2064 ARTS2065 ARTS2066 ARTS2068
+elective|12|Level 3 Prescribed Electives|ARTS3060 ARTS3061 ARTS3062 ARTS3063 ARTS3064 ARTS3065 ARTS3066 ARTS3015
+note|Arts/Education (Secondary) Students: The minor in Film Studies can be combined with a major in English as preparation for a double first teaching specialisation.
+note|Media Students: The minor in Film Studies is not available to students in the Bachelor of Media.
+note|Recommended Electives: If you meet the prerequisites you may also take the following course as part of your Free Elective or Bachelor of Arts Prescribed Elective requirement. - ARTS3061 Screen Production III (Video Project)
+
+[FRENF2] French Studies|French Studies|36
+elective|up to 12|Introductory Language Core Courses|ARTS1480 ARTS1481|If you commence at Introductory Level you must take 12 UOC of the following courses.
+core|12|Intermediate Language Core Courses|ARTS2480 ARTS2481
+elective|up to 12|Advanced Language Core Courses|ARTS3480 ARTS3481|If you commence at Introductory Level you must take at least 6 UOC of the following courses. If you commence at Intermediate Level you must take 12 UOC of the following courses.
+elective|up to 12|Professional Language Core Courses|ARTS3482 ARTS3483|If you commence at Intermediate Level you must take at least 6 UOC of the following courses.
+elective|up to 6|Upper-Level Prescribed Electives|ARTS2482 ARTS2485 ARTS2486 ARTS2487 ARTS2488 ARTS3330 ARTS3490 ARTS3786
+note|Commencing Mid-Year: If you commence the language studies sequence at French 2, you must complete a further 6 UOC Upper-Level Prescribed Elective or language courses. If you commence the language studies sequence at French 4, you must complete a further 6 UOC Upper-Level Prescribed Elective or language courses.
+note|If you are admitted in your first year of study to ARTS2480 or higher on the grounds of ability and/or previous study, such courses will be counted as Level 1 courses in terms of degree requirements.
+
+[FRENG2] Advanced French Studies|Advanced French Studies|36
+elective|up to 12|Advanced Language Core Courses|ARTS3480 ARTS3481|If you commence at Advanced Level you must take 12 UOC of the following courses.
+core|12|Professional Language Core Courses|ARTS3482 ARTS3483
+elective|up to 12|French Contextual Studies Electives|ARTS2482 ARTS2485 ARTS2486 ARTS2487 ARTS2488 ARTS3786|If you commence at Advanced Level you may take up to 12 UOC of the following courses. If you commence at Professional Level you must take 12 UOC of the following courses.
+elective|up to 12|French Professional Studies Electives|ARTS3330 ARTS3487 ARTS3490 ARTS3491
+note|If you are admitted in your first year of study to ARTS3480 or higher on the grounds of ability and/or previous study, such courses will be counted as Level 1 courses in terms of degree requirements.
+
+[GEOGK2] Geographical Studies|Geographical Studies|36
+core|12|Level 1 Core Courses|ARTS1250 GEOS1701
+core|6|Level 2 Core Courses|ARTS2240
+core|6|Level 3 Core Courses|ARTS3245
+pick|6|Level 2 Prescribed Electives|ARTS2242 ARTS2243 ARTS2244 ARTS2248 ARTS2249 ARTS2754 ARTS2755 GEOS2241 GEOS2711 GEOS2721 HUMS1007 ARTS2720 INST2003
+pick|6|Level 3 Prescribed Electives|ARTS3241 ARTS3242 ARTS3243 ARTS3750 GEOS3731 GEOS3761 GEOS3821 GEOS3911 GEOS3921 GEOS3922
+
+[GERSF2] German Studies|German Studies|36
+elective|up to 12|Introductory Language Core Courses|ARTS1510 ARTS1511|If you commence at Introductory Level you must take 12 UOC of the following courses.
+elective|up to 12|Intermediate Language Core Courses|ARTS2510 ARTS2511|If you commence at Introductory or Intermediate Level you must take 12 UOC of the following courses.
+elective|up to 12|Advanced Language Core Courses|ARTS3510 ARTS3511|If you commence at Introductory Level you must take at least 6 UOC, including German 5, and up to 12 UOC of the following courses. If you commence at Intermediate or Advanced Level you must take 12 UOC of the following courses.
+elective|up to 6|Upper-Level Core Course|ARTS3780|If you commence at Introductory Level you may take the following course. If you commence at Intermediate or Advanced Level you must take the following course.
+elective|up to 18|Upper-Level Prescribed Electives|ARTS2285 ARTS2550 ARTS2785 ARTS3295 ARTS3786|If you commence at Intermediate Level you must take 6 UOC of the following courses. If you commence at Advanced Level you must take 18 UOC of the following courses.
+note|Arts/Education (Secondary) Students: The minor in German Studies is not available to Bachelor of Arts/Education (Secondary) students.
+note|Cross-Institutional Prescribed Electives: Students in the intermediate and advanced sequences who will complete some components of their sequence via cross-institutional study are advised that they are responsible for enrolling themselves before the appropriate UNSW and partner university deadlines for cross-institutional enrolment, which fall well before the beginning of regular UNSW teaching periods. See: https://www.student.unsw.edu.au/cross-institutional-study. Each course of cross-institutional study requires approval from the German Studies convenor, with whom students must consult at an early stage to discuss the selection of courses. Students who successfully complete German Studies courses cross-institutionally will have their results reported as transfer credits at UNSW, i.e. specific grades will not appear on their transcript. If in a given term you are unable to take appropriate courses cross-institutionally you may be eligible to apply for an individual variation of program.
+note|If you are admitted in your first year of study to ARTS2510 or higher on the grounds of ability and/or previous study, such courses will be counted as Level 1 courses in terms of degree requirements.
+
+[GREKC2] Modern Greek Studies|Modern Greek Studies|36
+elective|up to 12|Introductory Language Core Courses|ARTS1540 ARTS1541|If you commence at Introductory Level you must take 12 UOC of the following courses.
+elective|12 to 24|Prescribed Electives|ARTS2101 ARTS2283 ARTS2542 ARTS2757 ARTS3102|You may take the following courses at the University of Sydney via cross-institutional study: - MGRK2603 Style and Expression - MGRK2605 Theory and Practice of Translation B - MGRK2633 History of Greek Cinema - MGRK3633 Greekness and Hellenism You may take the following courses at UNSW.
+note|Arts/Education (Secondary) Students: The minor in Modern Greek Studies must not be taken as it is not an approved teaching specialisation.
+note|Intermediate Language Core Courses: If you commence at Introductory Level you must take 12 UOC of the following courses. If you commence at Intermediate Level you must take 12 UOC of the following courses at the University of Sydney via cross-institutional study: - MGRK2601 Modern Greek 3 - MGRK2602 Modern Greek 4
+note|Commencing Mid-Year: If you commence the language studies sequence at ARTS1541 Greek 2, you must complete an additional 6 UOC approved Modern Greek Studies courses. If you commence the language studies sequence at MGRK2602 Modern Greek 4, you must complete an additional 6 UOC approved Modern Greek Studies courses.
+note|Cross-Institutional Arrangement with University of Sydney: If you are undertaking Modern Greek Studies as a minor you may complete some components of your study through cross-institutional study at the University of Sydney. If you successfully complete Greek courses cross-institutionally you will have your results reported as transfer credits at UNSW, that is, specific grades will not appear on your UNSW transcript. If you are a Commonwealth-supported student (domestic undergraduate student) in a UNSW program you will pay the student contribution amounts at the University of Sydney for each course. If you are an international student you will pay the corresponding tuition fees. You will be required to pay the Student Services and Amenities Fees (SSAF) at the University of Sydney. You may seek a refund for the corresponding UNSW fees if you are concurrently enrolled at UNSW. You are responsible for all travel and any ancillary or incidental costs or expenses. If you are undertaking cross-institutional study at the University of Sydney you are responsible for ensuring that all the requirements for your application are completed and submitted by the deadlines advertised. The cross-institutional arrangement with the University of Sydney is subject to annual review by both Universities. It may be discontinued or varied at any time at the Universities' sole discretion. If the arrangement is discontinued, UNSW will put in place alternative arrangements so that students can finish their study.
+
+[HISTD2] History|History|36
+elective|12 or more|Level 2 Courses|ARTS2101 ARTS2150 ARTS2201 ARTS2211 ARTS2212 ARTS2213 ARTS2270 ARTS2271 ARTS2272 ARTS2278 ARTS2279 ARTS2281 ARTS2282 ARTS2283 ARTS2285 ARTS2289 ARTS2290 ARTS2390 ARTS2457 ARTS2458 ARTS2542 ARTS2633 ARTS2662 ARTS2663 ARTS2781 ARTS2785 ARTS2900 ARTS2904 ARTS2906 ARTS2908 ARTS2909
+note|Level 1 Courses: You must take 12 UOC of the following courses.
+note|Level 3 Courses
+note|Arts/Education (Secondary) Students: Depending on the type of History teaching specialisation you choose (main or additional), there is a minimum requirement for both Ancient and Modern History courses. - Modern as main teaching specialisation: minimum 6 History - 5 Modern, 1 Ancient. - Modern as additional teaching specialisation: minimum 4 History - 3 modern, 1 Ancient. - Ancient as additional specialisation: minimum 4 History - 3 Ancient, 1 Modern. The following courses count as Ancient History: ARTS2101, ARTS2281, ARTS2282, ARTS2283, ARTS2458, ARTS3102, ARTS3283. All other courses in the History specialisation count as Modern History. Note: Due to the limited Ancient History courses offered at UNSW, Ancient History can only be taken as an additional teaching specialisation.
+
+[IDESA2] Industrial Design|Industrial Design|24
+core|12|Core Courses|IDES1311 IDES1312
+elective|12|Prescribed Electives|IDES1314 IDES1315 IDES1316 IDES2325 IDES2326 IDES3334
+
+[INDOC2] Indonesian Studies|Indonesian Studies|36
+elective|up to 12|Prescribed Electives|ARTS2212 ARTS2815|You may take the following courses at the University of Sydney via cross-institutional study. - INMS3607 Indonesia: The Challenges of Development - INMS3608 Indonesia in Search of Modernity - INMS3609 Indonesia's Slow Road to Democracy - INMS3610 Dealing with Indonesia's Diversity - INMS3611 Autonomy and Human Rights in Indonesia - INMS3612 Enculturating the Indonesian Nation You may take the following courses at UNSW.
+note|Arts/Education (Secondary) Students: The minor in Indonesian Studies is not available to Bachelor of Arts/Education (Secondary) students.
+note|Language courses via cross-institutional study: You must take the following courses at the University of Sydney. If you commence at Introductory Level you must take 12 UOC of the following courses. - INMS1101 Indonesian 1A - INMS1102 Indonesian 1B If you commence at Introductory Level you must take 12 UOC of the following courses. If you commence at Intermediate Level you must take 12 UOC of the following courses. - INMS2601 Indonesian 2A - INMS2602 Indonesian 2B If you commence at Introductory Level you may take up to 12 UOC of the following courses. If you commence at Intermediate Level you must take 12 UOC of the following courses. - INMS3601 Indonesian 3A - INMS3602 Indonesian 3B
+note|Cross-Institutional Arrangement with University of Sydney: If you undertake Indonesian Studies as a minor, you may complete some components of your study through cross-institutional study at the University of Sydney. Once you successfully complete Indonesian courses cross-institutionally, you will have your results reported as transfer credits at UNSW, that is, specific grades will not appear on your UNSW transcript. If you are a Commonwealth-supported student (domestic undergraduate student) in a UNSW program you will pay the student contribution amounts at the University of Sydney for each course. If you are an international student you will pay the corresponding tuition fees. You will be required to pay the Student Services and Amenities Fees (SSAF) at the University of Sydney. You may seek a refund for the corresponding UNSW fees if you are concurrently enrolled at UNSW. You are responsible for all travel and any ancillary or incidental costs or expenses. If you undertake cross-institutional study at the University of Sydney, you are responsible for ensuring that all the requirements for your application are completed and submitted by the deadlines advertised. The cross-institutional arrangement with the University of Sydney is subject to annual review by both Universities. It may be discontinued or varied at any time at the Universities’ sole discretion. If the arrangement is discontinued, UNSW will put in place alternative arrangements so that students can finish their study. Please note, if you are considering cross-institutional study, you should contact the Nucleus Student Hub (https://nucleus.unsw.edu.au/en).
+note|If you are admitted in your first year of study to INMS2601 or higher on the grounds of ability and/or previous study, such courses will be counted as Level 1 courses in terms of degree requirements.
+note|The Handbook asks for 36 UOC but lists up to 12 UOC.
+
+[ITALB2] Italian Studies|Italian Studies|36
+note|Arts/Education (Secondary) Students: The minor in Italian must not be taken as it is not an approved teaching specialisation.
+note|Language Courses: If you commence at Introductory Level you must take 12 UOC of the following courses. - ITLN1611 Italian 1 - ITLN1612 Italian 2 If you commence at Introductory Level you must take 12 UOC of the following courses. If you commence at Intermediate Level you must take 12 UOC of the following courses. - ITLN2611 Italian 3 - ITLN2612 Italian 4 If you commence at Introductory Level you may take up to 12 UOC of the following courses. If you commence at Intermediate Level you must take 12 UOC of the following courses. - ITLN3611 Italian 7 - ITLN3612 Italian 8 Note: If you have achieved a higher level of study in a language course, you are not permitted to study a lower level language course.
+note|Prescribed Electives: You can take up to a maximum of 12 UOC of the following courses. You may take the following courses at the University of Sydney via cross-institutional study. - ITLN2001 Introduction to Italian Culture - ITLN2002 Love in Italian Culture - ITLN3403 19th-century Italy: Writers and Society - ITLN3631 Italian 9 - ITLN3662 Machiavelli and Renaissance Italy - ITLN3667 Images of Contemporary Italy - ITLN3668 Issues of Language and Society in Italy - ITLN3679 Filming Fiction: The Italian Experience - ITLN3685 Linguistic Issues in Migration - ITLN3688 Advanced Italian: Translation - ITLN3694 Dante and the Middle Ages - ITLN3999 Interdisciplinary Impact - FASS3333 Industry and Community Project
+note|Cross-Institutional Arrangement with the University of Sydney: If you undertake Italian Studies as a minor, you may complete some components of your study through cross-institutional study at the University of Sydney. Once you successfully complete Italian courses cross-institutionally, you will have your results reported as transfer credits at UNSW, that is, specific grades will not appear on your UNSW transcript. If you are a Commonwealth-supported student (domestic undergraduate student) in a UNSW program you need to pay the student contribution amounts at the University of Sydney for each course. If you are an international student you need to pay the corresponding tuition fees. You will be required to pay the Student Services and Amenities Fees (SSAF) at the University of Sydney. You may seek a refund for the corresponding UNSW fees if you are concurrently enrolled at UNSW. You are responsible for all travel and any ancillary or incidental costs or expenses. In undertaking cross-institutional study at the University of Sydney, you are responsible for ensuring that all the requirements for their application are completed and submitted by the deadlines advertised. The cross-institutional arrangement with the University of Sydney is subject to annual review by both Universities. It may be discontinued or varied at any time at the Universities’ sole discretion. If the arrangement is discontinued, UNSW will put in place alternative arrangements so that you can finish your study. Please note, if you are considering cross-institutional study you should contact the Nucleus Student Hub.
+note|The Handbook asks for 36 UOC but lists no courses.
+
+[JAPNF2] Japanese Studies|Japanese Studies|36
+elective|up to 12|Introductory Language Core Courses|ARTS1630 ARTS1631|If you commence at Introductory Level you must take 12 UOC of the following courses.
+core|12|Intermediate Language Core Courses|ARTS2630 ARTS2631
+elective|up to 12|Advanced Language Core Courses|ARTS3630 ARTS3631|If you commence at Introductory Level you may take up to 12 UOC of the following courses. If you commence at Intermediate Level you must take 12 UOC of the following courses.
+elective|up to 12|Japanese Contextual Studies Electives|ARTS2633 ARTS2639 ARTS2908 ARTS3218 ARTS3639 ARTS3640
+elective|up to 12|Professional Language Elective Courses|ARTS3330 ARTS3636 ARTS3638 ARTS3641 ARTS3643|If you commence at Intermediate Level you may take up to 12 UOC of the following courses.
+note|Substitutions: Students commencing at Japanese 2: To meet the 36 UOC minor requirement, you must complete an additional 6 UOC Contextual Studies or 6 UOC Advanced Language Core. Students commencing at Japanese 4: To meet the 36 UOC minor requirement, you must complete an additional 6 UOC Professional Language Core, Professional Language Elective, or Contextual Studies Elective.
+note|If you are admitted in your first year of study to ARTS2630 or higher on the grounds of ability and/or previous study, such courses will be counted as Level 1 courses in terms of degree requirements.
+
+[JAPNG2] Advanced Japanese Studies|Advanced Japanese Studies|36
+elective|up to 12|Advanced Language Core Courses|ARTS3630 ARTS3631|If you commence at Advanced Level you must take 12 UOC of the following courses.
+core|12|Professional Language Core Courses|ARTS3632 ARTS3633
+elective|up to 24|Professional Language Elective Courses List 1|ARTS3636 ARTS3638 ARTS3641 ARTS3643|If you commence at Advanced Level you must complete 12 UOC of the following courses. If you commence at Professional Level you must take at least 12 UOC and up to 24 UOC of the following courses.
+elective|up to 6|Professional Language Elective Courses List 2|ARTS3330|If you commence at Professional Level you may take 6 UOC of the following course.
+elective|up to 12|Contextual Studies Electives|ARTS2633 ARTS2639 ARTS2908 ARTS3218 ARTS3639 ARTS3640|If you commence at Professional Level you may take up to 12 UOC of the following courses.
+note|Substitutions: Students commencing at Japanese 6: To meet the 36 UOC minor requirement, you must complete an additional 6 UOC Contextual Studies or 6 UOC Professional Language Elective. Students commencing at Japanese 8: To meet the 36 UOC minor requirement, you must complete an additional 6 UOC Professional Language Elective, or 6 UOC Contextual Studies Elective.
+note|If you are admitted in their first year of study to ARTS3630 or higher on the grounds of ability and/or previous study, such courses will be counted as Level 1 courses in terms of degree requirements.
+
+[KOREF2] Korean Studies|Korean Studies|36
+elective|up to 12|Introductory Language Core Courses|ARTS1660 ARTS1661|If you commence at Introductory Level you must take 12 UOC of the following courses.
+core|12|Intermediate Language Core Courses|ARTS2660 ARTS2661
+elective|up to 12|Advanced Language Core Courses|ARTS3660 ARTS3661|If you commence at Introductory Level you may take up to 12 UOC of the following courses. If you commence at Intermediate Level you must take 12 UOC of the following courses.
+elective|up to 12|Contextual Studies Courses|ARTS2211 ARTS2213 ARTS2662 ARTS2663 ARTS3640
+elective|up to 12|Professional Language Elective Courses|ARTS3330 ARTS3662 ARTS3663 ARTS3664 ARTS3665 ARTS3667|If you commence at Intermediate Level you may take up to 12 UOC of the following courses.
+note|Substitutions: Students commencing at Korean 2: To meet the 36 UOC minor requirement, you must complete an additional 6 UOC Contextual Studies or 6 UOC Advanced Language Core, or 6 UOC Professional Language Elective. Students commencing at Korean 4: To meet the 36 UOC minor requirement, you must complete an additional 6 UOC Professional Language Elective, or 6 UOC Contextual Studies Elective.
+note|If you are admitted in your first year of study to ARTS2660 or higher on the grounds of ability and/or previous study, such courses will be counted as Level 1 courses in terms of degree requirements.
+
+[KOREG2] Advanced Korean Studies|Advanced Korean Studies|36
+elective|up to 12|Advanced Language Core Courses|ARTS3660 ARTS3661|If you commence at Advanced Level you must take 12 UOC of the following courses.
+elective|up to 12|Contextual Studies Courses|ARTS2211 ARTS2213 ARTS2662 ARTS2663 ARTS3640|If you commence at Professional Level you must take at least 6 UOC and up to 12 UOC of the following courses.
+elective|up to 30|Professional Language Elective Courses|ARTS3330 ARTS3662 ARTS3663 ARTS3664 ARTS3665 ARTS3667|If you commence at Advanced Level you must take 24 UOC of the following courses. If you commence at Professional Level you must take at least 24 UOC and up to 30 UOC of the following courses.
+note|Substitutions: Students commencing at Advanced Korean 6: To meet the 36 UOC minor requirement, you must complete an additional 6 UOC Contextual Studies or 6 UOC Professional Language Elective.
+note|If you are admitted in your first year of study to ARTS3660 or higher on the grounds of ability and/or previous study, such courses will be counted as Level 1 courses in terms of degree requirements.
+
+[LANDA2] Landscape Architecture|Landscape Architecture|24
+elective|18 to 24|Prescribed Electives|LAND2121 LAND2122 LAND2151 LAND2152 LAND2251 LAND2322 LAND2351
+elective|up to 6|Optional Studio Courses|LAND2101 LAND2102 LAND2333
+
+[LINGC2] Linguistics|Linguistics|36
+core|12|Level 1 Core Courses|ARTS1690 ARTS1691
+elective|6 or more|Level 2 Prescribed Electives|ARTS2331 ARTS2690 ARTS2692 ARTS2693 ARTS2694 ARTS2696 ARTS2698 HUMS1012
+elective|6 or more|Level 3 Prescribed Electives|ARTS3690 ARTS3695
+
+[MDIAN2] Cinema Studies|Cinema Studies|36
+pick|6|Level 1 Prescribed Electives|ARTS1060 ARTS1062
+elective|6 or more|Level 2 Prescribed Electives|ARTS2061 ARTS2062 ARTS2063 ARTS2064 ARTS2068
+elective|12 or more|Level 3 Prescribed Electives|ARTS3015 ARTS3060 ARTS3062 ARTS3063 ARTS3064 ARTS3065 ARTS3066
+note|Level 2 and 3 Prescribed Electives: 30 UOC in all, from Level 2 Prescribed Electives; Level 3 Prescribed Electives.
+note|Level 2 and 3 Prescribed Electives: You must take 30 UOC of the following courses, including at least 6 UOC at level 2 and at least 12 UOC at level 3.
+
+[MDIAO2] Communication and Journalism|Communication and Journalism|36
+pick|6|Level 1 Prescribed Electives|MDIA1002 MDIA1004
+elective|6 or more|Level 2 Prescribed Electives|MDIA2094 MDIA2002 MDIA2003 MDIA2008 MDIA2009
+elective|12 or more|Level 3 Prescribed Electives|ARTS3015 MDIA3002 MDIA3003 MDIA3010 MDIA3011 MDIA3013 MDIA3014
+note|Level 2 and 3 Prescribed Electives: 30 UOC in all, from Level 2 Prescribed Electives; Level 3 Prescribed Electives.
+note|Level 2 and 3 Prescribed Electives: You must take 6 UOC at level 1 and 30 UOC at levels 2 and 3, including at least 6 UOC at level 2 and at least 12 UOC at level 3.
+
+[MDIAQ2] Media Studies|Media Studies|36
+pick|6|Level 1 Prescribed Electives|MDIA1090 MDIA1091 MDIA1092
+elective|6 or more|Level 2 Prescribed Electives|MDIA2091 MDIA2092 MDIA2093 MDIA2095 MDIA2096 MDIA2097
+elective|12 or more|Level 3 Prescribed Electives|ARTS3015 MDIA3090 MDIA3091 MDIA3092 MDIA3093 MDIA3096 MDIA3097
+note|Level 2 and 3 Prescribed Electives: 30 UOC in all, from Level 2 Prescribed Electives; Level 3 Prescribed Electives.
+note|Level 2 and 3 Prescribed Electives: You must take 6 UOC at level 1 and 30 UOC at levels 2 and 3, including at least 6 UOC at level 2 and at least 12 UOC at level 3.
+
+[MDIAR2] Public Relations and Advertising|Public Relations and Advertising|36
+pick|6|Level 1 Prescribed Electives|MDIA1003 MDIA1008
+elective|6 or more|Level 2 Prescribed Electives|MDIA2005 MDIA2006 MDIA2007 MDIA2011 MDIA2012
+elective|12 or more|Level 3 Prescribed Electives|ARTS3015 MDIA3000 MDIA3003 MDIA3005 MDIA3008 MDIA3009 MDIA3012 MDIA3014
+note|Level 2 and 3 Prescribed Electives: 30 UOC in all, from Level 2 Prescribed Electives; Level 3 Prescribed Electives.
+note|Level 2 and 3 Prescribed Electives: You must take 30 UOC of the following courses, including at least 6 UOC at level 2 and at least 12 UOC at level 3.
+
+[MDIAT2] Screen Production|Screen Production|36
+pick|6|Level 1 Prescribed Electives|ARTS1064 MDIA1005 MDIA1010
+elective|6 or more|Level 2 Prescribed Electives|ARTS2065 ARTS2066 ARTS2125 MDIA2000 MDIA2004 MDIA2010 MDIA2013 MDIA2014
+elective|12 or more|Level 3 Prescribed Electives|ARTS3015 ARTS3061 ARTS3066 ARTS3125 MDIA3004 MDIA3006 MUSC3805 MUSC3806
+note|Level 2 and 3 Prescribed Elective Courses: 30 UOC in all, from Level 2 Prescribed Electives; Level 3 Prescribed Electives.
+note|Level 2 and 3 Prescribed Elective Courses: You must take 6 UOC at level 1 and 30 UOC at levels 2 and 3, including at least 6 UOC at level 2 and at least 12 UOC at level 3.
+
+[MECTC2] Media, Culture and Technology|Media, Culture and Technology|36
+pick|6|Level 1 Prescribed Electives|MDIA1090 MDIA1091 MDIA1092
+elective|12 or more|Level 2 Prescribed Electives|MDIA2091 MDIA2092 MDIA2093 MDIA2094 MDIA2095 MDIA2096 MDIA2097
+elective|12 or more|Level 3 Prescribed Electives|MDIA3090 MDIA3091 MDIA3092 MDIA3093 MDIA3096 MDIA3097 ARTS3015
+note|Arts/Education (Secondary) Students: The minor in Media, Culture and Technology can be combined with a major in English as preparation for a double first teaching specialisation.
+note|Level 2 and 3 Prescribed Electives: 30 UOC in all, from Level 2 Prescribed Electives; Level 3 Prescribed Electives.
+note|Level 2 and 3 Prescribed Electives: You must take 30 UOC of the following courses, including at least 12 UOC at Level 2 and at least 12 UOC at Level 3.
+
+[MUSCJ2] Music Studies|Music Studies|36
+elective|12|Level 1 Prescribed Electives|MUSC1604 MUSC1804 MUSC1805 MUSC1806 MUSC1807 MUSC1901
+elective|12|Level 2 Prescribed Electives|MUSC1808 MUSC2001 MUSC2002 MUSC2113 MUSC2115 MUSC2116 MUSC2117 MUSC2804 MUSC2706
+elective|12|Level 3 Prescribed Electives|MUSC3104 MUSC3105 MUSC3162 MUSC4101
+note|Bachelor of Fine Arts Students: The minor in Music Studies is not available to Bachelor of Fine Arts students completing a Music, Music Creative Practice, Music Pedagogy or Music Sonic Arts specialisation.
+
+[PHILE2] Philosophy|Philosophy|36
+elective|6 or more|Level 1 Prescribed Electives|ARTS1360 ARTS1361 ARTS1362
+elective|12 or more|Level 2 Prescribed Electives|ARTS2105 ARTS2110 ARTS2115 ARTS2249 ARTS2360 ARTS2362 ARTS2363 ARTS2367 ARTS2374 ARTS2375 ARTS2383 ARTS2384 ARTS2389 ARTS2757
+elective|12 or more|Level 3 Prescribed Electives|ARTS3360 ARTS3367 ARTS3368 ARTS3373 ARTS3377 ARTS3378 ARTS3380
+note|Arts/Education (Secondary) Students: The minor in Philosophy can be combined with a major in English as preparation for a double first teaching specialisation.
+
+[POLSG2] Politics and International Relations|Politics and International Relations|36
+core|6|Level 1 Core Course|ARTS1810
+core|6|Level 2 Core Course|ARTS2821
+elective|up to 6|Level 1 Prescribed Electives|ARTS1811 ARTS1846
+elective|up to 18|Level 2 and 3 Prescribed Electives|ARTS2813 ARTS2815 ARTS2816 ARTS2817 ARTS2818 ARTS2819 ARTS2820 ARTS2845 ARTS2849 ARTS2852 SOSS2005 ARTS3783 ARTS3812 ARTS3814 ARTS3818 ARTS3819 ARTS3820 ARTS3821 ARTS3822 ARTS3823 ARTS3850
+note|Arts/Education (Secondary) Students: The minor in Politics and International Relations must not be taken as it is not an approved teaching specialisation.
+note|Prescribed Electives: 24 UOC in all, from Level 1 Prescribed Electives; Level 2 and 3 Prescribed Electives.
+
+[SOCAE2] Sociology|Sociology|36
+core|12|Level 1 Core Courses|ARTS1753 ARTS1870
+core|6|Level 2 Core Courses|ARTS2871
+pick|6|Level 2 Prescribed Electives|ARTS2870 ARTS2874 ARTS2876 ARTS2877 SOSS2822
+elective|12|Level 3 Prescribed Electives|ARTS3870 ARTS3872 ARTS3874 ARTS3876 ARTS3885 ARTS3886
+note|Note: Social Work (Honours)/Arts: If you are enrolled in the Bachelor of Social Work (Honours)/Bachelor of Arts you will complete ARTS1753, ARTS1870, and ARTS2871 as part of your Social Work core requirement. If you choose a minor in Sociology you must complete an additional 18 UOC of Bachelor of Arts Prescribed Electives.
+
+[SOSSB2] International Political Economy|International Political Economy|36
+core|6|Level 1 Core Courses|ARTS1846
+core|12|Level 2 Core Courses|ARTS2816 ARTS2819
+core|18|Level 3 Core Courses|ARTS3812 ARTS3818 ARTS3850
+
+[SOSSC2] Policy, Power and Government|Policy, Power and Government|36
+core|6|Level 1 Core Course|SOSS1000
+pick|6|Level 1 Prescribed Electives|ARTS1241 ARTS1810 ARTS1811 ECON1101 MDIA1091 SOSS1001
+core|6|Level 2 Core Course|SOSS2005
+pick|6|Level 2 Prescribed Electives|ARTS2242 ARTS2751 ARTS2755 ARTS2815 ARTS2816 ARTS2817 ARTS2818 ARTS2845 ARTS2871 ATSI2012 ATSI2014 CRIM2034 ECON2103 GENL2021 PHCM2006
+core|6|Level 3 Core Course|SOSS3003
+pick|6|Level 3 Prescribed Electives|ARTS3292 ARTS3814 ARTS3886 SOSS3007 SOSS3008
+note|Social Sciences and Social Work (Hons)/Arts Students: Students enrolled in the Bachelor of Social Sciences or Bachelor of Social Work (Hons)/Arts should take an additional prescribed elective at Level 1 for the minor in place of SOSS1000.
+
+[SOSSD2] Security Studies|Security Studies|36
+core|6|Level 1 Core Course|ARTS1811
+core|6|Level 2 Core Course|ARTS2813
+elective|6 to 12|Level 2 Prescribed Electives|ARTS2815 ARTS2817
+core|6|Level 3 Core Course|ARTS3819
+elective|6 to 12|Level 3 Prescribed Electives|ARTS3783 ARTS3814 ARTS3818 ARTS3850
+
+[SOSSE2] Working with Communities|Working with Communities|36
+core|6|Level 1 Core Courses|SOCW1001
+pick|6|One of the following|ATSI1011 ATSI1012
+elective|12|Level 2 Courses|ARTS2755 ATSI2017 SOCW2006
+pick|6|Level 3 Courses|ARTS3755 CDEV3500 SOSS2008
+pick|6|Level 2 and 3 Prescribed Electives|ARTS2698 ARTS2752 ARTS2870 ARTS3750 ARTS3820 ARTS3874 CRIM2038 SOSS2005
+
+[SOSSG2] Digital Social Sciences|Digital Social Sciences|36
+core|12|Level 1 Core Courses|MDIA1092 SOSS1510
+core|6|Level 2 Core Courses|SOSS2510
+pick|6|Level 2 Prescribed Electives|ATSI2004 MDIA2095 MDIA2096
+core|6|Level 3 Core Courses|SOSS3510
+pick|6|Level 3 Prescribed Electives|ARTS3872 MDIA3091 SOSS3511
+
+[SOSSH2] Gaming and Society|Gaming and Society|36
+core|18|Core Courses|ARTS1720 ARTS2721 ARTS3720
+elective|18|Prescribed Elective Courses|ARTS2849 ARTS2877 DART1270 MDIA2094 SOSS1510 SOSS3511
+
+[SPANI2] Spanish Studies|Spanish Studies|36
+elective|up to 12|Introductory Language Core Courses|ARTS1570 ARTS1571|If you commence at Introductory Level you must take 12 UOC of the following courses.
+core|12|Intermediate Language Core Courses|ARTS2570 ARTS2571
+elective|up to 12|Advanced Language Core Courses|ARTS3570 ARTS3571|If you commence at Introductory Level you may take up to 12 UOC of the following courses. If you commence at Intermediate Level you must take 12 UOC of the following courses.
+elective|up to 6|Upper-Level Core Course|ARTS3574|If you commence at Introductory Level you may take the following course. If you commence at Intermediate Level you must take the following course.
+elective|up to 6|Upper-Level Prescribed Electives|ARTS2576 ARTS3330 ARTS3576 ARTS3578 ARTS3786|If you commence at Introductory Level you may take up to 6 UOC of the following courses. If you commence at Intermediate Level you must take 6 UOC of the following courses.
+note|Commencing Mid-Year: If you commence the language studies sequence at Spanish 2 or Spanish 4, you must complete an additional 6 UOC Upper-Level Prescribed Elective or language course.
+note|If you are admitted in your first year of study to ARTS2570 or higher on the grounds of your ability and/or previous study, such courses will be counted as Level 1 courses in terms of your degree requirements.
+
+[THSTC2] Theatre and Performance Studies|Theatre and Performance Studies|36
+elective|6 or more|Level 1 Prescribed Electives|ARTS1120 ARTS1121 ARTS1122
+core|6|Level 2 Core Course|ARTS2121
+elective|6 or more|Level 2 Prescribed Electives|ARTS2120 ARTS2122 ARTS2125 ARTS2126 ARTS2127
+elective|12 or more|Level 3 Prescribed Electives|ARTS3013 ARTS3122 ARTS3123 ARTS3124 ARTS3125 ARTS3132
+note|NESA Requirements for BA/BEd Students: The NSW Educational Standards Authority (NESA) teaching specialisation requirements in Drama include theory, performance and production. You must complete one of the following: - ARTS2122 Performance Production (6 UOC) - ARTS3123 Solo Performance (6 UOC) - ARTS3124 Collaborative Performance Making (6UOC)
+
+[WOMSC2] Gender Studies|Gender Studies|36
+core|6|Level 1 Core Course|ARTS1900
+elective|up to 6|Level 1 Prescribed Electives|ARTS1870
+elective|18 or more|Level 2 Prescribed Electives|ARTS2455 ARTS2464 ARTS2845 ARTS2849 ARTS2900 ARTS2904 ARTS2906 ARTS2908 ARTS2909 DART2320
+elective|6 or more|Level 3 Prescribed Electives|ARTS3218 ARTS3900 ARTS3901 ATSI3002

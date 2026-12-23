@@ -1,0 +1,316 @@
+ACCT2101|Industry Placement 1|1|Prerequisite: Enrolment in Accounting Co-op Major (ACCTB13554)|12|School of Accounting, Auditing and Taxation
+ACCT2511|Financial Accounting Fundamentals|13|Prerequisite: COMM1140 or COMM1240 or ACCT1501||School of Accounting, Auditing and Taxation
+ACCT2522|Management Accounting for Decision Analysis|13|Prerequisite: (COMM1170 AND COMM1180) OR ACCT1511||School of Accounting, Auditing and Taxation
+ACCT2542|Corporate Financial Reporting and Analysis|S2|Prerequisite: ACCT1511 or ACCT2511||School of Accounting, Auditing and Taxation
+ACCT2562|ESG: Current Developments for Sustainable Business|23|Prerequisite: COMM1140 or COMM1240||School of Accounting, Auditing and Taxation
+ACCT3202|Industry Placement 2|12|Prerequisite: Enrolment in Accounting Co-op Major (ACCTB13554)||School of Accounting, Auditing and Taxation||12
+ACCT3303|Industry Placement 3|23|Prerequisite: Enrolment in Accounting Co-op Major (ACCTB13554)||School of Accounting, Auditing and Taxation||12
+ACCT3563|Issues in Financial Reporting and Analysis|13|Prerequisite: ACCT2542||School of Accounting, Auditing and Taxation
+ACCT3583|Strategic Value Management|13|Prerequisite: Completion of at least 84 UOC||School of Accounting, Auditing and Taxation
+ACCT3601|Global Financial Reporting and Analysis|3|Prerequisite: ACCT2542||School of Accounting, Auditing and Taxation
+ACCT3610|Business Analysis and Valuation|12|Prerequisite: ACCT2511 AND (COMM1180 or ECON1102)||School of Accounting, Auditing and Taxation
+ACCT3625|ESG Reporting and Enterprise Value Creation|3|Prerequisite: Completed 72 UOC||School of Accounting, Auditing and Taxation
+ACCT3672|Accounting Analytics for Business Decision Making|3|Pre-requisite: (ACCT1501 or COMM1140 or COMM1240) AND 65+ WAM||School of Accounting, Auditing and Taxation
+ACCT3708|Auditing and Assurance Services|13|Prerequisite: ACCT2542 or approval from the School||School of Accounting, Auditing and Taxation
+ACCT3861|Reporting for Climate Change and Sustainability|2|Prerequisite: COMM1140 or COMM1240 or DPBS1140||School of Accounting, Auditing and Taxation
+ACCT3995|Fraud Examination Fundamentals|2|Prerequisite: COMM1140 or COMM1240||School of Accounting, Auditing and Taxation
+ACCT4796|Thesis (Accounting) A|1|Prerequisite: Must be enrolled in specialisation ACCTAH (Accounting) of Program 4501||School of Accounting, Auditing and Taxation
+ACCT4797|Thesis (Accounting) B|2|Prerequisite: Must be enrolled in specialisation ACCTAH (Accounting) of Program 4501||School of Accounting, Auditing and Taxation
+ACCT4798|Thesis (Accounting) C|3|Prerequisite: Must be enrolled in specialisation ACCTAH (Accounting) of Program 4501|12|School of Accounting, Auditing and Taxation
+ACCT4809|Current Developments in Auditing Research|2|Prerequisite: Must be enrolled in program 4501 (Accounting)||School of Accounting, Auditing and Taxation
+ACCT4851|Current Developments in Accounting Research - Financial|1|Prerequisite: Must be enrolled in program 4501 (Accounting)||School of Accounting, Auditing and Taxation
+ACCT4852|Current Developments in Accounting Research - Managerial|1|Prerequisite: Must be enrolled in program 4501 (Accounting)||School of Accounting, Auditing and Taxation
+ACCT4897|Seminar in Research Methodology|1|Prerequisite: Must be enrolled in program 4501 (Accounting)||School of Accounting, Auditing and Taxation
+ACTL1101|Introduction to Actuarial Studies|2|Prerequisite: MATH1151 AND in Actuarial Studies programs.||School of Risk and Actuarial Studies
+ACTL2101|Industry Placement 1|2|Prerequisite: Enrolment in Program 3587|12|School of Risk and Actuarial Studies
+ACTL2102|Foundations of Actuarial Models|23|Prerequisite: (ACTL2131 or MATH2901) and in Actuarial single or dual degrees.||School of Risk and Actuarial Studies
+ACTL2111|Financial Mathematics for Actuaries|12|Prerequisite: MATH1251 AND (ACTL1101 OR in MATHE1, MATHM1 or MATHT1 majors)||School of Risk and Actuarial Studies
+ACTL2131|Probability and Mathematical Statistics|13|Prerequisite: ACTL1101 AND (MATH1251 or MATH1241 )||School of Risk and Actuarial Studies
+ACTL3141|Modelling and Prediction of Life and Health Related Risks|1|Prerequisite: (ACTL2131 or MATH2901) and ACTL2102 Corequisite: ACTL3142 or MATH2931||School of Risk and Actuarial Studies
+ACTL3142|Statistical Machine Learning for Risk and Actuarial Applications|12|Prerequisite: ACTL2131 or (MATH2931 and in B. Data Science and Decisions (3959)) or MATH2901||School of Risk and Actuarial Studies
+ACTL3143|Artificial Intelligence and Deep Learning Models for Actuarial Applications|2|Prerequisite: (ACTL2131 and ACTL3142) or (MATH2931 and in B. Data Science and Decisions (3959)) or (MATH2901 and MATH2931)||School of Risk and Actuarial Studies
+ACTL3151|Actuarial Mathematics for Insurance and Superannuation|1|Prerequisite: ACTL2111 and ACTL2102||School of Risk and Actuarial Studies
+ACTL3162|General Insurance Techniques|3|Prerequisite: ACTL2102 or (MATH2901 AND MATHE1, MATHM1 or MATHT1 major)||School of Risk and Actuarial Studies
+ACTL3182|Asset-Liability and Derivative Models|3|Prerequisite: ACTL2111 and ACTL2102||School of Risk and Actuarial Studies
+ACTL3191|Superannuation and Retirement Benefits||Prerequisites: ECON2101 or (ECON1101 and ACTL1101) or (completed at least 84 UOC and enrolled in a Commerce Program).||School of Risk and Actuarial Studies
+ACTL3192|Retirement Saving and Spending Over the Lifecycle|3|Prerequisites: ECON2101 or (ECON1101 and ACTL1101) or (completed at least 84 UOC and enrolled in a Commerce Program) and be in good academic standing.||School of Risk and Actuarial Studies
+ACTL3202|Industry Placement 2|12|Prerequisite: ACTL2101 and enrolment in program 3587||School of Risk and Actuarial Studies||12
+ACTL3301|Quantitative Risk Management|2|Prerequisite: ACTL2102 Corequisite: ACTL3142 or MATH2931||School of Risk and Actuarial Studies
+ACTL3303|Industry Placement 3|23|Prerequisite: ACTL3202 and enrolment in program 3587||School of Risk and Actuarial Studies||12
+ACTL4001|Actuarial Theory and Practice A|1|Prerequisite: (ACCT1511 or COMM1140 or COMM1240) and ACTL3141 and ACTL3182 and (FINS1613 or COMM1180 ) and ACTL3162 and ACTL3151 and ECON1102 and 60+ WAM. Note: Students in 3587 may complete ACTL3141 as a corequisite||School of Risk and Actuarial Studies
+ACTL4002|Actuarial Theory and Practice B|2|Prerequisite: ACTL4001||School of Risk and Actuarial Studies
+ACTL4003|Research Methods in Risk and Actuarial Studies|123|Students must be in Actuarial Studies (Honours).||School of Risk and Actuarial Studies
+ACTL4010|Thesis (Actuarial Studies) A|1|||School of Risk and Actuarial Studies
+ACTL4011|Thesis (Actuarial Studies) B|2|||School of Risk and Actuarial Studies
+ACTL4012|Thesis (Actuarial Studies) C|3||12|School of Risk and Actuarial Studies
+ACTL4305|Actuarial Data Science Applications|3|Prerequisite: ACTL3142||School of Risk and Actuarial Studies
+ACTL4306|Quantitative Ethical AI for Risk and Actuarial Applications|3|Students should have completed ACTL3142 or equivalent courses and achieved an exemption level for that course (65 and above).||School of Risk and Actuarial Studies
+ACTL4307|Advanced Generative AI for Actuaries|3|Prereqs: ACTL3142||School of Risk and Actuarial Studies
+ACTL5111|Artificial Intelligence and Deep Learning Models for Risk and Insurance|2|Prerequisite: ACTL5101||School of Risk and Actuarial Studies
+ACTL5301|Quantitative Risk Management Techniques|2|Prerequisites: ACTL5103 or program 4520||School of Risk and Actuarial Studies
+ACTL5302|Risk and Capital Management||Completed at least two of the following courses: ACTL5105, ACTL5106 and ACTL5109 or (program 4520)||School of Risk and Actuarial Studies
+ACTL6103|Advanced Topics in Risk and Actuarial Studies A|1|||School of Risk and Actuarial Studies
+ACTL6104|Advanced Topics in Risk and Actuarial Studies B|2|||School of Risk and Actuarial Studies
+ACTL6105|Advanced Topics in Risk and Actuarial Studies C|2|||School of Risk and Actuarial Studies
+COMM0999|myBCom Homeroom|123|Only available to students completing a Bachelor of Commerce as part of a single or double degree|0|UNSW Business School
+COMM1040|Entrepreneurial Ecosystems|13|Prerequisite: Students must be in Good Academic Standing||UNSW Business School
+COMM1100|Business Decision Making|123|Only single and double degree Business School students or 6115 UNSW Preparation Program 17-19 are permitted to enrol in Term 1. Business School and non-Business School students are permitted to enrol in Terms 2 and 3. Students enrolled in Actuarial Studies or Economics programs (in single or double degree mode) are not permitted to enrol.||UNSW Business School
+COMM1110|Evidence-Based Problem Solving|123|Students enrolled in 3764 (Eng/Comm), Actuarial Studies or Economics programs (in both single and double degree mode) are not permitted to enrol. Only single and double degree Business School students are permitted to enrol in Term 1. Business School and non-Business School students are permitted to enrol in Terms 2 and 3.||UNSW Business School
+COMM1120|Collaboration and Innovation in Business|S123|Only single and double degree Business School students or 6115 UNSW Preparation Program 17-19 are permitted to enrol in Term 1. Business School and non-Business School students are permitted to enrol in Terms 2 and 3.||UNSW Business School
+COMM1140|Financial Management|S123|Only single and double degree Business School students are permitted to enrol in Term 1. Business School and non-Business School students are permitted to enrol in Terms 2 and 3. Students enrolled in both single and double Actuarial Studies degrees (programs 3586, 3587, 3589, 3155, 3674, 3588, 3671, 4737, 3154) are not permitted to enrol.||UNSW Business School
+COMM1150|Global Business Environments|123|Prerequisite: COMM1100 and excludes MGMT1101. Students enrolled in Actuarial Studies or Economics programs (in single or double degree mode) are not permitted to enrol.||UNSW Business School
+COMM1170|Organisational Resources|123|Prerequisite: COMM1140 or COMM1240||UNSW Business School
+COMM1180|Value Creation|123|Prerequisite: COMM1140 or COMM1240||UNSW Business School
+COMM1190|Data, Insights and Decisions|123|Prerequisite: COMM1110 or ECON1203 or MATH1041 or MATH1231 or MATH1241 or MATH1251 or PSYC1111.||UNSW Business School
+COMM1240|Financial Management for Actuarial Studies|1|Only students taking Actuarial Studies single and double degrees (programs 3586, 3587, 3589, 3155, 3674, 3588, 3671, 4737, 3154) are permitted to enrol.||School of Risk and Actuarial Studies
+COMM1900|Organisations in Their Environment|23|Prerequisite: (ECON1101 and ECON1102) or (DPBS1101 and DPBS1102)||UNSW Business School
+COMM1999|myBCom Concourse|123|Prerequisite: COMM0999 AND all Integrated First Year program requirements. This includes completion of COMM1120, COMM1140, COMM1170, COMM1180, and COMM1190 (students in 3155 Actuarial Studies / Commerce are not required to complete COMM1190). Also, completion of COMM1100 & COMM1150, OR, COMM1900. Students should enrol in COMM1999 in the term following the completion of these requirements.|0|UNSW Business School
+COMM2000|Creating Social Change: From Innovation to Impact|S12|||UNSW Business School
+COMM2222|Professional Internship Experience|S123|Prerequisite: 48 UOC Business courses including DPBS equivalent courses completed and (COMM1999 for BCom students or Career Accelerator Essentials for non-BCom students). Co-op students are not permitted to complete course.||UNSW Business School
+COMM2233|Consulting Project Experience|123|Prerequisite: 48 UOC Business courses including DPBS equivalent courses completed and (COMM1999 for BCom students or Career Accelerator Essentials for non-BCom students).||UNSW Business School
+COMM2244|Industry Project Experience|123|Prerequisite: 48 UOC Business courses including DPBS equivalent courses completed and (COMM1999 for BCom students or Career Accelerator Essentials for non-BCom students).||UNSW Business School
+COMM2501|Data Visualisation and Communication|23|Prerequisite: Completion of 48 UOC||School of Risk and Actuarial Studies
+COMM2822|Introduction to Databases for Business Analytics|12|||School of Information Systems and Technology Management
+COMM3000|Evidence-based Intervention Design and Evaluation|3|Prerequisite: Completion of at least one of the following: ECON2112, ECON2206, ECON2209, FINS2624, RISK2002, MARK3087, MARK3054, MARK3088, MARK3089||School of Economics
+COMM3001|Leading Change for Sustainability and Social Impact|1|Prerequisite: COMM1000 or COMM2000||UNSW Business School
+COMM3020|Global Business Practicum|S23|Prerequisite: 72 UOC Business courses including DPBS equivalent courses completed and (COMM1999 for BCom students or Career Accelerator Essentials for non-BCom students). This course is by application only. Please see Career Accelerator @ UNSW Business School for more information.||UNSW Business School
+COMM3030|Social Entrepreneurship Practicum|S123|Prerequisite: 48 UOC Business courses including DPBS equivalent courses completed and (COMM1999 for BCom students or Career Accelerator Essentials for non-BCom students). • have room in their degree for this course; • are in good academic standing; This course may count as a Business School Free Elective, OR as a major elective within some schools. It is recommended that students use myPlan to check their progression prior to enrolling.||UNSW Business School
+COMM3050|Data Use and Misuse|13|Prerequisite: COMM2501 or INFS3603||School of Management and Governance
+COMM3060|Regional Business Practicum||Prerequisite: 48 UOC business courses including DPBS equivalent courses completed and completion of Career Accelerator Essentials or COMM1999||UNSW Business School
+COMM3090|Synthesis of Learning Experience|123|Students are expected to be in their final year of a Bachelor of Commerce single or dual degree with at least 108 UOC completed.|0|UNSW Business School
+COMM3091|Side Venture||Completed at least 72 UoC and be enrolled in a Commerce Program; be in good academic standing, and completed COMM1999||UNSW Business School
+COMM3101|Industry Experience Placement 1|123|Pre-requisite: Completion of 48 UOC. This course is by application only.Please contact the Co-op office for more information. Students who have completed DIPP1510 or COMM2222 or are in Business Co-Op programs are excluded from this course.||UNSW Business School||12
+COMM3202|Industry Experience Placement 2|123|Pre-requisite: COMM3101 or COMM2101 Both terms of COMM3101/COMM2101 (12 UOC) must be successfully completed. This course is by application only. Please contact the Co-op office for more information. Excluded:DIPP1510, COMM2222, Business Co-Op programs||UNSW Business School||12
+COMM3303|Industry-Research Integrated Learning||Pre-requisite: This course is by application only.||UNSW Business School
+COMM3500|Analytics Industry Project||Pre-requisite: COMM1822/COMM2822, COMM2050, COMM2501, Business Analytics Modelling I course (ECON2206 or ECON2209 or RISK2002) and completing the Business Analytics major (COMMJ1). It is recommended students are in their final year when taking this course.||UNSW Business School
+COMM3501|Quantitative Business Analytics|2|Pre-requisite: COMM2501 or COMM1190||School of Risk and Actuarial Studies
+COMM3614|AI in Action|2|Prerequisite: (Completion of 48 UOC of undergraduate courses) OR INFS2822 OR COMP1010||School of Information Systems and Technology Management
+COMM3624|AI in Business and Society Capstone|3|Pre-requisite: Completion of 108 UoC and (LAWJ2000 or ACTL3142 or ACTL4306 or COMP3411 or COMM3614 or DDES1050 or INFS2822 or INFS3822 or INFS3929 or MARK3086 or MATH3856 or FINS3657)||School of Information Systems and Technology Management
+COMM3900|Business Sustainability and Social Impact Capstone Project|3|Prerequisite: Completed a minimum of 108 UOC (including First Year core).||UNSW Business School
+COMM3999|myBCom Launchpad|S123|Prerequisite: Completed myBCom First Year Portfolio (COMM1999) and in their final year of a single or double Commerce degree (ie. completed at least 72 UOC of Business courses including DPBS equivalent courses).|0|UNSW Business School
+COMM6700|Business Nomad||Prerequisite: undergraduate students must have completed 72 units of credit||UNSW Business School
+ECON1101|Microeconomics 1|S123|Excluded: Students in BCom single or double-degree programs, except for 3155 Actl/Comm and 3521 Comm/Econ, are not allowed to enrol in this course.||School of Economics
+ECON1102|Macroeconomics 1|S12|Enrolment excluded for BCom single or dual-degree programs, except students in double 3155 Actl/Comm and double 3521 Comm/Econ programs.||School of Economics
+ECON1107|Elements of Environmental Economics|2|||School of Economics
+ECON1202|Quantitative Analysis for Business and Economics|S13|||School of Economics
+ECON1203|Business and Economic Statistics|12|Excluded: MATH2841, MATH2801, MATH2901, MATH2099, ACTL2002 & ACTL2131. Also, must not be enrolled in a BCom single or double degree (except 3155 Actl/Comm or 3521 Comm/Econ), or program 3715 or 3764||School of Economics
+ECON1401|Economic Perspectives|13|Prerequisite: ECON1101 or COMM1100||School of Economics
+ECON2101|Microeconomics 2|S12|Prerequisite: (ECON1101 or COMM1100) and (ECON1202, MATH1031, MATH1131, MATH1141 or MATH1151)||School of Economics
+ECON2102|Macroeconomics 2|13|Prerequisite: (ECON1102 or COMM1150) and (ECON1202, MATH1031, MATH1131, MATH1141 or MATH1151)||School of Economics
+ECON2103|Business and Government|2|Prerequisite: ECON1101 or COMM1100||School of Economics
+ECON2107|Modern Labour Markets: Theory and Policy|3|Prerequisites: (ECON1101 or COMM1100) and (ECON1203 or COMM1190 or MATH1041 or MATH2801 or MATH2841 or MATH2901)||School of Economics
+ECON2111|Introduction to Economic Development|3|Prerequisite: ECON1101 or COMM1100||School of Economics
+ECON2112|Game Theory and Business Strategy|13|Prerequisite: (ECON1101 or COMM1100) and (ECON1202, MATH1031, MATH1131, MATH1141 or MATH1151)||School of Economics
+ECON2126|Principles of Experimental and Behavioural Economics|1|Prerequisite: ECON1101 or COMM1100||School of Economics
+ECON2206|Introductory Econometrics|13|Prerequisite: ECON1203 or COMM1110 or ECON2403 or MATH1041 or MATH1231 or MATH1241 or MATH1251. It is highly recommended that students who complete COMM1110 also complete COMM1190 before enrolling in this course.||School of Economics
+ECON2209|Business Forecasting|1|Prerequisite: ECON1203 or COMM1110 or MATH1041 or MATH1231 or MATH1241 or MATH1251. It is highly recommended that students who complete COMM1110 also complete COMM1190 before enrolling in this course.||School of Economics
+ECON2403|Empirical Methods|1|Prerequisites: PPEC1001 AND ECON1202 AND in program 3478 or 4797||School of Economics
+ECON3101|Markets and Frictions|3|Prerequisite: ECON2101||School of Economics
+ECON3104|International Macroeconomics|1|Prerequisite: ECON2102||School of Economics
+ECON3106|Politics and Economics|1|Prerequisite: ECON2101||School of Economics
+ECON3107|Economics of Finance|2|Prerequisite: ECON2101||School of Economics
+ECON3110|Development Economics|2|Prerequisite: ECON2101 and (ECON1102 or COMM1150)||School of Economics
+ECON3116|International Trade Theory and Policy|2|Prerequisite: ECON2101||School of Economics
+ECON3121|Industrial Organisation|1|Prerequisite: ECON2101||School of Economics
+ECON3123|Organisational Economics|3|Prerequisite: ECON2101 or ECON2112||School of Economics
+ECON3124|Behavioural Economics|2|Prerequisite: ECON2101 or ECON2112||School of Economics
+ECON3125|Economics of Health and Human Capital|3|Pre-requisite: ECON2101 and ECON2206||School of Economics
+ECON3127|Environmental Economics|3|Prerequisite: ECON2101||School of Economics
+ECON3202|Mathematical Economics|1|Prerequisite: ECON2101 or MATH1231 or MATH1241||School of Economics
+ECON3203|Econometric Theory and Machine Learning|3|Prerequisite: ECON3209 or MATH2801 or MATH2901 or Enrolment in FINSBH Finance Co-Op Honours or Enrolment in FINSD1 Finance Co-Op||School of Economics
+ECON3206|Financial Econometrics|3|Prerequisite: ECON2209||School of Economics
+ECON3208|Applied Econometric Methods|12|Prerequisite: ECON2206 OR (In Data Sciences and Decisions AND (MATH2831 or MATH2931))||School of Economics
+ECON3209|Statistics for Econometrics|1|Prerequisite: ECON2206||School of Economics
+ECON3210|Big Data Econometrics|2|Pre-requisite: ECON2206 or ECON2209||School of Economics
+ECON4100|Advanced Microeconomic Analysis|1|Admission to Economics Honours (program 4502 or stream ECONFH4501) or Actuarial Honours (program 4520)||School of Economics
+ECON4103|Advanced Macroeconomic Analysis|2|Admission to Economics Honours (program 4502 or stream ECONFH4501) or Actuarial Honours (program 4520)||School of Economics
+ECON4106|Empirical Methods for Causal Inference|1|Admission to Economics Honours (program 4502 or stream ECONFH4501) or Actuarial Honours (program 4520)||School of Economics
+ECON4150|Thesis (Business Economics) A|123|Currently enrolled in program 4501 Commerce (Honours)||School of Economics
+ECON4151|Thesis (Business Economics) B|123|Currently enrolled in program 4501 Commerce (Honours)||School of Economics
+ECON4152|Thesis (Business Economics) C|123|Currently enrolled in program 4501 Commerce (Honours)|12|School of Economics
+ECON4160|Thesis (Economics) A|123|Admission to Economics Honours stream (ECONAH4502)||School of Economics
+ECON4161|Thesis (Economics) B|123|Admission to Economics Honours stream (ECONAH4502)||School of Economics
+ECON4162|Thesis (Economics) C|123|Admission to Economics Honours stream (ECONAH4502)|12|School of Economics
+ECON4170|Thesis (Econometrics) A|123|Admission to Econometrics Honours stream (ECONEH4502)||School of Economics
+ECON4171|Thesis (Econometrics) B|123|Admission to Econometrics Honours stream (ECONEH4502)||School of Economics
+ECON4172|Thesis (Econometrics) C|123|Admission to Econometrics Honours stream (ECONEH4502)|12|School of Economics
+ECON4201|Macroeconometrics|2|Pre-requisite: ECON4103 Assumed knowledge: Familiarity with matrix algebra, introductory statistics and econometrics. Prior Knowledge in Statistical software or programming languages will be useful.||School of Economics
+ECON4202|Advanced Econometric Theory and Methods||Admission to Economics Honours (program 4502 or stream ECONFH4501) or Actuarial Honours (program 4520)||School of Economics
+ECON4205|Microeconometrics|2|Admission to Economics Honours (program 4502 or stream ECONFH4501) or Actuarial Honours (program 4520)||School of Economics
+ECON4208|Applied Econometric Methods||Admission to Economics Honours (program 4502 or stream ECONFH4501) or Actuarial Honours (program 4520)||School of Economics
+ECON4301|Industrial Organisation|3|Admission to Economics Honours (program 4502 or stream ECONFH4501) or Actuarial Honours (program 4520)||School of Economics
+ECON4302|International Economics||Admission to Economics Honours (program 4502 or stream ECONFH4501) or Actuarial Honours (program 4520)||School of Economics
+ECON4303|Labour Economics||Pre-requisite: ECON4100 AND (in Economics Honours (4502) or in stream ECONFH4501)||School of Economics
+ECON4307|Health Economics||Admission to Economics Honours (program 4502 or stream ECONFH4501) or Actuarial Honours (program 4520)||School of Economics
+ECON4309|Economic Measurement|3|Admission to Economics Honours (program 4502 or stream ECONFH4501) or Actuarial Honours (program 4520)||School of Economics
+ECON4310|Experimental and Behavioural Economics||Admission to Economics Honours (program 4502 or stream ECONFH4501) or Actuarial Honours (program 4520)||School of Economics
+ECON4350|Special Topics in Economics||Admission to Economics Honours (program 4502 or stream ECONFH4501) or Actuarial Honours (program 4520)||School of Economics
+FINS2101|Industry Placement 1|1|Enrolled in plan FINSD13554 or in FINSBH3565|12|School of Banking and Finance
+FINS2615|Intermediate Business Finance|123|Prerequisite: (COMM1180) or (COMM1140 and ECON1102)||School of Banking and Finance
+FINS2618|Capital Markets and Institutions|123|COMM1180 or ((COMM1140 or COMM1240) and ECON1102) or (ACCT1501 and FINS1613)||School of Banking and Finance
+FINS2622|Asia-Pacific Capital Markets|2|Prerequisite or corequisite: FINS1612/FINS2618 and FINS2624||School of Banking and Finance
+FINS2624|Portfolio Management|123|Prerequisite: (COMM1180 or DPBS1180) or ((COMM1140 or COMM1240) and ECON1102) or FINS1613||School of Banking and Finance
+FINS2643|Wealth Management and Client Engagement|123|Prerequisite: FINS2624||School of Banking and Finance
+FINS3202|Industry Placement 2|12|Prerequisite: FINS2101 and enrolled in plan FINSD13554 or FINSBH3565||School of Banking and Finance||12
+FINS3303|Industry Placement 3|23|Prerequisite: FINS3202 and enrolled in plan FINSD13554 or FINSBH3565||School of Banking and Finance||12
+FINS3610|Private Credit|3|Prerequisite: FINS2618||School of Banking and Finance
+FINS3611|Impact Investing||Prerequisite: FINS2618||School of Banking and Finance
+FINS3612|Valuation|1|Prerequisite: FINS2618||School of Banking and Finance
+FINS3614|Asset Management|3|Prerequisite: FINS2618||School of Banking and Finance
+FINS3616|International Business Finance|123|Prerequisite: FINS2624||School of Banking and Finance
+FINS3623|Venture Capital|13|Prerequisite: (COMM1180) or ((COMM1140 or COMM1240) and ECON1102) or FINS1613||School of Banking and Finance
+FINS3625|Applied Corporate Finance|123|Prerequisite: FINS2624||School of Banking and Finance
+FINS3626|International Corporate Governance|2|Prerequisite: (COMM1140or COMM1240) OR (ACCT1511 and COMM1180) OR ((COMM1140 or COMM1240) and ECON1102) OR FINS1613||School of Banking and Finance
+FINS3630|Bank Financial Management|123|Prerequisite: FINS1612 OR FINS2618 OR COMM1180 OR FINS1613 OR ((COMM1140 or COMM1240) and ECON1102)||School of Banking and Finance
+FINS3631|Personal Risk, Insurance, and Superannuation for Financial Planning||Pre-requisite: FINS1612/FINS2618 or FINS2643||School of Banking and Finance
+FINS3633|Real Estate Finance|3|Prerequisite: FINS2624||School of Banking and Finance
+FINS3635|Options, Futures and Risk Management|13|Prerequisite: FINS2624||School of Banking and Finance
+FINS3636|Interest Rate Risk Management||Prerequisite: FINS2624||School of Banking and Finance
+FINS3637|Wealth Management Advice and Ethics||Prerequisite: FINS2643||School of Banking and Finance
+FINS3639|Estate, Retirement Planning and Asset Protection||Prerequisites: FINS2624 and FINS2643||School of Banking and Finance
+FINS3640|Investment Management Modeling|3|Prerequisite: FINS2624||School of Banking and Finance
+FINS3641|Security Analysis and Valuation||Prerequisite: FINS2624||School of Banking and Finance
+FINS3644|Sustainable and Responsible Investing|2|Prerequisite: FINS2624 OR (Completed at least 84 UOC and enrolment in (single or dual Commerce Program OR single or dual ECON Program)).||School of Banking and Finance
+FINS3645|Financial Market Data Design and Analysis|12|Prerequisite: FINS3646 or enrolment in program 3736||School of Banking and Finance
+FINS3646|Toolkit for Finance|123|Prerequisite: (FINS1612 or FINS2618) OR (Enrolment in Business Analytics Major COMMJ1 AND ((COMM1180 or FINS1613 or COMM1140 or COMM1240) and ECON1102))||School of Banking and Finance
+FINS3647|Bitcoin and Decentralised Finance|13|Prerequisite: (FINS1612 or FINS2618) OR (Enrolment in Business Analytics Major COMMJ1 AND ((COMM1180 or FINS1613 or COMM1140 or COMM1240) and ECON1102))||School of Banking and Finance
+FINS3648|Banking, Finance and Technology|23|Prerequisite: FINS3646 or enrolment in program 3736||School of Banking and Finance
+FINS3650|International Banking|2|Prerequisite: FINS2624||School of Banking and Finance
+FINS3655|Behavioural Finance|13|Prerequisite: (COMM1180) or ((COMM1140 or COMM1240) and ECON1102) or FINS1613||School of Banking and Finance
+FINS3657|AI in Finance|13|Prerequisite: FINS2618 AND (FINS3646 or INFS2822 or ENGG1811)||School of Banking and Finance
+FINS3666|Trading and Market Making|13|Prerequisite: FINS2618 Corequisite: FINS3646 or INFS2822 or ENGG1811||School of Banking and Finance
+FINS4774|Empirical Asset Pricing||Enrolment in program 4520 or (FINSAH Finance Honours Specialisation of the 4501 Program) or (FINSBH Finance Co-op Honours Specialisation of the 3565 Program)||School of Banking and Finance
+FINS4776|Asset Pricing Theory||Enrolment in program 4520 or (FINSAH Finance Honours Specialisation of the 4501 Program) or (FINSBH Finance Co-op Honours Specialisation of the 3565 Program)||School of Banking and Finance
+FINS4777|Empirical Corporate Finance||Enrolment in program 4520 or (FINSAH Finance Honours Specialisation of the 4501 Program) or (FINSBH Finance Co-op Honours Specialisation of the 3565 Program)||School of Banking and Finance
+FINS4779|Research Methods in Finance 2||Enrolment in program 4520 or (FINSAH Finance Honours Specialisation of the 4501 Program) or (FINSBH Finance Co-op Honours Specialisation of the 3565 Program)||School of Banking and Finance
+FINS4792|Microstructure of Markets||Prerequisite: Must be enrolled in specialisation FINSAH4501 or FINSBH3565; or program 4520.||School of Banking and Finance
+FINS4796|Thesis (Finance) A||Enrolment in (FINSAH Finance Honours Specialisation of the 4501 Program) or (FINSBH Finance Co-op Honours Specialisation of the 3565 Program)||School of Banking and Finance
+FINS4797|Thesis (Finance) B||Enrolment in (FINSAH Finance Honours Specialisation of the 4501 Program) or (FINSBH Finance Co-op Honours Specialisation of the 3565 Program)||School of Banking and Finance
+FINS4799|Thesis (Finance) C||Enrolment in (FINSAH Finance Honours Specialisation of the 4501 Program) or (FINSBH Finance Co-op Honours Specialisation of the 3565 Program)|12|School of Banking and Finance
+GENC3004|Personal Finance|S123|Excluded:All UG Business programs||School of Banking and Finance
+INFS1602|Digital Transformation in Business|13|||School of Information Systems and Technology Management
+INFS1603|Introduction to Business Databases|12|||School of Information Systems and Technology Management
+INFS1701|Introduction to Networking and Security|13|||School of Information Systems and Technology Management
+INFS2101|Industry Placement 1|12|Enrolment in program 3964 OR (enrolment in program 3554 AND plan INFSB1).|12|School of Information Systems and Technology Management
+INFS2603|Business Analysis and Agile Product Management|13|Prerequisite: INFS1602 or INFS2602||School of Information Systems and Technology Management
+INFS2604|Artificial Intelligence Fluency|12|||School of Information Systems and Technology Management
+INFS2608|Database Management & Big Data Infrastructures|2|Prerequisite: INFS1603 or COMM1822 or COMM2822 or COMP3311 or COMP9311||School of Information Systems and Technology Management
+INFS2631|Digital Innovation Management|1|Prerequisite: INFS1602 OR INFS2602||School of Information Systems and Technology Management
+INFS2701|Managing Cybersecurity in the Digital Age|12|Prerequisite: INFS1701 or INFS3617 or COMP1337||School of Information Systems and Technology Management
+INFS2702|Supply Chain and Logistics Design|3|Prerequisite: INFS1602 or INFS2602||School of Information Systems and Technology Management
+INFS2822|Programming for Data Analytics|13|Prerequisite: COMM1190 OR INFS1603 OR (COMM1822 or COMM2822)||School of Information Systems and Technology Management
+INFS3020|Information Systems and Technology International Study Tour|3|Prerequisite: Completion of 96 UOC which (1) includes a minimum of 30 UOC of INFS-coded courses OR (2) includes COMM1190, COMM2501, COMM2822, COMM3050 and COMM3501. Students must also be in Good Academic Standing.||School of Information Systems and Technology Management
+INFS3202|Industry Placement 2|12|Prerequisite: INFS2101 AND [enrolment in program 3964 OR (enrolment in program 3554 AND plan INFSB1)]||School of Information Systems and Technology Management||12
+INFS3300|Practising Ethical AI and Responsible Digital Innovation|3|Minimum of 96UOC completed at UNSW prior to this course||School of Information Systems and Technology Management
+INFS3303|Industry Placement 3|12|Prerequisite: INFS3202 AND [enrolment in program 3964 OR (enrolment in program 3554 AND plan INFSB1)]||School of Information Systems and Technology Management||12
+INFS3603|Introduction to Business Analytics|1|Prerequisite: COMM1190 OR enrolment in program 3959 OR [enrolment in program 3671 double degree program and completion of 72 UOC]||School of Information Systems and Technology Management
+INFS3604|Business Process Management|12|Prerequisite: INFS2603||School of Information Systems and Technology Management
+INFS3605|Information Systems Innovation & Transformation|23|Prerequisite: (INFS3700 and INFS3604) OR (INFS3700 and enrolled in 3964 and completion of 108 UOC) Corequisite: INFS3703||School of Information Systems and Technology Management
+INFS3700|User Experience and IT Service Design|12|Prerequisite: INFS2603||School of Information Systems and Technology Management
+INFS3701|Enterprise Architecture for Scalable Cloud Solutions|3|Prerequisite: INFS2701||School of Information Systems and Technology Management
+INFS3703|Information Systems Project Management|23|Prerequisite: INFS2603||School of Information Systems and Technology Management
+INFS3822|Artificial Intelligence for Business Analytics|13|Prerequisite: INFS2822 or COMM1190 or COMP1010||School of Information Systems and Technology Management
+INFS3830|Social Media Analytics|3|Prerequisite: COMM1190||School of Information Systems and Technology Management
+INFS3873|Business Analytics Methods|2|Prerequisite: INFS2822||School of Information Systems and Technology Management
+INFS3922|Cybersecurity Trends and Best Practices|3|Prerequisite: INFS3929||School of Information Systems and Technology Management
+INFS3929|Risk Management in Cybersecurity|2|Prerequisite: INFS2701||School of Information Systems and Technology Management
+INFS3959|Cybersecurity Intelligence and the Incident Response|3|Prerequisite: INFS1701 and INFS2822||School of Information Systems and Technology Management
+INFS4777|Web3 and Blockchain Applications||||School of Information Systems and Technology Management
+INFS4800|Thesis A|1|||School of Information Systems and Technology Management
+INFS4801|Thesis B|2|||School of Information Systems and Technology Management
+INFS4802|Thesis C|3||12|School of Information Systems and Technology Management
+INFS4831|Information Systems Consulting|1|Prerequisite: Enrolment in (INFSAH Honours specialisation of 4501 program) OR (INFSCH Honours specialisation of 3964 program and completion of 144 UOC)||School of Information Systems and Technology Management
+INFS4854|Information Systems Strategy and Management|2|Prerequisite: Enrolment in (INFSAH Honours specialisation of 4501 program) OR (INFSCH Honours specialisation of 3964 program and completion of 144 UOC)||School of Information Systems and Technology Management
+INFS4858|Managing Complex Projects||Enrolment in Streams: Enrolled in an Honours Program majoring in Information Systems (INFSAH OR INFSBH OR INFSCH)||School of Information Systems and Technology Management
+INFS4886|Principles of Research Design|1|Prerequisite: Enrolled in Honours majoring in Information Systems.||School of Information Systems and Technology Management
+INFS4887|Business Research Methods|2|Prerequisite: INFS4886 AND enrolled in Honours majoring in Information Systems.||School of Information Systems and Technology Management
+INFS4929|Cybersecurity Leadership and Risk Management|2|Prerequisite: Enrolment in (INFSAH Honours specialisation of 4501 program) OR (INFSCH Honours specialisation of 3964 program and completion of 144 UOC)||School of Information Systems and Technology Management
+MARK2012|Marketing Fundamentals|S123|||School of Marketing
+MARK2051|Consumer Behaviour|123|||School of Marketing
+MARK2052|Marketing Research|123|Co-requisite: MARK1012 or MARK2012||School of Marketing
+MARK2053|Marketing Communications and Promotions Management|2|||School of Marketing
+MARK2055|Service Marketing and Management||Prerequisite: MARK1012 OR MARK2012||School of Marketing
+MARK2060|Event Management and Marketing|1|Corequisites: MARK1012 or MARK2012 or GENC6005||School of Marketing
+MARK2071|International and Global Marketing|3|Prerequisite: MARK1012 OR MARK2012||School of Marketing
+MARK2085|Consumer Centric Innovation|23|Corequisite: MARK1012 or MARK2012||School of Marketing
+MARK2101|Industry Placement 1|12|Enrolled in plan MARKB13554|12|School of Marketing
+MARK3054|Marketing Analytics and Big Data|123|Pre-requisite: ECON1203 or COMM1190 or MARK2052. If students can demonstrate they have equivalent statistics knowledge, but haven't completed any of the listed pre-requisite courses, they can seek permission from Program Coordinator by submitting an online form.||School of Marketing
+MARK3081|Distribution Strategy and Retail Channels|2|||School of Marketing
+MARK3082|Strategic Marketing|23|Prerequisite: Completion of 48 UOC||School of Marketing
+MARK3085|Digital Marketing and Web Analytics|23|Pre-requisite: ECON1203 or COMM1190 or MARK2052. If students can demonstrate they have equivalent statistics knowledge, but haven't completed any of the listed pre-requisite courses, they can seek permission from Program Coordinator by submitting an online form.||School of Marketing
+MARK3086|Al for Market Intelligence|2|Prerequisite: ECON1203 or COMM1190 or MATH1041 or MATH1231 or MATH1241 or MATH1251 or MARK2052. Students with equivalent statistics knowledge can seek a prerequisite waiver.||School of Marketing
+MARK3087|Customer Analytics|123|Pre-requisite: ECON1203 or COMM1190 or INFS1609 or COMP2511 or MATH1041 or MATH1231 or MATH1241 or MATH1251 or MARK2052 or COMM2050/COMM3050 or COMM2501 or INFS2605 or INFS2609. Students with equivalent Statistics knowledge can seek pre-requisite waiver via webforms||School of Marketing
+MARK3088|Product Analytics|2|Prerequisite: ECON1203 or COMM1190 or INFS1609 or MATH1041 or MATH1231 or MATH1241 or MATH1251 or MARK2052 or COMM2050/COMM3050 or COMM2501 or INFS2605 or INFS2609 or COMP2511. Students with equivalent Statistics knowledge can seek pre-requisite waiver via webforms||School of Marketing
+MARK3089|Pricing Analytics|1|Prerequisite: ECON1203 or COMM1190 or INFS1609 or MATH1041 or MATH1231 or MATH1241 or MATH1251 or MARK2052 or COMM2050/COMM3050 or COMM2501 or INFS2605 or INFS2609 or COMP2511 Students with equivalent Statistics knowledge can seek prerequisite waiver via webforms||School of Marketing
+MARK3091|New Product and New Service Development|1|Prerequisite: MARK1012 OR MARK2012||School of Marketing
+MARK3092|Brand Management|123|||School of Marketing
+MARK3096|Artificial Intelligence for Modern Marketing|13|||School of Marketing
+MARK3202|Industry Placement 2|12|Prerequisite: MARK2101 and enrolled in plan MARKB13554||School of Marketing||12
+MARK3303|Industry Placement 3|23|Prerequisite: MARK2101 and enrolled in plan MARKB13554||School of Marketing||12
+MARK4210|Business Research Methods in Marketing|2|Prerequisite: Admission to Honours in Marketing.||School of Marketing
+MARK4211|Research Seminar in Marketing|1|Prerequisite: Admission to Honours in Marketing.||School of Marketing
+MARK4212|Quantitative Methods and Models in Marketing|3|Prerequisite: Admission to Honours in Marketing.||School of Marketing
+MARK4214|Seminar in Consumer Behaviour|1|||School of Marketing
+MARK4300|Thesis (Marketing) A|1|||School of Marketing
+MARK4301|Thesis (Marketing) B|2|||School of Marketing
+MARK4302|Thesis (Marketing) C|3||12|School of Marketing
+MGMT2001|Managing Innovation and Organisational Change|1|Prerequisite: MGMT1001 or COMM1170 or COMM1100 or COMM1120||School of Management and Governance
+MGMT2002|Managing Business Communication|23|||School of Management and Governance
+MGMT2004|Managing Organisational Behaviour|13|Prerequisite: MGMT1001 or COMM1170 or COMM1100 or COMM1120 or COMM1900||School of Management and Governance
+MGMT2005|Managing Myself and Others in an AI-Enabled Workplace|3|||School of Management and Governance
+MGMT2010|Innovation and Entrepreneurship|13|||School of Management and Governance
+MGMT2101|International Business and Multinational Operations|1|Prerequisite or corequisite: MGMT1101 or COMM1150 or COMM1900 or ECON1102.||School of Management and Governance
+MGMT2102|Managing Across Cultures|13|Prerequisite: 48 UOC||School of Management and Governance
+MGMT2106|Comparative Management Systems|2|||School of Management and Governance
+MGMT2705|Industrial Relations|2|||School of Management and Governance
+MGMT2718|Human Resource Management|2|Prerequisite or Corequisite: MGMT1001 OR MGMT1101 OR MGMT1002/MGMT2004 OR COMM1100 OR COMM1150 OR COMM1170||School of Management and Governance
+MGMT2721|Managing People|3|||School of Management and Governance
+MGMT2725|Career Management|12|||School of Management and Governance
+MGMT2726|Business Ethics and Sustainability|3|||School of Management and Governance
+MGMT3001|Business and Corporate Strategy|13|Prerequisite: MGMT1001or COMM1100 or COMM1120 or COMM1170 or 12 UOC in Business courses including DPBS equivalent courses||School of Management and Governance
+MGMT3004|Solving Complex Strategy and Policy Problems|1|Prerequisite: Completion of 96 UOC and in good standing.||School of Management and Governance
+MGMT3101|International Business Strategy|2|Prerequisite: MGMT2001 or MGMT2101||School of Management and Governance
+MGMT3102|Asia-Pacific Business|2|Prerequisite: MGMT1101or COMM1150||School of Management and Governance
+MGMT3110|Integrative Seminar in Global Business|3|MGMT2102 and completion of 72 UOC (if you are enrolled the Commerce International [program 3558], completion of the Commerce Overseas Program (Exchange) is also required)||School of Management and Governance
+MGMT3701|Regulating Work and Employment|3|Prerequisite: MGMT1001 or COMM1100 or COMM1170 or COMM1120 or MGMT2718 or COMM1900||School of Management and Governance
+MGMT3702|International Human Resource Management|3|Prerequisite: MGMT2101 or MGMT2718||School of Management and Governance
+MGMT3720|Sustainable and Inclusive HR|3|||School of Management and Governance
+MGMT3721|Negotiation Skills|23|||School of Management and Governance
+MGMT3724|Strategic Human Resource Management|3|Prerequisite: MGMT2718||School of Management and Governance
+MGMT3728|Managing Pay and Performance|2|Prerequisite or Corequisite: MGMT2718||School of Management and Governance
+MGMT3729|Managing Training and Development|3|Prerequisite: MGMT2718||School of Management and Governance
+MGMT3730|Human Capital Analytics|1|Prerequisite: MGMT2718 OR MGMT2001 OR MGMT2102 OR any Business Analytics Modelling I course (ECON2206, ECON2209 or RISK2002)||School of Management and Governance
+MGMT4101|Contemporary Research Topic||Prerequisite: Program 4501 and enrolment in the International Business Honours plan is required.||School of Management and Governance
+MGMT4104|Contemporary Research Topic||Prerequisite: Program 4501 and enrolled in the Human Resource Management Honours plan.||School of Management and Governance
+MGMT4500|Research Thesis A in International Business||Prerequisite: Program 4501 and enrolment in the International Business Honours plan is required.|12|School of Management and Governance
+MGMT4501|Research Thesis B in International Business||Prerequisite: Program 4501 and enrolment in the International Business Honours plan is required.|12|School of Management and Governance
+MGMT4738|Thesis (Human Resource Management)||Prerequisite: Program 4501 and enrolled in the Human Resource Management Honours plan.|12|School of Management and Governance
+MGMT4739|Thesis B (Human Resource Management)||Prerequisite: Program 4501 and enrolled in the Human Resource Management Honours plan.|12|School of Management and Governance
+RISK2001|Fundamentals of Risk and Risk Management|1|Prerequisite: (ECON1101 or COMM1100) and (ACCT1501 or COMM1140 or COMM1240)||School of Risk and Actuarial Studies
+RISK2002|Risk Analytics||Pre-requisite: (COMM1140 or COMM1240 or ACCT1501) and (COMM1190 or ECON1203 or RISK2001)||School of Risk and Actuarial Studies
+RISK3003|Risk Decision Analytics||Prerequisite: (COMM1140 or COMM1240 or ACCT1501) and (ECON1203 or COMM1190 or MATH1231 or MATH1241 or MATH1251 or RISK2001)||School of Risk and Actuarial Studies
+RISK3005|Climate Risk Management|2|Prerequisites: RISK2001 or (ACTL1101 and COMM2501) or completed at least 84 UOC and enrolled in a Commerce Program||School of Risk and Actuarial Studies
+TABL2710|Business and the Law|2|Prerequisite: Must not be enrolled in Law single and dual programs and completion of 18UOC||School of Accounting, Auditing and Taxation
+TABL2721|Business Law in Action||Prerequisite: LEGT1710 or TABL1710 or TABL2710||School of Management and Governance
+TABL2731|Competition and Consumer Law||Prerequisite:LEGT1710 or TABL1710 or TABL2710 or 12 UOC offered by the UNSW Business School.||School of Management and Governance
+TABL2741|Business Entities|12|Prerequisite: Not enrolled in Law single and dual programs, and completion of LEGT1710 or TABL1710 or TABL2710 or (COMM1100 and COMM1150) or COMM1900||School of Accounting, Auditing and Taxation
+TABL2751|Introduction to Tax Law|23|Prerequisite: TABL1710 or TABL2710 or LAWS1052 or JURD7152 or (COMM1100 and COMM1150) or COMM1900 Excluded: LAWS3147, LAWS3751||School of Accounting, Auditing and Taxation
+TABL2756|International Tax|2|Prerequisite: LEGT1710 or TABL1710 or TABL2710 or LAWS1052 or JURD7152||School of Accounting, Auditing and Taxation
+TABL2793|Environmental Sustainability and Taxation|S|||School of Accounting, Auditing and Taxation
+TABL3033|UNSW Tax and Business Advisory Clinic|123|Prerequisite: (COMM1140 or COMM1240 or COMM1150 or TABL2751) AND (COMM1999 for BCom students or Career Accelerator Essentials for non-BCom students) AND completion of 84 UOC AND 65+ WAM AND Good Academic Standing. Note: This course is by application only. Visit Career Accelerator page on Business School website for more information.||School of Accounting, Auditing and Taxation
+TABL3333|UNSW Tax and Business Advisory Clinic: Advanced|123|Prerequisite: TABL3033 and 65+ WAM and Good Academic Standing.||School of Accounting, Auditing and Taxation
+TABL3741|Insolvency Law||Prerequisite: LEGT1710 or TABL1710 or TABL2710||School of Management and Governance
+TABL3755|Advanced Tax Law|1|Prerequisite: LEGT2751 or TABL2751 or LAWS3751||School of Accounting, Auditing and Taxation
+TABL3757|Corporate Tax Strategy|3|Prerequisite: LEGT2751 or TABL2751 or LAWS3751||School of Accounting, Auditing and Taxation
+TABL3761|Law of Banking and Finance||Prerequisite:LEGT1710 or TABL1710 or TABL2710 or 12 UOC offered by the UNSW Business School.||School of Management and Governance
+TABL3766|Tax Analytics|3|Prerequisite: TABL2751 or LAWS3751||School of Accounting, Auditing and Taxation
+TABL3781|Intellectual Property for Business||Prerequisite: LEGT1710 or TABL1710 or TABL2710 Excluded: TABL3771||School of Management and Governance
+TABL4600|Thesis A|1|||School of Accounting, Auditing and Taxation
+TABL4601|Thesis B|2|||School of Accounting, Auditing and Taxation
+TABL4602|Thesis C|3||12|School of Accounting, Auditing and Taxation
+TABL4722|Special Topic in Taxation|123|Prerequisite: LEGT2751 or TABL2751 or LAWS3751||School of Accounting, Auditing and Taxation
+TABL5805|Research Methods in Taxation and Business Law||Restricted to students enrolled in Program 9245, 9255, 9257 or Stream TABLBS9250, TABLDS9250, TABLAH4501||School of Accounting, Auditing and Taxation
+TABL5810|Dissertation Proposal||||School of Accounting, Auditing and Taxation
+WBUS1000|Microeconomics 1 (Bengaluru)||||School of Economics|Northern Spring
+WBUS2000|Game Theory and Business Strategy (Bengaluru)||Prerequisite: WBUS1000 and WSCI1001||School of Economics
+WBUS3000|Econometric Theory and Machine Learning (Bengaluru)||Prerequisite: WSCI2001||School of Economics

@@ -1,0 +1,524 @@
+[ARCYBH] Palaeoscience|Palaeoscience|48
+honours-core|48|Core Course|BEES4517|Students must take BEES4517 Biological, Earth and Environmental Science Honours three times for a total of 48 UOC
+note|Students must enrol in BEES4517 (16UoC) in Term 1, Term 2 and Term 3.
+
+[AVIAAH] Aviation|Aviation|48
+honours-elective|48|Core Course|AVIA4003 AVIA4006 AVIA4012|Note: Students completing 48 UOC Honours by the end of 2027 should take AVIA4003 three times (once per term). Students completing Honours in 2028 should consult with the School to determine appropriate course enrolment.
+note|Part-time Study Option: Students may choose to enrol in AVIA4004 Aviation Honours Part-time (8 UOC) for six trimesters. Students commencing in T2 or T3 2027 in part-time study mode should consult with the School to determine appropriate course enrolment.
+
+[BABSBH] Bioinformatics|Bioinformatics|48
+honours-elective|48|Core Course|BABS4506 BABS4512 BABS4516 BABS4524|Note: Students completing 48 UOC of Honours by the end of 2027 should enrol in BABS4516 (16 UOC) once per term for a total of 48 UOC. Students starting Honours from T2 2027 onwards should consult with the School to determine appropriate course enrolment.
+
+[BIOCC1] Genetics|Genetics|78
+core|18|Level 1 Core Courses|BABS1201 BABS1202 MATH1041
+pick|6|One of the following|CHEM1011 CHEM1031
+pick|6|One of the following|CHEM1021 CHEM1041
+core|12|Level 2 Core Courses|BABS2202 BIOC2201
+pick|6|One of the following|BABS2204 BABS2264
+pick|6|One of the following|BINF2010 BIOC2101
+core|12|Level 3 Core Courses|BABS3121 BABS3291
+elective|12|Level 3 Prescribed Electives|BABS3151 BINF3010 MICR3621
+note|Recommended Maths Electives: MATH1031 (Mathematics for Life Sciences) is highly recommended to be taken as a science or free elective. If you have undertaken HSC Extension 1 or 2 mathematics, both MATH1131/1141 (Mathematics 1A or Higher Mathematics 1A) and MATH1231/1241 (Mathematics 1B or Higher Mathematics 1B), are recommended instead of MATH1031 (Mathematics for Life Sciences).
+
+[BIOCFH] Molecular and Cell Biology|Molecular and Cell Biology|48
+honours-elective|48|Core Course|BABS4506 BABS4512 BABS4516 BABS4524|Note: Students completing 48 UOC of Honours by the end of 2027 should enrol in BABS4516 (16 UOC) once per term for a total of 48 UOC. Students starting Honours from T2 2027 onwards should consult with the School to determine appropriate course enrolment.
+
+[BIOCG1] Genetics (Advanced Science)|Genetics (Advanced Science)|84
+core|18|Level 1 Core Courses|BABS1201 BABS1202 MATH1041
+pick|6|One of the following|CHEM1011 CHEM1031
+pick|6|One of the following|CHEM1021 CHEM1041
+core|18|Level 2 Core Courses|BABS2202 BABS2264 BIOC2201
+pick|6|One of the following|BINF2010 BIOC2101
+core|12|Level 3 Core Courses|BABS3121 BABS3291
+elective|18|Level 3 Prescribed Electives|BABS3151 BABS3199 BABS3301 BINF3010 MICR3621 BIOC3271 BIOC3671|only one of BIOC3271, BIOC3671 counts.
+note|Recommended Maths Electives: MATH1031 (Mathematics for Life Sciences) is highly recommended to be taken as a science or free elective. If you have undertaken HSC Extension 1 or 2 mathematics, both MATH1131/1141 (Mathematics 1A or Higher Mathematics 1A) and MATH1231/1241 (Mathematics 1B or Higher Mathematics 1B), are recommended instead of MATH1031 (Mathematics for Life Sciences).
+
+[BIOCGH] Genetics|Genetics|48
+honours-elective|48|Core Course|BABS4506 BABS4512 BABS4516 BABS4524|Note: Students completing 48 UOC of Honours by the end of 2027 should enrol in BABS4516 (16 UOC) once per term for a total of 48 UOC. Students starting Honours from T2 2027 onwards should consult with the School to determine appropriate course enrolment.
+
+[BIOCH1] Molecular Biology|Molecular Biology|66
+core|60|Core Courses|BABS1201 BABS2202 BABS3121 BIOC2101 BIOC2201 BIOC3271 CHEM1011 CHEM1021 MATH1041 MICR2011
+pick|6|Prescribed Electives|BABS3021 BABS3281 BIOC3111 BIOC3261
+
+[BIOCI1] Molecular Genetics|Molecular Genetics|66
+core|60|Core Courses|BABS1201 BABS2204 BABS3151 BABS3291 BIOC2101 BIOC2201 CHEM1011 CHEM1021 MATH1041 MICR2011
+pick|6|Prescribed Electives|BABS3021 BABS3281 BINF3010 MICR3621|Note courses BABS3021 and MICR3621 are excluded from each other and students are only permitted to take one.
+
+[BIOCL1] Molecular and Cell Biology (Advanced Science)|Molecular and Cell Biology (Advanced Science)|84
+core|18|Level 1 Core Courses|BABS1201 BABS1202 MATH1041
+pick|6|One of the following|CHEM1011 CHEM1031
+pick|6|One of the following|CHEM1021 CHEM1041
+core|18|Level 2 Core Courses|BABS2202 BIOC2101 BIOC2201
+pick|6|One of the following|BABS2204 BABS2264 MICR2011
+core|18|Level 3 Core Courses|BABS3121 BIOC3111 BIOC3261
+pick|6|One of the following|BIOC3271 BIOC3671
+pick|6|Level 3 Prescribed Electives|BABS3041 BABS3199 BABS3281 BABS3301
+note|Recommended Maths Electives: MATH1031 (Mathematics for Life Sciences) is highly recommended to be taken as a science or free elective. If you have undertaken HSC Extension 1 or 2 mathematics, both MATH1131/1141 (Mathematics 1A or Higher Mathematics 1A) and MATH1231/1241 (Mathematics 1B or Higher Mathematics 1B), are recommended instead of MATH1031 (Mathematics for Life Sciences).
+note|Level 3 Recommended Electives: The following courses are recommended electives for students enrolled in this major, but are not required as part of the major. - BABS3281 Molecular Frontiers (highly recommended for students who are planning to undertake Honours) - BABS3021 Microbial Genetics or MICR3621 Microbial Genetics (Advanced) - BINF3010 Applied Bioinformatics
+
+[BIOCM1] Molecular and Cell Biology|Molecular and Cell Biology|78
+core|18|Level 1 Core Courses|BABS1201 BABS1202 MATH1041
+pick|6|One of the following|CHEM1011 CHEM1031
+pick|6|One of the following|CHEM1021 CHEM1041
+core|18|Level 2 Core Courses|BABS2202 BIOC2101 BIOC2201
+pick|6|One of the following|BABS2204 BABS2264 MICR2011
+core|18|Level 3 Core Courses|BABS3121 BIOC3111 BIOC3261
+pick|6|One of the following|BIOC3271 BIOC3671
+note|Recommended Maths Electives: MATH1031 (Mathematics for Life Sciences) is highly recommended to be taken as a science or free elective. If you have undertaken HSC Extension 1 or 2 mathematics, both MATH1131/1141 (Mathematics 1A or Higher Mathematics 1A) and MATH1231/1241 (Mathematics 1B or Higher Mathematics 1B), are recommended instead of MATH1031 (Mathematics for Life Sciences).
+note|Level 3 Recommended Electives: The following courses are recommended electives for students enrolled in this major, but are not required as part of the major. - BABS3281 Molecular Frontiers (6 UOC) (highly recommended for students who are planning to undertake Honours) - BABS3021 Microbial Genetics (6 UOC) or MICR3621 Microbial Genetics (Advanced) (6 UOC) - BINF3010 Applied Bioinformatics (6 UOC)
+
+[BIOSG1] Ecology|Ecology|78
+core|30|Level 1 Core Courses|BEES1041 BIOS1101 BIOS1301 GEOS1701 MATH1041
+core|18|Level 2 Core Courses|BEES2041 BIOS2011 GEOS2711
+core|18|Level 3 Core Courses|BIOS3061 BIOS3601 BIOS6671
+pick|6|Level 2 Prescribed Electives|BIOS2031 BIOS2051 BIOS2061 BIOS2123 GEOS2821
+elective|6 or more|Level 3 Prescribed Electives|BEES3041 BIOS3011 BIOS3012 BIOS3081 BIOS3123 BIOS3161 BIOS3171 BIOS6723 GEOS3911
+
+[BIOSJ1] Biology|Biology|78
+core|30|Level 1 Core Courses|BABS1201 BEES1041 BIOS1101 BIOS1301 MATH1041
+core|6|Level 2 Core Courses|BEES2041
+elective|18|Level 2 Prescribed Electives|BIOS2011 BIOS2031 BIOS2051 BIOS2061 BIOS2123 BIOS2500
+core|6|Level 3 Core Courses|BIOS3171
+elective|18|Level 3 Prescribed Electives|BEES3041 BIOS3011 BIOS3012 BIOS3061 BIOS3081 BIOS3123 BIOS3161 BIOS3221 BIOS3601 BIOS6671 BIOS6723 GEOS3911
+note|Recommended Courses: The following are recommended electives (These are not required but are recommended as good complementary courses for this major): Level 1: - CHEM1011 Chemistry A (6 UOC) or CHEM1031 Higher Chemistry A (6 UOC) - MSCI1001Intoductory Marine Science Level 2: - GEOS2021 Human Origins and Prehistory (6 UOC) - GEOS2071 Life through Time (6 UOC)
+
+[BIOSKH] Biology|Biology|48
+honours-core|48|Core Course|BEES4517|Students must take BEES4517 Biological, Earth and Environmental Science Honours three times for a total of 48 UOC.
+
+[BIOSLH] Ecology|Ecology|48
+honours-core|48|Core Course|BEES4517|Students must take BEES4517 Biological, Earth and Environmental Science Honours three times for a total of 48 UOC.
+
+[BIOSM1] Ecology and Conservation|Ecology and Conservation|78
+core|30|Level 1 Core Courses|BEES1041 BIOS1101 BIOS1301 GEOS1701 MATH1041
+core|12|Level 2 Core Courses|BEES2041 BIOS2011
+core|12|Level 3 Core Courses|BIOS3061 BIOS6671
+elective|12|Level 2 Prescribed Electives|BIOS2051 BIOS2123 GEOS2711 GEOS2821
+pick|6|One of the following|BIOS3601 BIOS3161
+pick|6|One of the following|BEES3041 BEES3199 BIOS3081 BIOS3123 BIOS3171 BIOS6723 GEOS3911
+note|Double Major: A double major with BIOSO1 Biology and Biodiversity is not permitted.
+
+[BIOSN1] Ecology and Conservation (Advanced Science)|Ecology and Conservation (Advanced Science)|84
+core|30|Level 1 Core Courses|BEES1041 BIOS1101 BIOS1301 GEOS1701 MATH1041
+core|12|Level 2 Core Courses|BEES2041 BIOS2011
+core|12|Level 3 Core Courses|BIOS3061 BIOS6671
+elective|12|Level 2 Prescribed Electives|BIOS2051 BIOS2123 GEOS2711 GEOS2821
+elective|12|Level 3 Prescribed Electives|BEES3041 BEES3199 BIOS3081 BIOS3123 BIOS3171 BIOS6723 GEOS3911
+pick|6|One of the following|BIOS3161 BIOS3601
+note|Double Major: A double major with BIOSP1 Biology and Biodiversity (Advanced Science) is not permitted.
+
+[BIOSO1] Biology and Biodiversity|Biology and Biodiversity|78
+core|30|Level 1 Core Courses|BABS1201 BEES1041 BIOS1101 BIOS1301 MATH1041
+core|6|Level 2 Core Courses|BEES2041
+core|6|Level 3 Core Courses|BIOS3171
+elective|18|Level 2 Prescribed Electives|BIOS2011 BIOS2031 BIOS2051 BIOS2061 BIOS2500
+elective|18|Level 3 Prescribed Electives|BEES3041 BEES3199 BIOS3011 BIOS3012 BIOS3061 BIOS3161 BIOS3221 BIOS3601|Please Note: Students may take either BIOS3011 OR BIOS3012 from the list below, but not both.
+
+[BIOSP1] Biology and Biodiversity (Advanced Science)|Biology and Biodiversity (Advanced Science)|84
+core|30|Level 1 Core Courses|BABS1201 BEES1041 BIOS1101 BIOS1301 MATH1041
+core|6|Level 2 Core Courses|BEES2041
+core|6|Level 3 Core Courses|BIOS3171
+elective|18|Level 2 Prescribed Electives|BIOS2011 BIOS2031 BIOS2051 BIOS2061 BIOS2500
+elective|24|Level 3 Prescribed Electives|BEES3041 BEES3199 BIOS3011 BIOS3012 BIOS3061 BIOS3161 BIOS3221 BIOS3601|Please Note: Students may take either BIOS3011 OR BIOS3012 from the list below, but not both.
+note|Double Major: A double major with BIOSN1 Ecology and Conservation (Advanced Science) is not permitted.
+
+[BIOTA1] Biotechnology|Biotechnology|78
+core|18|Level 1 Core Courses|BABS1201 BABS1202 MATH1041
+pick|6|One of the following|CHEM1011 CHEM1031
+pick|6|One of the following|CHEM1021 CHEM1041
+core|24|Level 2 Core Courses|BABS2011 BIOC2101 BIOC2201 MICR2011
+core|24|Level 3 Core Courses|BABS3031 BABS3061 BABS3071 BABS3200
+note|Recommended Maths Electives: MATH1031 (Mathematics for Life Sciences) is highly recommended to be taken as a science or free elective. If you have undertaken HSC Extension 1 or 2 mathematics, both MATH1131/1141 (Mathematics 1A or Higher Mathematics 1A) and MATH1231/1241 (Mathematics 1B or Higher Mathematics 1B), are recommended instead of MATH1031 (Mathematics for Life Sciences).
+note|Recommended Science Electives: Students are encouraged to take both MATH1031 and MATH1041, or, MATH1131/MATH1141 and MATH1231/MATH1241 for those students who have done Extension 1 mathematics at School. Level 2 Recommended courses: - BABS2202 Molecular Cell Biology 1 - BABS2264 Genetics (Advanced Level) Level 2 Suggested courses: - BABS2204 Genetics (prerequisite for Stage 3 Genetics courses) - BINF2010 Introduction to Bioinformatics - CHEM2021 Organic Chemistry: Mechanisms & Biomolecules - CHEM2041 Analytical Chemistry: Essential Methods Level 3 Recommended courses: - BABS3041 Immunology 1 - BABS3081 Bacteria & Disease - BABS3121 Molecular Biology of Nucleic Acids - BABS3151 Human Molecular Genetics & Disease - BABS3291 Genes, Genomes & Evolution - BIOC3111 Molecular Biology of Proteins - BIOC3261 Human Biochemistry - BIOC3671 Molecular Cell Biology 2 (Advanced) - MICR3061 Viruses and Disease - MICR3071 Environmental Microbiology - MICR3621 Microbial Genetics (Advanced) Level 3 Suggested courses: - BABS3281 Molecular Frontiers - BINF3010 Bioinformatics Methods & Applications
+note|Recommended Free Electives: ACCT1501 Accounting and Financial Management 1A MGMT2010 Innovation & Entrepreneurship
+
+[BIOTB1] Biotechnology (Advanced Science)|Biotechnology (Advanced Science)|84
+core|18|Level 1 Core Courses|BABS1201 BABS1202 MATH1041
+pick|6|One of the following|CHEM1011 CHEM1031
+pick|6|One of the following|CHEM1021 CHEM1041
+core|24|Level 2 Core Courses|BABS2011 BIOC2101 BIOC2201 MICR2011
+core|24|Level 3 Core Courses|BABS3031 BABS3061 BABS3071 BABS3200
+pick|6|Level 3 Prescribed Electives|BABS3121 BABS3199 BABS3301 BIOC3111 BIOC3271 BIOC3671
+note|Recommended Maths Electives: MATH1031 (Mathematics for Life Sciences) is highly recommended to be taken as a science or free elective. If you have undertaken HSC Extension 1 or 2 mathematics, both MATH1131/1141 (Mathematics 1A or Higher Mathematics 1A) and MATH1231/1241 (Mathematics 1B or Higher Mathematics 1B), are recommended instead of MATH1031 (Mathematics for Life Sciences)
+note|Recommended Science Electives: Level 2 Recommended courses BABS2202 - Molecular Cell Biology 1 BABS2264 - Genetics (Advanced Level) Level 2 Suggested courses BINF2010 Introduction to Bioinformatics CHEM2021 Organic Chemistry: Mechanisms & Biomolecules CHEM2041 Analytical Chemistry: Essential Methods BABS2204 Genetics (prereq for Stage 3 Genetics courses) Level 3 Recommended Electives MICR3061 Viruses and Disease BABS3281 Bacteria & Disease MICR3071 Environmental Microbiology MICR3621 Microbial Genetics (Advanced) BIOC3261 Human Biochemistry BABS3041 Immunology 1 BIOC3111 Molecular Biology of Proteins BIOC3671 Molecular Cell Biology 2 (Advanced) BABS3291 Genes, Genomes & Evolution BABS3151 Human Molecular Genetics & Disease BABS3121 Molecular Biology of Nucleic Acids Level 3 Suggested courses: BINF3010 Bioinformatics Methods & Applications BABS3281 Molecular Frontiers.
+note|Recommended Free Electives: ACCT1501 Accounting and Financial Management 1A MGMT2010 Innovation & Entrepreneurship
+
+[BIOTBH] Biotechnology|Biotechnology|48
+honours-elective|48|Core Course|BABS4506 BABS4512 BABS4516 BABS4524|Note: Students completing 48 UOC of Honours by the end of 2027 should enrol in BABS4516 (16 UOC) once per term for a total of 48 UOC. Students starting Honours from T2 2027 onwards should consult with the School to determine appropriate course enrolment.
+
+[CHEMA1] Chemistry|Chemistry|78
+pick|6|One of the following|MATH1031 MATH1131 MATH1141
+pick|6|One of the following|MATH1041 MATH1231 MATH1241
+pick|6|One of the following|PHYS1111 PHYS1121 PHYS1131
+pick|6|One of the following|CHEM1011 CHEM1031
+pick|6|One of the following|CHEM1021 CHEM1041
+core|24|Level 2 Core Courses|CHEM2011 CHEM2021 CHEM2031 CHEM2041
+elective|24 or more|Level 3 Prescribed Electives|CHEM3011 CHEM3021 CHEM3031 CHEM3061 CHEM3071 CHEM3041
+
+[CHEMB1] Chemistry (Advanced Science)|Chemistry (Advanced Science)|84
+core|12|Level 1 Core Courses|CHEM1031 CHEM1041
+pick|6|One of the following|MATH1031 MATH1131 MATH1141
+pick|6|One of the following|MATH1041 MATH1231 MATH1241
+pick|6|One of the following|PHYS1111 PHYS1121 PHYS1131
+core|24|Level 2 Core Courses|CHEM2011 CHEM2021 CHEM2031 CHEM2041
+elective|30|Level 3 Prescribed Electives|CHEM3011 CHEM3021 CHEM3031 CHEM3061 CHEM3071 CHEM3041 CHEM3199 CHEM3998|only one of CHEM3199, CHEM3998 counts.
+
+[CHEMFH] Chemistry|Chemistry|48
+honours-elective|48|Core Courses|CHEM4508 CHEM4516|Students may take any combination of the below courses to the total of 48 UOC.
+
+[CHEMJ1] Biological Chemistry|Biological Chemistry|72
+core|18|Level 1 Core Courses|BABS1201 CHEM1011 CHEM1021
+pick|6|One of the following|MATH1031 MATH1041
+core|18|Level 2 Core Courses|CHEM2021 CHEM2031 CHEM2041
+pick|6|One of the following|BIOC2101 BIOC2181
+pick|6|One of the following|BIOC2201
+core|12|Level 3 Core Courses|CHEM3021
+elective|6|Prescribed Electives|CHEM3041 CHEM3011 CHEM3021 CHEM3031 CHEM3051 CHEM3061 CHEM3071 CHEM3199 CHEM3299 CHEM3998 BIOC3111 BIOC3261 BIOC3271 BIOC3671 BABS3021 BABS3031 BABS3041 BABS3061 BABS3071 BABS3081 BABS3121 BABS3151 BABS3199 BABS3200 BABS3281 BABS3291 BABS3299 BABS3301 BABS3631|Students must take at least 6 UOC of Level 3 CHEM, BIOC or BABS courses.
+
+[CLIMB1] Climate Systems Science (Advanced Science)|Climate Systems Science (Advanced Science)|84
+core|6|Level 1 Core Courses|GEOS1701
+pick|6|One of the following|CHEM1011 CHEM1031
+pick|6|One of the following|PHYS1121 PHYS1131
+pick|6|One of the following|MATH1131 MATH1141
+pick|6|One of the following|MATH1231 MATH1241
+core|12|Level 2 Core Courses|CLIM2001 CLIM2002
+core|18|Level 3 Core Courses|CLIM3001 MSCI3001 SCIF3041
+elective|12|Level 2 Prescribed Electives|CVEN2701 GEOS2241 GEOS2291 GEOS2711 GEOS2821 MATH2011 MATH2121 MATH2241 MATH2301 MATH2901
+elective|12|Level 3 Prescribed Electives|BEES3199 CVEN3501 GEOS3761 GEOS3821 GEOS3921 MATH3261 SCIF3000
+note|Recommended Electives: The following courses are recommended electives for students enrolled in this major, but are not required as part of the major. BIOS1101 COMP1911 PHYS1221 or PHYS1231 GEOS1211 CLIM1001 MATH2501 MATH2601 MATH2111 MATH3041 MATH3101 MATH3121 MATH3201
+
+[CLIMDH] Climate Science|Climate Science|48
+honours-core|48|Core Course|BEES4517|Students must take BEES4517 Biological, Earth and Environmental Science Honours three times for a total of 48 UOC
+
+[CLIME1] Climate Systems Science|Climate Systems Science|78
+core|12|Level 1 Core Courses|CLIM1001 GEOS1701
+pick|6|One of the following|CHEM1011 CHEM1031
+pick|6|One of the following|MATH1131 MATH1141
+pick|6|One of the following|PHYS1121 PHYS1131
+core|12|Level 2 Core Courses|CLIM2001 CLIM2002
+core|12|Level 3 Core Courses|CLIM3001 MSCI3001
+elective|12|Level 2 Prescribed Electives|CVEN2701 GEOS2241 GEOS2291 GEOS2711 GEOS2821 MATH2301 MATH2901 MATH2241
+elective|12|Level 3 Prescribed Electives|CVEN3501 GEOS3761 GEOS3821 GEOS3921
+note|Recommended Electives: The following courses are recommended electives for students enrolled in this major, but are not required as part of the major. BEES3199 BIOS1101 COMP1911 GEOS1211 MATH1231 or MATH1241 MATH2011 MATH2111 MATH2121 MATH2501 MATH2601 MATH3041 MATH3101 MATH3121 MATH3201 PHYS1221 or PHYS1231 SCIF3000
+
+[ENVST1] Environmental Chemistry|Environmental Chemistry|60
+core|18|Level 1 Core Courses|CHEM1011 CHEM1021 MATH1041
+core|18|Level 2 Core Courses|CHEM2021 CHEM2031 CHEM2041
+core|18|Level 3 Core Courses|CHEM3041 GEOS3281
+pick|6|One of the following|CHEM3021 CHEM3031
+note|Recommended Course: Students are recommended to take 6 UOC of: - PHYS1211 Energy and Environmental Physics (6 UOC) OR - Any Level 1 Physics (PHYS) course (6 UOC)
+
+[ENVSUH] Environmental Management|Environmental Management|48
+honours-core|48|Core Course|BEES4517|Students must take BEES4517 Biological, Earth and Environmental Science Honours three times for a total of 48 UOC
+
+[GEOGG1] Geography|Geography|78
+core|30|Level 1 Core Courses|BEES1041 BIOS1301 GEOS1211 GEOS1701 MATH1041
+core|24|Level 2 Core Courses|BEES2041 GEOS2711 GEOS2721 GEOS2821
+core|12|Level 3 Core Courses|GEOS3761 GEOS3911
+elective|12|Level 3 Prescribed Electives|BEES3199 CLIM3001 GEOS3821 GEOS3922
+
+[GEOGTH] Geography|Geography|48
+honours-core|48|Core Course|BEES4517|Students must take BEES4517 Biological, Earth and Environmental Science Honours three times for a total of 48 UOC.
+
+[GEOGV1] Geography (Advanced Science)|Geography (Advanced Science)|84
+core|30|Level 1 Core Courses|BEES1041 BIOS1301 GEOS1211 GEOS1701 MATH1041
+core|24|Level 2 Core Courses|BEES2041 GEOS2711 GEOS2721 GEOS2821
+core|12|Level 3 Core Courses|GEOS3761 GEOS3911
+elective|18|Level 3 Prescribed Electives|BEES3199 CLIM3001 GEOS3281 GEOS3821 GEOS3922
+
+[GEOLMH] Geology|Geology|48
+honours-core|48|Core Course|BEES4517|Students must take BEES4517 Biological, Earth and Environmental Science Honours three times for a total of 48 UOC.
+
+[GEOLN1] Earth Science (Advanced Science)|Earth Science (Advanced Science)|84
+core|30|Level 1 Core Courses|BEES1041 GEOS1111 GEOS1211 GEOS1701 MATH1041
+core|18|Level 2 Core Courses|BEES2041 GEOS2181 GEOS2291
+core|18|Level 3 Core Courses|GEOS3141 GEOS3281 GEOS3911
+pick|6|Level 2 Prescribed Electives|BEES2741 GEOS2721 GEOS2821 MERE2001 MERE2002
+elective|12|Level 3 Prescribed Electives|BEES3199 BEES6741 GEOS3761
+
+[GEOLS1] Earth Science|Earth Science|78
+core|30|Level 1 Core Courses|BEES1041 GEOS1111 GEOS1211 GEOS1701 MATH1041
+core|18|Level 2 Core Courses|BEES2041 GEOS2181 GEOS2291
+core|18|Level 3 Core Courses|GEOS3141 GEOS3281 GEOS3911
+pick|6|Level 2 Prescribed Electives|BEES2741 GEOS2721 GEOS2821 MERE2001 MERE2002
+pick|6|Level 3 Prescribed Electives|BEES3199 GEOS3761
+
+[MATHA1] Applied Mathematics|Applied Mathematics|90
+core|18|Level 1 Core Courses|MATH1081 MATH1141 MATH1241
+core|36|Level 2 Core Courses|MATH2111 MATH2221 MATH2301 MATH2601 MATH2621 MATH2901
+elective|6 or more|Level 1 Computer Science Elective|ENGG1811 COMP1010 COMP1337 COMP1511 COMP1521 COMP1531 COMP1911 COMP1939
+elective|6 to 12|Level 3 Core A|MATH3041 MATH3051
+elective|6 to 12|Level 3 Core B|MATH3101 MATH3121 MATH3161 MATH3171 MATH3191 MATH3201 MATH3261 MATH3311 MATH3361 MATH3371 MATH6781
+elective|12|Level 3 Prescribed Electives|MATH3000 MATH3001 MATH3002 MATH3041 MATH3051 MATH3101 MATH3121 MATH3161 MATH3171 MATH3191 MATH3201 MATH3231 MATH3261 MATH3311 MATH3361 MATH3371 MATH3411 MATH3431 MATH3511 MATH3531 MATH3560 MATH3570 MATH3611 MATH3701 MATH3711 MATH3801 MATH3811 MATH3821 MATH3831 MATH3841 MATH3852 MATH3856 MATH3871 MATH3881 MATH3901 MATH3911 MATH3945 MATH3965|Students must complete 12 UOC of Level 3 Maths courses (excluding MATH3599 and MATH3699), chosen with the approval of the Head of School of Mathematics and Statistics or nominee.
+note|Level 3 Core: 18 UOC in all, from Level 3 Core A; Level 3 Core B.
+note|Recommended Level 1 Electives: These courses are not required but are recommended as good complementary Level 1 electives for this major. Students interested in physical sciences or theoretical oceanography, meterology or fluid dynamics, both of: PHYS1121 Physics 1A (6 UOC) PHYS1221 Physics 1B (6 UOC) Students interest in social or biological sciences, at least 12 UOC (i.e. both level I courses from the subject area) from: Biology BABS1201 Molecules, Cells and Genes (6 UOC) BIOS1101 Evolutionary & Functional Biol (6 UOC) Psychology PSYC1001 Psychology 1A (6 UOC) PSYC1011 Psychology 1B (6 UOC) Chemistry CHEM1011 Essentials of Chemistry 1A (6 UOC) CHEM1021 Essentials of Chemistry 1B (6 UOC) Students interested in computational methods or computer science: COMP1511 Introduction to Programming (6 UOC)
+note|Recommended Level 2 Electives: Students in this major are recommended to include at least 6 UOC from the following among their electives: MATH2241 Intro to Atmos & Oceans (6 UOC)
+
+[MATHAH] Applied Mathematics|Applied Mathematics|48
+honours-core|18|Thesis Courses|MATH4001|Student must take MATH4001 (6 UOC) three times per year for a total of 18 UOC.
+note|Core Courses, 30 UOC: any level 5 Mathematics course.
+note|Core Courses: Note: Courses must be approved by the Head of School or nominee and taken with the advice of the Honours thesis supervisor.
+
+[MATHE1] Quantitative Data Science|Quantitative Data Science|66
+core|12|Level 1 Core Courses|MATH1131 MATH1231
+core|12|Level 2 Core Courses|MATH2831 MATH2871
+pick|6|One of the following|MATH2801 MATH2901
+core|12|Level 3 Core Courses|MATH3821 MATH3871
+elective|24|Prescribed Electives|ACTL3141 ACTL3142 COMP2041 COMP2511 COMP3121 COMP3411 COMP4121 COMP4418 COMP6441 COMP6771 COMP9313 COMP9315 COMP9319 COMP9417 COMP9418 ECON1102 ECON2101 ECON2102 ECON2103 ECON2107 ECON2111 ECON2112 ECON2206 ECON2209 ECON3107 ECON3121 ECON3123 ECON3202 ECON3206 ECON3208 INFS1602 INFS3603 MARK2012 MARK3054 MARK3085 MATH1081 MATH2011 MATH2111 MATH3041 MATH3161 MATH3191 MATH3411 MATH3801 MATH3811 MATH3831 MATH3841 MATH3852 MATH3856 MATH3881 MATH3901 MATH3911 MATH3945 MATH5836 MATH6781
+
+[MATHEH] Quantitative Data Science|Quantitative Data Science|48
+honours-core|18|Thesis Course|MATH4001|Student must take MATH4001 (6 UOC) three times per year for a total of 18 UOC.
+honours-elective|18 to 30|Prescribed Electives 1|MATH5165 MATH5171 MATH5191 MATH5271 MATH5425 MATH5805 MATH5806 MATH5836 MATH5845 MATH5852 MATH5855 MATH5868 MATH5881 MATH5885 MATH5895 MATH5905 MATH5916 MATH5945 MATH5960
+honours-elective|up to 12|Prescribed Electives 2|COMP6713 COMP6714 COMP9313 COMP9321 COMP9417 COMP9418 COMP9444 COMP9517 COMP9814 DATA5002 ECON4106 ECON4202 ECON4205 ECON4301 ECON4307 ECON4309|Students may also take up to 12 UOC of the following courses.
+note|Quantitative Data Science: Enrolment in courses outside the School of Mathematics and Statistics may be subject to approval from the controlling School or Department. Several of the above courses have equivalent undergraduate versions which are excluded against them, so students are advised to check their choices carefully.
+
+[MATHG1] Physical Oceanography (Advanced Science)|Physical Oceanography (Advanced Science)|78
+core|12|Level 1 Core Courses|MATH1141 MATH1241
+pick|6|One of the following|PHYS1121 PHYS1131
+pick|6|One of the following|PHYS1221 PHYS1231
+core|30|Level 2 Core Courses|MATH2111 MATH2221 MATH2241 MATH2301 PHYS2801
+core|18|Level 3 Core Courses|CLIM3001 MATH3261 MSCI3001
+pick|6|Level 3 Prescribed Electives|MATH3041 MATH3101 MATH3121 MATH3201 MATH3361 MATH3871 MATH6781
+note|Recommended Electives: The following course is not required for this major, but is recommended as a good complementary course when students are selecting electives. MATH1081 PHYS3113 PHYS2801
+
+[MATHJ1] Mathematics (Advanced Science)|Mathematics (Advanced Science)|66
+core|12|Level 1 Core Courses|MATH1141 MATH1241
+core|30|Level 2 Core Courses|MATH2111 MATH2221 MATH2601 MATH2621 MATH2901
+elective|6|Level 3 Mathematics Prescribed Electives|MATH3000 MATH3001 MATH3002 MATH3041 MATH3051 MATH3101 MATH3121 MATH3161 MATH3171 MATH3191 MATH3201 MATH3231 MATH3261 MATH3311 MATH3361 MATH3371 MATH3411 MATH3431 MATH3511 MATH3531 MATH3560 MATH3570 MATH3611 MATH3701 MATH3711 MATH3801 MATH3811 MATH3821 MATH3831 MATH3841 MATH3852 MATH3856 MATH3871 MATH3881 MATH3901 MATH3911 MATH3945 MATH3965 MATH6781|Students must take 6 UOC of the following courses (excluding MATH3599 and MATH3699).
+elective|18|Level 3 Non-Statistics Prescribed Electives|MATH3000 MATH3001 MATH3002 MATH3041 MATH3051 MATH3101 MATH3121 MATH3161 MATH3171 MATH3191 MATH3201 MATH3261 MATH3311 MATH3361 MATH3371 MATH3411 MATH3431 MATH3511 MATH3531 MATH3560 MATH3570 MATH3611 MATH3701 MATH3711 MATH6781|Students must complete 18 UoC of non statistics Level 3 (or hybrid) Mathematics courses (excluding MATH3599 and MATH3699). Courses numbered MATH3000 to MATH3799 or MATH6700 to MATH6899 (inclusive) are non statistics Mathematics courses. With permission from the School of Mathematics and Statistics 6 UoC may be from any other level 3 (or hybrid) Mathematics course.
+note|Recommended Electives: Students are also strongly recommended to take MATH1081 Discrete Mathematics (6UOC) as a Level 1 elective. Students majoring in Mathematics are strongly recommended to take MATH2301 or an equivalent course in practical numerical computing.
+
+[MATHK1] Statistics (Advanced Science)|Statistics (Advanced Science)|66
+core|12|Level 1 Core Courses|MATH1141 MATH1241
+core|24|Level 2 Core Courses|MATH2111 MATH2601 MATH2901 MATH2931
+core|18|Level 3 Core Courses|MATH3821 MATH3901 MATH3911
+pick|6|One of the following|MATH3831 MATH3841 MATH3852 MATH3856 MATH3871 MATH3881 MATH3945
+elective|6|Any Level 3 MATH course|MATH3000 MATH3001 MATH3002 MATH3041 MATH3051 MATH3101 MATH3121 MATH3161 MATH3171 MATH3191 MATH3201 MATH3231 MATH3261 MATH3311 MATH3361 MATH3371 MATH3411 MATH3431 MATH3511 MATH3531 MATH3560 MATH3570 MATH3611 MATH3701 MATH3711 MATH3801 MATH3811 MATH3821 MATH3831 MATH3841 MATH3852 MATH3856 MATH3871 MATH3881 MATH3901 MATH3911 MATH3945 MATH3965|Students must take 6 UOC of the following courses (excluding MATH3599 and MATH3699).
+note|Recommended Elective: Students are also strongly recommended to take MATH1081 Discrete Mathematics as a Level 1 Elective.
+
+[MATHM1] Mathematics|Mathematics|60
+pick|6|One of the following|MATH1131 MATH1141
+pick|6|One of the following|MATH1231 MATH1241
+pick|6|One of the following|MATH2501 MATH2601
+pick|6|One of the following|MATH2801 MATH2901
+pick|6|One of the following|MATH2011 MATH2111
+pick|6|One of the following|MATH2521 MATH2621
+pick|6|One of the following|MATH2121 MATH2221
+elective|6|Level 3 Mathematics Prescribed Electives|MATH3000 MATH3001 MATH3002 MATH3041 MATH3051 MATH3101 MATH3121 MATH3161 MATH3171 MATH3191 MATH3201 MATH3231 MATH3261 MATH3311 MATH3361 MATH3371 MATH3411 MATH3431 MATH3511 MATH3531 MATH3560 MATH3570 MATH3611 MATH3701 MATH3711 MATH3801 MATH3811 MATH3821 MATH3831 MATH3841 MATH3852 MATH3856 MATH3871 MATH3881 MATH3901 MATH3911 MATH3945 MATH3965 MATH6781|Students must complete an additional 6 UOC elective, chosen from any Level 3 (or hybrid) Mathematics course not already taken (excluding MATH3599 and MATH3699).
+elective|12|Level 3 Non-Statistics Prescribed Electives|MATH3000 MATH3001 MATH3002 MATH3041 MATH3051 MATH3101 MATH3121 MATH3161 MATH3171 MATH3191 MATH3201 MATH3261 MATH3311 MATH3361 MATH3371 MATH3411 MATH3431 MATH3511 MATH3531 MATH3560 MATH3570 MATH3611 MATH3701 MATH3711 MATH6781|Students must complete 12 UOC of non-statistics Level 3 (or hybrid) Mathematics courses (excluding MATH3599 and MATH3699). Courses numbered from MATH3000 to MATH3799 or MATH6700 to MATH6899 (inclusive) are non-statistics Mathematics courses.
+note|Level 1 Elective: Students are also recommended to take MATH1081 Discrete Mathematics (6UOC) as a Level 1 elective.
+
+[MATHN1] Physical Oceanography|Physical Oceanography|72
+pick|6|One of the following|MATH1131 MATH1141
+pick|6|One of the following|MATH1231 MATH1241
+pick|6|One of the following|PHYS1121 PHYS1131
+pick|6|One of the following|PHYS1221 PHYS1231
+core|12|Level 2 Core Courses|MATH2241 MATH2301
+pick|6|One of the following|MATH2011 MATH2111
+pick|6|One of the following|MATH2121 MATH2221
+core|18|Level 3 Core Courses|CLIM3001 MATH3261 MSCI3001
+pick|6|Level 3 Prescribed Electives|MATH3041 MATH3101 MATH3121 MATH3201 MATH3361 MATH3871 MATH6781
+note|Recommended Electives: The following courses are not required for this major, but are recommended as good complementary courses when students are selecting electives. MATH1081 Discrete Mathematics PHYS2801 Atmospheric Science PHYS3113 Thermal Physics and Statistical Mechanics
+
+[MATHNH] Physical Oceanography|Physical Oceanography|48
+honours-core|18|Thesis Courses|MATH4001|Student must take MATH4001 (6 UOC) three times per year for a total of 18 UOC.
+note|Core Courses, 30 UOC: any level 5 Mathematics course.
+note|Core Courses: Note: Courses must be approved by the Head of School or nominee and taken with the advice of the Honours thesis supervisor.
+
+[MATHO1] Advanced Physical Oceanography|Advanced Physical Oceanography|90
+core|12|Level 1 Core Courses|MATH1141 MATH1241
+pick|6|One of the following|PHYS1121 PHYS1131
+pick|6|One of the following|PHYS1221 PHYS1231
+core|36|Level 2 Core Courses|MATH2111 MATH2221 MATH2241 MATH2301 MATH2901 PHYS2801
+core|30|Level 3 Core Courses|MATH3041 MATH3101 MATH3121 MATH3261 MSCI3001
+note|Recommended Electives: The following course is not required for this major, but is recommended as a good complementary course when students are selecting electives. Level 2 GEOS2821 Introduction to GIS and Remote Sensing (6 UOC) MATH2621 Higher Complex Analysis (6 UOC)
+
+[MATHP1] Pure Mathematics|Pure Mathematics|90
+core|18|Level 1 Core Courses|MATH1081 MATH1141 MATH1241
+core|36|Level 2 Core Courses|MATH2111 MATH2221 MATH2601 MATH2621 MATH2701 MATH2901
+core|18|Level 3 Core Courses|MATH3611 MATH3701 MATH3711
+elective|6 or more|Level 1 Computer Science Elective|ENGG1811 COMP1010 COMP1337 COMP1511 COMP1521 COMP1531 COMP1911 COMP1939
+elective|12|Level 3 Electives|MATH3000 MATH3001 MATH3002 MATH3041 MATH3051 MATH3101 MATH3121 MATH3161 MATH3171 MATH3191 MATH3201 MATH3231 MATH3261 MATH3311 MATH3361 MATH3371 MATH3411 MATH3431 MATH3511 MATH3531 MATH3560 MATH3570 MATH3611 MATH3701 MATH3711 MATH3801 MATH3811 MATH3821 MATH3831 MATH3841 MATH3852 MATH3856 MATH3871 MATH3881 MATH3901 MATH3911 MATH3945 MATH3965|12 UOC of Level 3 Maths courses (excluding MATH3599 and MATH3699) chosen with the approval of the Head of School of Mathematics and Statistics or nominee.
+
+[MATHPH] Pure Mathematics|Pure Mathematics|48
+honours-core|18|Thesis Courses|MATH4001|Student must take MATH4001 (6 UOC) three times per year for a total of 18 UOC.
+note|Core Courses, 30 UOC: any level 5 Mathematics course.
+note|Core Courses: Note: Courses must be approved by the Head of School or nominee and taken with the advice of the Honours thesis supervisor.
+
+[MATHT1] Statistics|Statistics|60
+pick|6|One of the following|MATH1131 MATH1141
+pick|6|One of the following|MATH1231 MATH1241
+pick|6|One of the following|MATH2011 MATH2111
+pick|6|One of the following|MATH2501 MATH2601
+pick|6|One of the following|MATH2801 MATH2901
+pick|6|One of the following|MATH2831 MATH2931
+core|6|Level 3 Core Courses|MATH3821
+pick|6|One of the following|MATH3801 MATH3901
+pick|6|One of the following|MATH3811 MATH3911
+pick|6|One of the following|MATH3831 MATH3841 MATH3852 MATH3856 MATH3871 MATH3881 MATH3945
+
+[MATHTH] Statistics|Statistics|48
+honours-core|18|Thesis Courses|MATH4001|Student must take MATH4001 (6 UOC) three times per year for a total of 18 UOC.
+note|Core Courses, 30 UOC: any level 5 Mathematics course.
+note|Core Courses: Note: Courses must be approved by the Head of School or nominee and taken with the advice of the honours thesis supervisor.
+
+[MATHU1] Advanced Statistics|Advanced Statistics|84
+core|18|Level 1 Core Courses|MATH1081 MATH1141 MATH1241
+core|24|Level 2 Core Courses|MATH2111 MATH2601 MATH2901 MATH2931
+pick|6|One of the following|MATH2221 MATH2621
+core|18|Level 3 Core Courses|MATH3821 MATH3901 MATH3911
+pick|6|One of the following|MATH3831 MATH3841 MATH3852 MATH3856 MATH3871 MATH3881 MATH3945
+elective|6|Level 3 Prescribed Electives|MATH3000 MATH3001 MATH3002 MATH3041 MATH3051 MATH3101 MATH3121 MATH3161 MATH3171 MATH3191 MATH3201 MATH3231 MATH3261 MATH3311 MATH3361 MATH3371 MATH3411 MATH3431 MATH3511 MATH3531 MATH3560 MATH3570 MATH3611 MATH3701 MATH3711 MATH3801 MATH3811 MATH3821 MATH3831 MATH3841 MATH3852 MATH3856 MATH3871 MATH3881 MATH3901 MATH3911 MATH3945 MATH3965|Students must take 6 UOC of prescribed electives (excluding MATH3599 and MATH3699). Students are encouraged to seek advice of the Head of Statistics to make their choice. Please refer to the list of relevant school contacts via (https://www.unsw.edu.au/science/our-schools/maths/contact).
+elective|6 or more|Level 1 Computer Science Elective|ENGG1811 COMP1010 COMP1337 COMP1511 COMP1521 COMP1531 COMP1911 COMP1939
+
+[MATHV1] Mathematics for Education|Mathematics for Education|66
+core|6|Level 1 Core Courses|MATH1081
+pick|6|One of the following|MATH1131 MATH1141 MATH1151
+pick|6|One of the following|MATH1231 MATH1241 MATH1251
+pick|6|One of the following|MATH2501 MATH2601
+pick|6|One of the following|MATH2011 MATH2111
+pick|6|One of the following|MATH2801 MATH2901
+pick|6|One of the following|MATH2521 MATH2621
+pick|6|One of the following|MATH2121 MATH2221
+elective|6|Level 3 Prescribed Electives|MATH3000 MATH3001 MATH3002 MATH3041 MATH3051 MATH3101 MATH3121 MATH3161 MATH3171 MATH3191 MATH3201 MATH3231 MATH3261 MATH3311 MATH3361 MATH3371 MATH3411 MATH3431 MATH3511 MATH3531 MATH3560 MATH3570 MATH3611 MATH3701 MATH3711 MATH3801 MATH3811 MATH3821 MATH3831 MATH3841 MATH3852 MATH3856 MATH3871 MATH3881 MATH3901 MATH3911 MATH3945 MATH3965|Students must take at least 6 UOC of the following courses (excluding MATH3599 and MATH3699).
+core|3|Level 3 Core Courses|MATH3560|Note: where MATH3611 is substituted for MATH3570, students may need to take 3 UOC of courses above the minimum UOC requirements for the program, unless they are able to find another 3 UOC science course to take as a Level 3 elective.
+pick|6|One of the following|MATH3511 MATH3531 MATH3701
+pick|3|One of the following|MATH3570 MATH3611
+note|Mathematics for Education Stream Rule: This stream is only available to students enrolled in 4076 Science/Education (Secondary).
+
+[MATSB1] Materials Science|Materials Science|78
+core|6|Level 1 Core Courses|MATS1192
+pick|6|One of the following|CHEM1011 CHEM1031
+pick|6|One of the following|CHEM1021 CHEM1041
+pick|6|One of the following|MATH1131 MATH1141
+pick|6|One of the following|MATH1231 MATH1241
+pick|6|One of the following|PHYS1121 PHYS1131
+core|24|Level 2 Core Courses|MATS2001 MATS2003 MATS2004 MATS2008
+core|18|Level 3 Core Courses|MATS3001 MATS3002 MATS3004
+
+[MATSCH] Materials Science|Materials Science|48
+honours-core|12|Core Courses|MATS4503 MATS4504
+honours-core|36|Research Project|MATS4505|Students enrol in the following course three times for a total of 36UOC
+
+[MATSM1] Materials Science and Engineering (Materials Engineering)|Materials Science and Engineering (Materials Engineering)|168
+core|36|Level 1 Core Courses|DESN1000 ENGG1811 MATH1131 MATH1231 MATS1192 PHYS1121
+pick|6|One of the following|CHEM1011 CHEM1811
+pick|6|One of the following|CHEM1021 CHEM1821
+core|42|Level 2 Core Courses|MATH2019 MATH2089 MATS2001 MATS2003 MATS2004 MATS2008 MATS2009
+core|42|Level 3 Core Courses|MATS3001 MATS3002 MATS3004 MATS3005 MATS3006 MATS3007 MATS3008
+core|12|Level 4 Core Courses|MATS4014 MATS4015|choose one of these options: Honours Project; Honours Thesis. Note: Students completing the 12 UOC Honours project by the end of 2027 under the trimester calendar should take the Honours project courses MATS4025, MATS4026 and MATS4027. Students completing the Honours project in 2028 under the flex-semester calendar should take the Honours thesis courses MATS4020 and MATS4022. This includes students who start Honours in terms 2 and 3 in 2027.
+elective|0 or 12|Honours Project|MATS4025 MATS4026 MATS4027|MATS4025, MATS4026 and MATS4027 are taken sequentially (maximum one course per term).
+elective|0 or 12|Honours Thesis|MATS4020 MATS4022|MATS4020 and MATS4022 are taken sequentially (maximum one course per term/semester).
+elective|12|Level 4 Discipline Elective Courses|MATS4004 MATS4007 MATS4016 MATS4017 MATS4018 MATS4019
+
+[MATSP1] Materials Science (Advanced Science)|Materials Science (Advanced Science)|84
+core|6|Level 1 Core Courses|MATS1192
+pick|6|One of the following|CHEM1011 CHEM1031
+pick|6|One of the following|CHEM1021 CHEM1041
+pick|6|One of the following|MATH1131 MATH1141
+pick|6|One of the following|MATH1231 MATH1241
+pick|6|One of the following|PHYS1121 PHYS1131
+core|24|Level 2 Core Courses|MATS2001 MATS2003 MATS2004 MATS2008
+core|18|Level 3 Core Courses|MATS3001 MATS3002 MATS3004
+pick|6|Level 3 Prescribed Electives|MATS3006 MATS3007 MATS3008 MATS3199 SCIF3041
+
+[MICRB1] Microbiology|Microbiology|78
+core|18|Level 1 Core Courses|BABS1201 BABS1202 MATH1041
+pick|6|One of the following|CHEM1011 CHEM1031
+pick|6|One of the following|CHEM1021 CHEM1041
+core|18|Level 2 Core Courses|BABS2202 BIOC2201 MICR2011
+pick|6|One of the following|BABS2204 BIOC2101
+elective|24|Level 3 Prescribed Electives|BABS3021 BABS3041 BABS3061 BABS3081 BABS3200 MICR3061 MICR3071 MICR3621|Note courses BABS3021 and MICR3621 are excluded from each other and students are only permitted to take one.
+note|Recommended Maths Electives: MATH1031 (Mathematics for Life Sciences) is highly recommended to be taken as a science or free elective. If you have undertaken HSC Extension 1 or 2 mathematics, both MATH1131/1141 (Mathematics 1A or Higher Mathematics 1A) and MATH1231/1241 (Mathematics 1B or Higher Mathematics 1B), are recommended instead of MATH1031 (Mathematics for Life Sciences).
+
+[MICRE1] Microbiology (Advanced Science)|Microbiology (Advanced Science)|84
+core|18|Level 1 Core Courses|BABS1201 BABS1202 MATH1041
+pick|6|One of the following|CHEM1011 CHEM1031
+pick|6|One of the following|CHEM1021 CHEM1041
+core|18|Level 2 Core Courses|BABS2202 BIOC2201 MICR2011
+pick|6|One of the following|BABS2264 BIOC2101
+elective|24|Level 3 Prescribed Electives|BABS3041 BABS3061 BABS3081 BABS3200 MICR3061 MICR3071 MICR3621
+pick|6|One of the following|BABS3071 BABS3199 BABS3281 BABS3301 BIOC3111
+note|Recommended Maths Electives: MATH1031 (Mathematics for Life Sciences) is highly recommended to be taken as a science or free elective. If you have undertaken HSC Extension 1 or 2 mathematics, both MATH1131/1141 (Mathematics 1A or Higher Mathematics 1A) and MATH1231/1241 (Mathematics 1B or Higher Mathematics 1B), are recommended instead of MATH1031 (Mathematics for Life Sciences).
+
+[MICRFH] Microbiology|Microbiology|48
+honours-elective|48|Core Course|BABS4506 BABS4512 BABS4516 BABS4524|Note: Students completing 48 UOC of Honours by the end of 2027 should enrol in BABS4516 (16 UOC) once per term for a total of 48 UOC. Students starting Honours from T2 2027 onwards should consult with the School to determine appropriate course enrolment.
+
+[MICRH1] Medical Microbiology|Medical Microbiology|66
+core|48|Core Courses|BABS1201 BABS2202 BIOC2101 BIOC2201 CHEM1011 CHEM1021 MATH1041 MICR2011
+elective|18|Prescribed Electives|BABS3021 BABS3041 BABS3081 MICR3061 MICR3071
+
+[MSCIJH] Marine Science|Marine Science|48
+honours-core|48|Core Course|BEES4517|Students must take BEES4517 Biological, Earth and Environmental Science Honours three times for a total of 48 UOC
+
+[MSCIK1] Marine and Coastal Science (Advanced Science)|Marine and Coastal Science (Advanced Science)|84
+core|24|Level 1 Core Courses|BEES1041 BIOS1101 MSCI1001 MATH1041
+core|24|Level 2 Core Courses|BEES2041 BIOS2031 BIOS2091 GEOS2821
+core|18|Level 3 Core Courses|BIOS3081 GEOS3922 MSCI3001
+pick|6|Level 1 Prescribed Electives|BABS1201 BIOS1301 GEOS1701
+elective|12|Level 3 Prescribed Electives|BEES3199 BIOS3012 BIOS3171 CLIM3001 GEOS3761 GEOS3921
+note|Recommended Electives: CHEM1011 or CHEM1031 CHEM1021 or CHEM1041 BIOS2011 or GEOS2711 BIOS6671 or BIOS6273
+
+[MSCIM1] Marine and Coastal Science|Marine and Coastal Science|78
+core|24|Level 1 Core Courses|BEES1041 BIOS1101 MATH1041 MSCI1001
+core|24|Level 2 Core Courses|BEES2041 BIOS2031 BIOS2091 GEOS2821
+core|18|Level 3 Core Courses|BIOS3081 GEOS3922 MSCI3001
+pick|6|Level 1 Prescribed Electives|BABS1201 BIOS1301 GEOS1701
+pick|6|Level 3 Prescribed Electives|BEES3199 BIOS3012 BIOS3171 CLIM3001 GEOS3761
+note|Recommended Electives: The following courses are not required for this major, but are recommended as good complementary courses when students are selecting electives. CHEM1011 or CHEM1031 CHEM1021 or CHEM1041 BIOS2011 or GEOS2711 BIOS6671 or BIOS6273
+
+[NANOB1] Nanodevices|Nanodevices|132
+core|42|Level 2 Core Courses|BABS1201 BIOC2201 CHEM2021 CHEM2041 MATS2003 PHYS2111
+core|24|Level 3 Core Courses|CHEM3011 PHYS3113 PHYS3118
+elective|30 or more|Prescribed Electives|BABS3121 BIOC2101 BIOC3111 CHEM2031 CHEM3021 CHEM3031 CHEM3061 CHEM3071 CHEM3998 CHEM3041 MATH2011 MATH2121 MATS4005 PHYS3112 PHYS3117
+note|Level 4 Project: Note: Students enrol NANO4012 Nanoscience Project (12 UOC) three times per year (once in each term) for a total of 36 UOC.
+
+[NANOC1] Nanomaterials|Nanomaterials|132
+core|42|Level 2 Core Courses|BABS1201 CHEM2031 CHEM2041 MATS2003 MATS2004 PHYS2111
+core|24|Level 3 Core Courses|CHEM3011 MATS3001 MATS3004
+elective|30 or more|Prescribed Electives|CHEM2021 CHEM3021 CHEM3031 CHEM3061 CHEM3071 CHEM3998 CHEM3041 MATH2011 MATH2121 MATS2006 MATS3002 MATS3005 MATS4005 PHYS3112 PHYS3117
+note|Level 4 Project: Note: Students enrol NANO4012 Nanoscience Project (12 UOC) three times per year (once in each term) for a total of 36 UOC.
+
+[PHYSC1] Physics (Advanced Science)|Physics (Advanced Science)|84
+core|18|Level 1 Core Courses|MATH1141 MATH1241 MATH2069
+pick|6|One of the following|PHYS1131 PHYS1141
+pick|6|One of the following|PHYS1231 PHYS1241
+core|24|Level 2 Core Courses|MATH2089 PHYS2111 PHYS2113 PHYS2114
+core|18|Level 3 Core Courses|PHYS3111 PHYS3113 PHYS3114|Note to students: Enrolment in PHYS3112 is not required as part of this Major, as the subject matter will be covered in your core program course: SCIF2001.
+elective|12 or more|Electives|PHYS2116 PHYS2801 PHYS3115 PHYS3116 PHYS3117 PHYS3118 PHYS3199
+note|Recommended Electives: Students are also encouraged to take additional Level 3 Physics courses to enhance their preparedness for Honours and deepen their disciplinary knowledge.
+note|Double Major: Mathematics and Physics: Students who are contemplating a double major in Mathematics and Physics should complete the following 36 UOC of Stage 2 MATH courses: MATH2301 MATH2111 MATH2221 MATH2601 MATH2621 MATH2901 No substitutes are permitted. The requirement for MATH2069 in the Physics major is replaced by the combination of MATH2111 and MATH2621 in the MATH Major. The requirement for MATH2089 in the Physics major is replaced by MATH2301 and the other level 2 MATH courses in the MATH Major.
+
+[PHYSGH] Physics|Physics|48
+honours-core|24|Research coursework|PHYS4141 PHYS4142 PHYS4143|Students must take 24 UOC of the following courses, and successfully complete PHYS4141 and PHYS4142 before attempting PHYS4143.
+honours-core|24|Research Project|PHYS4144 PHYS4145 PHYS4146
+note|Students must have also taken at least 24 UOC of Level 3 Physics courses including PHYS3111 Quantum Mechanics; PHYS3113 Thermal Physics and Statistical Mechanics; and PHYS3114 Electrodynamics (or equivalent).
+
+[PHYSL1] Physics|Physics|78
+core|6|Level 1 Core Courses|MATH2069
+pick|6|One of the following|MATH1131 MATH1141
+pick|6|One of the following|MATH1231 MATH1241
+pick|6|One of the following|PHYS1121 PHYS1131 PHYS1141
+pick|6|One of the following|PHYS1221 PHYS1231 PHYS1241
+core|18|Level 2 Core Courses|MATH2089 PHYS2111 PHYS2114
+core|18|Level 3 Core Courses|PHYS3111 PHYS3112 PHYS3113
+elective|12|Electives|PHYS2113 PHYS2116 PHYS2801 PHYS3114 PHYS3115 PHYS3116 PHYS3117 PHYS3118|Note: Students who are considering an Honours degree in Physics are required to complete PHYS2113 Classical Mechanics and Special Relativity and PHYS3114 Electrodynamics.
+note|Double Major: Mathematics and Physics: Students who are contemplating a double major in Mathematics and Physics should complete the following 36UOC of Stage 2 MATH courses: MATH2301 MATH2011/2111 MATH2121/2221 MATH2501/2601 MATH2521/2621 MATH2801/2901 No substitutes are permitted. The requirement for MATH2069 in the Physics major is replaced by the combination of (MATH2011 or MATH2111) and (MATH2521 or MATH2621) in the MATH Major. The requirement for MATH2089 in the Physics major is replaced by MATH2301 and the other level 2 MATH courses in the MATH Major.
+
+[PSYCA1] Psychology|Psychology|78
+core|18|Level 1 Core Courses|PSYC1001 PSYC1011 PSYC1111|Students must complete 18 UOC of Level 1 courses. Note: Students enrolled in a Bachelor of Arts who are taking PSYCA1 as an external major should also complete the Level 2 course PSYC2101 Assessment and Personality (6 UOC) at Level 1. Students in other programs may also choose to complete this course at Level 1 to increase flexibility.
+core|30|Level 2 Core Courses|PSYC2001 PSYC2061 PSYC2071 PSYC2081 PSYC2101|Students must complete 30 UOC at Level 2. Note: Students enrolled in the Bachelor of Arts who are taking PSYCA1 as an external major complete the course PSYC2101 at Level 1.
+core|12|Level 3 Core Courses|PSYC3001 PSYC3011
+elective|6 or more|Level 3 Prescribed Electives - List A|PSYC3051 PSYC3202 PSYC3211 PSYC3221 PSYC3241 PSYC3311 PSYC3361 PSYC3371
+elective|6 or more|Level 3 Prescribed Electives - List B|PSYC3121 PSYC3301 PSYC3331 PSYC3341 PSYC3361 PSYC3371
+note|Level 3 Prescribed Electives: 18 UOC in all, from Level 3 Prescribed Electives - List A; Level 3 Prescribed Electives - List B.
+note|Level 3 Prescribed Electives: Students must take 18 UOC of the following courses with at least 6 UOC from List A and 6 UOC from List B.
+
+[PSYCAH] Psychology|Psychology|48
+honours-core|18|Core Courses|PSYC4093 PSYC4103
+honours-core|30|Thesis|PSYC4072 PSYC4073|Students must enrol in PSYC4072 in T1 and PSYC4073 in T2 and T3.
+
+[PSYCD1] Studies in Psychology|Studies in Psychology|48
+core|18|Level 1 Core Courses|PSYC1001 PSYC1011 PSYC1111
+core|6|Level 2 Core Courses|PSYC2001
+elective|12|Level 2 Prescribed Electives|PSYC2061 PSYC2071 PSYC2081 PSYC2101
+elective|12|Level 3 Prescribed Electives|PSYC3001 PSYC3011 PSYC3051 PSYC3121 PSYC3202 PSYC3211 PSYC3221 PSYC3241 PSYC3301 PSYC3311 PSYC3331 PSYC3341 PSYC3361 PSYC3371

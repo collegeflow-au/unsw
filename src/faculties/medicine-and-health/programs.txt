@@ -1,0 +1,91 @@
+[3181] Vision Science|BVisSc|120
+core|48|Level 1 Core Courses|BABS1201 CHEM1829 HLTH1000 OPTM1133 SOMS1912 SOMS1913 VISN1101 VISN1111
+core|36|Level 2 Core Courses|OPTM2133 OPTM2207 OPTM2233 VISN2111 VISN2211 VISN2222
+core|36|Level 3 Core Courses|OPTM3105 OPTM3133 OPTM3205 OPTM3233 PHAR3306 VISN3311
+
+[3182] Vision Science / Clinical Optometry|BVisSc / MClinOptom|216
+core|48|Level 1 Core Courses|BABS1201 CHEM1829 HLTH1000 OPTM1133 SOMS1912 SOMS1913 VISN1101 VISN1111
+core|36|Level 2 Core Courses|OPTM2133 OPTM2207 OPTM2233 VISN2111 VISN2211 VISN2222
+core|36|Level 3 Core Courses|OPTM3105 OPTM3133 OPTM3205 OPTM3233 PHAR3306 VISN3311
+core|48|Level 4 Core Courses|OPTM6400 OPTM6411 OPTM6412 OPTM6413 OPTM6421 OPTM6422 OPTM6423 OPTM6424
+core|48|Level 5 Core Courses|OPTM8511 OPTM8512 OPTM8513 OPTM8514 OPTM8521 OPTM8522 OPTM8523|Note: Students enrol in OPTM8514 Optometry Research Project each semester/term
+note|General Education: 12 UOC. Any course within the Faculty of Medicine and Health cannot be taken as General Education (GE). All other courses can be used to fulfil the GE requirement of this program, including GEN# coded courses. Any exceptions to these rules must be approved by the Associate Dean (Academic Programs) or nominee.
+note|Excluded General Education Courses: Students may not undertake any of the following excluded courses. any course offered by Faculty of Medicine and Health any General Education - Faculty of Medicine and Health (GENM) course any course offered by School of Medical Sciences
+
+[3805] Medicine|MD / BMed|276
+core|96|Stage 1 Core Courses|MFAC1501 MFAC1521 MFAC1522 MFAC1523 MFAC1524 MFAC1525 MFAC1526 MFAC1527
+core|84|Stage 2 Core Courses|MFAC2511 MFAC2512 MFAC2514 MFAC2515 MFAC2516 MFAC4491 MFAC4492 MFAC4493 MFAC4999|Note: - MFAC4999 (8 UOC) is a multi-term course run over 3-terms for a total UOC of 24.
+core|96|Stage 3 Core Courses|MFAC3501 MFAC3502 MFAC3503 MFAC3504 MFAC3505 MFAC3506 MFAC3508 MFAC3509 MFAC3512 MFAC3514 MFAC3515 MFAC3522 MFAC3523|Students must complete 96 UOC of Stage 3 core courses. Note: Students who are enrolled concurrently in the Bachelor of Medicine and the Bachelor of Arts programs must complete the Bachelor of Arts program requirements prior to commencing Stage 3 of the Medicine program. Upon rejoining the Medicine program, they will undertake a short clinical skills refresher course.
+
+[3831] Science (Medicine) Honours|BSc (Med) Hons|48
+
+[3890] Applied Exercise Science|BAppExSci|144
+core|48|Level 1 Core Courses|ANAT1451 ANAT1452 BABS1201 EXPT1155 EXPT1182 HLTH1000 SOMS1912 SOMS1913
+core|48|Level 2 Core Courses|EXPT2200 EXPT2137 EXPT2151 EXPT2154 EXPT2168 EXPT2169 HLTH2000 HLTH2001
+core|42|Level 3 Core Courses|DIET3005 EXPT3148 EXPT3170 EXPT3200 EXPT3210 EXPT3220 HLTH3001
+pick|6|Prescribed Electives|BABS1202 BIOS1101 COMM1040 GENE1500 MARK2012 MATH1131 PHCM1002 PHCM1003 PHCM2001 PHCM2002 PHCM2006 PHYS1121 PSYC1022 PSYC1024
+
+[3891] Nutrition|BNutr|144
+core|48|Level 1 Core Courses|BABS1201 BIOC2181 DIET1001 DIET2003 HLTH1000 CHEM1832 SOMS1912 SOMS1913
+core|42|Level 2 Core Courses|BIOC3261 DIET2001 DIET2002 DIET2004 DIET2005 HLTH2000 HLTH2001
+pick|6|Level 2 Prescribed Electives|GENC3004 GENE1500 GENS0401
+core|48|Level 3 Core Courses|DIET3001 DIET3002 DIET3003 DIET3004 DIET3006 FOOD2320 HLTH3000 HLTH3001
+
+[3892] Pharmaceutical Medicine|BPharmMed|144
+core|48|Level 1 Core Courses|BABS1201 BIOC2181 CHEM1832 HLTH1000 PHRM1011 PHRM1021 SOMS1912 SOMS1913
+core|48|Level 2 Core Courses|CHEM2051 CHEM2832 DIET2001 HLTH2000 HLTH2001 MICR2012 PHAR2911 PHRM2031
+core|48|Level 3 Core Courses|HLTH3000 HLTH3001 PHAR3921 PHRM3011 PHRM3021 PHRM3022 PHRM3031 PHRM3032
+
+[3893] Exercise Science|BExSci|144
+core|48|Level 1 Core Courses|ANAT1451 ANAT1452 BABS1201 EXPT1155 EXPT1182 HLTH1000 SOMS1912 SOMS1913
+core|48|Level 2 Core Courses|ANAT2452 EXPT2137 EXPT2151 EXPT2154 EXPT2168 EXPT2170 HLTH2000 HLTH2001
+core|48|Level 3 Core Courses|EXPT3148 EXPT3170 EXPT3174 EXPT3175 EXPT3178 EXPT3179 HLTH3000 HLTH3001
+
+[3894] Nutrition / Dietetics and Food Innovation|MDietFoodInnov / BNutr|240
+core|48|Level 1 Core Courses|BABS1201 BIOC2181 CHEM1832 DIET1001 DIET2003 HLTH1000 SOMS1912 SOMS1913
+core|42|Level 2 Core Courses|BIOC3261 DIET2001 DIET2002 DIET2004 DIET2005 HLTH2000 HLTH2001
+pick|6|Level 2 Prescribed Electives|GENC3004 GENE1500 GENS0401
+core|48|Level 3 Core Courses|DIET3001 DIET3002 DIET3003 DIET3004 DIET3006 FOOD2320 HLTH3000 HLTH3001
+core|48|Level 4 Core Courses|DIET4001 DIET4002 DIET4003 FOOD8010 FOOD8020 FOOD9102 HLTH4000 HLTH5000
+core|48|Level 5 Core Courses|DIET5001 HLTH5004|Note: Both courses are taken three times for a total of 24 UOC each.
+
+[3895] Pharmaceutical Medicine / Pharmacy|MPharm / BPharmMed|240
+core|48|Level 1 Core Courses|BABS1201 BIOC2181 CHEM1832 HLTH1000 PHRM1011 PHRM1021 SOMS1912 SOMS1913
+core|48|Level 2 Core Courses|CHEM2051 CHEM2832 DIET2001 HLTH2000 HLTH2001 MICR2012 PHAR2911 PHRM2031
+core|48|Level 3 Core Courses|HLTH3000 HLTH3001 PHAR3921 PHRM3011 PHRM3021 PHRM3022 PHRM3031 PHRM3032
+core|48|Level 4 Core Courses|HLTH4000 PHRM4011 PHRM4012 PHRM4021 PHRM4022 PHRM4023 PHRM4031 PHRM4032
+core|24|Level 5 Core Courses|HLTH5000 PHRM5011 PHRM5012 PHRM5021
+elective|0 or 12|Coursework: Core Course|HLTH5001 PHRM5022
+elective|0 or 12|Coursework: Elective|CHEM4503 PHCM9050 PHCM9129 PHCM9440 PHCM9748 PHCM9788 PHCM9789 PHCM9790 PHCM9791
+elective|0 or 24|International Experience / Specialised Placement|HLTH5001 PHRM5022 PHRM5031|PHRM5031 as 12 UOC of Study Abroad OR Specialised Placement with a partner institution.
+elective|0 or 24|Research Project|HLTH5004|Note: This course is taken three times for a total of 24 UOC.
+note|Elective: Other electives can be taken subject to approval.
+note|Level 5 Options: choose one of these options: Coursework; International Experience / Specialised Placement; Research Project.
+note|Level 5 Options: Students must choose 24 UOC of either Coursework, an International Experience or a Research Project to complete the program.
+
+[3896] Exercise Science / Physiotherapy and Exercise Physiology|MPhysioExPhys / BExSci|240
+core|48|Level 1 Core Courses|ANAT1451 ANAT1452 BABS1201 EXPT1155 EXPT1182 HLTH1000 SOMS1912 SOMS1913
+core|48|Level 2 Core Courses|ANAT2452 EXPT2137 EXPT2151 EXPT2154 EXPT2168 EXPT2170 HLTH2000 HLTH2001
+core|48|Level 3 Core Courses|EXPT3148 EXPT3170 EXPT3174 EXPT3175 EXPT3178 EXPT3179 HLTH3000 HLTH3001
+core|48|Level 4 Core Courses|EXPT4150 EXPT4156 EXPT4158 EXPT4174 EXPT4178 EXPT4157 EXPT4177 HLTH5000|Note: EXPT 4174 (6 UOC) and EXPT4178 (6 UOC) are taken multiple times over Year 4 & Year 5. EXPT4174 (6 UOC) is taken once in Year 4 and twice in Year 5 for a total of 18 UOC. EXPT4178 (6 UOC) is taken once in Year 4 and once in Year 5 for a total of 12 UOC.
+core|48|Level 5 Core Courses|EXPT4174 EXPT4178 EXPT5179 HLTH5002|Note: EXPT4174 (6 UOC) and EXPT4178 (6 UOC) are taken multiple times over Year 4 & Year 5. EXPT4174 (6 UOC) is taken once in Year 4 and twice in Year 5 for a total of 18 UOC. EXPT4178 (6 UOC) is taken once in Year 4 and once in Year 5 for a total of 12 UOC. EXPT5179 (6 UOC) is taken three times in for a total of 18 UOC. HLTH5002 (6 UOC) is taken twice for a total of 12 UOC.
+
+[3897] Applied Exercise Science / Clinical Exercise Physiology|BAppExSci / MClinExPhys|216
+core|48|Level 1 Core Courses|ANAT1451 ANAT1452 BABS1201 EXPT1155 EXPT1182 HLTH1000 SOMS1912 SOMS1913
+core|48|Level 2 Core Courses|EXPT2200 EXPT2137 EXPT2151 EXPT2154 EXPT2168 EXPT2169 HLTH2000 HLTH2001
+core|42|Level 3 Core Courses|DIET3005 EXPT3148 EXPT3170 EXPT3200 EXPT3210 EXPT3220 HLTH3001
+core|54|Level 4 Core Courses|EXPT4136 EXPT4152 EXPT4153 EXPT3174 EXPT4100 EXPT4171 HLTH3000 HLTH5003|Note: EXPT4171 (9 UOC) and HLTH5003 (9 UOC) are multi-term courses taken over Year 4 and Year 5. EXPT4171 (9 UOC) is taken once in Year 4 and once in Year 5 for a total of 18 UOC. HLTH5003 (9 UOC) is taken once in Year 4 and once in Year 5 for a total of 18 UOC.
+core|18|Level 5 Core Courses|EXPT4171 HLTH5003|Note: EXPT4171 (9 UOC) and HLTH5003 (9 UOC) are multi-term courses taken over Year 4 and Year 5. EXPT4171 (9 UOC) is taken once in Year 4 and once in Year 5 for a total of 18 UOC. HLTH5003 (9 UOC) is taken once in Year 4 and once in Year 5 for a total of 18 UOC.
+pick|6|Prescribed Electives|BABS1202 BIOS1101 COMM1040 GENE1500 MARK2012 MATH1131 PHCM1002 PHCM1003 PHCM2001 PHCM2002 PHCM2006 PHYS1121 PSYC1022 PSYC1024
+
+[3899] Pharmaceutical Medicine / Pharmacy|BPharmMed / DPharm|240
+core|48|Level 1 Core Courses|BABS1201 BIOC2181 CHEM1832 HLTH1000 PHRM1011 PHRM1021 SOMS1912 SOMS1913
+core|48|Level 2 Core Courses|CHEM2051 CHEM2832 DIET2001 HLTH2000 HLTH2001 MICR2012 PHAR2911 PHRM2031
+core|48|Level 3 Core Courses|HLTH3000 HLTH3001 PHAR3921 PHRM3011 PHRM3021 PHRM3022 PHRM3031 PHRM3032
+core|48|Level 4 Core Courses|HLTH4000 PHRM4011 PHRM4012 PHRM4021 PHRM4022 PHRM4023 PHRM4031 PHRM4032
+core|24|Level 5 Core Courses|HLTH5000 PHRM5011 PHRM5012 PHRM5021
+elective|0 or 12|Coursework: Core Course|HLTH5001 PHRM5022
+elective|0 or 12|Coursework: Elective|CHEM4503 PHCM9050 PHCM9129 PHCM9440 PHCM9748 PHCM9788 PHCM9789 PHCM9790 PHCM9791|Other electives can be taken subject to approval.
+elective|0 or 24|International Experience / Specialised Placement|HLTH5001 PHRM5022 PHRM5031|PHRM5031 as 12 UOC of Study Abroad OR Specialised Placement with a partner institution.
+elective|0 or 24|Research Project|HLTH5004|Note: This course is taken three times for a total of 24 UOC.
+note|Level 5 Options: Students must choose 24 UOC of either Coursework, an International Experience or a Research Project to complete the program.

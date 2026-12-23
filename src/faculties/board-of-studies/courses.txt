@@ -1,0 +1,53 @@
+ATSI0001|Enabling Skills 1||||Nura Gili Indigenous Programs
+ATSI0002|Enabling Skills 2||||Nura Gili Indigenous Programs
+ATSI1011|Indigenous Australia|1|||Nura Gili Indigenous Programs
+ATSI1012|Aboriginal Sydney|3|||Nura Gili Indigenous Programs
+ATSI2003|Reclaiming Material Culture||Prerequisite: 30 units of credit at Level 1||Nura Gili Indigenous Programs
+ATSI2004|What's this, then? Blak pop culture!|2|Prerequisite: 18 units of credit at Level 1||Nura Gili Indigenous Programs
+ATSI2011|Indigenous Political Activism in 20th Century Australia|3|Prerequisite: 30 units of credit at Level 1||Nura Gili Indigenous Programs
+ATSI2012|Contemporary Issues in Indigenous Politics||Prerequisite: 30 units of credit at Level 1||Nura Gili Indigenous Programs
+ATSI2014|Indigenous People and Public Policy|1|Prerequisite: 30 units of credit at Level 1||Nura Gili Indigenous Programs
+ATSI2015|The Science of Indigenous Knowledges||Prerequisite: 30 units of credit at Level 1||Nura Gili Indigenous Programs
+ATSI2017|Working with Indigenous Communities|3|||Nura Gili Indigenous Programs
+ATSI3002|Gender, sexuality, and colonialisms|1|Prerequisite: 36 units of credit||Nura Gili Indigenous Programs
+ATSI3003|Indigenous Cultural Heritage and the Environment|3|Prerequisite: 36 units of credit||Nura Gili Indigenous Programs
+ATSI3005|Race and Colonialism|2|Prerequisite: 36 units of credit.||Nura Gili Indigenous Programs
+ATSI3008|Indigenous Studies Capstone|3|Prerequisite: 120 units of credit overall, enrolment in a major in Indigenous Studies and enrolled in the final semester of an Arts Faculty single or dual degree program||Nura Gili Indigenous Programs
+ATSI3017|Indigenous Resistance and Self-Determination in 19th Century Australia|1|Prerequisite: 36 units of credit||Nura Gili Indigenous Programs
+ATSI4001|Advanced Indigenous Studies: Issues and Debates|1|||Nura Gili Indigenous Programs
+ATSI4003|Research Design in Indigenous Studies|1|||Nura Gili Indigenous Programs||12
+ATSI4101|Indigenous Studies Honours I|123|||Nura Gili Indigenous Programs
+ATSI4103|Indigenous Studies Honours III|123||12|Nura Gili Indigenous Programs
+ATSI7001|Pre-Business Program (Indigenous)|3|Prerequisite: Enrolled in 7019|12|Nura Gili Indigenous Programs
+ATSI7002|Pre-Law Program (Indigenous)|3|Prerequisite: Enrolled in 7019|12|Nura Gili Indigenous Programs
+ATSI7003|Pre-Medicine and Health Program (Indigenous)|3|Prerequisite: Enrolled in 7019|12|Nura Gili Indigenous Programs
+ATSI7004|Pre-Social Work Program (Indigenous)|3|Prerequisite: Enrolled in 7019|12|Nura Gili Indigenous Programs
+ATSI7006|Pre-Teacher Education Program (Indigenous)|3|Prerequisite: Enrolled in 7019|12|Nura Gili Indigenous Programs
+ATSI7007|Pre-Science and Engineering Program (Indigenous)|3|Prerequisite: Enrolled in 7019|12|Nura Gili Indigenous Programs
+CDEV2000|Creating Your Career: Employability for the Future|S123|Student must have completed 30 UoC in order to enrol.||DVC (Academic) Board of Studies
+CDEV2100|Volunteering, Societal Impact, and Professional Identity|23|Students must have an approved volunteering opportunity to enrol.||DVC (Academic) Board of Studies
+CDEV3000|Interdisciplinary Partner Project|S123|||DVC (Academic) Board of Studies
+CDEV3012|WIL Experience Term (Multi-Term)|123|Prerequisite: 30 Units of Credit||DVC (Academic) Board of Studies||12
+CDEV3013|Experience Term||Students must have completed 48UOC prior to enrolling in this Course.|12|DVC (Academic) Board of Studies
+CDEV3300|Global Practice of Work||||DVC (Academic) Board of Studies
+CDEV3400|WIL Placement|3|Students need to have completed a minimum of 96 UoC to undertake this course. A WAM over 65 is required.||DVC (Academic) Board of Studies
+CDEV3500|Sustainability and Innovation Lab|S123|||DVC (Academic) Board of Studies
+CDEV6400|Professional Internship|S123|Prerequisite: 48 UOC overall, and student must be in good academic standing.||DVC (Academic) Board of Studies
+EXCH8033|International Studies Exchange Program||||Division of Registrar and Deputy Principal
+EXCH8034|International Studies Exchange Program|||12|Division of Registrar and Deputy Principal
+EXCH8035|International Studies Exchange Program|||18|Division of Registrar and Deputy Principal
+GENY0001|Academic Skills Plus|123|||Student Academic and Career Success
+GENY0002|Academic Skills Plus||||Student Academic and Career Success
+GENY0003|Academic Skills Plus||||Student Academic and Career Success
+REGZ9000|University Orientation and Study Skills (UPP) 1|1|||Student Academic and Career Success
+REGZ9070|Mathematics Skills 1|13|||Student Academic and Career Success
+REGZ9072|Mathematics Skills 2|12|Prereq: REGZ9070||Student Academic and Career Success
+REGZ9073|Mathematics Skills 3|3|Prereq: REGZ9072||Student Academic and Career Success
+REGZ9075|Academic Skills 1||||Student Academic and Career Success
+REGZ9076|Academic Skills 2||||Student Academic and Career Success
+REGZ9077|Social Science Skills|1|||Student Academic and Career Success
+REGZ9078|Social Science Skills 2||||Student Academic and Career Success
+REGZ9255|University Orientation and Study Skills (UPP) 2|2|||Student Academic and Career Success
+WCDV3000|Interdisciplinary Partner Project (Bengaluru)||||DVC (Academic) Board of Studies
+WCDV3001|Global Practice of Work (Bengaluru)||||DVC (Academic) Board of Studies
+WCDV3002|WIL Placement (Bengaluru)||Students need to have completed a minimum of 96 UoC to undertake this course. A WAM over 65 is required.||DVC (Academic) Board of Studies

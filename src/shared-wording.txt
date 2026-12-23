@@ -1,0 +1,6 @@
+@H=Admission to Economics Honours (program 4502 or stream ECONFH4501) or Actuarial Honours (program 4520)
+@F=Enrolment in program 4520 or (FINSAH Finance Honours Specialisation of the 4501 Program) or (FINSBH Finance Co-op Honours Specialisation of the 3565 Program)
+@T=Enrolment in (FINSAH Finance Honours Specialisation of the 4501 Program) or (FINSBH Finance Co-op Honours Specialisation of the 3565 Program)
+@I=Prerequisite: Enrolment in (INFSAH Honours specialisation of 4501 program) OR (INFSCH Honours specialisation of 3964 program and completion of 144 UOC)
+@B=Prerequisite: Program 4501 and enrolment in the International Business Honours plan is required.
+@R=Prerequisite: Program 4501 and enrolled in the Human Resource Management Honours plan.

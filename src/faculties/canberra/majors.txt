@@ -1,0 +1,126 @@
+[ACHMA1] Chemistry|Chemistry|48
+core|12|Level 1 Core Courses|ZPEM1101 ZPEM1102
+core|18|Level 2 Core Courses|ZPEM2102 ZPEM2113 ZPEM2114
+core|18|Level 3 Core Courses|ZPEM3103 ZPEM3107 ZPEM3121
+note|Level 1 Mathematics: Students must complete Level One Mathematics courses (ZPEM1301 and ZPEM1302) or their Engineering equivalents (ZPEM1303 and ZPEM1304) as prerequisites for ZPEM3103.
+
+[AGOCA1] Geography|Geography|48
+core|12|Level 1 Core Courses|ZPEM1201 ZPEM1202
+core|18|Level 2 Core Courses|ZPEM2207 ZPEM2213 ZPEM2214
+core|6|Level 3 Core Courses|ZPEM3208
+elective|12|Level 3 Electives|ZPEM3202 ZPEM3204 ZPEM3222
+note|Level 2 Field School Requirement: Students must complete at least one Level 2 course that includes a residential field school. This requirement will be met by completing ZPEM2207
+
+[AGOCB1] Oceanography|Oceanography|48
+core|12|Level 1 Core Courses|ZPEM1501 ZPEM1502
+core|18|Level 2 Core Courses|ZPEM2401 ZPEM2405 ZPEM2506
+core|18|Level 3 Core Courses|ZPEM3401 ZPEM3404 ZPEM3532
+note|Elective Selection: ZPEM2508 CBRNE is a recommended elective
+note|Level 1 & 2 Mathematics requirements: Students must complete Level 1 Mathematics courses (ZPEM1301 and ZPEM1302) or their Engineering equivalents (ZPEM1303 and ZPEM1304 as prerequisites for Level 2 and 3 Oceanography and ZPEM2302 as a prerequisite for Level 3 Oceanography.
+note|When completing a double major combination of Oceanography and Physics, ZPEM3532 will be treated as being part of the Oceanography major only and ZPEM3103 Quantum Theory and Applications in Spectroscopy must be completed to meet the Level 3 core course requirements of the Physics major.
+
+[AHISA1] History|History|48
+core|12|Core Courses|ZHSS1201 ZHSS1202
+elective|36|Level 2 and 3 Electives|ZHSS2224 ZHSS2229 ZHSS2230 ZHSS2231 ZHSS2234 ZHSS2235 ZHSS2236 ZHSS2237 ZHSS2238 ZHSS2425 ZHSS3202 ZHSS3204 ZHSS3211 ZHSS3212 ZHSS3217 ZHSS3231 ZHSS3233 ZHSS3234 ZHSS3238 ZHSS3240 ZHSS3241 ZHSS3412 ZHSS3425 ZHSS3427 ZHSS3750|Students must complete 36 UOC from Level 2 and 3 courses, with at least 18 UOC at Level 3.
+
+[AINDB1] Indo-Pacific Studies|Indo-Pacific Studies|48
+core|12|Core Courses|ZHSS1501 ZHSS1502
+elective|up to 24|Level 2 Courses|ZHSS2403 ZHSS2505 ZHSS2507 ZHSS2509|Students must take a minimum of 2 courses (12 UOC) from the following level 2 courses.
+elective|up to 24|Level 3 Courses|ZHSS3414 ZHSS3416 ZHSS3506 ZHSS3508|Students must take a minimum of 2 courses (12 UOC) from the following level 3 courses.
+elective|up to 12|Level 2 or 3 Elective Courses|ZHSS2235 ZHSS2236 ZHSS2238 ZHSS2506 ZHSS2510 ZHSS2511 ZHSS2544 ZHSS3204 ZHSS3233 ZHSS3412 ZHSS3438 ZHSS3505|Students must take an additional 2 courses (12 UOC) from the following elective courses or from the courses above in any combination.
+note|Prescribed Elective Courses: 36 UOC in all, from Level 2 Courses; Level 3 Courses; Level 2 or 3 Elective Courses.
+
+[AMATA1] Mathematics and Statistics|Mathematics and Statistics|48
+core|12|Level 1 Core Courses|ZPEM1301 ZPEM1302
+core|18|Level 2 Core Courses|ZPEM2302 ZPEM2311 ZPEM2313
+core|18|Level 3 Core Courses|ZPEM3301 ZPEM3306 ZPEM3311
+
+[APHYA1] Physics|Physics|48
+core|12|Level 1 Core Courses|ZPEM1501 ZPEM1502
+core|18|Level 2 Core Courses|ZPEM2502 ZPEM2506 ZPEM2509
+core|18|Level 3 Core Courses|ZPEM3503 ZPEM3528 ZPEM3532
+note|Elective Selection: The following courses should be taken as electives to meet program level requirements. Level I Mathematics (ZPEM1301 Mathematics 1A and ZPEM1302 Mathematics 1B or the equivalent in engineering mathematics courses) is a prerequisite for students enrolling in Level II and Level III Physics. ZPEM2302 Mathematical Tools for Science is a prerequisite for the Level II course ZPEM2502 Physics 2B: Electrons, Photons and Matter and Level III Physics.
+note|Recommended Elective: ZPEM2508 CBRNE (6 UOC) or ZPEM3103 Applications of Quantum Theory (6 UOC) are recommended electives.
+note|When completing a double major combination of Oceanography and Physics , ZPEM3532 will be treated as being part of the Oceanography major only and ZPEM3103 Quantum Theory and Applications in Spectroscopy must be completed to meet the Level 3 core course requirements of the Physics major.
+
+[APOLA1] International & Pol. Studies|International & Pol. Studies|48
+core|12|Core Courses|ZHSS1401 ZHSS1402
+elective|36|Level 2 and 3 Electives|ZHSS2230 ZHSS2236 ZHSS2403 ZHSS2410 ZHSS2423 ZHSS2424 ZHSS2425 ZHSS2427 ZHSS2428 ZHSS2506 ZHSS2544 ZHSS2600 ZHSS2601 ZHSS3104 ZHSS3202 ZHSS3217 ZHSS3238 ZHSS3412 ZHSS3414 ZHSS3417 ZHSS3418 ZHSS3421 ZHSS3425 ZHSS3427 ZHSS3431 ZHSS3433 ZHSS3434 ZHSS3435 ZHSS3436 ZHSS3437 ZHSS3438 ZHSS3501 ZHSS3508 ZHSS3750|Students must complete 36 UOC from Level 2 and Level 3 courses, with at least 18 UOC at Level 3.
+
+[ZBUSA1] Business|Business|48
+core|6|Level 1 Core Courses|ZBUS1104
+pick|6|Level 1 Electives|ZBUS1101 ZBUS1102
+elective|36|Upper Level Electives|ZBUS2101 ZBUS2202 ZBUS2206 ZBUS2207 ZBUS2208 ZBUS2302 ZBUS2333 ZBUS2401 ZBUS2820 ZHSS2601 ZBUS3101 ZBUS3102 ZBUS3103 ZBUS3106 ZBUS3107 ZBUS3108 ZBUS3203 ZBUS3207 ZBUS3208 ZBUS3303 ZBUS3310 ZBUS3378|Students must complete 36 UOC from Level 2 and Level 3 courses, with at least 18 UOC at Level 3.
+
+[ZEITS1] Aviation|Aviation|48
+core|12|Level 1 Core Courses|ZEIT1800 ZEIT1803
+core|12|Level 2 Core Courses|ZEIT2802 ZEIT2805
+core|18|Level 3 Core Courses|ZEIT3801 ZEIT3803 ZEIT3804
+pick|6|Technical Electives|ZPEM2302 ZEIT2502 ZPEM2506 ZPEM3204
+
+[ZEITSH] Aviation|Aviation|48
+honours-core|12|Core Courses|ZEIT4801 ZEIT4802
+honours-elective|36|Research Project|ZPEM4001 ZPEM4002 ZPEM4004|Full-time students take ZPEM4001 (12 UOC) and ZPEM4002 (24 UOC). Part-time students take ZPEM4001 (12 UOC) in 2 semesters and ZPEM4004 (6 UOC) in 2 semesters.
+
+[ZHSSBH] Indonesian Studies|Indonesian Studies|48
+honours-core|18|Core Courses|ZHSS4003 ZHSS4011
+honours-elective|30|Research Project|ZHSS4001 ZHSS4002 ZHSS4012|Full-time students take ZHSS4001 (6 UOC) and ZHSS4002 (24 UOC). Part-time students take ZHSS4001 (6 UOC) in 1 semester and ZHSS4012 (12 UOC) in 2 semesters.
+
+[ZHSSEH] English and Media Studies|English and Media Studies|48
+honours-core|18|Core Courses|ZHSS4003 ZHSS4010
+honours-elective|30|Research Project|ZHSS4001 ZHSS4002 ZHSS4012|Full-time students take ZHSS4001 (6 UOC) and ZHSS4002 (24 UOC). Part-time students take ZHSS4001 (6 UOC) in 1 semester and ZHSS4012 (12 UOC) in 2 semesters.
+
+[ZHSSGH] Human Geography|Human Geography|48
+honours-core|18|Core Courses|ZHSS4003 ZPEM4205
+honours-elective|30|Research Project|ZPEM4001 ZPEM4002 ZPEM4004|Full-time students take ZPEM4002 (24 UOC) and ZPEM4004 (6 UOC). Part-time students take ZPEM4004 (6 UOC) in 1 semester and ZPEM4001 (12 UOC) in 2 semesters.
+
+[ZHSSHH] History|History|48
+honours-core|18|Core Courses|ZHSS4007 ZHSS4008
+honours-core|30|Research Project|ZHSS4005 ZHSS4006
+
+[ZHSSPH] International and Political Studies|International and Political Studies|48
+honours-core|18|Core Courses|ZHSS4003 ZHSS4009
+honours-elective|30|Research Project|ZHSS4001 ZHSS4002 ZHSS4012|Full-time students take ZHSS4001 (6 UOC) and ZHSS4002 (24 UOC). Part-time students take ZHSS4001 (6 UOC) in 1 semester and ZHSS4012 (12 UOC) in 2 semesters.
+
+[ZHSSW1] Military Studies|Military Studies|48
+core|12|Level 1 Core Courses|ZHSS1801 ZHSS1802
+core|18|Level 2 Core Courses|ZHSS2235 ZHSS2801 ZHSS2803
+core|18|Level 3 Core Courses|ZHSS3212 ZHSS3412 ZHSS3414
+
+[ZHSSX1] Military Philosophy|Military Philosophy|48
+core|12|Level 1 Core Courses|ZHSS1701 ZHSS1702
+core|18|Level 2 Core Courses|ZHSS2424 ZHSS2425 ZHSS2700
+core|18|Level 3 Core Courses|ZHSS3204 ZHSS3233 ZHSS3427
+
+[ZITEK1] Computer Science|Computer Science|48
+core|12|Level 1 Core Courses|ZEIT1102 ZEIT1307
+core|12|Level 2 Core Courses|ZEIT2102 ZEIT2103
+core|24|Level 3 Core Courses|ZEIT3101 ZEIT3102 ZEIT3118 ZEIT3119
+note|Level 1 Mathematics: Students must complete one of ZPEM1301, ZPEM1303, or ZPEM1306 in order to satisfy the prerequisite requirements of the Level 3 core course ZEIT3102.
+note|Elective Selection: The following course should be taken as an upper level program elective to meet specialisation level requirements. ZEIT2105 Systems Analysis and Design is a prerequisite for the Level 3 course ZEIT3118 IT Project 1.
+
+[ZPEMAH] Chemistry|Chemistry|48
+honours-core|12|Core Courses|ZPEM4101 ZPEM4102
+honours-elective|36|Research Project|ZPEM4001 ZPEM4002 ZPEM4004|Full-time students take ZPEM4001 (12 UOC) & ZPEM4002 (24 UOC). Part-time students take ZPEM4001 (12 UOC) in 2 semesters and ZPEM4004 (6 UOC) in 2 semesters.
+
+[ZPEMGH] Physical Geography|Physical Geography|48
+honours-core|12|Core Courses|ZPEM4201 ZPEM4202
+honours-elective|36|Research Project|ZPEM4001 ZPEM4002 ZPEM4004|Full-time students take ZPEM4001 (12 UOC) and ZPEM4002 (24 UOC). Part-time students take ZPEM4001 (12 UOC) in 2 semesters and ZPEM4004 (6 UOC) in 2 semesters.
+
+[ZPEMMH] Mathematics and Statistics|Mathematics and Statistics|48
+honours-core|12|Core Courses|ZPEM4301 ZPEM4302
+honours-elective|36|Research Project|ZPEM4001 ZPEM4002 ZPEM4004|Full-time students take ZPEM4001 (12 UOC) and ZPEM4002 (24 UOC). Part-time students take ZPEM4001 (12 UOC) in 2 semesters and ZPEM4004 (6 UOC) in 2 semesters.
+
+[ZPEMN1] Maritime|Maritime|48
+core|12|Level 1 Core Courses|ZEIT1503 ZEIT1504
+core|12|Level 2 Core Courses|ZEIT2504 ZPEM2401
+core|24|Level 3 Core Courses|ZEIT3750 ZEIT3758 ZPEM3401 ZPEM3404
+note|Elective Selection: The following electives are required as pre-requisites for particular courses on the Maritime minor and should therefore be taken. ZPEM1301 (Mathematics 1A) ZPEM1302 (Mathematics 1B) ZPEM1501 (Physics 1A) ZPEM1502 (Physics 1B)
+
+[ZPEMOH] Oceanography|Oceanography|48
+honours-core|12|Core Courses|ZPEM4401 ZPEM4402
+honours-elective|36|Research Project|ZPEM4001 ZPEM4002 ZPEM4004|Full-time students take ZPEM4001 (12 UOC) and ZPEM4002 (24 UOC). Part-time students take ZPEM4001 (12 UOC) in 2 semesters and ZPEM4004 (6 UOC) in 2 semesters.
+
+[ZPEMPH] Physics|Physics|48
+honours-core|12|Core Courses|ZPEM4501 ZPEM4502
+honours-elective|36|Research Project|ZPEM4001 ZPEM4002 ZPEM4004|Full-time students take ZPEM4001 (12 UOC) and ZPEM4002 (24 UOC). Part-time students take ZPEM4001 (12 UOC) in 2 semesters and ZPEM4004 (6 UOC) in 2 semesters.

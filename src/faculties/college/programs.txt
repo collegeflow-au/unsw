@@ -1,0 +1,117 @@
+[7001] Science|DipSc|48
+elective|0 or 6|Communication and Academic Literacy Standard|DPGE1004
+elective|0 or 6|Communication and Academic Literacy|DPGE1001 DPGE1002 DPGE1003
+elective|0 or 42|Life Sciences|DPST1012 DPST1031 DPST1032 DPST1051 DPST1052 DPST1041 DPST1061|Students must take all of the seven courses (42 UOC) shown below. This program articulates into second year of the Bachelor of Science (Program 3970) in the following specialisations: Anatomy, Biology & Biodiversity, Genetics, Marine & Coastal Science, Microbiology, Molecular & Cell Biology, Pathology, Pharmacology, Physiology.
+elective|0 or 12|Chemistry: General Core|DPST1031 DPST1032
+elective|0 or 6|Chemistry: One of the following|DPST1021 DPST1023
+elective|0 or 12|Chemistry: Option 1|DPST1013 DPST1014
+elective|0 or 12|Chemistry: Option 2|DPST1012 DPST1013
+elective|0 or 12|Chemistry: Additional Courses|DPST1051 DPST1052 DPST1041 DPST1061
+elective|0 or 12|Materials Science: General Core|DPST1031 DPST1061
+elective|0 or 6|Materials Science: One of the following|DPST1021 DPST1023
+elective|0 or 12|Materials Science: Option 1|DPST1013 DPST1014
+elective|0 or 12|Materials Science: Option 2|DPST1012 DPST1013
+elective|0 or 12|Materials Science: Additional Courses|DPST1051 DPST1052 DPST1041 DPST1032
+elective|0 or 12|Mathematics or Statistics: Option 1|DPST1013 DPST1014
+elective|0 or 12|Mathematics or Statistics: Option 2|DPST1012 DPST1013
+elective|0 or 30|Mathematics or Statistics: Additional Courses|DPST1051 DPST1052 DPST1041 DPST1031 DPST1032 DPST1061 DPST1021 DPST1023
+elective|up to 12|Physical Oceanography or Physics: General Core - Option 1|DPST1013 DPST1014
+elective|up to 6|Physical Oceanography or Physics: One of the following|DPST1021 DPST1023
+elective|up to 12|Physical Oceanography or Physics: General Core - Option 2|DPST1012 DPST1013
+elective|up to 6|Physical Oceanography or Physics: One of the following|DPST1021 DPST1023
+elective|up to 24|Physical Oceanography or Physics: Additional Courses|DPST1051 DPST1052 DPST1041 DPST1031 DPST1032 DPST1061
+elective|0 or 30|Food Science: General Core|DPST1012 DPST1013 DPST1051 DPST1031 DPST1032
+elective|0 or 12|Food Science: Additional Courses|DPST1061 DPST1052 DPST1041 DPST1021 DPST1023
+note|General Education Core Courses: choose one of these options: Communication and Academic Literacy Standard; Communication and Academic Literacy.
+note|General Education Core Courses: Students take either DPGE1004 (over one term) or DPGE1001/1002/1003 (over three terms) depending on English language capabilities.
+note|Option 2: Students who need to enrol in DPST1012, may need to select additional 1st year subjects in the Bachelor program, which may increase total program duration.
+note|Mathematics Core: choose one of these options: Option 1; Option 2.
+note|Mathematics Core: Students must take 12 UOC of Mathematics in one of the following options
+note|Chemistry: 42 UOC in all, from General Core; Option 1; Option 2; Additional Courses.
+note|Option 2: Students who need to enrol in DPST1012, may need to select additional 1st year subjects in the Bachelor program, which may increase total program duration.
+note|Mathematics Core: choose one of these options: Option 1; Option 2.
+note|Mathematics Core: Students must take 12 UOC of Mathematics in one of the following options
+note|Materials Science: 42 UOC in all, from General Core; Option 1; Option 2; Additional Courses.
+note|Option 2: Students who need to enrol in DPST1012, may need to select additional 1st year subjects in the Bachelor program, which may increase total program duration.
+note|General Core: choose one of these options: Option 1; Option 2.
+note|General Core: Students must take 12 UOC of Mathematics in one of the following options
+note|Additional Courses: only one of DPST1021, DPST1023 counts.
+note|Mathematics or Statistics: 42 UOC in all, from Option 1; Option 2; Additional Courses.
+note|General Core - Option 2: Students who need to enrol in DPST1012, may need to select additional 1st year subjects in the Bachelor program, which may increase total program duration.
+note|Physical Oceanography or Physics: 42 UOC in all, from General Core - Option 1; General Core - Option 2; Additional Courses.
+note|Physical Oceanography or Physics: Students must take either General Core Option 1 (18 UOC) or Options 2 (18 UOC)
+note|Physical Sciences (not including Food Science): choose one of these options: Chemistry; Materials Science; Mathematics or Statistics; Physical Oceanography or Physics.
+note|Physical Sciences (not including Food Science): This program articulates into second year of the Bachelor of Science (Program 3970) in the specialisations shown below. Please select your courses based on Bachelor specialisation.
+note|Additional Courses: only one of DPST1021, DPST1023 counts.
+note|Food Science: This program articulates into the second year of the Bachelor of Science (Program 3970) Food Science specialisation.
+note|General Core Component: choose one of these options: Life Sciences; Physical Sciences (not including Food Science); Food Science.
+note|General Core Component: Students must take one of the following discipine-specific pathways.
+
+[7002] Engineering|DipE|48
+elective|0 or 6|Communication and Academic Literacy Standard|DPGE1004
+elective|0 or 6|Communication and Academic Literacy|DPGE1001 DPGE1002 DPGE1003
+core|24|Core Courses|DPST1013 DPST1014 DPST1071 DPST1091
+pick|6|One of the following|DPST1021 DPST1023 DPST1093|All Specialisations must choose one of the Physics courses except Software Engineering students who must choose DPST1093. Note: Students wishing to pursue an Electrical Engineering, Quantum Engineering or Telecommunications major must complete DPST1023 Higher Physics 1A.
+elective|12|Additional Courses|DPST1012 DPST1031 DPST1032 DPST1051 DPST1061 DPST1072 DPST1081 DPST1092 DPST1093|Students must take 2 additional courses (12 UOC) from the list below. Note: DPST1012 course can only be taken BEFORE Maths 1A (DPST1013), not after Maths 1A. Note that some of these courses are core courses in the bachelor program, depending on specialisation. As such, it is recommended that students prioritise the courses which are core for their chosen bachelor program and specialisation. Please check Program 3707 Engineering (Honours) or program 3131 Materials Science and Engineering (Honours) for details about core courses. This program articulates into Second Year of the Bachelor of Engineering (Honours) (Program 3707) in the following specialisations: Aerospace Engineering, Mechanical & Manufacturing, Mechanical Engineering, Robotics and Mechatronics Engineering, Photovoltaics & Solar Energy, Renewable Energy Engineering, Computer Engineering, Electrical Engineering, Telecommunications, Quantum Engineering, Chemical Engineering, Chemical Product Engineering, Environmental Engineering, Civil Engineering, Geoenergy and Geostorage Engineering, Mining Engineering, Bioinformatics, Surveying and Software Engineering, Biomedical Engineering, Nuclear Engineering. This program also articulates into the Bachelor of Materials Science and Engineering (Honours) (Program 3131).
+note|Compulsory General Education: choose one of these options: Communication and Academic Literacy Standard; Communication and Academic Literacy.
+note|Compulsory General Education: Students take either DPGE1004 (over one term) or DPGE1001/1002/1003 (over three terms) depending on English language capabilities.
+note|General Core Component: Students who take Fundamentals of Mathematics B (DPST1012) before enrolling into Mathematics 1A (DPST1013), will need to enrol into Mathematics 1B (MATH1231) in the Bachelor program
+
+[7003] Computer Science|DipCompSc|48
+elective|0 or 6|Communication and Academic Literacy Standard|DPGE1004
+elective|0 or 6|Communication and Academic Literacy|DPGE1001 DPGE1002 DPGE1003
+core|30|General Core Component|DPST1013 DPST1014 DPST1091 DPST1092 DPST1093|Students who take Fundamentals of Mathematics B (DPST1012) before enrolling into Mathematics 1A (DPST1013), will need to enrol into Mathematics 1B (MATH1231) in the Bachelor program.
+elective|12|Additional Courses|DPST1051 DPST1052 DPST1071 DPST1012 DPST1021 DPST1023|only one of DPST1021, DPST1023 counts. Students must take 12 UOC (2 courses) from the following course list. Note: DPST1012 can only be taken BEFORE Maths 1A (DPST1013), not after Maths 1A
+note|Communication General Education: choose one of these options: Communication and Academic Literacy Standard; Communication and Academic Literacy.
+note|Communication General Education: Students take either DPGE1004 (over one term) or DPGE1001/1002/1003 (over three terms) depending on English language capabilities.
+
+[7004] Business|DipBus|54
+elective|0 or 6|Communication and Academic Literacy Standard|DPGE1004
+elective|0 or 6|Communication and Academic Literacy|DPGE1001 DPGE1002 DPGE1003
+elective|0 or 48|Commerce: Integrated First Year Commerce Courses|DPBS1100 DPBS1110 DPBS1120 DPBS1140 DPBS1150 DPBS1170 DPBS1180 DPBS1190
+core|0|Commerce: MyBCom|COMM0999 COMM1999
+elective|0 or 18|Economics: Core|DPBS1101 DPBS1102 DPBS1203
+elective|0 or 30|Economics: Integrated First Year Commerce Courses|DPBS1120 DPBS1140 DPBS1170 DPBS1180 DPBS1190
+elective|0 or 42|Information Systems: Core|DPBS1001 DPBS1101 DPBS1203 DPBS1501 DPBS1602 DPBS1603 DPBS1609
+elective|0 or 6|Information Systems: Electives|DPBS1002 DPBS1012 DPBS1511 DPBS1613 DPBS1710
+note|Communication and Academic Literacy Core Courses: choose one of these options: Communication and Academic Literacy Standard; Communication and Academic Literacy.
+note|Communication and Academic Literacy Core Courses: All students must take 6 UOC of the following courses. Students take either DPGE1004 (over one term) or DPGE1001/1002/1003 (over three terms) depending on English language capabilities. These courses are requirements of the Diploma in Business but no credit is granted for these courses towards the Bachelor of Commerce, Bachelor of Economics and Bachelor of Information Systems.
+note|MyBCom: Students need to complete two non-credit bearing myBCom professional development elements to articulate to the Bachelor of Commerce. These courses may be taken in fast track mode during orientation week before Year 2.
+note|Commerce: Students in the Commerce stream must complete 48 UOC of the following.
+note|Integrated First Year Commerce Courses: Students in the Economics stream must take 30 UOC from the following courses.
+note|Economics: Students in the Economics stream must take 48 UOC of the following.
+note|Choose one stream: Commerce; Economics; Information Systems.
+note|Information Systems: Students in the Information Systems stream must take 48 UOC of the following.
+
+[7005] Media and Communication|DipMed&Com|48
+elective|0 or 6|Communication and Academic Literacy Standard|DPGE1004
+elective|0 or 6|Communication and Academic Literacy|DPGE1001 DPGE1002 DPGE1003
+elective|0 or 30|Cinema Studies: Core|DPHU1001 DPHU1002 DPHU1005 DPHU1007 DPHU1008
+elective|0 or 12|Cinema Studies: Electives|DPHU1003 DPHU1004 DPHU1006
+elective|0 or 30|Communication and Journalism: Core|DPHU1001 DPHU1002 DPHU1003 DPHU1007 DPHU1008
+elective|0 or 12|Communication and Journalism: Electives|DPHU1004 DPHU1005 DPHU1006
+elective|0 or 24|Media Studies: Core|DPHU1001 DPHU1002 DPHU1007 DPHU1008
+elective|0 or 18|Media Studies: Electives|DPHU1003 DPHU1004 DPHU1005 DPHU1006
+elective|0 or 30|PR and Advertising: Core|DPHU1001 DPHU1002 DPHU1004 DPHU1007 DPHU1008
+elective|0 or 12|PR and Advertising: Electives|DPHU1003 DPHU1005 DPHU1006
+elective|0 or 30|Screen and Sound Production: Core|DPHU1001 DPHU1002 DPHU1006 DPHU1007 DPHU1008
+elective|0 or 12|Screen and Sound Production: Electives|DPHU1003 DPHU1004 DPHU1005
+note|Communication and Academic Literacy Core Courses: choose one of these options: Communication and Academic Literacy Standard; Communication and Academic Literacy.
+note|Communication and Academic Literacy Core Courses: Students take either DPGE1004 (over one term) or DPGE1001/1002/1003 (over three terms) depending on English language capabilities.
+note|Cinema Studies: Students intending to pursue a UNSW Degree in Bachelor of Media, Specialisation: Cinema Studies, must complete 42 UOC of the following:
+note|Communication and Journalism: Students intending to pursue a UNSW Degree in Bachelor of Media, Specialisation: Communication and Journalism, must complete 42 UOC of the following:
+note|Media Studies: Students intending to pursue a UNSW Degree in Bachelor of Media, Specialisation: Media Studies, must complete 42 UOC of the following:
+note|PR and Advertising: Students intending to pursue a UNSW Degree in Bachelor of Media, Specialisation: PR and Advertising, must complete 42 UOC of the following:
+note|Screen and Sound Production: Students intending to pursue a UNSW Degree in Bachelor of Media, Specialisation: Screen and Sound Production, must complete 42 UOC of the following:
+
+[7006] Architecture|DipArch|48
+elective|0 or 6|Communication and Academic Literacy Standard|DPGE1004
+elective|0 or 6|Communication and Academic Literacy|DPGE1001 DPGE1002 DPGE1003
+core|36|Core Courses|DPDE1001 DPDE1002 DPDE1003 DPDE1004 DPDE1005 DPDE1006
+elective|up to 6|Architectural Studies|DPDE1007|Students in the Architectural Studies stream must complete the following course.
+elective|up to 6|Interior Architecture|DPDE1008|Students in the Interior Architecture stream must complete the following course.
+elective|up to 6|Landscape Architecture|DPDE1010|Students in the Landscape Architecture stream must complete the following course.
+note|Communication and Academic Literacy Core Courses: choose one of these options: Communication and Academic Literacy Standard; Communication and Academic Literacy.
+note|Communication and Academic Literacy Core Courses: Students take either DPGE1004 (over one term) or DPGE1001/1002/1003 (over three terms) depending on English language capabilities.
+note|Stream-specific Course: 6 UOC in all, from Architectural Studies; Interior Architecture; Landscape Architecture.
+note|Stream-specific Course: Students must complete one of the following 6 UOC stream-specific courses

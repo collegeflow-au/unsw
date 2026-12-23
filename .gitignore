@@ -1,0 +1,21 @@
+# Secrets - never upload these
+.env
+.env.*
+
+# Node
+node_modules/
+
+# Browser test (Playwright) results, remade on every run
+test-results/
+playwright-report/
+
+# The recorded drawing (npm run drawing:record): belongs to one computer, so it stays there
+e2e/drawing-record/
+
+# Personal Claude Code settings
+.claude/settings.local.json
+
+# Windows / editor clutter
+Thumbs.db
+desktop.ini
+.DS_Store

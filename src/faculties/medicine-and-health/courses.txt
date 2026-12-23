@@ -1,0 +1,290 @@
+ANAT1451|Functional Anatomy and Biomechanics 1|2|Prerequisite: Enrolment in program 3896 Exercise Science/Physiotherapy and Exercise Physiology OR 3897 Applied Exercise Science/Clinical Exercise Physiology||School of Biomedical Sciences
+ANAT1452|Functional Anatomy and Biomechanics 2|3|Prerequisite: ANAT1451 Functional Anatomy and Biomechanics 1 AND enrolment in program 3896 Exercise Science/Physiotherapy and Exercise Physiology OR 3897 Applied Exercise Science/Clinical Exercise Physiology||School of Biomedical Sciences
+ANAT1521|Anatomy for Medical Science|2|Prerequisite: BABS1201 or DPST1051 This course is restricted to students enrolled in Medical Science (3991) program||School of Biomedical Sciences
+ANAT2111|Introductory Anatomy|12|Prerequisite: A pass in BABS1201 or DPST1051 plus either a pass in ANAT2241 or BABS1202 or DPST1052 or BABS2202 or BABS2204 or BIOC2201 or BIOC2291 or BIOS1101 or HESC1501 or PHSL2101 or PHSL2121 or VISN1101||School of Biomedical Sciences
+ANAT2241|Histology: Basic and Systematic|2|Prerequisites: BABS1201 (or DPST1051) AND 30 UOC||School of Biomedical Sciences
+ANAT2341|Embryology|3|Prerequisite: ANAT2241 or BABS2202||School of Biomedical Sciences
+ANAT2452|Neuroanatomy Fundamentals for Health Professionals|2|Prerequisite: Enrolment in program 3896 Exercise Science/Physiotherapy and Exercise Physiology AND SOMS1912||School of Biomedical Sciences
+ANAT2511|Fundamentals of Anatomy|3|Excluded: ANAT2111, ANAT2151, ANAT2200, ANAT2241||School of Biomedical Sciences
+ANAT2521|Forensic Anthropology: Principles and Practices|2|||School of Biomedical Sciences
+ANAT3121|Visceral Anatomy|1|Prerequisite: Enrolment in 3831 Science (Medicine) Honours OR (Completed ANAT2111 or ANAT1521 or ANAT2511)||School of Biomedical Sciences
+ANAT3131|Functional Anatomy of the Head, Neck and Back|2|Prerequisite: Enrolment in 3831 Science (Medicine) Honours OR (Completed ANAT2111 or ANAT1521 or ANAT2511)||School of Biomedical Sciences
+ANAT3141|Functional Anatomy of the Limbs|3|Prerequisite: ANAT2111 or ANAT1521 or ANAT2511||School of Biomedical Sciences
+ANAT3411|Neuroanatomy|1|Prerequisite: Enrolment in 3831 Science (Medicine) Honours OR (Completed ANAT1521 or a minimum mark of 55 in ANAT2111 or ANAT2511)||School of Biomedical Sciences
+BIOP2001|Principles of Biophysics|3|Prerequisite: BABS1201, CHEM1011 or CHEM1031, PHYS1121 or PHYS1131 or PHYS1141, MATH1031 or MATH1041 or MATH1131 or MATH1141||School of Biomedical Sciences
+BIOP3001|Biophysics of Cellular and Molecular Systems|2|Prerequisite: BIOP2001||School of Biomedical Sciences
+DIET1001|Introduction to Dietetics and Food Innovation|1|Prerequisite: Enrolment in 3894 Nutrition/Dietetics and Food Innovation||School of Health Sciences
+DIET2001|Nutrition for Health Professionals 1|1|Pre-requisites: BABS1201, CHEM1832, SOMS1912, SOMS1913, BIOC2181||School of Health Sciences
+DIET2002|Nutrition for Health Professionals 2|2|Prerequisite: DIET2001; BIOC2181||School of Health Sciences
+DIET2003|Farm to Fork 1|12|Prerequisites: DIET1001 and FOOD1120||School of Health Sciences
+DIET2004|Farm to Fork 2|3|Prerequisites: DIET2003, DIET2005||School of Health Sciences
+DIET2005|Health Communication|2|Prerequisites: DIET2001 and DIET2003||School of Health Sciences
+DIET3001|Culinary Science and Food Service|1|Prerequisites: DIET2001 and DIET2002||School of Health Sciences
+DIET3002|Nutrients and Metabolism|1|Prerequisites: BIOC2181, DIET2001, DIET2002, BIOC3261||School of Health Sciences
+DIET3003|Inclusive Eating Practices|2|Prerequisites: DIET2001, DIET3001||School of Health Sciences
+DIET3004|Future Challenges in Food and Nutrition|2|Prerequisites: DIET2003, DIET2004, DIET2005||School of Health Sciences
+DIET3005|Sports Performance Nutrition|1|Prerequisite: Enrolment in program 3897 Applied Exercise Science/Clinical Exercise Physiology and EXPT1155||School of Health Sciences
+DIET3006|Nutrition Policies and Programs|3|Prerequisites: DIET2005 and DIET3003||School of Health Sciences
+DIET4001|Clinical Dietetics and Counselling 1|1|||School of Health Sciences
+DIET4002|Clinical Dietetics and Counselling 2|2|Prerequisite: DIET4001||School of Health Sciences
+DIET4003|Clinical Dietetics and Counselling 3|3|Prerequisite: DIET4001 and DIET4002||School of Health Sciences
+DIET5001|Dietetics Placement|123|Prerequisites: DIET4001, DIET4002, DIET4003, HLTH4000, HLTH5000|8|School of Health Sciences
+EXPT1155|Exercise Physiology and Metabolism|3|(Prerequisite: SOMS1912 and co-requisite in SOMS1913) OR enrolment in program 3871 Exercise Physiology.||School of Health Sciences
+EXPT1182|Exercise and Nutrition|1|||School of Health Sciences
+EXPT2137|Functional Anatomy and Biomechanics 3|1|Prerequisite: ANAT1452||School of Health Sciences
+EXPT2151|Motor Learning and Motor Control|3|Prerequisites: EXPT2137 OR ANAT2451||School of Health Sciences
+EXPT2154|Exercise Prescription and Delivery|2|Prerequisite: EXPT2168||School of Health Sciences
+EXPT2168|Exercise Assessment and Testing|1|Prerequisite: EXPT1155||School of Health Sciences
+EXPT2169|Strength and Conditioning|3|Prerequisites: EXPT2154 and Enrolment in program 3897 Applied Exercise Science/Clinical Exercise Physiology||School of Health Sciences
+EXPT2170|Musculoskeletal Clinical Practice 1|3|Prerequisites: EXPT2137 and EXPT2154 and Enrolment in program 3896 Exercise Science/Physiotherapy and Exercise Physiology||School of Health Sciences
+EXPT2200|Physical Activity and Health|1|Prerequisite: HLTH1000 and Enrolment in 3897 Applied Exercise Science/Clinical Exercise Physiology||School of Health Sciences
+EXPT3148|Exercise and Health Across the Lifespan|1|Prerequisites: EXPT2154 and EXPT2151||School of Health Sciences
+EXPT3170|Exercise Science Professional Placement|3|Prerequisites: EXPT2154 and HLTH2000||School of Health Sciences
+EXPT3173|Rehabilitation for Chronic Conditions||Prerequisites: EXPT3152 and Enrolment in Program 3897 Applied Exercise Science/Clinical Exercise Physiology||School of Health Sciences
+EXPT3174|Clinical Practice for Chronic Conditions|2|Pre-requisites: EXPT3148, HLTH2000 and Enrolment in program 3896 Exercise Science/Physiotherapy and Exercise Physiology or 3897 Applied Exercise Science/Clinical Exercise Physiology||School of Health Sciences
+EXPT3175|Neurological Clinical Practice 1|2|Pre-requisites: ANAT2452, EXPT2151, EXPT3179 and Enrolment in program 3896 Exercise Science/Physiotherapy and Exercise Physiology||School of Health Sciences
+EXPT3178|Cardiorespiratory Clinical Practice 1|2|Prerequisites: EXPT3179, EXPT3148, HLTH2000, and Enrolment in program 3896 Exercise Science/Physiotherapy and Exercise Physiology||School of Health Sciences
+EXPT3179|Musculoskeletal Clinical Practice 2|1|Prerequisites: EXPT2170 and EXPT2151 and HLTH2000, and Enrolment in program 3896 Exercise Science/Physiotherapy and Exercise Physiology||School of Health Sciences
+EXPT3200|Emerging Areas of Exercise Science|3|Prerequisites: EXPT2154 and Enrolment in Program 3897 Applied Exercise Science/Clinical Exercise Physiology||School of Health Sciences
+EXPT3210|Paediatrics and Disability|2|Prerequisites: EXPT3148 and Enrolment in 3897 Applied Exercise Science/Clinical Exercise Physiology||School of Health Sciences
+EXPT3220|Sport and Exercise Psychology|2|Prerequisites: HLTH2000 and Enrolment in 3897 Applied Exercise Science/Clinical Exercise Physiology||School of Health Sciences
+EXPT4100|Exercise Oncology|1|Prerequisites: EXPT3148 and Enrolment in Program 3897 Applied Exercise Science/Clinical Exercise Physiology||School of Health Sciences
+EXPT4136|Cardiorespiratory Rehabilitation|2|Prerequisites: EXPT4152 and Enrolment in Program 3897 Applied Exercise Science/Clinical Exercise Physiology||School of Health Sciences
+EXPT4150|Neurological Clinical Practice 2|1|Prerequisites: ANAT2452, EXPT2151, EXPT3175, EXPT3178, EXPT3179||School of Health Sciences
+EXPT4152|Musculoskeletal and Movement Rehabilitation|1|Pre-requisite: EXPT3148 and Enrolment in Program 3897 Applied Exercise Science/Clinical Exercise Physiology||School of Health Sciences
+EXPT4153|Rehabilitation for Neurological and Neurodegenerative Diseases|2|Prerequisites: EXPT3152 and Enrolment in Program 3897 Applied Exercise Science/Clinical Exercise Physiology||School of Health Sciences
+EXPT4156|Cardiorespiratory Clinical Practice 2|1|Prerequisites: EXPT3175, EXPT3178, EXPT3179||School of Health Sciences
+EXPT4157|Musculoskeletal Clinical Practice 4|2|Prerequisites: EXPT2137, EXPT3148, EXPT4156, EXPT4158||School of Health Sciences
+EXPT4158|Musculoskeletal Clinical Practice 3|1|Prerequisite: EXPT3179||School of Health Sciences
+EXPT4171|Exercise Physiology Placement|123|Prerequisites: Enrolled in 3897 and completed EXPT4152, EXPT4136, HLTH3000, EXPT3174, and EXPT3170 and EXPT4153|9|School of Health Sciences
+EXPT4174|Placement for Exercise Physiology|123|Prerequisites: Enrolled in (3896) and completed (EXPT3179) and (EXPT3178) and HLTH3000 and EXPT3174 and EXPT3170 and EXPT3175||School of Health Sciences
+EXPT4177|Clinical Practice Across Diverse Populations|2|Prerequisites: EXPT4150, EXPT4156, EXPT4158||School of Health Sciences
+EXPT4178|Physiotherapy Placement 1|13|Pre-requisites: Enrolled in 3896 and completed HLTH3000 and EXPT3174 and EXPT4158 and EXPT4156 and EXPT4150||School of Health Sciences
+EXPT5179|Physiotherapy Placement 2|123|Pre-requisites: EXPT4157, EXPT4177||School of Health Sciences
+GENM0295|Personalised Medicine||Excluded: Not available to Undergraduate Faculty of Medicine single/dual program students||Faculty of Medicine and Health
+GENM1501|Inside the Criminal Mind|S|||School of Population Health
+HDAT9000|Clinical Artificial Intelligence|2|Prerequisite: Enrolment in 3831 Science (Medicine) Honours||School of Biomedical Sciences
+HDAT9100|Context of Health Data Science|1|Prerequisite: Enrolment in 3831 Science (Medicine) Honours||School of Biomedical Sciences
+HDAT9200|Statistical Foundations for Health Data Science|1|Prerequisite: Enrolment in 3831 Science (Medicine) Honours||School of Biomedical Sciences
+HDAT9300|Computing for Health Data Science|1|Prerequisite: Enrolment in 3831 Science (Medicine) Honours||School of Biomedical Sciences
+HDAT9400|Management and Curation of Health Data|2|Prerequisite: Enrolment in 3831 Science (Medicine) Honours||School of Biomedical Sciences
+HDAT9500|Health Data Analytics: Machine Learning I|2|Prerequisite: Enrolment in 3831 Science (Medicine) Honours||School of Biomedical Sciences
+HESC1501|Introductory Exercise Science||Prerequisite: 3871 program||School of Health Sciences
+HESC1511|Exercise Programs and Behaviour||Pre req: HESC1501 and PSYC1001||School of Health Sciences
+HESC2451|Biomechanics||||School of Health Sciences
+HESC2452|Movement Assessment and Instruction||Prerequisites: ANAT2451 (or both ANAT3131 and ANAT3141) and HESC2451 (or BIOM2451 or SESC2451)||School of Health Sciences
+HESC3501|Advanced Exercise Science||Prerequisites: HESC1511, HESC2501 and HESC2452||School of Health Sciences
+HESC3504|Physical Activity and Health||Prerequisites: HESC2501, HESC1511 and HESC3511||School of Health Sciences
+HESC3511|Health, Exercise and Sport Psychology||Prerequisite: PSYC1001||School of Health Sciences
+HESC3541|Clinical Exercise Physiology||Prerequisites: HESC2501, PHSL2502, PATH2202 or PATH2201, PHSL2501||School of Health Sciences
+HESC3581|Exercise Prescription in Diverse Populations||Prerequisites: HESC3541, HESC3504||School of Health Sciences
+HESC3592|Neuromuscular Rehabilitation||Prerequisites: HESC2452 and NEUR3101||School of Health Sciences
+HESC4501|Exercise Physiology Research Seminars||Prerequisite: Enrolment in program 3831 Science (Medicine) Honours program OR (Completed MATH1041, HESC2501 and 12 UOC of Level 3 HESC Courses)||School of Health Sciences
+HESC4502|Workplace Assessment and Rehabilitation||Prerequisite: Enrolment in program 3831 Science (Medicine) Honours OR (Completed HESC2452 and HESC3532)||School of Health Sciences
+HESC4551|Research Project||Prerequisite: MATH1041 and HESC4501||School of Health Sciences
+HESC4561|Research Internship A||Prerequisites: MATH1041, HESC4501 and WAM equal or above 65||School of Health Sciences
+HESC4571|Research Internship B||Prerequisite: HESC4561||School of Health Sciences
+HESC4611|Clinical Practicum A|1|Prerequisites: Completed all Stage 3 courses||School of Health Sciences
+HESC4622|Clinical Practicum B|1|Prerequisite: HESC4611||School of Health Sciences
+HLTH1000|Interprofessional Practice and Collaborative Care|2|Prerequisite: Enrolment in 3894 Nutrition/Dietetics and Food Innovation OR 3895 Pharmaceutical Medicine/Pharmacy OR 3899 Pharmaceutical Medicine/Pharmacy OR 3896 Exercise Science/Physiotherapy and Exercise Physiology OR 3897 Applied Exercise Science/Clinical Exercise Physiology OR 3181 Vision Science OR 3182 Vision Science/ Clinical Optometry||School of Health Sciences
+HLTH2000|Driving Behaviour Change|2|Pre-requisite: HLTH1000||School of Health Sciences
+HLTH2001|Research for Healthcare Practices|3|HLTH2000||School of Health Sciences
+HLTH3000|Fundamentals of Mental Health for Health Professionals|1|Prerequisite: HLTH2000||School of Health Sciences
+HLTH3001|Leading Change in the Health Professions|3|Prerequisite: PHCM2100 or HLTH2001||School of Health Sciences
+HLTH4000|Identifying and Solving Clinical Problems|3|Pre-requisite: HLTH3001||School of Health Sciences
+HLTH4008|School of Health Sciences Honours (Part Time)||Enrolled in HLTHAH Health Sciences specialisation|8|School of Health Sciences||48
+HLTH4009|School of Health Sciences Honours (Part-Time)||Enrolled in HLTHAH Health Sciences specialisation||School of Health Sciences
+HLTH4010|School of Health Sciences Honours (Part-Time)||Enrolled in HLTHAH Health Sciences specialisation|12|School of Health Sciences||36
+HLTH4016|School of Health Sciences Honours (Full Time)|123|Enrolled in HLTHAH Health Sciences specialisation|16|School of Health Sciences||48
+HLTH4017|School of Health Sciences Honours (Full-Time)||Enrolled in HLTHAH Health Sciences specialisation|18|School of Health Sciences
+HLTH4018|School of Health Sciences Honours (Full-Time)||Enrolled in HLTHAH Health Sciences specialisation|24|School of Health Sciences
+HLTH5000|Preparing for a Career in Health and Beyond|2|Pre-requisite: HLTH4000 OR Enrolment in 3897 Applied Exercise Science/Clinical Exercise Physiology or 3896 Exercise Science / Physiotherapy and Exercise Physiology||School of Health Sciences
+HLTH5001|Advanced Research Training|1|Prerequisite: PHCM2100||School of Health Sciences
+HLTH5002|Health Research Project|23|Enrolment in Program 3896 (Bachelor of Exercise Science / Master of Physiotherapy and Exercise Physiology)||School of Health Sciences
+HLTH5003|Health Research Project|13|Enrolment in Program 3897 (Bachelor of Applied Exercise Science / Master of Clinical Exercise Physiology)|9|School of Health Sciences
+HLTH5004|Health Research Project|123|Enrolment in Program 3894 (Bachelor of Nutrition / Master of Dietetics and Food Innovation) OR Program 3895 (Bachelor of Pharmaceutical Medicine / Master of Pharmacy) OR 3899 (Bachelor of Pharmaceutical Medicine / Doctor of Pharmacy).|8|School of Health Sciences
+MDCN8000|Medicine Honours|123|||School of Clinical Medicine||18
+MDCN8888|Medicine Honours|123|Prerequisite: Enrolment in program 3831 Science (Medicine) Honours.|8|School of Clinical Medicine
+MDCN8889|Medicine Honours|123|Prerequisite: Enrolment in program 3831 Science (Medicine) Honours.|14|School of Clinical Medicine
+MFAC1501|Foundations|1|Pre-requisite: Enrolment in Programs 3805 Medicine or 3856 Medicine/Arts|12|School of Clinical Medicine
+MFAC1521|Beginnings, Growth and Development A|1|Enrolment in Programs 3805 Medicine or 3856 Medicine/Arts|12|School of Clinical Medicine
+MFAC1522|Beginnings, Growth and Development B|1|Prerequisite: MFAC 1501 and Enrolment in Programs 3805 Medicine or 3856 Medicine/Arts|12|School of Clinical Medicine
+MFAC1523|Health Maintenance A||Prerequisite: MFAC1501 and Enrolment in Programs 3805 Medicine or 3856 Medicine/Arts|12|School of Clinical Medicine
+MFAC1524|Health Maintenance B|2|Prerequisite: MFAC1501 and Enrolment in Programs 3805 Medicine or 3856 Medicine/Arts|12|School of Clinical Medicine
+MFAC1525|Ageing and Endings A|3|Prerequisite: MFAC1501 and Enrolment in Programs 3805 Medicine or 3856 Medicine/Arts|12|School of Clinical Medicine
+MFAC1526|Ageing and Endings B||Prerequisite: MFAC1501 and Enrolment in Programs 3805 Medicine or 3856 Medicine/Arts|12|School of Clinical Medicine
+MFAC1527|Society and Health|1|Prerequisite: MFAC1501 and Enrolment in Programs 3805 Medicine or 3856 Medicine/Arts|12|School of Clinical Medicine
+MFAC1601|Introductory Clinical and Communication Skills|2||3|School of Clinical Medicine
+MFAC2507|Clinical Transition||Pre-requisite : MFAC2514 and MFAC2515 and MFAC2516 and Enrolment in Programs 3805 Medicine or 3856 Medicine/Arts||School of Clinical Medicine
+MFAC2509|Clinical Skills Refresher|S123||0|School of Clinical Medicine
+MFAC2510|Graduate Entry Bridging|S|Pre-requisite: MFAC1601 and PHCM9041 and Enrolment in Programs 3805 Medicine or 3856 Medicine/Arts|12|School of Clinical Medicine
+MFAC2511|Phase 2 Portfolio Examination|13|Prerequisite: (MFAC1511,MFAC1512,MFAC1513) or (MFAC8002 and MFAC8003)|0|School of Clinical Medicine
+MFAC2512|Phase 2 Integrated Clinical Assessment|3|Prerequisite: (MFAC1511,MFAC1512,MFAC1513) or (MFAC8002 and MFAC8003)|0|School of Clinical Medicine
+MFAC2514|Integrated Clinical Studies 1|1|Pre-requisite: Enrolment in (Programs 3805 Medicine or 3856 Medicine/Arts) and (MFAC1512 and MFAC1513) or (MFAC8002 and MFAC8003)|16|School of Clinical Medicine
+MFAC2515|Integrated Clinical Studies 2|2|Pre-requisite: Enrolment in (Programs 3805 Medicine or 3856 Medicine/Arts) and (MFAC1512 and MFAC1513) or (MFAC8002 and MFAC8003)|16|School of Clinical Medicine
+MFAC2516|Integrated Clinical Studies 3|3|Pre-requisite: MFAC1512 and MFAC1513 and Enrolment in Programs 3805 Medicine or 3856 Medicine/Arts|16|School of Clinical Medicine
+MFAC3501|Medicine|S12|Pre-requisite: MFAC2511, MFAC2512 and Enrolment in Programs 3805 Medicine or 3856 Medicine/Arts|10|School of Clinical Medicine
+MFAC3502|Surgery|S12|Pre-requisite: MFAC2511 and MFAC2512 and Enrolment in Programs 3805 Medicine or 3856 Medicine/Arts|10|School of Clinical Medicine
+MFAC3503|Psychiatry|S123|Pre-requisite :MFAC2511, MFAC2512 and Enrolment in Programs 3805 Medicine or 3856 Medicine/Arts|10|School of Clinical Medicine
+MFAC3504|Primary Care|S123|Pre-requisite: MFAC2511, MFAC2512 and Enrolment in Programs 3805 Medicine or 3856 Medicine/Arts|10|School of Clinical Medicine
+MFAC3505|Obstetrics and Gynaecology|S123|Pre-requisite: MFAC2511, MFAC2512 and Enrolment in Programs 3805 Medicine or 3856 Medicine/Arts|10|School of Clinical Medicine
+MFAC3506|Children's Health (Paediatrics)|S123|Pre-requisite :MFAC2511, MFAC2512 and Enrolment in Programs 3805 Medicine or 3856 Medicine/Arts|10|School of Clinical Medicine
+MFAC3508|Critical Care|S123|Pre-requisite: MFAC2511, MFAC2512 and Enrolment in Programs 3805 Medicine or 3856 Medicine/Arts|10|School of Clinical Medicine
+MFAC3509|Selective|123|Pre-requisite: MFAC2511, MFAC2512 and Enrolment in Programs 3805 Medicine or 3856 Medicine/Arts|10|School of Clinical Medicine
+MFAC3512|Phase 3 Biomedical Sciences Viva|13|Pre-requisite: MFAC3501 and MFAC3502 and Enrolment in Programs 3805 Medicine or 3856 Medicine/Arts|0|School of Clinical Medicine
+MFAC3514|Elective|S23|Pre-requisite: MFAC3501 and MFAC3502 and Enrolment in Programs 3805 Medicine or 3856 Medicine/Arts|8|School of Clinical Medicine
+MFAC3515|Preparation for Internship (PRINT)|3|Prerequisite: Enrolment in Programs 3805 Medicine or 3856 Medicine/Arts|8|School of Clinical Medicine
+MFAC3522|Phase 3 Portfolio Examination|3|Course Prerequisite MFAC3501, MFAC3502, MFAC3503, MFAC3504, MFAC3505, MFAC3506, MFAC3508, MFAC3514 and Enrolment in Programs 3805 Medicine or 3856 Medicine/Arts|0|School of Clinical Medicine
+MFAC3523|Phase 3 Integrated Clinical Examination|3|Prerequisite: MFAC3501, MFAC3502, MFAC3503, MFAC3504, MFAC3505, MFAC3506, MFAC3508 and Enrolment in Programs 3805 Medicine or 3856 Medicine/Arts|0|School of Clinical Medicine
+MFAC4001|Value-Based Health Care in Clinical Practice|23||2|School of Clinical Medicine
+MFAC4491|General Practice 1|1|Enrolled in program (3805 Medicine or 3856 Medicine/Arts or 3831 Science (Medicine) Honours), and have successfully completed MFAC2514, MFAC2515, and MFAC2516|4|School of Clinical Medicine
+MFAC4492|General Practice 2|2|Enrolled in program (3805 Medicine or 3856 Medicine/Arts or 3831 Science (Medicine) Honours), and have successfully completed MFAC2514, MFAC2515, and MFAC2516|4|School of Clinical Medicine
+MFAC4493|General Practice 3|3|Enrolled in program (3805 Medicine or 3856 Medicine/Arts or 3831 Science (Medicine) Honours), and have successfully completed MFAC2514, MFAC2515, and MFAC2516|4|School of Clinical Medicine
+MFAC4888|Independent Learning Project|23||10|Faculty of Medicine and Health||30
+MFAC4999|Independent Learning Project (ILP)|123|Students who have completed Year 3 clinical coursework requirements are eligible for enrolment.|8|School of Clinical Medicine||24
+NEUR2201|Neuroscience Fundamentals|2|Prerequisites: 36 UOC, which must include 12 UOC of BABS / BIOS courses (or equivalent DPST courses) OR 12 UOC of PSYC courses||School of Biomedical Sciences
+NEUR3101|Functional and Clinical Neuroscience|2|Prerequisites: PHSL2101 or PHSL2121 or PHSL2501 or NEUR2201||School of Biomedical Sciences
+NEUR3121|Molecular and Cellular Neuroscience|1|Prerequisite: PHSL2101 or PHSL2121 or PHSL2501 or BIOP2001||School of Biomedical Sciences
+NEUR3221|Neurophysiology|3|Prerequisite: PHSL2101 or PHSL2121 or PHSL2501||School of Biomedical Sciences
+NEUR4411|Behavioural Perspectives in Neuroscience|1|Prerequisite: Enrolled in Neuroscience Honours Plan||School of Biomedical Sciences
+NEUR4421|Biomedical Perspectives in Neuroscience|2|Prerequisite: Enrolment in 3831 Science (Medicine) Honours OR Neuroscience Honours Plan.||School of Biomedical Sciences
+NEUR4441|Neuroscience Research|123|Enrolled in Neuroscience Honours Plan||School of Biomedical Sciences
+NEUR4442|Neuroscience Research|123|Enrolled in Neuroscience Honours Plan|12|School of Biomedical Sciences
+NEUR4443|Neuroscience Research 18 Units of Credit|123|Prerequisite: Enrolled in Neuroscience Honours|18|School of Biomedical Sciences
+OPTM1133|Assessment of the Visual System|3|Prerequisite: VISN1101||School of Optometry and Vision Science
+OPTM2133|The Clinical Environment|2|Prerequisite: VISN1221 Corequisite: VISN2111||School of Optometry and Vision Science
+OPTM2207|Biological Ageing and Disease Processes|1|Prerequisite: VISN2111||School of Optometry and Vision Science
+OPTM2233|Optical Dispensing|3|Prerequisite: VISN1111 and VISN1221||School of Optometry and Vision Science
+OPTM3105|Disease Processes of the Eye 1|1|Prerequisite: VISN2111 Corequisite: OPTM2207||School of Optometry and Vision Science
+OPTM3133|Vision Science in the Consulting Room|3|Prerequisite: OPTM2133 and OPTM3233||School of Optometry and Vision Science
+OPTM3201|Ocular Imaging & Applied Vision Science||Prerequisite: VISN2111||School of Optometry and Vision Science
+OPTM3205|Disease Processes of the Eye 2|2|Prerequisite:VISN2211, VISN2111, OPTM2207||School of Optometry and Vision Science
+OPTM3233|Working in Clinical Contexts|2|Prerequisite: OPTM2133||School of Optometry and Vision Science
+OPTM6400|Optometric Preclinical Practice|1|Prerequisite: OPTM3133 and OPTM3201 and OPTM3233 and OPTM3205 and OPTM3105 and VISN3111 and PHAR3306||School of Optometry and Vision Science
+OPTM6411|Contact Lenses|2|Prerequisite: OPTM6400 and OPTM6413, and completion of OPTM3211, OPTM3231, PHAR3306, and VISN3211 Corequisite: OPTM6412||School of Optometry and Vision Science
+OPTM6412|Clinical Optometry 4A|2|Prerequisite: OPTM6400 and OPTM6413 Corequisite: OPTM6411||School of Optometry and Vision Science
+OPTM6413|Anterior Eye Therapeutics|1|Prerequisite: PHAR3306 and VISN3111 and OPTM3133 and OPTM3201 and OPTM3233 and OPTM3205 and OPTM3105||School of Optometry and Vision Science
+OPTM6421|Binocular Vision, Paediatrics and Low Vision|2|Prerequisite: OPTM6400, Corequisite: OPTM6412, Exclusion:OPTM4211||School of Optometry and Vision Science
+OPTM6422|Clinical Optometry 4B|3|Prerequisite: OPTM6412 and OPTM6411, OPTM6413 and OPTM6421||School of Optometry and Vision Science
+OPTM6423|Posterior Eye Therapeutics|3|Prerequisite: OPTM6413||School of Optometry and Vision Science
+OPTM6424|Professional Optometry|3|Prerequisite: OPTM6412 and OPTM6411 and OPTM6400 and enrolment in program 3182 or 8095. Exclusion: OPTM4271||School of Optometry and Vision Science
+OPTM8511|Clinical Paediatrics, Low Vision and Colour Vision|1|Prerequisites: OPTM6422, OPTM6423, OPTM6424||School of Optometry and Vision Science
+OPTM8512|Clinical Optometry 5A|1|Prerequisite: OPTM6421 and OPTM6422 and OPTM6423 and OPTM6424||School of Optometry and Vision Science
+OPTM8513|Clinical Ocular Therapy 5A|2|Prerequisite: OPTM6411 and OPTM6413 and OPTM6423 and OPTM6422 and OPTM6421||School of Optometry and Vision Science
+OPTM8514|Optometry Research Project|123||4|School of Optometry and Vision Science
+OPTM8521|Clinical Contact Lenses|2|Prerequisites: OPTM6422, OPTM6423, OPTM6424||School of Optometry and Vision Science
+OPTM8522|Clinical Optometry 5B|3|Prerequisite: OPTM6421 and OPTM6422 and OPTM6423 and OPTM6424||School of Optometry and Vision Science
+OPTM8523|Clinical Ocular Therapy 5B|3|Prerequisite: OPTM8513||School of Optometry and Vision Science
+PATH2201|Processes in Disease|3|Prerequisite: ANAT2241 plus any one of ANAT2111, ANAT1521, PHSL2101, BIOC2101, BIOC2181.||School of Biomedical Sciences
+PATH3205|Molecular Basis of Disease|1|Prerequisite: Enrolment in 3831 Science (Medicine) Honours OR (Completed PATH2201 or PATH2202)||School of Biomedical Sciences
+PATH3206|Cancer Pathology|2|Prerequisite: Enrolment in 3831 Science (Medicine) Honours OR (Completed PATH2201 or PATH2202)||School of Biomedical Sciences
+PATH3207|Neuromuscular and Skeletal Disease|3|Prerequisite: PATH2201 or PATH2202, ANAT2111 or ANAT2511 or ANAT1521 or ANAT1551||School of Biomedical Sciences
+PATH3209|Clinical Immunology|2|Prerequisite: BABS3041. Highly recommended PATH2201 and PATH3205||School of Biomedical Sciences
+PATH3210|Visualising Disease|1|Prerequisite: Enrolment in 3831 Science (Medicine) Honours OR 72 UOC including one of the following courses: ANAT2111/1521/2241/2521/2341/2511, BABS2011/2202/2204, BIOC2181/2101, MICR2011, NEUR2201, PATH2201, PHAR2011, PHSL2101/2121/2201/2221, CHEM2041 or NANO2002||School of Biomedical Sciences
+PHAR2011|Introductory Pharmacology and Toxicology|3|Prerequisite: 6 UOC Level 1 Biology (BABS or BIOS), 12 UOC Level 1 Chemistry, 6 UOC Level 1 Mathematics and Physiology 1A (Note: 3999-Medicinal Chemistry, 4755-Medicinal Chemistry (Honours) / Law, and 3053-Biotechnology students may substitute BIOC2101 for Physiology 1A) or equivalent DPST courses.||School of Biomedical Sciences
+PHAR2911|Introductory Pharmacology for Pharmacy|1|Pre-requisites: BABS1201, CHEM1832, SOMS1912, SOMS1913, BIOC2181||School of Biomedical Sciences
+PHAR3101|Drug Discovery, Design and Development|3|Prerequisite: PHAR2011||School of Biomedical Sciences
+PHAR3102|Molecular Pharmacology|2|Prerequisite: Enrolment in 3831 Science (Medicine) Honours OR completed PHAR2011.||School of Biomedical Sciences
+PHAR3202|Neuropharmacology|2|Prerequisite: PHAR2011 or NEUR2201||School of Biomedical Sciences
+PHAR3251|Clinical and Experimental Pharmacology|1|Prerequisite: PHAR2011. Highly recommended PHSL2201 and BIOC 2101 or BIOC2181 or BIOC2201.||School of Biomedical Sciences
+PHAR3306|Foundations of Pharmacology & Therapeutics|2|Prerequisite: PHSL2201 and enrolment in 3181 Vision Science or 3182 Vision Science / Clinical Optometry||School of Biomedical Sciences
+PHAR3921|Pharmacokinetics and Pharmacogenomics|1|Prerequisite: PHAR2911 or PHAR2011||School of Biomedical Sciences
+PHAR9101|Introduction to the Therapeutics Industry||Prerequisite: Enrolment in 3831 Science (Medicine) Honours||School of Biomedical Sciences
+PHCM1001|International Indigenous Health|3|||School of Population Health
+PHCM1002|Introduction to Public Health|1|||School of Population Health
+PHCM1003|Global Health|1|||School of Population Health
+PHCM1004|Health Promotion|2|||School of Population Health
+PHCM2001|Epidemiology|1|||School of Population Health
+PHCM2002|Biostatistics|2|||School of Population Health
+PHCM2004|Communicable Disease|1|||School of Population Health
+PHCM2005|Principles of Prevention and Public Health Surveillance|2|||School of Population Health
+PHCM2006|Public Health Policy and Advocacy|3|||School of Population Health
+PHCM2007|Health Leadership|3|||School of Population Health
+PHCM2009|Planning and Evaluating Public Health Programs|2|||School of Population Health
+PHCM2100|Appraising and Applying Evidence for Allied Health Practice||Pre-requisite: HLTH1000 Enrolment into: 3890 Exercise Science and Exercise Physiology or 3891 Nutrition or 3892 Pharmaceutical Medicine or 3893 Exercise Science||School of Population Health
+PHCM3001|Ethics in Public Health|1|||School of Population Health
+PHCM3003|Public Health Capstone|S123|Students must be enrolled in either program 3880 International Public Health or 3881 Public Health.||School of Population Health
+PHCM3004|Women's and Children's Health|3|Prerequisite: 48 units of credit||School of Population Health
+PHCM3005|Global Health Systems|1|Prerequisite: Enrolment in 3880 Bachelor of International Public Health or 3881 Bachelor of Public Health||School of Population Health
+PHCM3007|Applied Public Health Practice|2|Enrolment in program 3880 (International Public Health) or 3881 (Public Health)||School of Population Health
+PHCM3010|Environmental Health|2|Prerequisite: Enrolment in 3880 Bachelor of International Public Health or 3881 Bachelor of Public Health||School of Population Health
+PHCM9050|Immunisation Policy and Practice|3|Prerequisite: Students who are not enrolled in a postgraduate program in the School of Population Health will need to provide evidence of approval from their program authority and the approval of the course convenor.||School of Population Health
+PHCM9120|Qualitative Research Methods||Prerequisite: Enrolment in 3831 Science (Medicine) Honours||School of Population Health
+PHCM9129|Prevention and Management of Chronic Disease|3|Prerequisite: Students who are not enrolled in a postgraduate program in the School of Population Health will need to provide evidence of approval from their program authority and the approval of the course convenor.||School of Population Health
+PHCM9391|Health Organisations, Strategy and Change|1|Prerequisite: Enrolment in 3831 Science (Medicine) Honours||School of Population Health
+PHCM9440|Economic Evaluation in Healthcare|3|Prerequisite: Students who are not enrolled in a postgraduate program in the School of Population Health will need to provide evidence of approval from their program authority and the approval of the course convenor.||School of Population Health
+PHCM9612|Environmental Health|2|Prerequisite: Enrolment in 3831 Science (Medicine) Honours||School of Population Health
+PHCM9615|Principles and Practice of Primary Health Care||Prerequisite: Enrolment in 3831 Science (Medicine) Honours||School of Population Health
+PHCM9630|Public Health Perspectives of Indigenous Health|1|Prerequisite: Enrolment in 3831 Science (Medicine) Honours||School of Population Health
+PHCM9748|Healthcare Governance, Safety and Quality|3|This course is available to School of Population Health and Forensic Mental Health postgraduate students. Other students will need to provide evidence of approval from their program authority and the approval of the course convenor.||School of Population Health
+PHCM9785|Predictive Modelling in Public Health|2|Prerequisite: Enrolment in 3831 Science (Medicine) Honours||School of Population Health
+PHCM9788|Outbreak Investigation and Intelligence|3|Prerequisite: Students who are not enrolled in a postgraduate program in the School of Population Health will need to provide evidence of approval from their program authority and the approval of the course convenor.||School of Population Health
+PHCM9789|Bioterrorism and Health Intelligence|3|Prerequisite: Students who are not enrolled in a postgraduate program in the School of Population Health will need to provide evidence of approval from their program authority and the approval of the course convenor.||School of Population Health
+PHCM9790|Digital Health and AI|1|||School of Population Health
+PHCM9791|Implementation Science|1|Prerequisite: Enrolment in 3895 Pharmaceutical Medicine/Pharmacy OR 3899 Pharmaceutical Medicine / Pharmacy OR 9372 Health Data Science OR 9373 Health Data Science (Extension) OR Population Health Programs. Students not enrolled in these programs will need to provide evidence of approval from their program authority and the approval of the course convenor.||School of Population Health
+PHCM9794|Foundations of Epidemiology|2|Prerequisite: Enrolment in 3831 Science (Medicine) Honours||School of Population Health
+PHCM9795|Foundations of Biostatistics|2|Prerequisite: Enrolment in 3831 Science (Medicine) Honours||School of Population Health
+PHRM1011|Concepts in Pharmacy|1|Prerequisite: Enrolment in 3895 Pharmaceutical Medicine/Pharmacy OR 3899 Pharmaceutical Medicine/Pharmacy||School of Health Sciences
+PHRM1021|Introductory Pharmaceutical Sciences|2|Prerequisite: CHEM1832 Enrolment in 3895 Pharmaceutical Medicine/Pharmacy OR 3899 Pharmaceutical Medicine/Pharmacy||School of Health Sciences
+PHRM2031|Pharmacy Practice|3|Prerequisite: DIET2001, HLTH2000, PHRM1011, PHAR2911||School of Health Sciences
+PHRM3011|Pharmaceutics for Pharmacy|1|Prerequisites: CHEM2832, CHEM2051, MICR2012||School of Health Sciences
+PHRM3021|Principles, Therapeutics and Practice: Respiratory and Infectious Diseases|2|Prerequisite: HLTH1000, PHRM1021, PHRM2031, MICR2012, PHAR2911 Corequisite: PHRM3022 Enrolment in 3895 Pharmaceutical Medicine/Pharmacy OR 3899 Pharmaceutical Medicine/Pharmacy||School of Health Sciences
+PHRM3022|Principles, Therapeutics and Practice: Rheumatology, Dermatology, Eye and Ear|2|Prerequisite: HLTH1000, PHRM1021, PHRM2031, MICR2012, PHAR2911 Corequisite: PHRM3021 Enrolment in 3895 Pharmaceutical Medicine/Pharmacy OR 3899 Pharmaceutical Medicine/Pharmacy||School of Health Sciences
+PHRM3031|Principles, Therapeutics and Practice: Cardiovascular and Renal|3|Prerequisite: HLTH1000, PHRM1021, PHRM2031, MICR2012, PHAR2911 Corequisite: PHRM3032 Enrolment in 3895 Pharmaceutical Medicine/Pharmacy OR 3899 Pharmaceutical Medicine/Pharmacy||School of Health Sciences
+PHRM3032|Principles, Therapeutics and Practice: Gastrointestinal and Liver|3|Prerequisite: HLTH1000, PHRM1021, PHRM2031, MICR2012, PHAR2911 Corequisite: PHRM3031 Enrolment in 3895 Pharmaceutical Medicine/Pharmacy OR 3899 Pharmaceutical Medicine/Pharmacy||School of Health Sciences
+PHRM4011|Dispensing I|1|Prerequisite: PHRM1021, PHRM3011||School of Health Sciences
+PHRM4012|Principles, Therapeutics and Practice: Endocrinology and Reproduction|1|Enrolment in 3895 Pharmaceutical Medicine/Pharmacy OR 3899 Pharmaceutical Medicine/Pharmacy||School of Health Sciences
+PHRM4021|Dispensing II|2|Prerequisites: PHRM4011 Enrolment in 3895 Pharmaceutical Medicine/Pharmacy OR 3899 Pharmaceutical Medicine/Pharmacy||School of Health Sciences
+PHRM4022|Principles, Therapeutics and Practice: Cancer|2|Prerequisite: Completion of 48 UOC of Level 2 core courses. Corequisite: PHRM4023||School of Health Sciences
+PHRM4023|Principles, Therapeutics and Practice: Mental Health and Neurology|2|Prerequisite: Completion of 48 UOC of Level 2 core courses. Corequisite: PHRM4022||School of Health Sciences
+PHRM4031|Applied Pharmacotherapeutics|3|Corequisite: Enrolment in 3895 Pharmaceutical Medicine/Pharmacy & PHRM4032||School of Health Sciences
+PHRM4032|Pharmacy Placement 1|3|Prerequisites: PHRM4011, HLTH3001, HLTH3000||School of Health Sciences
+PHRM5011|Advanced Clinical Practice 1|1|Prerequisite: PHRM4031||School of Health Sciences
+PHRM5012|Pharmacy Placement 2|1|Prerequisites: HLTH4000, PHRM4032, PHRM4031||School of Health Sciences
+PHRM5021|Advanced Clinical Practice 2|2|Enrolment in 3895 Pharmaceutical Medicine/Pharmacy OR 3899 Pharmaceutical Medicine/Pharmacy Prerequisite: PHRM4031||School of Health Sciences
+PHRM5022|Pharmacy Management|2|Corequisite: HLTH5000||School of Health Sciences
+PHRM5031|Specialty Placement|3|Pre-requisites: HLTH4000, PHRM4032, PHRM4031|12|School of Health Sciences
+PHSL2101|Physiology 1A|1|Prerequisite: 6 UOC of Level 1 BABS; and 6 UOC of Level 1 CHEM; and 6 UOC Level 1 MATH or equivalent DPST courses or PSYC1111.||School of Biomedical Sciences
+PHSL2121|Principles of Physiology A|1|Prerequisite: Completed 36 UOC; Enrolment in 3133 Materials Science and Engineering (Honours) / Biomedical Engineering OR 3768 Engineering (Honours) / Biomedical Engineering OR 3707 Engineering (Honours; BIOMMH)||School of Biomedical Sciences
+PHSL2201|Physiology 1B|2|Prerequisite PHSL2101||School of Biomedical Sciences
+PHSL2221|Principles of Physiology B|2|Prerequisite: PHSL2121; Enrolment in 3133 Materials Science and Engineering (Honours) / Biomedical Engineering OR 3768 Engineering (Honours) / Biomedical Engineering||School of Biomedical Sciences
+PHSL3211|Cardiovascular Physiology and Clinical Applications|2|Prerequisite: PHSL2101 or PHSL2121 or PHSL 2501 AND PHSL2201 or PHSL2221 or PHSL2502||School of Biomedical Sciences
+PHSL3221|Endocrine, Reproductive and Developmental Physiology|3|Prerequisites: PHSL2101 or PHSL2121 or PHSL2501 AND PHSL2201 or PHSL2221 or PHSL2502||School of Biomedical Sciences
+PSCY9020|Mental Health Assessment and Treatment||Enrolment in 3831 Science (Medicine) Honours||School of Clinical Medicine
+PSCY9021|Fundamental Psychological Therapy Skills||Enrolled in 3831 Science (Medicine) Honours||School of Clinical Medicine
+PSCY9022|Philosophies of Mental Health Care, Services and Systems||Enrolled in 3831 Science (Medicine) Honours||School of Clinical Medicine
+PSCY9023|Assessing Risk and Managing Challenging Behaviour|3|Enrolled in 3831 Science (Medicine) Honours||School of Clinical Medicine
+PSCY9901|Law and Mental Health||Prerequisite: Enrolment in 3831 Science (Medicine) Honours||School of Clinical Medicine
+PSCY9902|Psychiatry and Criminal Law||Prerequisite: Enrolment in 3831 Science (Medicine) Honours||School of Clinical Medicine
+PSCY9911|Mental Disorders, Personality Disorders & Crime|2|Prerequisite: Enrolment in 3831 Science (Medicine) Honours||School of Clinical Medicine
+PSCY9912|Substance Use Problems and Offending||Prerequisite: Enrolment in 3831 Science (Medicine) Honours||School of Clinical Medicine
+PSCY9913|Disordered and Criminal Sexual Behaviour|1|Prerequisite: Enrolment in 3831 Science (Medicine) Honours||School of Clinical Medicine
+PSCY9914|Families, Children, and Adolescent Forensic Psychiatry||Prerequisite: Enrolment in 3831 Science (Medicine) Honours||School of Clinical Medicine
+PSCY9917|Unusual Forensic Behaviours and Special Groups|3|Prerequisite: Enrolment in 3831 Science (Medicine) Honours||School of Clinical Medicine
+SOMS1012|Human Structure and Function 1||Prerequisite: Enrolment in 3881 Bachelor of Public Health or 3880 Bachelor of International Public Health||School of Biomedical Sciences
+SOMS1013|Human Structure and Function 2||Prerequisite: Enrolment in 3881 Bachelor of Public Health or 3880 Bachelor of International Public Health||School of Biomedical Sciences
+SOMS1912|Human Systems 1|2|Enrolment in: 3894 Nutrition/Dietetics and Food Innovation or 3895 Pharmaceutical Medicine/Pharmacy or 3896 Exercise Science/Physiotherapy and Exercise Physiology or 3897 Applied Exercise Science/Clinical Exercise Physiology or 3899 Pharmaceutical Medicine/Pharmacy or 3181 Vision Science or 3182 Vision Science / Clinical Optometry||School of Biomedical Sciences
+SOMS1913|Human Systems 2|3|Prerequisite: SOMS1912 Enrolment in 3894 Nutrition/Dietetics and Food Innovation or 3895 Pharmaceutical Medicine/Pharmacy or 3896 Exercise Science/Physiotherapy and Exercise Physiology or 3897 Applied Exercise Science/Clinical Exercise Physiology or 3899 Pharmaceutical Medicine/Pharmacy or 3181 Vision Science or 3182 Vision Science / Clinical Optometry||School of Biomedical Sciences
+SOMS2002|Biomedical Science Research Skills||Prerequisite: WAM above 65||School of Biomedical Sciences
+SOMS2003|The Research Enterprise: From Ideas and Funding to Responsible Innovation in Biomedical Science|13|Completion of 48 UOC of courses||School of Biomedical Sciences
+SOMS3001|School of Biomedical Sciences Research Internship|123|WAM above 65||School of Biomedical Sciences
+SOMS3050|Industry Engagement, Problem-solving and Employment Skills|13|Prerequisite: Completion of 72 UOC of courses||School of Biomedical Sciences
+SOMS3199|Biomedical Sciences Work Placement 1|S123|Prerequisite: enrolled in 3991 program, or in a Science program (single or dual) and majoring in a School of Biomedical Sciences major. Must complete preparation for WIL mini-modules prior to enrolment. Placement must be related to the student’s major or specialisation, and approved by the School of Biomedical Sciences prior to enrolment. Prerequisite of 48 units of credit and a minimum 65 WAM.||School of Biomedical Sciences
+SOMS3232|Cellular Mechanisms of Health and Disease|2|Prerequisite: ANAT3231 or BIOC2101 or BIOC2181 or BABS2202 or (ANAT2241 and PHSL2101)||School of Biomedical Sciences
+SOMS3299|Biomedical Sciences Work Placement 2|S123|Must have completed SOMS3199 (multi-term course)||School of Biomedical Sciences
+SOMS4003|School of Biomedical Sciences Honours (Full-Time)|3|Enrolled in one of the SOMS honours specialisations (including BIOPAH)|18|School of Biomedical Sciences
+SOMS4004|School of Biomedical Sciences Honours (Part-Time)|3|Enrolled in one of the SOMS honours specialisations (including BIOPAH)||School of Biomedical Sciences
+SOMS4884|School of Biomedical Sciences Honours Part-Time|123|Enrolled in SOMS Hons Plan|8|School of Biomedical Sciences||48
+SOMS4888|School of Biomedical Sciences Honours (Full Time) (UG)|123|Enrolled in SOMS Hons Plan|16|School of Biomedical Sciences||48
+SWCH9000|Reproductive Anatomy and Physiology|1|Enrolment in 3831 Science (Medicine) Honours||School of Clinical Medicine
+SWCH9011|Reproductive, Perinatal Epidemiology and Biostatistics||Prerequisite: Enrolment in 3831 Science (Medicine) Honours||School of Clinical Medicine
+SWCH9017|Applied Reproductive Anatomy and Physiology||Prerequisite: Enrolment in 3831 Science (Medicine) Honours||School of Clinical Medicine
+VISN1101|Seeing the World: Perspectives from Vision Science|1|||School of Optometry and Vision Science
+VISN1111|Geometrical and Physical Optics|2|||School of Optometry and Vision Science
+VISN1221|Visual Optics||Prerequisite: VISN1111||School of Optometry and Vision Science
+VISN2111|Ocular Anatomy and Physiology|2|Pre-requisites: VISN1101, CHEM1829, BABS1201, ANAT2111, PHSL2101.||School of Optometry and Vision Science
+VISN2211|Organisation and Function of the Visual System|3|Prerequisite: VISN1101||School of Optometry and Vision Science
+VISN2222|Visual Optics||Prerequisite: VISN1111||School of Optometry and Vision Science
+VISN3111|Development and Aging of the Visual System||Prerequisite: VISN2211||School of Optometry and Vision Science
+VISN3311|Innovation in Vision Science|1|Prerequisite: VISN2211||School of Optometry and Vision Science
+VISN4016|Vision Science Honours|123|Prerequisite: Enrolled in VISN Honours|16|School of Optometry and Vision Science||48

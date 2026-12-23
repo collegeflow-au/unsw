@@ -1,0 +1,17 @@
+/* The page's styles, one file for each area. build.mjs joins them in this order. */
+@import "./tokens.css";
+@import "./base.css";
+@import "./header.css";
+@import "./search.css";
+@import "./chart-stage.css";
+@import "./icon.css";
+@import "./course-card.css";
+@import "./list-box.css";
+@import "./chart-box.css";
+@import "./chart-arrow.css";
+@import "./side-panel.css";
+@import "./progress.css";
+@import "./key.css";
+@import "./course-details.css";
+@import "./degree-details.css";
+@import "./minor-details.css";

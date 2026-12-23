@@ -1,0 +1,464 @@
+AVIA1011|Aeronautical Knowledge for Aviation Managers|3|||School of Aviation
+AVIA1111|Aeronautical Knowledge|3|Prerequisite: Enrolled in Aviation Program|12|School of Aviation
+AVIA1201|Aviation Law and Regulation|2|||School of Aviation
+AVIA1301|Airworthiness Management|1|||School of Aviation
+AVIA1401|Introduction to Human Factors: The Safety Science of Human Performance|1|||School of Aviation
+AVIA1901|Aviation Transport Economics|2|||School of Aviation
+AVIA2011|Advanced Human Factors|3|||School of Aviation
+AVIA2111|Commercial Navigation|1|Prerequisite: AVIA1111 and enrolment in Program 3980 or 3928||School of Aviation
+AVIA2112|Commercial Meteorology|1|Prerequisite: AVIA1111 and Enrolment in Program 3980 or 3928||School of Aviation
+AVIA2113|Commercial Human Factors, Flight Rules and Air Law|1|Prerequisite: AVIA1111 and Enrolment in Program 3980 or 3928||School of Aviation
+AVIA2114|Commercial Aircraft General Knowledge|2|Prerequisite: AVIA1111 and enrolled in 3980||School of Aviation
+AVIA2115|Commercial Aerodynamics|2|Prerequisite: AVIA1111 and enrolled in 3980||School of Aviation
+AVIA2116|Commercial Operation, Performance and Planning|2|Prerequisite: AVIA1111 and enrolled in 3980||School of Aviation
+AVIA2117|Instrument Rating|3|Prerequisite: Enrolled in 3980 OR 3928, and completion of AVIA2111-2113||School of Aviation
+AVIA2125|Drone Operations Management|2|||School of Aviation
+AVIA2225|Drone Imagery and Sensing|2|||School of Aviation
+AVIA2325|Drones and Society|3|||School of Aviation
+AVIA2501|Airline Marketing Strategies|1|||School of Aviation
+AVIA2601|Aviation Operations Research|1|MATH1041 OR equivalent experience (approval required from Course Authority)||School of Aviation
+AVIA2610|Quantitative and Qualitative Research Methods in Aviation|2|||School of Aviation
+AVIA2701|Aviation Security and Airport Management||||School of Aviation
+AVIA2702|Aviation Security and Air Freight Logistics|2|||School of Aviation
+AVIA2851|Airport Management|3|||School of Aviation
+AVIA2902|Airline Financial Analysis and Decision Support|1|||School of Aviation
+AVIA3005|Multi-Crew Cooperation|S3|Prerequisite: Enrolled in 3980.||School of Aviation
+AVIA3011|Human Factors Tools and Methods|1|||School of Aviation
+AVIA3012|Aviation Safety Management Systems|3|||School of Aviation
+AVIA3013|Managing Safety and Risk at Work|2|||School of Aviation
+AVIA3025|Drone Programming and Applications||Prerequisite: AVIA2225 OR equivalent (as reviewed and approved by the Course Convenor)||School of Aviation
+AVIA3101|Airline Management|2|Prerequisite: AVIA1901||School of Aviation
+AVIA3111|Air Transport Flight Planning|12|Prerequisite: AVIA2117||School of Aviation
+AVIA3112|Air Transport Aerodynamics and Aircraft Systems|12|Prerequisite: AVIA2117||School of Aviation
+AVIA3113|Air Transport Performance and Navigation|12|Prerequisite: AVIA2117||School of Aviation
+AVIA3114|Air Transport Air Law, Meteorology and Human Factors|13|Prerequisite: AVIA2117||School of Aviation
+AVIA3125|Hard Tech: Lab to Market|3|||School of Aviation
+AVIA3199|Aviation Work Placement 1|S123|Prerequisite: enrolled in a Science program (single or dual) and completing an Aviation major or specialisation. Must pass Preparation for WIL modules prior to enrolment. Placement must be related to the student’s major or specialisation, and approved by the School of Aviation prior to enrolment. Pre-requisite: 48 units of credit and a minimum 65 WAM. It is the student’s responsibility to check if they have space in their program for this elective. This course cannot be taken during an Honours year.||School of Aviation
+AVIA3201|Airline Resource Management|3|Prerequisite: AVIA3101||School of Aviation
+AVIA3299|Aviation Work Placement 2|S123|Must complete AVIA3199 Aviation Work Placement 1 as a co-requisite or pre-requisite. It is the student’s responsibility to check if they have space in their program for this elective. This course cannot be taken during an Honours year.||School of Aviation
+AVIA3301|Simulation Application and Air Traffic Management||||School of Aviation
+AVIA3401|Aviation Safety and Resource Management|1|||School of Aviation
+AVIA3410|Advanced Law and Regulation in Aviation|2|Prerequisite: AVIA2401 or AVIA2013||School of Aviation
+AVIA3601|Flight Data Analytics|2|||School of Aviation
+AVIA3610|Aviation Data Modelling|3|Prerequisite: AVIA2601 or equivalent (approved by the course convenor)||School of Aviation
+AVIA3710|Aviation Research Methods|1|Prerequisite: Completion of a minimum 90 Units of Credit||School of Aviation
+AVIA3900|Sustainable aviation and tourism|S|Minimum completion of 72 UoC||School of Aviation
+AVIA4003|Aviation Honours - Full Time|123|Prerequisite: Enrolled in AVIA Honours|16|School of Aviation||48
+AVIA4004|Aviation Honours - Part Time|123|Prerequisite: Enrolled in AVIA Honours|8|School of Aviation||48
+AVIA4006|Aviation Honours Thesis|123|Prerequisite: Enrolled in AVIA Honours||School of Aviation
+AVIA4012|Aviation Honours Thesis|123|Prerequisite: Enrolled in AVIA Honours|12|School of Aviation
+BABS1111|Big Fat Myths|12|||School of Biotechnology and Biomolecular Sciences
+BABS1112|Genetics and Society|S2|||School of Biotechnology and Biomolecular Sciences
+BABS1201|Molecules, Cells and Genes|13|||School of Biotechnology and Biomolecular Sciences
+BABS1202|Applied Biomolecular Sciences|2|||School of Biotechnology and Biomolecular Sciences
+BABS2011|Current Trends in Biotechnology|3|Prerequisite: BABS1201 or DPST1051 or BABS1202 or DPST1052||School of Biotechnology and Biomolecular Sciences
+BABS2202|Molecular Cell Biology 1|2|Prerequisite: BABS1201 or DPST1051 and CHEM1011 or CHEM1031 or DPST1031||School of Biotechnology and Biomolecular Sciences
+BABS2204|Genetics|3|Prerequisite: BABS1201 or DPST1051||School of Biotechnology and Biomolecular Sciences
+BABS2264|Genetics (Advanced Level)|3|Prerequisite: BABS1201 or DPST1051||School of Biotechnology and Biomolecular Sciences
+BABS3021|Microbial Genetics|3|Pre-req: 12 UoC from MICR2011 or BIOS2021/BABS2204 or BIOS2621/BABS2264 or BIOC2201||School of Biotechnology and Biomolecular Sciences
+BABS3031|Biotechnology and Bioengineering|2|Prerequisite: Completion of at least 48 UoC||School of Biotechnology and Biomolecular Sciences
+BABS3041|Immunology|1|Prerequisite: BIOC2101 or (BIOC2181and MICR2011) or (BIOC2181 and BABS2202)||School of Biotechnology and Biomolecular Sciences
+BABS3061|Medical Biotechnology|3|Prerequisites: BIOC2101 and BIOC2201||School of Biotechnology and Biomolecular Sciences
+BABS3071|Commercial Biotechnology|1|Students must have completed a minimum of 72 UOC in their program.||School of Biotechnology and Biomolecular Sciences
+BABS3081|Bacteria and Disease|2|Prerequisite: BABS1201 or DPST1051 and MICR2011||School of Biotechnology and Biomolecular Sciences
+BABS3121|Molecular Biology of Nucleic Acids|1|Prerequisite: BIOC2201, BIOC2101 or BABS2204 or BABS2264 or BABS2202 or MICR2011||School of Biotechnology and Biomolecular Sciences
+BABS3151|Human Molecular Genetics and Disease|2|Prerequisite: BABS2204 or BABS2264 or Enrolment in 3831 Science (Medicine) Honours||School of Biotechnology and Biomolecular Sciences
+BABS3199|BABS Work Placement 1|S123|Prerequisite: enrolled in a science Science program (single or dual) and majoring in a BABS major or specialisation. Must pass Preparation for WIL modules prior to enrolment. Placement must be related to the student’s major or specialisation, and approved by BABS prior to enrolment. Pre-requisite: 48 units of credit and a minimum 65 WAM. It is the student’s responsibility to check if they have space in their program for this elective. This course cannot be taken during an Honours year.||School of Biotechnology and Biomolecular Sciences
+BABS3200|Synthetic Biology|3|Prerequisite: BIOC2201||School of Biotechnology and Biomolecular Sciences
+BABS3281|Molecular Frontiers|3|Prerequisite: BIOC2201||School of Biotechnology and Biomolecular Sciences
+BABS3291|Genes, Genomes and Evolution|1|Prerequisite: BABS2204 or BABS2264||School of Biotechnology and Biomolecular Sciences
+BABS3299|BABS Work Placement 2|S123|Must complete BABS3199 BABS Work Placement 1 as a co-requisite or pre-requisite. It is the student’s responsibility to check if they have space in their program for this elective. This course cannot be taken during an Honours year.||School of Biotechnology and Biomolecular Sciences
+BABS3301|Biomolecular Science Laboratory Project (Advanced)|123|Prerequisite: WAM 75 or above||School of Biotechnology and Biomolecular Sciences
+BABS3631|Biotechnology & Bioengineering Advanced|2|Prerequisite: Completion of at least 48 UoC||School of Biotechnology and Biomolecular Sciences
+BABS4506|Biotechnology and Biomolecular Sciences Honours Thesis|23|Prerequisite: Enrolled in BABS Honours plan||School of Biotechnology and Biomolecular Sciences
+BABS4512|Biotechnology and Biomolecular Sciences Honours Thesis|23|Prerequisite: Enrolled in BABS Honours plan|12|School of Biotechnology and Biomolecular Sciences
+BABS4516|Biotechnology and Biomolecular Sciences Honours|123|Pre: Enrolled in BABS Honours plan|16|School of Biotechnology and Biomolecular Sciences||48
+BABS4524|Biotechnology and Biomolecular Sciences Honours Thesis||Pre: Enrolled in BABS Honours plan|24|School of Biotechnology and Biomolecular Sciences
+BEES0006|Special Program in Biological, Earth and Environmental Sciences|S123|Prerequisite: completion of 48 UOC of Science courses.||School of Biological, Earth and Environmental Sciences
+BEES1041|Exploring the Natural World|3|||School of Biological, Earth and Environmental Sciences
+BEES2041|Data Analysis for Life and Earth Sciences|1|Exclusion: MATH2099 & PSYC2001||School of Biological, Earth and Environmental Sciences
+BEES2741|Introduction to Astrobiology: Life in the Universe|2|||School of Biological, Earth and Environmental Sciences
+BEES3041|Big Data in the Biological, Earth and Environmental Sciences||Prerequisite: BEES2041||School of Biological, Earth and Environmental Sciences
+BEES3199|BEES Work Placement 1|S123|Prerequisite: enrolled in a Science program (single or dual) and majoring in a BEES major or specialisation. Must pass Preparation for WIL modules prior to enrolment. Placement must be related to the student’s major or specialisation, and approved by BEES prior to enrolment. Pre-requisite: 48 units of credit and a minimum 65 WAM. It is the student’s responsibility to check if they have space in their program for this elective. This course cannot be taken during an Honours year.||School of Biological, Earth and Environmental Sciences
+BEES3223|Restoration and Translocation Ecology|2|Prerequisite: BIOS1301 and minimum 48UOC completed.||School of Biological, Earth and Environmental Sciences
+BEES3299|BEES Work Placement 2|S123|Must complete BEES3199 BEES Work Placement 1 as a co-requisite or pre-requisite. It is the student’s responsibility to check if they have space in their program for this elective. This course cannot be taken during an Honours year.||School of Biological, Earth and Environmental Sciences
+BEES4516|Biological, Earth and Environmental Sciences Honours||This course is only available to students enrolled in the Honours Program in the School of Biological, Earth and Environmental Sciences (BEES) transitioning between the 2027 trimester and 2028 flex-semester calendar.|12|School of Biological, Earth and Environmental Sciences
+BEES4517|Biological, Earth and Environmental Sciences Honours|123|Enrolled in BEES Hons Plan|16|School of Biological, Earth and Environmental Sciences||48
+BEES6601|An Introduction to the Sydney Environment|S2|Prerequisite: Completion of 48 UOC||School of Biological, Earth and Environmental Sciences
+BEES6741|Astrobiology: Life in the Universe||Prerequisite: 30UOC of Science courses completed||School of Biological, Earth and Environmental Sciences
+BEES6800|The Science of Science Communication||Students need 48 Units of Credit to take this science elective course.||School of Biological, Earth and Environmental Sciences
+BIOC2101|Principles of Biochemistry (Advanced)|2|Prerequisite: BABS1201 or DPST1051 and CHEM1011 or DPST1031 or CHEM1031 or CHEM1051 or CHEM1811 and CHEM1021 or DPST1032 or CHEM1041 or CHEM1061 or CHEM1821||School of Biotechnology and Biomolecular Sciences
+BIOC2181|Fundamentals of Biochemistry|3|Prerequisite: BABS1201 or DPST1051 and CHEM1011 or DPST1031 or CHEM1031 or CHEM1831 or CHEM1832||School of Biotechnology and Biomolecular Sciences
+BIOC2201|Principles of Molecular Biology (Advanced)|3|Prerequisite: BABS1201 or DPST1051 and CHEM1011 or DPST1031 or CHEM1031 or CHEM1051 or CHEM1811 and CHEM1021 or DPST1032 or CHEM1041 or CHEM1061 or CHEM1821||School of Biotechnology and Biomolecular Sciences
+BIOC3111|Molecular Biology of Proteins|2|Prerequisites: BIOC2101 or LIFE2101, BIOC2201||School of Biotechnology and Biomolecular Sciences
+BIOC3261|Human Biochemistry of Health and Disease|3|Prerequisite: BIOC2101 or BIOC2181||School of Biotechnology and Biomolecular Sciences
+BIOC3271|Molecular Cell Biology 2|2|Prerequisite: BIOC2101, BIOC2201||School of Biotechnology and Biomolecular Sciences
+BIOC3671|Molecular Cell Biology 2 (Advanced)|2|Prerequisite: BIOC2101, BIOC2201. Restricted to Advanced Science programs (3985, 3990, 3962, 3972, 3973, 3986, 3931, 3936)||School of Biotechnology and Biomolecular Sciences
+BIOS1101|Evolutionary and Functional Biology|2|||School of Biological, Earth and Environmental Sciences
+BIOS1301|Ecology, Sustainability and Environmental Science|1|||School of Biological, Earth and Environmental Sciences
+BIOS2011|Evolutionary and Physiological Ecology|1|Prerequisite: BIOS1101||School of Biological, Earth and Environmental Sciences
+BIOS2031|Biology of Invertebrates|3|Prerequisite: BIOS1101||School of Biological, Earth and Environmental Sciences
+BIOS2051|Plant Biology|3|Prerequisite: BIOS1101||School of Biological, Earth and Environmental Sciences
+BIOS2061|Vertebrate Zoology|2|Students must have completed 48 UoC (or equivalent completion of one year of study) in an undergraduate degree.||School of Biological, Earth and Environmental Sciences
+BIOS2091|Marine and Aquatic Ecology|3|Prerequisite: MSCI1001||School of Biological, Earth and Environmental Sciences
+BIOS2123|Ecosystem Conservation and Management|3|Prerequisite: BIOS1301||School of Biological, Earth and Environmental Sciences
+BIOS2500|Evolution and the Modern World|2|||School of Biological, Earth and Environmental Sciences
+BIOS3011|Animal Behaviour: Applied Concepts and Skills|2|Prerequisite: Minimum 48UOC completed||School of Biological, Earth and Environmental Sciences
+BIOS3012|Animal Behaviour: Research Concepts and Design|2|Prerequisite: Students must have completed a minimum of 48 UoC||School of Biological, Earth and Environmental Sciences
+BIOS3061|Plant Ecology|2|Prerequisite: BIOS2011||School of Biological, Earth and Environmental Sciences
+BIOS3081|Ocean to Estuarine Ecosystems|1|Prerequisite: MSCI1001||School of Biological, Earth and Environmental Sciences
+BIOS3123|Conservation in Practice||Prerequisite: BIOS1301||School of Biological, Earth and Environmental Sciences
+BIOS3161|Life in Arid Lands|1|6 UOC from BIOS2031 or BIOS2051 or BIOS2061||School of Biological, Earth and Environmental Sciences
+BIOS3171|Evolution|3|Prerequisite: BIOS1101, Minimum of 48 UOC completed to enrol||School of Biological, Earth and Environmental Sciences
+BIOS3221|Assembling the Tree of Life||Prerequisite: BIOS1101 or DPST1041||School of Biological, Earth and Environmental Sciences
+BIOS3601|Advanced Field Biology|1|Completion of 48 Units of Credit||School of Biological, Earth and Environmental Sciences
+BIOS3681|Ocean to Estuarine Ecosystems (Advanced)||None||School of Biological, Earth and Environmental Sciences
+BIOS6671|Biodiversity and Conservation of Natural Resources|3|Prerequisite: BIOS1301||School of Biological, Earth and Environmental Sciences
+BIOS6692|Advanced Underwater Field Ecology||Prerequisite: BIOS2091 OR (MSCI1001 AND Completion of 48 UOC)||School of Biological, Earth and Environmental Sciences
+BIOS6723|River Basin Ecosystem Management|2|||School of Biological, Earth and Environmental Sciences
+CHEM1001|Introductory Chemistry|1|Exclusion: CHEM1011, CHEM1031, CHEM1051, CHEM1811, CHEM1832||School of Chemistry
+CHEM1011|Chemistry 1A: Atoms, Molecules and Energy|123|||School of Chemistry
+CHEM1021|Chemistry 1B: Elements, Compounds and Life|123|Prerequisite: CHEM1011 or CHEM1031.||School of Chemistry
+CHEM1031|Higher Chemistry 1A: Atoms, Molecules and Energy|1|||School of Chemistry
+CHEM1041|Higher Chemistry 1B: Elements, Compounds and Life|2|Prerequisite: CHEM1031, or CHEM1011 with a credit or above. Prerequisite: Must be enrolled in a program with the option of a CHEM major||School of Chemistry
+CHEM1051|Higher Chemistry 1A (Medicinal): Atoms, Molecules and Energy|1|Prerequisite: Enrolment in the Bachelor of Medicinal Chemistry (3999 or 3992) or Bachelor of Medicinal Chemistry/Law program||School of Chemistry
+CHEM1061|Higher Chemistry 1B (Medicinal): Elements, Compounds and Life|2|Prerequisite: Enrolment in the Bachelor of Medicinal Chemistry (3992 or 3999) program and completion of either CHEM1051 or CHEM1031 or CHEM1011 with a credit or above.||School of Chemistry
+CHEM1151|Introductory Medicinal Chemistry|1|Enrolment in Medicinal Chemistry (3992) or (3999) or 4755||School of Chemistry
+CHEM1511|Chemistry 1A: Atoms, Molecules and Energy (Terminating)||||School of Chemistry
+CHEM1521|Chemistry 1B: Elements, Compounds and Life (Terminating)||Pre-req of Prerequisite: CHEM1011 Chemistry 1A or equivalent. Exclusion: CHEM1021||School of Chemistry
+CHEM1777|Chemistry of Cosmetics and Personal Care Products|3|Presumed knowledge is Year 10 General Science.||School of Chemistry
+CHEM1811|Engineering Chemistry 1A|1|||School of Chemistry
+CHEM1821|Engineering Chemistry 1B|2|Prerequisite: CHEM1811 Exclusion: CHEM1021 or DPST1032 and CHEM1041 and CHEM1061 and CEIC1001 and MATS1101||School of Chemistry
+CHEM1829|Biological Chemistry for Optometry Students|3|Prerequisite: CHEM1011, and enrolment in 3181, 3182, 3952 or a Vision Science major.||School of Chemistry
+CHEM1832|Chemistry for Health Sciences|1|Enrolment in 3894 Nutrition/Dietetics and Food Innovation or 3895 Pharmaceutical Medicine/Pharmacy||School of Chemistry
+CHEM2011|Physical Chemistry: Molecules, Energy and Change|2|Prerequisite: CHEM2041||School of Chemistry
+CHEM2021|Organic Chemistry: Mechanisms and Biomolecules|2|Prerequisite: CHEM2041||School of Chemistry
+CHEM2031|Inorganic Chemistry: The Elements|3|Prerequisite: CHEM2041||School of Chemistry
+CHEM2041|Analytical Chemistry: Essential Methods|13|Prerequisite: (CHEM1011 or CHEM1031 or CHEM1051 or CHEM1811 or DPST1031) and (CHEM1021 or CHEM1041 or CHEM1061 or CHEM1821 or DPST1032) and (MATH1031 or MATH1041 or MATH1131 or MATH1141 or MATH1151 or MATH1231 or MATH1241 or MATH1251 or DPST1013 or DPST1014).||School of Chemistry
+CHEM2051|Analytical Chemistry for the Pharmaceutical Sciences|1|Pre-requisites: PHRM1021 or CHEM1021 or CHEM1041 or CHEM1061 Enrolment into 3999 Medicinal Chemistry or 3895 Pharmaceutical Medicine/Pharmacy||School of Chemistry
+CHEM2521|Organic Chemistry: Mechanisms and Biomolecules (Terminating)||This is the main Level 2 Organic Chemistry course taught within the School of Chemistry. It assumes knowledge of CHEM1011 and CHEM1021 or CHEM1031 and CHEM1041 or CHEM1051 and CHEM1061, AND CHEM2041. It is a core element in Chemistry major programs. It is also required for industrial chemistry, biochemistry and medicinal chemistry programs.||School of Chemistry
+CHEM2701|Chemical Origins of Life||First year chemistry is a prerequisite. One of the following courses must have been completed prior to enrolment: - CHEM1021 -- Chemistry 1B - CHEM1041/1061 -- Higher Chemistry 1B - CHEM1821 -- Engineering Chemistry 1B - CHEM1829 -- Biological Chemistry for Optometry Students||School of Chemistry
+CHEM2832|Medicines: Small Molecules to Macromolecules|2|Prerequisite: PHRM1021||School of Chemistry
+CHEM2901|Environmental Chemistry and Sustainability||Prerequisite: CHEM1021 or DPST1032 or CHEM1041 or CHEM1061 or CHEM1821||School of Chemistry
+CHEM2921|Food Chemistry|1|Prerequisite: CHEM1011 or DPST1031 or CHEM1031 or CHEM1051 or CHEM1811 and CHEM1021 or DPST1032 or CHEM1041 or CHEM1061 or CHEM1821||School of Chemistry
+CHEM2999|Special Project in Chemistry|S123|||School of Chemistry
+CHEM3011|Quantum Nature of Molecules|3|Prerequisite: CHEM2011 or NANO2002 or PHYS2111||School of Chemistry
+CHEM3021|Organic Chemistry: Modern Synthetic Strategies|1|Prerequisite: CHEM2021||School of Chemistry
+CHEM3031|Inorganic Chemistry: Transition Metals and Complexes|2|Prerequisite: CHEM2031 or CHEM2839||School of Chemistry
+CHEM3041|Advanced Analytical Methods|2|Prerequisite: CHEM2041||School of Chemistry
+CHEM3051|Medicinal Organic Chemistry|3|Prerequisite: CHEM2021||School of Chemistry
+CHEM3061|Chemistry of Materials|1|Prerequisite: CHEM2011||School of Chemistry
+CHEM3071|The Chemistry of Catalysis, Systems and Biology||Prerequisite: CHEM2021 and CHEM2031||School of Chemistry
+CHEM3199|Chemistry Work Placement 1|S123|Prerequisite: enrolled in a Science program (single or dual) and majoring in a Chemistry major or specialisation. Must pass Preparation for WIL modules prior to enrolment. Placement must be related to the student’s major or specialisation, and approved by Chemistry prior to enrolment. Pre-requisite: 48 units of credit and a minimum 65 WAM. It is the student’s responsibility to check if they have space in their program for this elective. This course cannot be taken during an Honours year.||School of Chemistry
+CHEM3299|Chemistry Work Placement 2|S123|Must complete CHEM3199 Chemistry Work Placement 1 as a co-requisite or pre-requisite It is the student’s responsibility to check if they have space in their program for this elective. This course cannot be taken during an Honours year.||School of Chemistry
+CHEM3998|Advanced Special Project in Chemistry|S123|||School of Chemistry
+CHEM4501|Chemistry Project Proposal and Research Skills||Prerequisite: Enrolled in CHEM Honours Plan||School of Chemistry
+CHEM4502|Chemistry Honours Coursework||The course is only available to students enrolled in the School of Chemistry Honours Program.||School of Chemistry
+CHEM4503|Medicinal Chemistry Honours Coursework||Prerequisite: Enrolled in Medicinal Chemistry Honours||School of Chemistry
+CHEM4506|Chemistry Honours Project||This course is only available to students enrolled in the School of Chemistry Honours Program, and the School's Honours Coordinator must approve enrolment.||School of Chemistry
+CHEM4508|Chemistry Honours 8 UoC|123|Prerequisite: Enrolled in CHEMFH Honours specialisation OR Program 3999 Medicinal Chemistry (Honours) OR 4755 Medicinal Chemistry (Honours)/Law OR 4726.|8|School of Chemistry||48
+CHEM4512|Chemistry Honours Project||Prerequisite: Enrolled in Medicinal Chemistry Honours|12|School of Chemistry
+CHEM4516|Chemistry Honours 16 UoC|123|Prerequisite: Enrolled in a CHEMFH Honours specialisation plan OR 3999 Medicinal Chemistry (Honours) OR 4726 Medicinal Chemistry (Honours) / Law (Honours) OR 4755 Medicinal Chemistry (Honours) / Law.|16|School of Chemistry||48
+CHEM4518|Chemistry Honours Project 18 UOC||Prerequisite: Enrolled in CHEM Honours|18|School of Chemistry
+CLIM1001|Introduction to Climate Change|23|||School of Biological, Earth and Environmental Sciences
+CLIM2001|Fundamentals of Atmospheric Science|1|PHYS1111 or PHYS1121 or PHYS1131 or DPST1023 or PHYS1141 or PHYS1211 and MATH1011 or MATH1031 or MATH1131 or DPST1013 or MATH1141 or MATH1151||School of Biological, Earth and Environmental Sciences
+CLIM2002|Risks and Impacts of a Changing Climate|13|||School of Biological, Earth and Environmental Sciences
+CLIM3001|Climate Systems Science|2|Prerequisite: CLIM2001 or PHYS2801 or GEOS2711 or MATH2241||School of Biological, Earth and Environmental Sciences
+DATA1001|Introduction to Data Science and Decisions|2|||School of Mathematics & Statistics
+DATA3001|Data Science and Decisions in Practice|3|Prerequisite: Enrolment in 3959 Data Science or 4795 Data Science and Decisions / Law||School of Mathematics & Statistics
+DATA3002|Data Visualisation|13|Completed 12 UoC of Stage 2 courses Prerequisite: DATA1001 or MATH1041 or MATH2089 or MATH2099 or MATH2801 or MATH2831 or MATH2859 or MATH2901 or MATH2931 or MATH3821 or MATH5806 or COMM1190 or ECON1203 or ECON2206 or ACTL3142 or BEES2041 or ACTL1101||School of Mathematics & Statistics
+DATA5002|Data Visualisation|13|Enrolment in program 5659 or 5959 or 7659 or 7959 or 8161 or 8719 or 8750 or 8959||School of Mathematics & Statistics
+GENS0401|Introduction to Climate Change|23|Exclusion: All SCI Undergraduate Programs||School of Biological, Earth and Environmental Sciences
+GENS1111|Big Fat Myths|12|Exclusion: All SCI Undergraduate Programs||School of Biotechnology and Biomolecular Sciences
+GENS1112|Genetics and Society|S2|||School of Biotechnology and Biomolecular Sciences
+GENS2025|Introduction to Airborne Drone Management||||School of Aviation
+GENS4015|Brave New World: Science Fiction, Science Fact and the Future|1|Exclusion: All SCI Undergraduate Programs||School of Physics
+GENS5013|Managing Safety and Risk at Work|2|Exclusion: All SCI Undergraduate Programs||School of Aviation
+GEOS1111|Investigating Earth and Its Evolution|3|||School of Biological, Earth and Environmental Sciences
+GEOS1211|Earth and Environmental Science|1|||School of Biological, Earth and Environmental Sciences
+GEOS1701|Environmental Systems, Processes and Issues|2|||School of Biological, Earth and Environmental Sciences
+GEOS2021|Human Origins and Prehistory||||School of Biological, Earth and Environmental Sciences
+GEOS2131|Field Methods and Mapping|3|Pre-requisites: GEOL1111/GEOS1111 or GEOL1211/GEOS1211 or GEOS1701||School of Biological, Earth and Environmental Sciences
+GEOS2181|Earth Materials|2|Prerequisite: GEOS1111||School of Biological, Earth and Environmental Sciences
+GEOS2241|Electrify Everything: Sustainable Solutions to Climate Change|3|Prerequisite: Students must have completed a minimum of 48 UoC||School of Biological, Earth and Environmental Sciences
+GEOS2291|Earth's Systems and Sustainability|1|||School of Biological, Earth and Environmental Sciences
+GEOS2711|Australian Climate and Vegetation|2|Prerequisite: GEOS1701||School of Biological, Earth and Environmental Sciences
+GEOS2721|Australian Physical Environments|3|Prerequisite: GEOS1701||School of Biological, Earth and Environmental Sciences
+GEOS2821|Introduction to GIS and Remote Sensing|2|Excl: GEOS2811||School of Biological, Earth and Environmental Sciences
+GEOS3071|Life on a Dynamic Earth||Prerequisite: BIOS1101 or GEOS1211 or DPST1041||School of Biological, Earth and Environmental Sciences
+GEOS3141|Mineral and Energy Resources|3|Pre-requisite: GEOL1111/GEOS1111 or GEOL1211/GEOS1211 or GEOS1701 or GEOL5321 or GEOL5200.||School of Biological, Earth and Environmental Sciences
+GEOS3171|Earth Structures||(GEOS1111 or GEOS1211) and GEOS2131||School of Biological, Earth and Environmental Sciences
+GEOS3281|Applied Geochemistry|2|||School of Biological, Earth and Environmental Sciences
+GEOS3731|Coastal Processes and Hazards||Prerequisite: GEOS1701||School of Biological, Earth and Environmental Sciences
+GEOS3761|Environmental Change|2|None||School of Biological, Earth and Environmental Sciences
+GEOS3821|Geographic Data Analysis|1|None||School of Biological, Earth and Environmental Sciences
+GEOS3911|Environmental Impact Assessment|1|Prerequisite: GEOS1701||School of Biological, Earth and Environmental Sciences
+GEOS3921|Coastal Resource Management||Prerequisite: GEOS1701||School of Biological, Earth and Environmental Sciences
+GEOS3922|Coastal Resource and Hazard Management|3|Prerequisite: Students must have completed a minimum of 48 UoC||School of Biological, Earth and Environmental Sciences
+GEOS9017|Advanced Geographic Information Systems and Science|1|||School of Biological, Earth and Environmental Sciences
+MATH1011|Fundamentals of Mathematics|13|Not enrolled in 3991 Medical Science||School of Mathematics & Statistics
+MATH1031|Mathematics for Life Sciences|13|||School of Mathematics & Statistics
+MATH1041|Statistics for Life and Social Sciences|123|||School of Mathematics & Statistics
+MATH1081|Discrete Mathematics|123|||School of Mathematics & Statistics
+MATH1099|Advanced Mathematics IT Placement 1 (Co-op)|3|Co-Op Scholar enrolled in 3956 or 3959|12|School of Mathematics & Statistics
+MATH1131|Mathematics 1A|123|||School of Mathematics & Statistics
+MATH1141|Higher Mathematics 1A|13|||School of Mathematics & Statistics
+MATH1151|Mathematics for Actuarial Studies and Finance 1A|1|||School of Mathematics & Statistics
+MATH1231|Mathematics 1B|123|Prerequisite: MATH1131 or MATH1141 or DPST1013||School of Mathematics & Statistics
+MATH1241|Higher Mathematics 1B|12|Prerequisite: MATH1131 (CR) or MATH1141 (CR) or DPST1013 (CR)||School of Mathematics & Statistics
+MATH1251|Mathematics for Actuarial Studies and Finance 1B|2|Prerequisite: MATH1151.||School of Mathematics & Statistics
+MATH2011|Several Variable Calculus|1|Prerequisite: MATH1231 or MATH1241 or MATH1251 or DPST1014||School of Mathematics & Statistics
+MATH2018|Engineering Mathematics 2D|123|Prerequisite: MATH1231 or MATH1241 or MATH1251 or DPST1014||School of Mathematics & Statistics
+MATH2019|Engineering Mathematics 2E|1|Prerequisite: MATH1231 or MATH1241 or MATH1251 or DPST1014||School of Mathematics & Statistics
+MATH2069|Mathematics 2A|3|Prerequisite: MATH1231 or MATH1241 or MATH1251 or DPST1014||School of Mathematics & Statistics
+MATH2089|Numerical Methods and Statistics|13|Prerequisite: MATH1231 or MATH1241 or MATH1251 or DPST1014||School of Mathematics & Statistics
+MATH2099|Mathematics 2B|2|Prerequisite: MATH1231 or MATH1241 or MATH1251 or DPST1014||School of Mathematics & Statistics
+MATH2111|Higher Several Variable Calculus|1|Prerequisite: MATH1231 or MATH1241 or MATH1251 or DPST1014 each with a mark of at least 70||School of Mathematics & Statistics
+MATH2121|Theory and Applications of Differential Equations|2|Prerequisite: MATH1231 or MATH1241 or MATH1251 or DPST1014||School of Mathematics & Statistics
+MATH2221|Higher Theory and Applications of Differential Equations|2|Prerequisite: MATH1231 or MATH1241 or MATH1251 or DPST1014, each with a mark of 70 or higher.||School of Mathematics & Statistics
+MATH2241|Introduction to Atmosphere and Ocean Dynamics|1|Prerequisite: MATH1231 or DPST1014 or MATH1241 or MATH1251||School of Mathematics & Statistics
+MATH2301|Mathematical Computing|1|Prerequisite: MATH1031(CR) or MATH1231 or MATH1241 or MATH1251 or DPST1014||School of Mathematics & Statistics
+MATH2400|Finite Mathematics|2|Prerequisite: MATH1081 or MATH1231 or DPST1014 or MATH1241 or MATH1251|3|School of Mathematics & Statistics
+MATH2501|Linear Algebra|2|Prerequisite: MATH1231 or MATH1241 or MATH1251 or DPST1014||School of Mathematics & Statistics
+MATH2521|Complex Analysis|3|Prerequisite: MATH1231 or MATH1241 or MATH1251 or DPST1014||School of Mathematics & Statistics
+MATH2601|Higher Linear Algebra|2|Prerequisite: MATH1231 or MATH1241 or MATH1251 or DPST1014, each with a mark of 70 or higher||School of Mathematics & Statistics
+MATH2621|Higher Complex Analysis|3|Prerequisite: MATH1231 or MATH1241 or MATH1251 or DPST1014 each with a mark of at least 70||School of Mathematics & Statistics
+MATH2701|Abstract Algebra and Fundamental Analysis|3|Prerequisite: MATH1231 or DPST1014 or MATH1241 or MATH1251 with at least a CR, enrolment in an advanced maths or advanced science program||School of Mathematics & Statistics
+MATH2801|Theory of Statistics|2|Prerequisite: MATH1231 or MATH1241 or MATH1251 or DPST1014||School of Mathematics & Statistics
+MATH2831|Linear Models|3|Prerequisite: MATH2801 or MATH2901.||School of Mathematics & Statistics
+MATH2859|Probability, Statistics and Information|2|Prerequisite: MATH1231 or MATH1241 or MATH1251 or DPST1014|3|School of Mathematics & Statistics
+MATH2871|Data Management for Statistical Analysis|1|Prerequisite: MATH1041 or ECON1203 or PSY2001 or MATH1231 or MATH1241 or MATH1251 or DPST1014 or equivalent||School of Mathematics & Statistics
+MATH2901|Higher Theory of Statistics|2|Prerequisite: MATH1231 or MATH1241 or MATH1251 or DPST1014||School of Mathematics & Statistics
+MATH2931|Higher Linear Models|3|Prerequisite: MATH2901 or MATH2801(DN)||School of Mathematics & Statistics
+MATH2991|Data and Algorithms in Trading|3|Prerequisite: MATH1231 or MATH1241 or MATH1251||School of Mathematics & Statistics
+MATH3000|Mathematics/Statistics Project|S123|Prerequisite: 12 units of credit in Level 2 Maths courses.|3|School of Mathematics & Statistics
+MATH3001|Mathematics/Statistics Project|S123|Prerequisite: 12 units of credit in Level 2 Maths courses.||School of Mathematics & Statistics
+MATH3002|Mathematics/Statistics Project|S123|Prerequisite: 12 units of credit in Level 2 Maths courses.|12|School of Mathematics & Statistics
+MATH3041|Mathematical Modelling for Real World Systems|2|Prerequisite: 12 units of credit in Level 2 Maths courses.||School of Mathematics & Statistics
+MATH3051|Applied Real and Functional Analysis|3|Prerequisite: 12UOC of second year mathematics courses, including MATH2011 or MATH2111 or MATH2069(DN).||School of Mathematics & Statistics
+MATH3101|Computational Mathematics for Science and Engineering|2|Prerequisite: 12 units of credit in Level 2 Math courses including (MATH2011 or MATH2111) and (MATH2121 or MATH2221) or (both MATH2019(DN) and MATH2089) or (both MATH2069(CR) and MATH2099)||School of Mathematics & Statistics
+MATH3121|Mathematical Methods and Partial Differential Equations|1|Prerequisite: 12 units of credit in Level 2 Mathematics courses including (MATH2011 or MATH2111) and (MATH2121 or MATH2221) or (both MATH2019 (DN) and MATH2089) or both (MATH2069 (DN) and MATH2099)||School of Mathematics & Statistics
+MATH3161|Optimization|1|Prerequisite: 12 units of credit in Level 2 Mathematics courses including MATH2011 or MATH2111 or MATH2510, and MATH2501 or MATH2601, or both MATH2019(DN) and MATH2089, or both MATH2069(CR) and MATH2099.||School of Mathematics & Statistics
+MATH3171|Linear and Discrete Optimization Modelling|3|(1) [MATH2011 or MATH2111] and [MATH2501 or MATH2601]; or (2) both MATH2069 (CR) and MATH2099 ; or (3) both [MATH2018 or MATH2019] (DN) and MATH2089 .||School of Mathematics & Statistics
+MATH3191|Mathematical Optimization for Data Science||12 Units of Credit of Level 2 MATH courses, which must include MATH2011 or MATH2111or MATH2018(DN) or MATH2019(DN)||School of Mathematics & Statistics
+MATH3201|Dynamical Systems and Chaos|3|Prerequisite: (MATH2501 or MATH2601 or MATH2089 or MATH2099) and (MATH2011 or MATH2111 or MATH2018 (DN) or MATH2019 (DN) or MATH2069 (CR) or MATH2121 or MATH2221)||School of Mathematics & Statistics
+MATH3231|Prediction and Inverse Modelling|1|Prerequisites: 12 units of credit in Level 2 Maths courses including (MATH2501 or MATH2601) and (MATH2801 or MATH2901) or (both MATH2019/MATH2018 and MATH2089) or (both MATH2069 and MATH2099) or equivalent.||School of Mathematics & Statistics
+MATH3261|Fluids, Oceans and Climate|3|Prerequisite: 12 units of credit in Level 2 Math courses including (MATH2011 or MATH2111) or (MATH2121 or MATH2221) or (both MATH2019 (DN) and MATH2089) or (both MATH2069 (DN) and MATH2099)||School of Mathematics & Statistics
+MATH3311|Computational Mathematics for Finance|2|Prerequisite: (MATH2121 or MATH2221 or MATH2111) and (MATH2501 or MATH2601) and (MATH2801 or MATH2901 or MATH2871)||School of Mathematics & Statistics
+MATH3361|Stochastic Differential Equations: Theory, Applications, and Numerical Methods|3|Prerequisite: MATH2011 or MATH2111 or MATH2018 (DN) or MATH2019(DN) or MATH2069(DN) and MATH2801 or MATH2901 or MATH2089(DN) or MATH2099(DN)||School of Mathematics & Statistics
+MATH3371|Numerical Linear Algebra|1|Prerequisite: MATH2501 or MATH2601 or MATH2019(DN) or MATH2099 (CR).||School of Mathematics & Statistics
+MATH3411|Information, Codes and Ciphers|3|Prerequisites: MATH1081 or MATH1231(CR) or DPST1014 (CR) or MATH1241(CR) or MATH1251(CR) or MATH2099.||School of Mathematics & Statistics
+MATH3431|Number Theory|1|Prerequisites: 12 units of credit in Level II Math courses||School of Mathematics & Statistics
+MATH3511|Transformations, Groups and Geometry|3|Prerequisite: 12 units of credit in Level 2 Math courses||School of Mathematics & Statistics
+MATH3531|Topology and Differential Geometry||Prerequisite: 12 units of credit in Level 2 Math courses including MATH2011 or MATH2111 or MATH2069.||School of Mathematics & Statistics
+MATH3560|History of Mathematics|1|Prerequisite: 6 units of credit in Level 2 Math courses.|3|School of Mathematics & Statistics
+MATH3570|Foundations of Calculus|1|Prerequisite: 12 units of credit in Level 2 Math courses.|3|School of Mathematics & Statistics
+MATH3599|Mathematics, Statistics and Data Science Work Placement 1|S123|Prerequisite: Enrolled in a Science program (single or dual) and majoring in a MATH major or specialisation OR Enroled in the 3959 Data Science and Decisions Program. Must pass Preparation for WIL modules prior to enrolment. Placement must be related to the student’s major or specialisation, and approved by MATH prior to enrolment. Pre-requisite: 48 units of credit and a minimum 65 WAM. It is the student’s responsibility to check if they have space in their program for this elective. This course cannot be taken during an Honours year.||School of Mathematics & Statistics
+MATH3611|Higher Analysis|2|Prerequisite: 12 units of credit of Level 2 Mathematics courses with an average mark of at least 70 or higher, including MATH2111 or MATH2011 (Credit), or permission from Head of Department.||School of Mathematics & Statistics
+MATH3699|Mathematics, Statistics and Data Science Work Placement 2|S123|Must complete MATH3599 - Mathematics, Statistics and Data Science Work Placement 1 as a co-requisite or pre-requisite. It is the student’s responsibility to check if they have space in their program for this elective. This course cannot be taken during an Honours year.||School of Mathematics & Statistics
+MATH3701|Higher Topology and Differential Geometry|3|Prerequisite: 12 UOC of Level 2 Mathematics with an average mark of at least 70, including MATH2111 or MATH2011 (CR) or MATH2510 (CR) and MATH2601 or MATH2501 (CR), or permission from Head of Department.||School of Mathematics & Statistics
+MATH3711|Higher Algebra|1|Prerequisite: 12 UOC of Level 2 Mathematics with an average mark of at least 70, including MATH2601 or MATH2501 (CR), or permission from the Head of Department.||School of Mathematics & Statistics
+MATH3801|Probability and Stochastic Processes|1|Prerequisite: (MATH2501 or MATH2601) and (MATH2011 or MATH2111) and (MATH2801 or MATH2901)||School of Mathematics & Statistics
+MATH3811|Statistical Inference|1|Prerequisite: MATH2831 or MATH2931.||School of Mathematics & Statistics
+MATH3821|Statistical Modelling and Computing|2|Prerequisite: MATH2831 or MATH2931||School of Mathematics & Statistics
+MATH3831|Statistical Methods in Social and Market Research|2|Prerequisite: MATH2801 or MATH2901.||School of Mathematics & Statistics
+MATH3841|Statistical Analysis of Dependent Data|2|Prerequisite: MATH3811 or MATH3911.||School of Mathematics & Statistics
+MATH3852|Experimental Design and Causal Inference|3|Prerequisite: MATH2801 OR MATH2901||School of Mathematics & Statistics
+MATH3856|Introduction to Data and Machine Learning|3|Prerequisite: MATH2801 or MATH2901||School of Mathematics & Statistics
+MATH3871|Bayesian Inference and Computation|3|Prerequisite: MATH2801 or MATH2901||School of Mathematics & Statistics
+MATH3881|Statistical Machine Learning|2|Pre-requisites: MATH2801 or MATH2901||School of Mathematics & Statistics
+MATH3901|Higher Probability and Stochastic Processes|1|Prerequisite: (MATH2901 or MATH2801(DN)) and (MATH2501 or MATH2601) and (MATH2011 or MATH2111)||School of Mathematics & Statistics
+MATH3911|Higher Statistical Inference|1|Prerequisite: MATH2931 or MATH2831(DN).||School of Mathematics & Statistics
+MATH3945|Categorical Data Analysis||||School of Mathematics & Statistics
+MATH3965|Discrete Time Financial Modelling|1|Prerequisite: (MATH2501 or MATH2601) and (MATH2801 or MATH2901)||School of Mathematics & Statistics
+MATH4001|Mathematics and Statistics Honours Thesis|123|Prerequisite: Enrolled in MATH Honours stream||School of Mathematics & Statistics||18
+MATH5165|Optimization|1|Prerequisite: Enrolled in program 5659 or 8161 or 8719 or 8750 or 8959 or 9372 or 9373 or 7659||School of Mathematics & Statistics
+MATH5171|Linear and Discrete Optimization Modelling|3|Enrolled in program 5659 or 8750 or 8161 or 8719 or 8959 or 7659||School of Mathematics & Statistics
+MATH5191|Mathematical Optimization for Data Science||Enrolment in program 5659 or 8161 or 8719 or 8750 or 7659 or 8959||School of Mathematics & Statistics
+MATH5271|Environmental Data Science and Statistics||Prerequisite: Successful completion of 12 units of credit in: (MATH2501 or MATH2601) and (MATH2801 or MATH2901) OR (MATH2019 or MATH2018) and MATH2089 OR MATH2069 and MATH2099 OR Enrolment in 5518 or 8518||School of Mathematics & Statistics
+MATH5425|Graph Theory|1|Enrolled in program 5659 or 8750 or 8161 or 8719 or 8959 or 9372 or 9373 or 7659||School of Mathematics & Statistics
+MATH5505|Combinatorics||Enrolment in program 5659 or 8161 or 8719 or 8750 or 7659||School of Mathematics & Statistics
+MATH5515|Special Topics in Pure Mathematics A|1|Prerequisite: Enrolled in program 5659 Mathematics and Statistics or 8161 Financial Mathematics or 8719 Mathematics or 8750 Statistics||School of Mathematics & Statistics
+MATH5525|Special Topics in Pure Mathematics B||Enrolment in program 5659 or 8161 or 8719 or 8750 or 7659||School of Mathematics & Statistics
+MATH5535|Special Topics in Pure Mathematics C||Enrolment in program 5659 or 8161 or 8719 or 8750 or 7659||School of Mathematics & Statistics
+MATH5805|Special Topics in Statistics||Enrolment in program 5659 or 8161 or 8719 or 8750 or 7659||School of Mathematics & Statistics
+MATH5806|Applied Regression Analysis|2|Enrolment in program 5546 or 5659 or 5959 or 7546 or 7659 or 7959 or 8161 or 8411 or 8416 or 8543 or 8544 or 8719 or 8750 or 8959 or 9372 or 9373||School of Mathematics & Statistics
+MATH5816|Continuous Time Financial Modelling|3|Prerequisite: MATH5975 or permission of course authority.||School of Mathematics & Statistics
+MATH5825|Measure, Integration and Probability|3|Enrolment in program 5659 or 8161 or 8719 or 8750 or 8271 or 7659||School of Mathematics & Statistics
+MATH5826|Statistical Methods in Epidemiology||Enrolment in program 5659 or 5959 or 7659 or 7959 or 8161 or 8411 or 8416 or 8719 or 8750 or 8959 or 9372 or 9373||School of Mathematics & Statistics
+MATH5835|Advanced Stochastic Processes|1|Enrolment in program 5518 or 5659 or 5959 or 7659 or 7959 or 8161 or 8411 or 8416 or 8518 or 8719 or 8750 or 8959||School of Mathematics & Statistics
+MATH5836|Data and Machine Learning|3|Enrolment in program 5546 or 5659 or 5959 or 7546 or 7659 or 7959 or 8161 or 8411 or 8416 or 8543 or 8544 or 8719 or 8750 or 8959 or 9372 or 9373 and complete either COMP9020 or COMP9021 as a prerequisite.||School of Mathematics & Statistics
+MATH5845|Time Series|2|Enrolment in program 5518 or 5546 or 5659 or 5959 or 7546 or 7659 or 7959 or 8161 or 8411 or 8416 or 5518 or 8518 or 8543 or 8544 or 8719 or 8750 or 8959 or 9372 or 9373||School of Mathematics & Statistics
+MATH5846|Introduction to Probability and Stochastic Processes|13|Enrolment in program 5518 or 5546 or 5659 or 5959 or 7546 or 7659 or 7959 or 8518 or 8543 or 8544 or 8719 or 8959 or 9372 or 9373||School of Mathematics & Statistics
+MATH5852|Experimental Design and Causal Inference|3|Enrolment in program 5546 or 5659 or 5959 or 7546 or 7659 or 7959 or 8161 or 8411 or 8416 or 8543 or 8544 or 8719 or 8750 or 8959 or 9372 or 9373||School of Mathematics & Statistics
+MATH5855|Multivariate Analysis|3|Enrolment in program 5546 or 5659 or 5959 or 7546 or 7659 or 7959 or 8161 or 8411 or 8416 or 8543 or 8544 or 8719 or 8750 or 8959 or 9372 or 9373||School of Mathematics & Statistics
+MATH5856|Introduction to Statistics and Statistical Computations|12|Enrolment in program 5518 or 5546 or 5659 or 5959 or 7546 or 7659 or 7959 or 8518 or 8543 or 8544 or 8719 or 8959 or 9372 or 9373||School of Mathematics & Statistics
+MATH5868|Bootstrap and Other Resampling Methods||Enrolment in program 5659 or 5959 or 7659 or 7959 or 8161 or 8719 or 8750 or 8959||School of Mathematics & Statistics
+MATH5881|Statistical Machine Learning|2|Enrolment in program 5546 or 5659 or 5959 or 7546 or 7659 or 7959 or 8161 or 8411 or 8416 or 8543 or 8544 or 8719 or 8750 or 8959 or 9372 or 9373||School of Mathematics & Statistics
+MATH5885|Longitudinal Data Analysis|2|Enrolment in program 5546 or 5659 or 5959 or 7546 or 7659 or 7959 or 8161 or 8411 or 8416 or 8543 or 8544 or 8719 or 8750 or 8959 or 9372 or 9373||School of Mathematics & Statistics
+MATH5895|Nonparametric Statistics|3|Enrolment in program 5659 or 5959 or 7659 or 7959 or 8161 or 8719 or 8750 or 8959||School of Mathematics & Statistics
+MATH5901|Stochastic Processes|1|Enrolment in program 5546 or 5659 or 7659 or 7546 or 8411 or 8416 or 8543 or 8544 or 8719 or 8959 or 9372 or 9373||School of Mathematics & Statistics
+MATH5905|Statistical Inference|13|Enrolment in program 5546 or 5659 or 5959 or 7546 or 7659 or 7959 or 8161 or 8411 or 8416 or 8543 or 8544 or 8719 or 8750 or 8959 or 9372 or 9373||School of Mathematics & Statistics
+MATH5906|Design & Analysis of Clinical Trials||Enrolment in program 5659 or 5959 or 7659 or 7959 or 8161 or 8411 or 8416 or 8719 or 8750 or 8959 or 9372 or 9373||School of Mathematics & Statistics
+MATH5916|Survival Analysis|1|Enrolment in program 5546 or 5659 or 5959 or 7546 or 7659 or 7959 or 8161 or 8411 or 8416 or 8543 or 8544 or 8719 or 8750 or 8959 or 9372 or 9373||School of Mathematics & Statistics
+MATH5925|Project|123|Prerequisite: Must be enrolled in 8161, 8719 or 8750. Prerequisite: Must have successfully completed at least 36 UoC in their current Program.|12|School of Mathematics & Statistics
+MATH5945|Categorical Data Analysis||Enrolled in program 5659 or 8750 or 8161 or 8719 or 8959 or 9372 or 9373 or 7659||School of Mathematics & Statistics
+MATH5960|Bayesian Inference and Computation|3|Enrolment in program 5546 or 5659 or 5959 or 7546 or 7659 or 7959 or 8161 or 8411 or 8416 or 8543 or 8544 or 8719 or 8750 or 8959 or 9372 or 9373||School of Mathematics & Statistics
+MATH5965|Discrete Time Financial Modelling|1|Enrolment in program 5659 or 5959 or 7659 or 7959 or 8161 or 8411 or 8416 or 8719 or 8750 or 8959||School of Mathematics & Statistics
+MATH5975|Introduction to Stochastic Analysis|1|Enrolment in program 5659 or 5959 or 7659 or 7959 or 8161 or 8411 or 8416 or 8719 or 8750 or 8959||School of Mathematics & Statistics
+MATH5985|Term Structure Modelling||Enrolment in program 5659 or 5959 or 7659 or 7959 or 8161 or 8411 or 8416 or 8719 or 8750 or 8959 Prerequisite: MATH5965 and MATH5975||School of Mathematics & Statistics
+MATH6781|Biomathematics|2|Prerequisite: 12 units of credit in Level 2 Mathematics courses including: MATH2121 or MATH2221 or both MATH2019 and MATH2089 or both MATH2069 and MATH2099||School of Mathematics & Statistics
+MATS1101|Engineering Materials and Chemistry|23|||School of Materials Science & Engineering
+MATS1110|Introduction to Materials for Engineering Applications|23|||School of Materials Science & Engineering
+MATS1192|Introduction to Materials Science and Engineering|13|||School of Materials Science & Engineering
+MATS2001|Physical Properties of Materials|1|Prerequisite: MATH1131 or DPST1013 or MATH1141 and MATH1231 or DPST1014 or MATH1241 and PHYS1121 or PHYS1131 or DPST1023 and CHEM1011 or CHEM1031 or DPST1031 or CHEM1811||School of Materials Science & Engineering
+MATS2003|Materials Characterisation|1|||School of Materials Science & Engineering
+MATS2004|Mechanical Behaviour of Materials|2|Prerequisite: MATS1101 or MATS1192 or DPST1061 or MATS1110||School of Materials Science & Engineering
+MATS2005|Introduction to Fluid Flow and Heat Transfer|3|||School of Materials Science & Engineering
+MATS2006|Diffusion and Kinetics|2|||School of Materials Science & Engineering
+MATS2007|Sustainable Materials Processing||||School of Materials Science & Engineering
+MATS2008|Thermodynamics and Phase Equilibria|2|Prerequisite: CHEM1011 or CHEM1031 or CHEM1811 or MATS1101 or DPST1031||School of Materials Science & Engineering
+MATS2009|Transport Processes in Materials Engineering|3|Prerequisite: MATH1231 or MATH1241||School of Materials Science & Engineering
+MATS3001|Physical Metallurgy and Alloy Design|1|Prerequisite: MATS2003 and MATS2004||School of Materials Science & Engineering
+MATS3002|Design, Processing and Applications of Ceramics|1|Prerequisite: MATS2003 and MATS2008||School of Materials Science & Engineering
+MATS3003|Engineering in Process Metallurgy||||School of Materials Science & Engineering
+MATS3004|Polymer Science and Engineering|2|Prerequisite: MATS2008||School of Materials Science & Engineering
+MATS3005|Kinetics of Transformations and Microstructural Control|1|Prerequisite: MATS2003 and MATS2008 and MATS2009||School of Materials Science & Engineering
+MATS3006|Computational Methods in Materials Design|2|Prerequisite: ENGG1811 and MATS2004 and MATS2009||School of Materials Science & Engineering
+MATS3007|Materials Industry Management|2|||School of Materials Science & Engineering
+MATS3008|Design and Engineering of Composites and Coatings|3|||School of Materials Science & Engineering
+MATS3199|Materials Science Work Placement 1|S123|Prerequisite: enrolled in a Science program (single or dual) and majoring in Materials Science. Must pass Preparation for WIL modules prior to enrolment. Placement must be related to the student’s major, and approved by the School of Materials Science and Engineering prior to enrolment. Pre-requisite: 48 units of credit and a minimum 65 WAM. It is the student’s responsibility to check if they have space in their program for this elective. This course cannot be taken during an Honours year.||School of Materials Science & Engineering
+MATS3299|Materials Science Work Placement 2|S123|Must complete MATS3199 Materials Science Work Placement 1 as a co-requisite or pre-requisite. It is the student’s responsibility to check if they have space in their program for this elective. This course cannot be taken during an Honours year.||School of Materials Science & Engineering
+MATS4001|Secondary Processing of Metals|2|||School of Materials Science & Engineering
+MATS4002|Design and Advanced Ceramics|1|Prerequisite: MATS3002||School of Materials Science & Engineering
+MATS4003|Process Metallurgy Advanced||Prerequisite: MATS3003||School of Materials Science & Engineering
+MATS4004|Fracture Mechanics and Failure Analysis|2|||School of Materials Science & Engineering
+MATS4005|Composites and Functional Materials||||School of Materials Science & Engineering
+MATS4006|Polymer Science and Engineering 2||Prerequisite: MATS3004||School of Materials Science & Engineering
+MATS4007|Engineered Surfaces to Resist Corrosion and Wear|3|||School of Materials Science & Engineering
+MATS4008|Materials Engineering Project||Prerequisite: MATS3001 and MATS3002 and MATS3004||School of Materials Science & Engineering
+MATS4014|Sustainable Materials Selection and Design|1|||School of Materials Science & Engineering
+MATS4015|Data Management and Communication for Materials Engineers|1|||School of Materials Science & Engineering
+MATS4016|Materials Selection for Transportation and Infrastructure|2|||School of Materials Science & Engineering
+MATS4017|Materials Selection for Renewable Energy Technologies|2|||School of Materials Science & Engineering
+MATS4018|Materials Selection for Electronic Devices|3|Prerequisite: MATS2001||School of Materials Science & Engineering
+MATS4019|Materials Selection for Biomedical Applications|3|Prerequisite: MATS3004||School of Materials Science & Engineering
+MATS4020|Materials Engineering Honours Thesis A|3|Prerequisite: MATS3001, MATS3002, MATS3004 and MATS3008||School of Materials Science & Engineering
+MATS4022|Materials Engineering Honours Thesis B||Prerequisite: MATS3001, MATS3002, MATS3004, MATS3008 and MATS4020||School of Materials Science & Engineering
+MATS4025|Honours Project A|1|Prerequisite: MATS3001, MATS3002, MATS3004 and MATS3008|4|School of Materials Science & Engineering
+MATS4026|Honours Project B|1|Prerequisite: MATS3001, MATS3002, MATS3004 and MATS3008|4|School of Materials Science & Engineering
+MATS4027|Honours Project C|1|Prerequisite: MATS3001, MATS3002, MATS3004 and MATS3008|4|School of Materials Science & Engineering
+MATS4100|Materials Engineering Project|123|Prerequisite: MATS3001 and MATS3002 and MATS3004||School of Materials Science & Engineering||18
+MATS4503|Professional Skills|23|Prerequisite: Enrolled in Materials Science Honours Plan||School of Materials Science & Engineering
+MATS4504|Research Training|1|Prerequisite: Enrolled in Materials Science Honours Plan||School of Materials Science & Engineering
+MATS4505|Materials Science Honours Project|123|Prerequisite: Enrolled in MATSCH Materials Science Honours specialisation in the Science (Honours) or Advanced Science (Honours) program including double-degrees|12|School of Materials Science & Engineering||36
+MATS6006|Recycling of Materials||||School of Materials Science & Engineering
+MATS6007|Sustainable Materials Engineering|3|||School of Materials Science & Engineering
+MICR2011|Microbiology 1|1|Prerequisite: BABS1201 or DPST1051||School of Biotechnology and Biomolecular Sciences
+MICR2012|Microbiology for the Pharmaceutical Sciences|2|Pre-requisites: BABS1201 or DPST1051||School of Biotechnology and Biomolecular Sciences
+MICR3061|Viruses and Disease|3|Prerequisite: BABS1201 or DPST1051 and MICR2011||School of Biotechnology and Biomolecular Sciences
+MICR3071|Environmental Microbiology|1|Prerequisite: MICR2011||School of Biotechnology and Biomolecular Sciences
+MICR3621|Microbial Genetics (Advanced)|3|Pre-requisite: 12 UoC from MICR2011 or BIOS2021/BABS2204 or BIOS2621/BABS2264 or BIOC2201||School of Biotechnology and Biomolecular Sciences
+MSCI0501|The Marine Environment|S2|Excluded: GENS4625, MSCI2001,GENB5001 Not available to students in Science Programs||School of Biological, Earth and Environmental Sciences
+MSCI1001|Introductory Marine Science|1|||School of Biological, Earth and Environmental Sciences
+MSCI2060|Coral Reefs in a Changing Climate|2|||School of Biological, Earth and Environmental Sciences
+MSCI3001|Physical Oceanography|2|||School of Biological, Earth and Environmental Sciences
+MSCI6681|Topics in Australian Marine Science|1|Prerequisite: BEES2041 and BIOS2091||School of Biological, Earth and Environmental Sciences
+PHYS1110|Everyday Physics|123|||School of Physics
+PHYS1111|Fundamentals of Physics|13|||School of Physics
+PHYS1116|Astrophysics|3|PHYS1121/1131/1141 or DPST1021/1023 Physics 1A as co-requisite or pre-requisite.||School of Physics
+PHYS1121|Physics 1A|123|Corequisite: MATH1131 or DPST1013 or MATH1141 or MATH1151 or MATH1011 or MATH1031||School of Physics
+PHYS1131|Higher Physics 1A|123|Corequisite: MATH1131 or DPST1013 or MATH1141 or MATH1151 or MATH1011 or MATH1031||School of Physics
+PHYS1141|Higher Physics 1A (Special)|1|Corequisite: MATH1131 or DPST1013 or MATH1141 or MATH1151 or MATH1011 or MATH1031||School of Physics
+PHYS1160|Introduction to Astronomy|S123|||School of Physics
+PHYS1200|Step into Research|123|||School of Physics
+PHYS1211|Energy and Environmental Physics||||School of Physics
+PHYS1221|Physics 1B|13|Prerequisite: PHYS1121 or PHYS1131 or DPST1021 or DPST1023 or PHYS1141; Corequisite: MATH1231 or DPST1014 or MATH1241 or MATH1251||School of Physics
+PHYS1231|Higher Physics 1B|13|Prerequisite: PHYS1131 or DPST1023 or PHYS1141 or PHYS1121 Corequisite: MATH1231 or DPST1014 or MATH1241 or MATH1251||School of Physics
+PHYS1241|Higher Physics 1B (Special)|2|Prerequisites: PHYS1131 or DPST1023 or PHYS1141; Co-requisites: MATH1231 or DPST1014 or MATH1241 or MATH1251||School of Physics
+PHYS2111|Quantum Physics|1|Prerequisite: DPST1022 or PHYS1221 or DPST1021 or PHYS1231 or PHYS1241 and MATH1231 or DPST1014 or MATH1241||School of Physics
+PHYS2113|Classical Mechanics and Special Relativity|2|Prerequisite: PHYS1221 or PHYS1231 or DPST1024 or PHYS1241 and MATH1231 or DPST1014 or MATH1241||School of Physics
+PHYS2114|Electromagnetism|2|Prerequisite: PHYS1221 or PHYS1231 or DPST1024 or PHYS1241 and MATH2069 or MATH2011 or MATH2111||School of Physics
+PHYS2116|Stellar and Planetary Physics|1|Prerequisite: (MATH1131 or MATH1141), (MATH1231 or MATH1241).||School of Physics
+PHYS2117|Introduction to Nuclear Physics|2|Prequisites: (PHYS1121 or PHYS1131 or PHYS1141) and (MATH1231 or MATH1241)||School of Physics
+PHYS2801|Fundamentals of Atmospheric Science|1|PHYS1111 or PHYS1121 or PHYS1131 or DPST1023 or PHYS1141 or PHYS1211 and MATH1011 or MATH1031 or MATH1131 or DPST1013 or MATH1141 or MATH1151||School of Physics
+PHYS3111|Quantum Mechanics|2|Prerequisite: (MATH2069 or MATH2521 or MATH2621) and PHYS2111||School of Physics
+PHYS3112|Experimental and Computational Physics|1|Prerequisite: (PHYS2111 or PHYS2113 or PHYS2114) and (MATH2089 or (MATH2301 and (MATH2801 or MATH2901)))||School of Physics
+PHYS3113|Thermal Physics and Statistical Mechanics|1|Prerequisite: PHYS2111||School of Physics
+PHYS3114|Electrodynamics|3|Prerequisite: PHYS2114 and PHYS2113.||School of Physics
+PHYS3115|Particle Physics and the Early Universe|3|Prerequisite: PHYS2111 and PHYS2113 and PHYS2114||School of Physics
+PHYS3116|Galaxies and Cosmology|3|Prerequisite: (MATH1131 or MATH1141) and (MATH1231 or MATH1241)||School of Physics
+PHYS3117|Physics Laboratory|3|Prerequisite: PHYS3112 or SCIF2001||School of Physics
+PHYS3118|Quantum Physics of Solids and Devices|2|Prerequisite: PHYS2111 OR ELEC3705 if enrolment in ELECCH Quantum Engineering||School of Physics
+PHYS3199|Physics Work Placement 1|S123|Prerequisite: enrolled in a Science program (single or dual) and completing a Physics major. Must pass Preparation for WIL modules prior to enrolment. Placement must be related to the student’s major, and approved by the School of Physics prior to enrolment. Pre-requisite: 48 units of credit and a minimum 65 WAM. It is the student’s responsibility to check if they have space in their program for this elective. This course cannot be taken during an Honours year.||School of Physics
+PHYS3299|Physics Work Placement 2|S123|Must complete PHYS3199 Physics Work Placement 1 as a co-requisite or pre-requisite. It is the student’s responsibility to check if they have space in their program for this elective. This course cannot be taken during an Honours year.||School of Physics
+PHYS4141|Quantum Mechanics (Honours)|1|Prerequisite: Enrolment in Physics Honours||School of Physics
+PHYS4142|Statistical Physics (Honours)|1|Prerequisite: Enrolment in Physics Honours||School of Physics
+PHYS4143|Topics in Contemporary Physics|2|Prerequisite: PHYS4141 and PHYS4142|12|School of Physics
+PHYS4144|Physics Honours Research A|13|Prerequisite: Enrolment in Physics Honours||School of Physics
+PHYS4145|Physics Honours Research B|2|Prerequisite: Enrolment in Physics Honours||School of Physics
+PHYS4146|Physics Honours Research C|3|Prerequisite: Enrolment in Physics Honours|12|School of Physics
+PHYS4200|Physics Research Project|123|||School of Physics
+PHYS6143|Contemporary Physics A|2|Prerequisite: PHYS4141 and PHYS4142||School of Physics
+PSYC1001|Psychology 1A|12|||School of Psychology
+PSYC1011|Psychology 1B|23|None||School of Psychology
+PSYC1021|Introduction to Psychological Applications|1|Prerequisite: Enrolment in program 3632 - Psychology (Honours) OR corresponding Double Degrees (3798 or 4721, 4756).||School of Psychology
+PSYC1022|The Psychology of Addiction|S123|||School of Psychology
+PSYC1023|Abnormal Psychology|123|||School of Psychology
+PSYC1024|Clinical Perspectives on Anxiety, Mood and Stress|S23|||School of Psychology
+PSYC1025|Psychology of Work|1|||School of Psychology
+PSYC1027|Forensic Psychology: Crime, Courts and Corrections|13|||School of Psychology
+PSYC1028|Psychology of Human Centred Design|3|||School of Psychology
+PSYC1029|Psychobiology of Sex, Love and Attraction|123|||School of Psychology
+PSYC1030|Quokkas, Crows and Clever Hans: An Introduction to Comparative Psychology|3|||School of Psychology
+PSYC1031|Psychological Science of Resilience||||School of Psychology
+PSYC1062|Psychological Science of Wellbeing|2|||School of Psychology
+PSYC1111|Measuring Mind and Behaviour|3|||School of Psychology
+PSYC2001|Research Methods 2|1|Prerequisite: PSYC1001 and PSYC1011 and PSYC1111||School of Psychology
+PSYC2061|Social and Developmental Psychology|1|Prerequisite: PSYC1001, PSYC1011, PSYC1111||School of Psychology
+PSYC2071|Perception and Cognition|3|Prerequisite: PSYC1001 and PSYC1011 and PSYC1111||School of Psychology
+PSYC2081|Learning and Physiological Psychology|2|Prerequisite: PSYC1001 and PSYC1011 and PSYC1111||School of Psychology
+PSYC2101|Assessment, Personality and Psychopathology|3|Prerequisite: PSYC1001; Exclusion: GENS9003, GENS9004, GENS9005, GENS9007, GENS0005||School of Psychology
+PSYC3001|Research Methods 3|1|Prerequisite: PSYC2001||School of Psychology
+PSYC3011|Research and Applications of Psychology|3|Prerequisite: PSYC2001 and PSYC2061 and PSYC2071 and PSYC2081 and PSYC2101||School of Psychology
+PSYC3051|Physiological Psychology|2|Prerequisites:PSYC2001, PSYC2081||School of Psychology
+PSYC3121|Social Psychology|3|Prerequisite: PSYC2001 and PSYC2061||School of Psychology
+PSYC3199|Psychology Work Placement 1|S123|Prerequisite: enrolled in a Science program (single or dual) and completing a Psychology major. Must pass Preparation for WIL modules prior to enrolment. Placement must be related to the student’s Psychology major and approved by the School of Psychology prior to enrolment. Pre-requisite: 48 units of credit and a minimum 65 WAM. It is the student’s responsibility to check if they have space in their program for this elective. This course cannot be taken during an Honours year.||School of Psychology
+PSYC3202|Clinical and Cognitive Neuroscience|3|Prerequisite: PSYC2001 and PSYC2081 and PSYC2101||School of Psychology
+PSYC3211|Cognitive Science|1|Prerequisite: PSYC2001 , PSYC2071||School of Psychology
+PSYC3221|Vision and Brain|3|Prerequisite: PSYC2001, PSYC2071||School of Psychology
+PSYC3241|Psychobiology of Memory|1|Prerequisites:PSYC2001, PSYC2081||School of Psychology
+PSYC3299|Psychology Work Placement 2|S123|Must complete PSYC3199 Psychology Work Placement 1 as a corequisite or prerequisite. It is the student’s responsibility to check if they have space in their program for this elective. This course cannot be taken during an Honours year.||School of Psychology
+PSYC3301|Psychology and Law|2|Prerequisite: PSYC2001 and PSYC2061||School of Psychology
+PSYC3311|Language and Cognition||Prerequisite: PSYC2001 , PSYC2071||School of Psychology
+PSYC3331|Health Psychology|3|Prerequisite: (PSYC2001 , PSYC2061 or PSYC2101) or (HESC3504 and enrolment in Program 3871)||School of Psychology
+PSYC3341|Developmental Psychology|2|Prerequisite: PSYC2001 and PSYC2061||School of Psychology
+PSYC3361|Psychology Research Internship|2|Prerequisite: Minimum completion of 72 UoC in a declared Psychology major, completion of PSYC2001, and a current WAM of 75 or above||School of Psychology
+PSYC3371|Multivariate Data Analysis for Psychology|3|Prerequisite: PSYC3001||School of Psychology
+PSYC4072|Psychology Honours Research Project 6 Units of Credit|1|Pre-requisite: Enrolled in PSYCAH stream||School of Psychology
+PSYC4073|Psychology Honours Research Project 12 Units of Credit|23|Pre-requisite: Enrolled in PSYCAH stream|12|School of Psychology
+PSYC4093|Psychology 4A|1|Pre-requisite: Enrolled in PSYCAH stream|12|School of Psychology
+PSYC4103|Psychology 4B|2|Pre-requisite: Enrolled in PSYCAH stream||School of Psychology
+SCIF0000|Introduction to University|123||0|Faculty of Science
+SCIF1000|Skills in Science|3|Prerequisite: Minimum 24UOC of any combination of courses taken||School of Biological, Earth and Environmental Sciences
+SCIF1001|Advancing Science|3|Prerequisite: Minimum 24UOC of any combination of courses taken||School of Biological, Earth and Environmental Sciences
+SCIF1004|Science and the Cinema|S2|||School of Chemistry
+SCIF1111|Perspectives in Medical Science|3|Enrolment in the Bachelor of Medical Science (3991)||School of Biotechnology and Biomolecular Sciences
+SCIF1680|Improving Communication Skills for STEMM||Exclusions : BEES6800 and BEES2680||School of Biological, Earth and Environmental Sciences
+SCIF2001|Level 2 Research Skills|3|Prerequisite: SCIF1001||Faculty of Science
+SCIF2002|Professional Practice||Prerequisite: SCIF1000 or SCIF1001||Faculty of Science
+SCIF2041|Research Internship A|S123|Pre: Minimum 48 UoC completed and 70 WAM||Faculty of Science
+SCIF3000|Science Industry Project|3|Prerequisite: Enrolled in a science program (single or dual). Good standing. 60 units of credit. WAM requirement of 65.||Faculty of Science
+SCIF3010|Graduation Portfolio|123|Prerequisite: SCIF1000 or SCIF1001 and completion of 114 UOC|0|Faculty of Science
+SCIF3041|Research Internship B|S123|Pre: 72UOC completed 70WAM||Faculty of Science
+SCIF3199|Science Work Placement||Prerequisite: Completion of 48 UOC AND minimum WAM of 65||Faculty of Science
+SCIF3900|Sustainable Tourism in Regional Australia|S|Minimum completion of 72 UoC||School of Aviation
+WSCI1000|Discrete Mathematics (Bengaluru)||||School of Mathematics & Statistics|Northern Autumn
+WSCI1001|Mathematics 1A (Bengaluru)||||School of Mathematics & Statistics|Northern Autumn
+WSCI1002|Mathematics 1B (Bengaluru)||Prerequisite: WSCI1001||School of Mathematics & Statistics|Northern Spring
+WSCI1003|Introduction to Data Science and Decisions (Bengaluru)||||School of Mathematics & Statistics|Northern Spring
+WSCI2000|Linear Algebra (Bengaluru)||Prerequisite: WSCI1002||School of Mathematics & Statistics|Northern Autumn
+WSCI2001|Theory of Statistics (Bengaluru)||Prerequisite: WSCI1002||School of Mathematics & Statistics|Northern Autumn
+WSCI2002|Linear Models (Bengaluru)||Prerequisite: WSCI2001||School of Mathematics & Statistics
+WSCI3000|Data Science and Decisions in Practice (Bengaluru)||Prerequisite: Enrolment in 3911||School of Mathematics & Statistics
+WSCI3003|Data Visualisation (Bengaluru)||Prerequisite: (WSCI1003 or WSCI2001 or WSCI2002) and 12 UOC of level 2 courses||School of Mathematics & Statistics

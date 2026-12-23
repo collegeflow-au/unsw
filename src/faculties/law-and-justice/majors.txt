@@ -1,0 +1,7 @@
+[CRIMC1] Criminology|Criminology|48
+core|12|Level 1 Core Courses|CRIM1010 CRIM1011
+core|18|Level 2 Core Courses|CRIM2020 CRIM2021 CRIM2042|Note: If you are enrolled in 4782 Arts/Law or 4783 Arts and Business/Law, you are excluded from enrolling in the two core courses CRIM2020 Criminal Law and Justice 1 and CRIM2021 Criminal Law and Justice 2 as these are based on the compulsory core Law courses LAWS1021 Crime and Criminal Process and LAWS1022 Criminal Laws. You should instead enrol in substitute Criminology electives at Level 2.
+pick|6|Level 2 Prescribed Electives|CRIM2014 CRIM2031 CRIM2032 CRIM2034 CRIM2037 CRIM2038 CRIM2041
+core|6|Level 3 Core Courses|CRIM3000
+pick|6|Level 3 Prescribed Electives|CRIM3011 CRIM3012 CRIM3015 CRIM3017 CRIM3019 CRIM3020 CRIM3022 CRIM3024 CRIM3025 CRIM3028 CRIM3030 CRIM3040
+note|Arts/Education (Secondary) Students: The major in Criminology must not be taken as it is not an approved teaching specialisation.

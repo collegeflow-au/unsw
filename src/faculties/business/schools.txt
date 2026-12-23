@@ -1,0 +1,19 @@
+School of Risk and Actuarial Studies|degrees|3154 3586 3587 3588 3589
+UNSW Business School|degrees|3155 3502 3521 3523 3529 3543 3554 3558 3564 3565 3566 3573 3574 3584 3593 3597 3598 3599 3671 3673 3674 3784 3835 4501 4502 4520
+School of Economics|degrees|3563
+School of Information Systems and Technology Management|degrees|3795 3964 3979
+School of Accounting, Auditing and Taxation|majors|ACCTA1 ACCTAH ACCTB1 TABLAH TABLC1
+School of Risk and Actuarial Studies|majors|ACTLAH ACTLE1 ACTLF1
+UNSW Business School|majors|COMMG1 COMMJ1
+School of Information Systems and Technology Management|majors|COMMI1 INFSA1 INFSAH INFSB1 INFSG1
+School of Economics|majors|ECONA1 ECONAH ECONEH ECONF1 ECONFH ECONL1 ECONO1 ECONT1 ECONU1 ECONV1
+School of Banking and Finance|majors|FINSA1 FINSAH FINSBH FINSD1 FINSR1
+School of Management and Governance|majors|IBUSA1 MGMTH1 MGMTJ1
+School of Marketing|majors|MARKA1 MARKAH MARKB1 MARKD1
+School of Accounting, Auditing and Taxation|minors|ACCTA2 TABLC2
+UNSW Business School|minors|COMMG2 COMMJ2
+School of Information Systems and Technology Management|minors|COMMI2 INFSA2 INFSG2
+School of Economics|minors|ECONA2 ECONF2 ECONO2
+School of Banking and Finance|minors|FINSA2 FINSR2
+School of Management and Governance|minors|IBUSA2 MGMTH2 MGMTJ2
+School of Marketing|minors|MARKA2 MARKD2

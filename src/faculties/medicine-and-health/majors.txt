@@ -1,0 +1,322 @@
+[ANATA1] Anatomy|Anatomy|72
+core|12|Level 1 Core Courses|BABS1201 BIOS1101
+pick|6|One of the following|CHEM1011 CHEM1031
+pick|6|One of the following|MATH1031 MATH1041 MATH1131 MATH1141 MATH1151
+core|12|Level 2 Core Courses|ANAT2111 ANAT2241
+elective|12 or more|Level 2 Prescribed Electives|ANAT2341 ANAT2521 PATH2201 PHSL2101 PHSL2201
+elective|24|Level 3 Prescribed Electives|ANAT3121 ANAT3131 ANAT3141 ANAT3411 SOMS3232|Students must complete 24 UOC from the electives listed
+note|Level 3 Recommended Electives: The following courses are not required but are recommended as good complementary courses for this major when choosing electives: NEUR3101 Muscle and Motor Control (6 UOC) NEUR3221 Neurophysiology (6 UOC) PATH3205 Molecular Basis of Disease A (6 UOC) PATH3207 Musculoskeletal Diseases (6 UOC) PHSL3211 Cardiovascular Physiology and (6 UOC) PHSL3221 Endocrine, Reproductive & Dev. (6 UOC)
+
+[ANATE1] Human Anatomy|Human Anatomy|72
+core|42|Core Courses|ANAT1521 ANAT2241 BABS1201 CHEM1011 PATH2201 PHSL2101 PHSL2201
+pick|6|One of the following|BABS2202 BABS2204 BIOS1101
+pick|6|One of the following|MATH1041 MATH1131 MATH1141
+elective|18|Prescribed Electives|ANAT3121 ANAT3131 ANAT3141 ANAT3411 SOMS3232
+
+[ANATF1] Anatomy (Advanced Science)|Anatomy (Advanced Science)|78
+core|12|Level 1 Core Courses|BABS1201 BIOS1101
+pick|6|One of the following|CHEM1011 CHEM1031
+pick|6|One of the following|MATH1031 MATH1041 MATH1131 MATH1141 MATH1151
+core|12|Level 2 Core Courses|ANAT2111 ANAT2241
+pick|6|Level 2/3 Research Elective|SCIF2041 SCIF3041 SOMS2002 SOMS3001
+elective|12|Level 2 Prescribed Electives|ANAT2341 ANAT2521 PATH2201 PHSL2101 PHSL2201
+elective|24|Level 3 Prescribed Electives|ANAT3121 ANAT3131 ANAT3141 ANAT3411 SOMS3232 SCIF3041 SOMS3001|only one of SCIF3041, SOMS3001 counts.
+note|Level 3 Recommended Electives: The following courses are not required but are recommended as good complementary courses for this major when choosing electives: NEUR3101 NEUR3221 PATH3205 PATH3207 PHSL3211 PHSL3221
+
+[BIOPA1] Biophysics|Biophysics|72
+core|6|Level 1 Core Courses|BABS1201
+pick|6|One of the following|CHEM1011 CHEM1031
+pick|6|One of the following|CHEM1021 CHEM1041
+pick|6|One of the following|MATH1031 MATH1041 MATH1131 MATH1141
+pick|6|One of the following|PHYS1121 PHYS1131 PHYS1141
+core|6|Level 2 Core Courses|BIOP2001
+core|6|Level 3 Core Courses|BIOP3001
+elective|12|Level 2 Prescribed Electives|BABS2202 BIOC2201 BIOC2101 BIOC2181|only one of BIOC2101, BIOC2181 counts.
+elective|18|Level 3 Prescribed Electives|BABS3041 BABS3121 BABS3200 BABS3281 BIOC3111 BIOC3271 NEUR3121 PATH3210 SOMS3232
+
+[BIOPAH] Biophysics|Biophysics|48
+honours-pick|48|Core Courses|SOMS4884 SOMS4888|Students must enrol in either SOMS4888 School of Medical Science Honours Full-time (16 UOC) for three terms, or SOMS4884 School of Medical Science Honours Part-time (8 UOC) for six terms.
+
+[BIOPB1] Biophysics (Advanced Science)|Biophysics (Advanced Science)|78
+core|6|Level 1 Core Courses|BABS1201
+pick|6|One of the following|CHEM1011 CHEM1031
+pick|6|One of the following|CHEM1021 CHEM1041
+pick|6|One of the following|MATH1031 MATH1041 MATH1131 MATH1141
+pick|6|One of the following|PHYS1121 PHYS1131 PHYS1141
+core|6|Level 2 Core Courses|BIOP2001
+core|6|Level 3 Core Courses|BIOP3001
+elective|12|Level 2 Prescribed Electives|BABS2202 BIOC2201 BIOC2101 BIOC2181|only one of BIOC2101, BIOC2181 counts.
+pick|6|Level 2/3 Research Elective|BABS3301 SCIF2041 SCIF3041 SOMS2002 SOMS3001
+elective|18|Prescribed Electives|BABS3041 BABS3121 BABS3200 BABS3281 BIOC3111 BIOC3271 NEUR3121 PATH3210 SOMS3232
+
+[HLTHAH] Health Sciences|Health Sciences|48
+honours-pick|48|Core Courses|HLTH4008 HLTH4016|Students must enrol in either HLTH4016 School of Health Sciences Honours Full Time (16UOC) for three terms, or HLTH4008 School of Health Sciences Honours Part Time (8UOC) for six terms.
+
+[MDCNAH] Clinical Artificial Intelligence|Clinical Artificial Intelligence|48
+honours-core|48|Core Courses|MDCN8000 MFAC4491 MFAC4492 MFAC4493 HDAT9300 HDAT9500 HDAT9000|Note: - MDCN8000 is a multi-term course run over three terms for a total of 18 UOC.
+
+[MDCNBH] Clinical Artificial Intelligence (Extended Research)|Clinical Artificial Intelligence (Extended Research)|48
+honours-core|48|Core Courses|MDCN8888 MDCN8889 MFAC4491 MFAC4492 MFAC4493|Note: MDCN8889 is a multi-term course run over two terms for a total of 28 UOC.
+
+[MDCNCH] Medicine (Extended Research)|Medicine (Extended Research)|48
+honours-core|48|Core Courses|MDCN8888 MDCN8889 MFAC4491 MFAC4492 MFAC4493|Students must complete 48 UOC of the following courses. . Note: MDCN8889 is a multi-term course run over two terms for a total of 28 UOC.
+
+[MDCNDH] Microbiology (Extended Research)|Microbiology (Extended Research)|48
+honours-core|48|Core Courses|MDCN8888 MDCN8889 MFAC4491 MFAC4492 MFAC4493|Note: MDCN8889 is a multi-term course run over two terms for a total of 28 UOC.
+
+[MDCNEH] Genetics (Extended Research)|Genetics (Extended Research)|48
+honours-core|48|Core Courses|MDCN8888 MDCN8889 MFAC4491 MFAC4492 MFAC4493|Note: MDCN8889 is a multi-term course run over two terms for a total of 28 UOC.
+
+[MDCNFH] Psychiatry (Extended Research)|Psychiatry (Extended Research)|48
+honours-core|48|Core Courses|MDCN8888 MDCN8889 MFAC4491 MFAC4492 MFAC4493|Note: MDCN8889 is a multi-term course run over two terms for a total of 28 UOC.
+
+[MDCNGH] Surgery (Extended Research)|Surgery (Extended Research)|48
+honours-core|48|Core Courses|MDCN8888 MDCN8889 MFAC4491 MFAC4492 MFAC4493|Note: MDCN8889 is a multi-term course run over two terms for a total of 28 UOC.
+
+[MDCNHH] Medical Education (Extended Research)|Medical Education (Extended Research)|48
+honours-core|48|Core Courses|MDCN8888 MDCN8889 MFAC4491 MFAC4492 MFAC4493|Note: MDCN8889 is a multi-term course run over two terms for a total of 28 UOC.
+
+[MDCNIH] Dermatology (Extended Research)|Dermatology (Extended Research)|48
+honours-core|48|Core Courses|MDCN8888 MDCN8889 MFAC4491 MFAC4492 MFAC4493|Note: MDCN8889 is a multi-term course run over two terms for a total of 28 UOC.
+
+[MDCNJH] Rural and Remote Medicine (Extended Research)|Rural and Remote Medicine (Extended Research)|48
+honours-core|48|Core Courses|MDCN8888 MDCN8889 MFAC4491 MFAC4492 MFAC4493|Note: MDCN8889 is a multi-term course run over two terms for a total of 28 UOC.
+
+[MDCNKH] Emergency Medicine (Extended Research)|Emergency Medicine (Extended Research)|48
+honours-core|48|Core Courses|MDCN8888 MDCN8889 MFAC4491 MFAC4492 MFAC4493|Note: MDCN8889 is a multi-term course run over two terms for a total of 28 UOC.
+
+[MDCNLH] Anaesthetics (Extended Research)|Anaesthetics (Extended Research)|48
+honours-core|48|Core Courses|MDCN8888 MDCN8889 MFAC4491 MFAC4492 MFAC4493|Note: MDCN8889 is a multi-term course run over two terms for a total of 28 UOC.
+
+[MDCNMH] Pain Medicine (Extended Research)|Pain Medicine (Extended Research)|48
+honours-core|48|Core Courses|MDCN8888 MDCN8889 MFAC4491 MFAC4492 MFAC4493|Note: MDCN8889 is a multi-term course run over two terms for a total of 28 UOC.
+
+[MDCNNH] Intensive Care Medicine (Extended Research)|Intensive Care Medicine (Extended Research)|48
+honours-core|48|Core Courses|MDCN8888 MDCN8889 MFAC4491 MFAC4492 MFAC4493|Note: MDCN8889 is a multi-term course run over two terms for a total of 28 UOC.
+
+[MDCNOH] General Practice (Extended Research)|General Practice (Extended Research)|48
+honours-core|48|Core Courses|MDCN8888 MDCN8889 MFAC4491 MFAC4492 MFAC4493|Note: MDCN8889 is a multi-term course run over two terms for a total of 28 UOC.
+
+[MDCNPH] Paediatrics and Child Health (Extended Research)|Paediatrics and Child Health (Extended Research)|48
+honours-core|48|Core Courses|MDCN8888 MDCN8889 MFAC4491 MFAC4492 MFAC4493|Note: MDCN8889 is a multi-term course run over two terms for a total of 28 UOC.
+
+[MDCNQH] Palliative Medicine (Extended Research)|Palliative Medicine (Extended Research)|48
+honours-core|48|Core Courses|MDCN8888 MDCN8889 MFAC4491 MFAC4492 MFAC4493|Note: MDCN8889 is a multi-term course run over two terms for a total of 28 UOC.
+
+[MDCNRH] Addiction Medicine (Extended Research)|Addiction Medicine (Extended Research)|48
+honours-core|48|Core Courses|MDCN8888 MDCN8889 MFAC4491 MFAC4492 MFAC4493|Note: MDCN8889 is a multi-term course run over two terms for a total of 28 UOC.
+
+[MDCNSH] Sexual Health Medicine (Extended Research)|Sexual Health Medicine (Extended Research)|48
+honours-core|48|Core Courses|MDCN8888 MDCN8889 MFAC4491 MFAC4492 MFAC4493|Note: MDCN8889 is a multi-term course run over two terms for a total of 28 UOC.
+
+[MDCNTH] Ophthalmology (Extended Research)|Ophthalmology (Extended Research)|48
+honours-core|48|Core Courses|MDCN8888 MDCN8889 MFAC4491 MFAC4492 MFAC4493|Note: MDCN8889 is a multi-term course run over two terms for a total of 28 UOC.
+
+[MDCNUH] Obstetrics and Gynaecology (Extended Research)|Obstetrics and Gynaecology (Extended Research)|48
+honours-core|48|Core Courses|MDCN8888 MDCN8889 MFAC4491 MFAC4492 MFAC4493|Note: MDCN8889 is a multi-term course run over two terms for a total of 28 UOC.
+
+[MDCNVH] Radiology (Extended Research)|Radiology (Extended Research)|48
+honours-core|48|Core Courses|MDCN8888 MDCN8889 MFAC4491 MFAC4492 MFAC4493|Note: MDCN8889 is a multi-term course run over two terms for a total of 28 UOC.
+
+[MDCNWH] Medical Administration (Extended Research)|Medical Administration (Extended Research)|48
+honours-core|48|Core Courses|MDCN8888 MDCN8889 MFAC4491 MFAC4492 MFAC4493|Note: MDCN8889 is a multi-term course run over two terms for a total of 28 UOC.
+
+[MDCNXH] Rehabilitation Medicine (Extended Research)|Rehabilitation Medicine (Extended Research)|48
+honours-core|48|Core Courses|MDCN8888 MDCN8889 MFAC4491 MFAC4492 MFAC4493|Note: MDCN8889 is a multi-term course run over two terms for a total of 28 UOC.
+
+[MDCNYH] Occupational and Environmental Medicine (Extended Research)|Occupational and Environmental Medicine (Extended Research)|48
+honours-core|48|Core Courses|MDCN8888 MDCN8889 MFAC4491 MFAC4492 MFAC4493|Note: MDCN8889 is a multi-term course run over two terms for a total of 28 UOC.
+
+[MICRJ1] Immunology|Immunology|78
+core|12|Level 1 Core Courses|BABS1201 BIOS1101
+pick|6|One of the following|CHEM1011 CHEM1031
+pick|6|One of the following|CHEM1021 CHEM1041
+pick|6|One of the following|MATH1031 MATH1041 MATH1131 MATH1141 MATH1151
+core|24|Level 2 Core Courses|ANAT2241 BABS2202 MICR2011 PATH2201
+pick|6|One of the following|BIOC2101 BIOC2181
+core|12|Level 3 Core Courses|BABS3041 PATH3209
+pick|6|Level 3 Prescribed Electives|BABS3081 MICR3061 PATH3205
+note|Recommended Electives: The following courses are recommended electives for students enrolled in this major but are not required as part of the major. BINF3010 Applied Bioinformatics (6 UOC)
+
+[MICRK1] Medical Immunology|Medical Immunology|66
+core|18|Level 1 Core Courses|BABS1201 CHEM1011 CHEM1021
+core|30|Level 2 Core Courses|ANAT2241 BABS2202 BIOC2101 MICR2011 PATH2201
+core|12|Level 3 Core Courses|BABS3041 PATH3209
+pick|6|Level 3 Prescribed Electives|MICR3061 PATH3205
+
+[MICRL1] Immunology (Advanced Science)|Immunology (Advanced Science)|84
+core|12|Level 1 Core Courses|BABS1201 BIOS1101
+pick|6|One of the following|CHEM1011 CHEM1031
+pick|6|One of the following|CHEM1021 CHEM1041
+pick|6|One of the following|MATH1031 MATH1041 MATH1131 MATH1141 MATH1151
+core|24|Level 2 Core Courses|ANAT2241 BABS2202 MICR2011 PATH2201
+pick|6|One of the following|BIOC2101 BIOC2181
+core|12|Level 3 Core Courses|BABS3041 PATH3209
+pick|6|Level 2/3 Research Elective|SCIF2041 SCIF3041 SOMS2002 SOMS3001
+pick|6|Level 3 Prescribed Electives|BABS3081 MICR3061 PATH3205
+note|Recommended Electives: The following courses are not required but are recommended as good complementary courses for this major when choosing electives: BINF3010
+
+[NEURA1] Neuroscience (Advanced Science)|Neuroscience (Advanced Science)|84
+core|18|Level 1 Core Courses|BABS1201 PSYC1001 PSYC1011
+pick|6|One of the following|CHEM1011 CHEM1031
+pick|6|One of the following|MATH1041 PSYC1111
+core|12|Level 2 Core Courses|NEUR2201 PHSL2101
+elective|36|Level 2/3 Prescribed Electives|ANAT2111 ANAT2511 ANAT3411 NEUR3101 NEUR3121 NEUR3221 PHAR2011 PHAR3202 PSYC2001 PSYC2081 PSYC3051|Note: ANAT2111 and ANAT2511 are excluded.
+pick|6|Level 2/3 Research Elective|SCIF2041 SCIF3041 SOMS2002 SOMS3001
+note|Recommended Electives: The following courses are not required for this major, but are recommended as good complementary courses when students are selecting electives. Level 1 BIOS1101 Evolutionary and Functional Biology (6 UOC) CHEM1021 Chemistry 1B: Elements, Compounds and Life (6 UOC) or CHEM1041 Higher Chemistry 1B: Elements, Compounds and Life (6 UOC)
+
+[NEURB1] Neurobiology|Neurobiology|72
+core|42|Core Courses|ANAT1521 ANAT2241 BABS1201 BIOC2101 CHEM1011 PHAR2011 PHSL2101
+pick|6|One of the following|BABS2202 BABS2204 BIOS1101
+pick|6|One of the following|MATH1041 MATH1131 MATH1141
+elective|18|Prescribed Electives|ANAT3411 NEUR3101 NEUR3121 NEUR3221 PHAR3202
+
+[NEURBH] Neuroscience|Neuroscience|48
+honours-core|12|Core Courses|NEUR4411 NEUR4421
+honours-pick|36|Research Project Courses|NEUR4441 NEUR4442|Full-time students must enrol in NEUR4442 (Neuroscience Research 12 UOC) in each term. Part-time students must enrol in NEUR4441 (Neuroscience Research 6 UOC) in each term..
+
+[NEURS1] Neuroscience|Neuroscience|78
+core|18|Level 1 Core Courses|BABS1201 PSYC1001 PSYC1011
+pick|6|One of the following|CHEM1011 CHEM1031
+pick|6|One of the following|MATH1041 PSYC1111
+core|12|Level 2 Core Courses|NEUR2201 PHSL2101
+elective|36|Level 2/3 Prescribed Electives|ANAT2111 ANAT2511 ANAT3411 NEUR3101 NEUR3121 NEUR3221 PHAR2011 PHAR3202 PSYC2001 PSYC2081 PSYC3051|Note: ANAT2111 and ANAT2511 are excluded.
+note|Recommended Electives: The following courses are not required for this major, but are recommended as good complementary courses when students are selecting electives. Level 1 BIOS1101 Evolutionary and Functional Biology (6 UOC) CHEM1021 Chemistry 1B: Elements, Compounds and Life (6 UOC) or CHEM1041 Higher Chemistry 1B: Elements, Compounds and Life (6 UOC) Level 2 BIOC2181 Fundamentals of Biochemistry (6 UOC) or BIOC2101 Principles of Biochemistry (6 UOC) Level 3 PSYC3221 Vision and Brain (6 UOC)
+
+[PATHA1] Pathology|Pathology|78
+core|12|Level 1 Core Courses|BABS1201 BIOS1101
+pick|6|One of the following|CHEM1011 CHEM1031
+pick|6|One of the following|CHEM1021 CHEM1041
+pick|6|One of the following|MATH1031 MATH1041 MATH1131 MATH1141 MATH1151
+core|18|Level 2 Core Courses|ANAT2241 BIOC2181 PATH2201
+core|12|Level 3 Core Courses|PATH3205 PATH3206
+pick|6|Level 2 Prescribed Electives|ANAT2111 BABS2202 MICR2011
+elective|12|Level 3 Prescribed Electives|BABS3041 PATH3207 PATH3209 PATH3210 SOMS3232
+
+[PATHB1] Pathology (Advanced Science)|Pathology (Advanced Science)|84
+core|12|Level 1 Core Courses|BABS1201 BIOS1101
+pick|6|One of the following|CHEM1011 CHEM1031
+pick|6|One of the following|CHEM1021 CHEM1041
+pick|6|One of the following|MATH1031 MATH1041 MATH1131 MATH1141 MATH1151
+core|18|Level 2 Core Courses|ANAT2241 BIOC2101 PATH2201
+core|12|Level 3 Core Courses|PATH3205 PATH3206
+pick|6|Level 2/3 Research Elective|SCIF2041 SCIF3041 SOMS2002 SOMS3001
+pick|6|Level 2 Prescribed Electives|ANAT2111 BABS2202 MICR2011
+elective|12|Level 3 Prescribed Electives|BABS3041 PATH3207 PATH3209 PATH3210 SOMS3232
+
+[PATHC1] Human Pathology|Human Pathology|66
+core|42|Core Courses|ANAT2241 BABS1201 BIOC2101 CHEM1011 CHEM1021 MICR2011 PATH2201
+pick|6|One of the following|BABS2202 BABS2204 BIOS1101
+elective|up to 12|Prescribed Elective List 1|PATH3205 PATH3206
+elective|up to 12|Prescribed Elective List 2|PATH3207 PATH3209 PATH3210 SOMS3232
+note|Prescribed Electives: 18 UOC in all, from Prescribed Elective List 1; Prescribed Elective List 2.
+note|Prescribed Electives: Students must complete 18 UOC of prescribed electives from the following courses with at least 6 UOC from list 1 and 6 UOC from list 2
+
+[PHARA1] Pharmacology|Pharmacology|72
+core|6|Level 1 Core Courses|BABS1201
+pick|6|One of the following|CHEM1011 CHEM1031
+pick|6|One of the following|CHEM1021 CHEM1041
+pick|6|One of the following|MATH1031 MATH1041 MATH1131 MATH1141 MATH1151
+core|12|Level 2 Core Courses|PHAR2011 PHSL2101
+elective|12|Level 2 Prescribed Electives|BABS2202 BIOC2101 BIOC2181 BIOC2201 CHEM2021 CHEM2031 CHEM2041 PHSL2201|Note courses BIOC2101 and BIOC2181 are excluded from each other and students are only permitted to take one.
+elective|18|Prescribed Electives|PHAR3101 PHAR3102 PHAR3202 PHAR3251
+pick|6|Prescribed Electives|BIOC3111 BIOC3271 CHEM3021 CHEM3071 CHEM3041 NEUR3121 NEUR3221 PHAR3101 PHAR3102 PHAR3202 PHAR3251 PHSL3211 PHSL3221
+
+[PHARB1] Pharmacology (Advanced Science)|Pharmacology (Advanced Science)|78
+core|6|Level 1 Core Courses|BABS1201
+pick|6|One of the following|CHEM1011 CHEM1031
+pick|6|One of the following|CHEM1021 CHEM1041
+pick|6|One of the following|MATH1031 MATH1041 MATH1131 MATH1141 MATH1151
+core|12|Level 2 Core Courses|PHAR2011 PHSL2101
+pick|6|Level 2/3 Research Elective|SCIF2041 SCIF3041 SOMS2002 SOMS3001
+elective|12|Level 2 Prescribed Electives|BABS2202 BIOC2201 CHEM2021 CHEM2031 CHEM2041 PHSL2201 BIOC2101 BIOC2181|only one of BIOC2101, BIOC2181 counts.
+elective|18|Level 3 Prescribed Electives|PHAR3101 PHAR3102 PHAR3202 PHAR3251
+pick|6|Level 3 Prescribed Electives|BIOC3111 BIOC3271 CHEM3021 CHEM3071 CHEM3041 NEUR3121 NEUR3221 PHAR3101 PHAR3102 PHAR3202 PHAR3251 PHSL3211 PHSL3221
+
+[PHARC1] Medical Pharmacology|Medical Pharmacology|66
+core|42|Core Courses|BABS1201 BIOC2101 BIOC2201 CHEM1011 CHEM1021 PHAR2011 PHSL2101
+pick|6|One of the following|MATH1041 MATH1131 MATH1141
+elective|18|Prescribed Electives|PHAR3101 PHAR3102 PHAR3202 PHAR3251
+
+[PHCMAH] Infectious Disease (Extended Research)|Infectious Disease (Extended Research)|48
+honours-core|48|Core Courses|MDCN8888 MDCN8889 MFAC4491 MFAC4492 MFAC4493|Note: MDCN8889 is a multi-term course run over two terms for a total of 28 UOC.
+
+[PHCMBH] Public Health Medicine (Extended Research)|Public Health Medicine (Extended Research)|48
+honours-core|48|Core Courses|MDCN8888 MDCN8889 MFAC4491 MFAC4492 MFAC4493|Note: MDCN8889 is a multi-term course run over two terms for a total of 28 UOC.
+
+[PHCMCH] Environmental Health Data Science|Environmental Health Data Science|48
+honours-core|48|Core Courses|GEOS9017 HDAT9200 MDCN8000 MFAC4491 MFAC4492 MFAC4493 PHCM9612|Note: MDCN8000 is a multi-term course run over three terms for a total of 18 UOC.
+
+[PHSLA1] Physiology|Physiology|72
+core|6|Level 1 Core Courses|BABS1201
+pick|6|One of the following|CHEM1011 CHEM1031
+pick|6|One of the following|MATH1031 MATH1041 MATH1131 MATH1141 MATH1151
+core|12|Level 2 Core Courses|PHSL2101 PHSL2201
+pick|6|Level 1 Prescribed Electives|BIOS1101 CHEM1021 CHEM1041 PHYS1111 PHYS1121 PHYS1131
+elective|12|Level 2 Prescribed Electives|ANAT2111 ANAT2241 BIOC2101 BIOC2181 BIOC2201 NEUR2201 PHAR2011|Note courses BIOC2101 and BIOC2181 are excluded from each other and students are only permitted to take one.
+elective|18|Prescribed Electives|NEUR3101 NEUR3121 NEUR3221 PHSL3211 PHSL3221
+pick|6|Prescribed Electives|BIOC3261 NEUR3101 NEUR3121 NEUR3221 PHSL3211 PHSL3221 SOMS3232
+note|Level 3 Recommended Elective: The following courses are not required but are recommended as good complementary courses for this major when choosing electives: BIOC3261
+
+[PHSLB1] Physiology (Advanced Science)|Physiology (Advanced Science)|78
+core|6|Level 1 Core Courses|BABS1201
+pick|6|One of the following|CHEM1011 CHEM1031
+pick|6|One of the following|MATH1031 MATH1041 MATH1131 MATH1141 MATH1151
+core|12|Level 2 Core Courses|PHSL2101 PHSL2201
+pick|6|Level 2/3 Research Elective|SCIF2041 SCIF3041 SOMS2002 SOMS3001
+pick|6|Level 1 Prescribed Electives|BIOS1101 CHEM1021 CHEM1041 PHYS1111 PHYS1121 PHYS1131|only one of CHEM1021, CHEM1041 counts. only one of PHYS1111, PHYS1121, PHYS1131 counts.
+elective|12|Level 2 Prescribed Electives|ANAT2111 ANAT2241 BIOC2101 BIOC2201 NEUR2201 PHAR2011
+elective|18|Level 3 Prescribed Electives|NEUR3101 NEUR3121 NEUR3221 PHSL3211 PHSL3221
+pick|6|Level 3 Prescribed Electives|BIOC3261 NEUR3101 NEUR3121 NEUR3221 PHSL3211 PHSL3221 SOMS3232
+elective|up to 6|Level 3 Recommended Elective|BIOC3261|The following courses are not required but are recommended as good complementary courses for this major when choosing electives.
+
+[PHSLC1] Medical Physiology|Medical Physiology|66
+core|36|Core Courses|BABS1201 BIOC2101 BIOC2201 CHEM1011 PHSL2101 PHSL2201
+pick|6|One of the following|BABS2202 BABS2204 BIOS1101
+pick|6|One of the following|MATH1041 MATH1131 MATH1141
+elective|18|Prescribed Electives|NEUR3101 NEUR3121 NEUR3221 PHSL3211 PHSL3221
+
+[SOMSAH] Medical Science|Medical Science|48
+honours-pick|48|Core Courses|SOMS4884 SOMS4888|Students must enrol in either SOMS4888 School of Medical Science Honours Full-time (16 UOC) for three terms, or SOMS4884 School of Medical Science Honours Part-time (8 UOC) for six terms.
+
+[SOMSBH] Physiology|Physiology|48
+honours-pick|48|Core Courses|SOMS4884 SOMS4888|Students must enrol in either SOMS4888 School of Medical Science Honours Full-time (16 UOC) for three terms, or SOMS4884 School of Medical Science Honours Part-time (8 UOC) for six terms.
+
+[SOMSCH] Pharmacology|Pharmacology|48
+honours-pick|48|Core Courses|SOMS4884 SOMS4888|Students must enrol in either SOMS4888 School of Medical Science Honours Full-time (16 UOC) for three terms, or SOMS4884 School of Medical Science Honours Part-time (8 UOC) for six terms.
+
+[SOMSDH] Pathology|Pathology|48
+honours-pick|48|Core Courses|SOMS4884 SOMS4888|Students must enrol in either SOMS4888 School of Medical Science Honours Full-time (16 UOC) for three terms, or SOMS4884 School of Medical Science Honours Part-time (8 UOC) for six terms.
+
+[SOMSEH] Anatomy|Anatomy|48
+honours-pick|48|Core Courses|SOMS4884 SOMS4888|Students must enrol in either SOMS4888 School of Medical Science Honours Full-time (16 UOC) for three terms, or SOMS4884 School of Medical Science Honours Part-time (8 UOC) for six terms.
+
+[SOMSGH] Anatomy (Extended Research)|Anatomy (Extended Research)|48
+honours-core|48|Core Courses|MDCN8888 MDCN8889 MFAC4491 MFAC4492 MFAC4493|Note: MDCN8889 is a multi-term course run over two terms for a total of 28 UOC.
+
+[SOMSHH] Pathology (Extended Research)|Pathology (Extended Research)|48
+honours-core|48|Core Courses|MDCN8888 MDCN8889 MFAC4491 MFAC4492 MFAC4493|Note: MDCN8889 is a multi-term course run over two terms for a total of 28 UOC.
+
+[SOMSIH] Pharmacology (Extended Research)|Pharmacology (Extended Research)|48
+honours-core|48|Core Courses|MDCN8888 MDCN8889 MFAC4491 MFAC4492 MFAC4493|Note: MDCN8889 is a multi-term course run over two terms for a total of 28 UOC.
+
+[SOMSJH] Physiology (Extended Research)|Physiology (Extended Research)|48
+honours-core|48|Core Courses|MDCN8888 MDCN8889 MFAC4491 MFAC4492 MFAC4493|Note: MDCN8889 is a multi-term course run over two terms for a total of 28 UOC.
+
+[SOMSKH] Sports and Exercise (Extended Research)|Sports and Exercise (Extended Research)|48
+honours-core|48|Core Courses|MDCN8888 MDCN8889 MFAC4491 MFAC4492 MFAC4493|Note: MDCN8889 is a multi-term course run over two terms for a total of 28 UOC.
+
+[VISNA1] Vision Science|Vision Science|78
+core|18|Level 1 Core Courses|BABS1201 VISN1101 VISN1111
+pick|6|One of the following|CHEM1011 CHEM1031
+pick|6|One of the following|MATH1031 MATH1131 MATH1141
+core|36|Level 2 Core Courses|ANAT2111 OPTM2207 PHSL2101 PHSL2201 VISN2111 VISN2211
+core|12|Level 3 Core Courses|ANAT3411 VISN3311
+note|Level 1 Recommended Electives: The following courses are not required but are recommended as good complementary courses for this major. - PHYS1111 Fundamentals of Physics, PHYS1121 Physics 1A or PHYS1131 Higher Physics 1A - CHEM1041 Higher Chemistry B - OPTM1133 Assessment of the Visual System Students who intend to take Psychology electives in Stages 2 and 3 should take the following courses: - PSYC1001 Psychology 1A - PSYC1011 Psychology 1B - PSYC1111 Measuring Mind and Behaviour
+note|Level 2 Recommended Electives: The following courses are not required but are recommended as good complementary courses for this major. - OPTM2133 The Clinical Environment - OPTM2233 Optical Dispensing - PSYC2071 Perception and Cognition - PSYC2001 Research Methods 2 - SCIF2041 Research Internship A - VISN2222 Visual Optics
+note|Level 3 Recommended Electives: The following courses are not required but are recommended as good complementary courses for this major. - OPTM3105 Disease Processes of the Eye 1 - OPTM3205 Disease Processes of the Eye 2 - OPTM3233 Working in Clinical Contexts - OPTM3133 Vision Science in the Consulting Room - PSYC3221 Vision and Brain - PSYC3211 Cognitive Science - ANAT3131 Functional Anatomy of the Head, Neck and Back - SCIF3041 Research Internship B
+note|Course Selection: Students are advised to select their courses carefully to ensure prerequisites for Stage 2 and 3 electives are met. It is recommended that Stage 1 students enrol into CHEM1011 unless they are considering a Chemistry major. Chemistry majors should enrol in CHEM1031.
+
+[VISNBH] Vision Science|Vision Science|48
+honours-core|48|Core Course|VISN4016|Students must enrol full-time in VISN4016 for three trimesters. Note: VISN4016 includes the honours research project component AND tutorials, seminars and workshop assessments.
+note|Students must enrol full-time in VISN4016 in three consecutive terms of study.

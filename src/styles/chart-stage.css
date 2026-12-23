@@ -1,0 +1,126 @@
+/* The area the chart moves around in, and what floats over it. */
+
+.chart-stage {
+  position: relative;
+  overflow: hidden;
+  cursor: grab;
+  touch-action: none;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+.chart-stage--dragging {
+  cursor: grabbing;
+}
+
+.chart {
+  position: absolute;
+  top: 0;
+  left: 0;
+  transform-origin: 0 0;
+}
+
+/* Mermaid limits the width of its drawings. */
+.chart > svg {
+  display: block;
+  max-width: none !important;
+  overflow: visible;
+}
+
+.chart__level {
+  fill: var(--colour-level-column);
+}
+
+/* The level names, which stay at the top as the chart moves */
+.level-headings {
+  position: absolute;
+  z-index: var(--layer-headings);
+  inset: 0 0 auto;
+  height: var(--size-control);
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.level-headings__level {
+  position: absolute;
+  top: 0;
+  height: var(--size-control);
+  overflow: hidden;
+  border-bottom: var(--border-accent) solid var(--colour-yellow);
+  background: var(--colour-black);
+  color: var(--colour-white);
+  white-space: nowrap;
+}
+
+.level-headings__name {
+  position: absolute;
+  top: 8px;
+  font: var(--font-weight-bold) var(--font-size-17) / var(--line-height-label) var(--font-heading);
+}
+
+.chart-message {
+  position: absolute;
+  z-index: var(--layer-cover);
+  display: grid;
+  inset: 0;
+  place-items: center;
+  padding: var(--space-24);
+  background: var(--colour-page);
+  color: var(--colour-text-soft);
+  text-align: center;
+}
+
+/* What floats over the bottom of the chart. Only its buttons can be clicked: a drag that starts
+   between them still moves the chart. */
+.chart-foot {
+  position: absolute;
+  z-index: var(--layer-controls);
+  inset: auto 12px 12px;
+  display: grid;
+  gap: var(--space-12);
+  justify-items: start;
+  pointer-events: none;
+}
+
+.chart-foot button,
+.chain-notice {
+  pointer-events: auto;
+}
+
+.chart-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-6);
+}
+
+.chart-controls__button {
+  min-width: var(--size-control);
+  font-size: var(--font-size-15);
+}
+
+.chart-controls__button[aria-pressed="true"] {
+  background: var(--colour-yellow);
+  color: var(--colour-black);
+}
+
+.chain-notice {
+  display: flex;
+  gap: var(--space-10);
+  align-items: center;
+  padding-left: var(--space-12);
+  background: var(--colour-yellow);
+  color: var(--colour-black);
+}
+
+.chain-notice__button {
+  border: 0;
+  background: none;
+  color: var(--colour-black);
+  text-decoration: underline;
+}
+
+@media (min-width: 821px) {
+  .chart-controls__button--phone-only {
+    display: none;
+  }
+}

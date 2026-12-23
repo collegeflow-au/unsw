@@ -1,0 +1,5 @@
+Nura Gili Indigenous Programs|degrees|4519 7016 7019
+DVC (Academic) Board of Studies|degrees|6114
+Nura Gili Indigenous Programs|majors|ATSIAH ATSIC1 HUMSA1 HUMSC1
+DVC (Academic) Board of Studies|majors|REGZA1 REGZB1 REGZC1 REGZD1 REGZE1 REGZF1 REGZG1 REGZH1
+Nura Gili Indigenous Programs|minors|ATSIC2

@@ -1,0 +1,31 @@
+# How many majors or minors a degree lets you choose, for sentences that choices.mjs can't settle.
+# The Handbook's exact words, then the fewest and the most. With "4400 Other Majors" in place of the
+# words, the line is for that list on that degree's page, which has no sentence.
+Students must complete one of the following majors, including at least 18 UOC of Level 3 courses. Please note, this 48 UOC includes 6 UOC from the Integrated First Year (IFY) core. This means that students will complete 42 UOC in specified disciplinary courses outside the IFY core.|1-2
+Students must complete one of the following majors, including at least 18 UOC of Level 3 courses. Please note, this 48 UOC includes 6 UOC from the Integrated First Year (IFY) core. This means that students will complete 42 UOC in specified disciplinary courses outside the IFY core. Please Note: Students may need to complete additional commerce course(s) to ensure they fulfil the 96 UOC of Commerce depth requirement.|1-2
+Students may use their electives to complete optional majors or minors either from the list of approved Business majors/minors or from the following list of approved minors in other Faculties.|0-2
+Students with free elective space available may choose to use their free electives to complete a second Commerce major or an additional commerce minor. If a student chooses to complete 2 commerce majors and the majors have a Integrated First Year (IFY) core course in common, they are permitted to double count a maximum of 6 UOC of this overlap unless specified otherwise. Students completing a major sequence with courses in common which are not part of the IFY courses may only count the overlap towards one major and must replace this course within the other major with a major elective of the same level or higher (e.g. Level 3 core course for a Level 3 major elective).|0-1
+Students may choose to use General Education and Free Elective courses to complete a second major.|0-1
+Note that students must take 12 UOC Biomedical Engineering Thesis courses BIOM4951, BIOM4952 & BIOM4953 in place of thesis courses offered in their BE (Hons) specialisation.|1-1
+Students must complete a Commerce major in the disciplinary area of their Co-op scholarship (84 UOC - i.e. 48 UOC disciplinary courses plus 36 UOC Industry Training). The major must contain at least 18 UOC at level 3. Please note, this 48 UOC includes 1 course from the Integrated First Year (IFY) core. This means that students will complete 42 UOC in specified disciplinary courses outside the IFY core in addition to 36 UOC Industry Training.|1-1
+Students must complete at least one of the following majors.|1-2
+Students must complete at least one of the specialisations below.|1-1
+Students must complete at least one Science Honours Specialisation selected from the list below.|1-1
+Students must select at least one Science discipline area in which they will complete a Major. The Major consists of courses totalling 48 UOC, with at least 36 UOC from Level 2 and 3, and with at least 18 UOC at Level 3.|1-2
+Students must select one Science discipline area in which they will complete a Minor, or a second Major specialisation listed above (48 UOC). The Minor consists of courses totalling 36 UOC, with at least 24 UOC from Level 2 and 3, and with at least 6 UOC at Level 3.|0-1
+The below optional majors are also available.|0-1
+You must complete at least one of the following Major specialisations (48 UOC).|1-2
+You must complete at least one of the following Minor specialisations (36 UOC) or a second Major specialisation listed above (48 UOC). PLEASE NOTE: 1. Your minor must be in a different specialisation area from your major, e.g. you cannot complete a minor in Chinese Studies and a major in Advanced Chinese Studies. 2. The following two minors are not available in the single degree 3409 Bachelor of Arts, but only in the specified double degrees as follows. The Mathematics for Engineers minor is only available in 3961 Engineering (Honours)/Arts and 3732 Engineering Science/Arts. The Legal Studies minor is only available in 4053 Arts/Education (Secondary).|0-1
+The minors below will complement your studies in the Bachelor of Fine Arts.|0-1
+The language minors below will complement your studies.|0-1
+You are recommended to complement your main Media specialisation with a Media minor in a second specialisation to broaden your professional skills and conceptual knowledge.|0-1
+Students must complete 24 UOC from one of the Minors listed below.|1-1
+Students may optionally declare the following 24 UOC minor. A maximum of 12 UOC may be core courses that are shared with a student's major. At least 12 UOC in the minor must consist of courses at level 3 or higher. Students in dual degrees may not have space within their program requirements to complete the minor.|0-1
+Optional minors available include the following. If you complete a minor of 30 UOC, you will also need to take 6 UOC of free electives.|0-1
+The below optional minors external to the Faculty of Arts, Design & Architecture are also available.|0-1
+The below optional minors from within the Faculty of Arts, Design & Architecture are also available.|0-1
+The below optional minors are also available.|0-1
+The minors below will complement your studies in the Bachelor of Social Sciences.|0-1
+4400 Other Majors|0-1
+4400 HASS and Other Minors|0-1
+4825 Design Minors|0-1

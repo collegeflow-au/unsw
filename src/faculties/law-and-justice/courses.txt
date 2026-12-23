@@ -1,0 +1,227 @@
+CRIM1010|Criminology: An Introduction|13|||School of Law, Society and Criminology
+CRIM1011|Introduction to Criminal Justice|23|||School of Law, Society and Criminology
+CRIM2014|Issues in Policing|3|Prerequisite: 24 units of credit||School of Law, Society and Criminology
+CRIM2020|Criminal Law and Justice 1|12|Prerequisite: 24units of credit at Level 1 including CRIM1010 and CRIM1011; Excluded: Students in all Bachelor of Laws double-degree programs||School of Law, Society and Criminology
+CRIM2021|Criminal Law and Justice 2|23|Prerequisite: CRIM2020, not available to students in Bachelor of Laws double-degree programs||School of Law, Society and Criminology
+CRIM2031|Indigenous Perspective in Criminal Justice|2|Prerequisite: 24 units of credit at Level 1 including CRIM1010 or CRIM1011||School of Law, Society and Criminology
+CRIM2032|Disability in the Criminal Justice System|3|Prerequisite: 24 units of credit at Level 1 including CRIM1010 or CRIM1011||School of Law, Society and Criminology
+CRIM2034|Crime, Politics and the Media|1|Prerequisite: 24 units of credit||School of Law, Society and Criminology
+CRIM2036|Prison and Punishment: Introduction to Penology||Prerequisite: 24 units of credit at Level 1 including CRIM1010 or CRIM1011||School of Law, Society and Criminology
+CRIM2037|Explaining Punishment|1|Prerequisite: 24 units of credit at Level 1 including CRIM1010 or CRIM1011||School of Law, Society and Criminology
+CRIM2038|Young People and Juvenile Justice|2|Prerequisite: 24 units of credit||School of Law, Society and Criminology
+CRIM2040|Criminal Networks and Organised Crime||Prerequisite: 24 units of credit at Level 1 including CRIM1010 or CRIM1011||School of Law, Society and Criminology
+CRIM2041|Crime and Punishment in Historical Perspective||Prerequisite: 24 units of credit at Level 1||School of Law, Society and Criminology
+CRIM2042|Explaining Crime|3|Prerequisite: 24 units of credit overall, including CRIM1010 or CRIM1011, and enrolment in a single or double degree Criminology and Criminal Justice program, or Criminology specialisation. Equivalent: CRIM3001||School of Law, Society and Criminology
+CRIM3000|Criminology in Practice|23|Prerequisite: 72 units of credit overall, and enrolment in a Criminology major or a Criminology & Criminology Justice single or dual program||School of Law, Society and Criminology
+CRIM3011|Crime Prevention Policy|2|Prerequisite: 48 UOC overall, including 6 UOC at level 1 and 6 UOC at level 2 in Criminology. Or 84 uoc and enrolled in 4787 Social Work (Honours)/Law||School of Law, Society and Criminology
+CRIM3012|Violence and Victimisation|3|Prerequisite: 48 UOC overall, including 6 UOC at level 1 in Criminology. Or 84 UOC and enrolled in 4787 Social Work (Honours)/Law||School of Law, Society and Criminology
+CRIM3015|State Crime and Human Rights|1|Prerequisite: CRIM2021 or LAWS1022||School of Law, Society and Criminology
+CRIM3017|Cybercrime and Technology-Facilitated Harms||Prerequisite: 48 UOC overall, including 6 UOC at level 1 and 6 UOC at level 2 in Criminology. Or 84 UOC and enrolled in 4787 Social Work (Honours)/Law||School of Law, Society and Criminology
+CRIM3018|Victims' Rights||Prerequisite: 48 UOC overall, including 6 UOC at level 1 and 6 UOC at level 2 in Criminology. Or 84 uoc and enrolled in 4787 Social Work (Honours)/Law||School of Law, Society and Criminology
+CRIM3019|Restorative Justice||Prerequisite: 48 UOC overall, including 6 UOC at level 1 and 6 UOC at level 2 in Criminology. Or 84 uoc and enrolled in 4787 Social Work (Honours)/Law||School of Law, Society and Criminology
+CRIM3020|The Criminal Trial|3|Prerequisite: 48 UOC overall, including 6 UOC at level 1 and 6 UOC at level 2 in Criminology. Or 84 UOC and enrolled in 4787 Social Work (Honours)/Law||School of Law, Society and Criminology
+CRIM3022|Public Health and Corrections|1|Prerequisite: 48 UOC overall, including 6 UOC at level 1 and 6 UOC at level 2 in Criminology. Or 84 uoc and enrolled in 4787 Social Work (Honours)/Law. Or 48UOC overall, including 6UOC at level 1 and 6 UOC at level 2 in International Public Health (3880).||School of Law, Society and Criminology
+CRIM3024|Issues in Drug Policy|2|Prerequisite: 48 UOC overall, including 6 UOC at level 1 and 6 UOC at level 2 in Criminology. Or 84 UOC and enrolled in 4787 Social Work (Honours)/Law||School of Law, Society and Criminology
+CRIM3025|Criminology Work Integrated Learning Placement|3|Prerequisite: Enrolled in 3422, 3409, or (3435 with CRIMC1 major), AND completion of 78 UOC including CRIM2042. Students must also be in good academic standing and have a WAM of ≥70.||School of Law, Society and Criminology
+CRIM3028|Imagining a More Just Future|13|72 UOC overall, and enrolment in a Criminology & Criminal Justice single or double program or a Criminology major/minor.||School of Law, Society and Criminology
+CRIM3030|Criminology, Climate Change and the Environment|1|Prerequisite: 48 UOC||School of Law, Society and Criminology
+CRIM3040|Criminological Aspects of Cyber Security||Prerequisite: 48 UOC overall, including 6 UOC at level 1 and 6 UOC at level 2 in Criminology.||School of Law, Society and Criminology
+CRIM4001|Criminology Honours|123|Prerequisite: Enrolment in the Criminology honours program||School of Law, Society and Criminology
+CRIM4002|Criminology Honours|123|Prerequisite: Enrolment in the Criminology honours program|12|School of Law, Society and Criminology
+CRIM4003|Criminology Honours|123|Prerequisite: Enrolment in the Criminology honours program|18|School of Law, Society and Criminology
+GENL0250|Sport, Law and Society in Australia|1|||School of Law, Society and Criminology
+GENL0251|Sport and Law in the Western World|2|||School of Private and Commercial Law
+GENL0252|International Relations and Sport|3|||School of Global and Public Law
+GENL1021|World Religions||||School of Law, Society and Criminology
+GENL1022|Women and Religion||||School of Law, Society and Criminology
+GENL1062|Understanding Human Rights|12|||School of Law, Society and Criminology
+GENL1063|Terror and Religion|1|||School of Law, Society and Criminology
+GENL2021|Introduction to the Australian Legal System|12|Exclusion: enrolment in program 3502, 3543, 3571, 3979, 3971||School of Global and Public Law
+GENL2033|Big Tech, AI and the Law|2|Exclusion: enrolment in program 3502, 3543 or 3979||School of Law, Society and Criminology
+GENL2323|Owning Creativity: Understanding Intellectual Property Law|S|||School of Private and Commercial Law
+GENL2880|Doing Business in Australia and China: Fundamentals of Australian and Chinese Commercial Law||||School of Private and Commercial Law
+HUMS1011|Experiencing Sydney Crime|2|||School of Law, Society and Criminology
+LAWJ2000|Governance for Responsible AI|3|Students must have completed 72UOC Students must have completed ARTS2115 Philosophy of AI and INFS2604 AI Fluency||School of Law, Society and Criminology
+LAWJ2021|Introduction to the Australian Legal System|12|Restricted to students enrolled in B. Education Legal Studies LEGLC2 or LEGLB2||School of Global and Public Law
+LAWJ3033|Big Tech, AI and the Law|2|Restricted to students enrolled in B. Education Legal Studies LEGLC2 or a Law exchange or study abroad program 6001 or 6021||School of Law, Society and Criminology
+LAWJ3062|Understanding Human Rights|12|Restricted to students enrolled in B.Education Legal Studies LEGLC2 or a Law exchange or study abroad program 6001 or 6021||School of Law, Society and Criminology
+LAWJ3250|Sport, Law and Society in Australia|1|Enrolment restricted to students enrolled in Law exchange or study abroad program||School of Law, Society and Criminology
+LAWJ3251|Sport and Law in the Western World|2|Enrolment is restricted to students enrolled in a Law exchange or study abroad program||School of Private and Commercial Law
+LAWJ3252|International Relations and Sport|3|Students must be enrolled in a Law exchange or study abroad program.||School of Global and Public Law
+LAWJ3323|Owning Creativity: Understanding Intellectual Property Law|S|Restricted to students enrolled in B. Education minor in Legal Studies LEGLC2, LEGLB2 or a Law exchange or study abroad program 6001 or 6021||School of Private and Commercial Law
+LAWJ3368|The Australian Legal System in Comparative Perspective|S2|Program must be either 6001 or 6021.||School of Global and Public Law
+LAWS1021|Crime and the Criminal Process|12|Prerequisite: Completion of LAWS1052||School of Law, Society and Criminology
+LAWS1022|Criminal Laws|23|Prerequisite: Completion of LAWS1021.||School of Law, Society and Criminology
+LAWS1052|Introducing Law and Justice|1|This course is strictly for students undertaking Law programs only. Corequisite: LAWS1055. Students must be enrolled in LAWS1052 and LAWS1055 in the same term.||School of Law, Society and Criminology
+LAWS1055|Legal Research and Writing|1|Corequisite: LAWS1052. Students must be enrolled in LAWS1052 and LAWS1055 in the same term.|0|School of Law, Society and Criminology
+LAWS1061|Torts|12|Prerequisite: Completion of Introducing Law and Justice (LAWS1052).||School of Private and Commercial Law
+LAWS1075|Contracts|13|Prerequisite: Principles of Private Law (LAWS1150)||School of Private and Commercial Law
+LAWS1091|Business Associations|12|Prerequisite: Principles of Private Law (LAWS1150), Contracts (LAWS1075) and Equity and Trusts (LAWS2385).||School of Private and Commercial Law
+LAWS1121|Legal System and Skills A||Prerequisite: Academic program must be 7016, Humanities Pathway Program.||School of Law, Society and Criminology
+LAWS1122|Legal System and Skills B||Prerequisite: Academic program must be 7016, Humanities Pathway Program.||School of Law, Society and Criminology
+LAWS1123|Conceptual Foundations of the Legal System||Prerequisite: Academic program must be 7016, Humanities Pathway Program.||School of Global and Public Law
+LAWS1124|Lawyers and Society||Prerequisite: Academic program must be 7016, Humanities Pathway Program.||School of Law, Society and Criminology
+LAWS1141|Principles of Public Law|23|Pre-requisite: 24 UOC completed in LAWS courses including LAWS1052.||School of Global and Public Law
+LAWS1150|Principles of Private Law|1|Prerequisite: LAWS1052||School of Private and Commercial Law
+LAWS1160|Administrative Law|13|Prerequisite: Principles of Public Law (LAWS1141) or Public Law (LAWS1140)||School of Global and Public Law
+LAWS1213|Foundations Enrichment 1|1|Corequisite: Students must be enrolled in LAWS1052 and LAWS1213 in the same term.|3|School of Law, Society and Criminology
+LAWS1214|Foundations Enrichment 2|2|Corequisite: Students must be enrolled in LAWS1061 Torts and LAWS1214 Foundations Enrichment 2 in the same term.|3|School of Law, Society and Criminology
+LAWS1230|Lawyers, Ethics and Justice|123|Prerequisite: 24 UOC completed in LAWS courses including LAWS1052.||School of Law, Society and Criminology
+LAWS2150|Federal Constitutional Law|13|Prerequisite: Principles of Public Law (LAWS1141) and Administrative Law (LAWS1160)||School of Global and Public Law
+LAWS2270|Law in the Global Context|12|Completion of 48 UOC in LAWS courses.||School of Global and Public Law
+LAWS2320|Legal Theory|123|Pre-requisite: Completion of 24 UOC of LAWS courses.||School of Law, Society and Criminology
+LAWS2326|Theories of Law and Justice|23|Prerequisite: 24 UOC completed in LAWS courses.||School of Law, Society and Criminology
+LAWS2351|Court Process, Evidence and Proof|12|Prerequisite: LAWS1021 Crime and Criminal Process and LAWS1022 Criminal Laws.||School of Law, Society and Criminology
+LAWS2371|Resolving Civil Disputes|12|Prerequisite: Principles of Private Law (LAWS1150) and Contracts (LAWS1075)||School of Private and Commercial Law
+LAWS2383|Land Law|12|Prerequisite: Principles of Private Law (LAWS1150), Contracts (LAWS1075) and Equity and Trusts (LAWS2385).||School of Private and Commercial Law
+LAWS2384|Legal Experimentalism|123|Pre-requisite: Completion of 24 UOC of LAWS courses.||School of Law, Society and Criminology
+LAWS2385|Equity and Trusts|13|Prerequisite: Principles of Private Law (LAWS1150) and Contracts (LAWS1075)||School of Private and Commercial Law
+LAWS2820|Law and Social Theory|123|Prerequisite: Completion of 24 UOC of LAWS courses.||School of Law, Society and Criminology
+LAWS3014|Insolvency Law|23|Prerequisite: Completion of 78 UOC in LAWS courses including Business Associations (LAWS1091).||School of Private and Commercial Law
+LAWS3017|The Politics of Human Rights: Theory and Critique||Prerequisite: Completion of 78 UOC in LAWS courses including either Legal Theory (LAWS2320), Law and Social Theory (LAWS2820) or Theories of Law and Justice (LAWS2326).||School of Law, Society and Criminology
+LAWS3018|Commercial Law|3|Prerequisite: Completion of 78 UOC in LAWS courses Co-requisite: Business Associations (LAWS1091) and Land Law (LAWS2383)||School of Private and Commercial Law
+LAWS3021|Foundations of Intellectual Property Law|1|Prerequisite: Completion of 78 UOC in LAWS courses.||School of Private and Commercial Law
+LAWS3022|Competition Law|23|Prerequisite: Completion of 78 UOC in LAWS courses.||School of Private and Commercial Law
+LAWS3023|Commercial and Charitable Trusts|3|Prerequisite: Completion of 78 UOC in LAWS courses including Business Associations (LAWS1091).||School of Private and Commercial Law
+LAWS3025|Advanced Contract Law|2|Prerequisite: Completion of 78 UOC in LAWS courses.||School of Private and Commercial Law
+LAWS3028|Employment Law|1|Prerequisite: Completion of 78 UOC in LAWS courses.||School of Law, Society and Criminology
+LAWS3040|Regulation for Cyber Security||Prerequisite: Completion of 78 UOC in LAWS courses.||School of Law, Society and Criminology
+LAWS3046|Intellectual Property 1: Copyright and Designs|13|Prerequisite: Completion of 78 UOC in LAWS courses.||School of Private and Commercial Law
+LAWS3047|Australian Bills of Rights and the Protection of Human Rights||Prerequisite: Completion of 78 UOC in LAWS courses.||School of Global and Public Law
+LAWS3057|Advanced Intellectual Property Policy and Practice||Prerequisite: Completion of 78 UOC in LAWS courses. Corequisite: LAWS3021 or LAWS8017.||School of Private and Commercial Law
+LAWS3064|UNSW Law Journal (Executive Editor)|S123|Prerequisite: Completion of 36 UOC in LAWS courses.||School of Law, Society and Criminology
+LAWS3065|UNSW Law Journal Editor|S123|Prerequisite: Completion of 36 UOC in LAWS courses.||School of Law, Society and Criminology
+LAWS3067|International Criminal Law|2|Prerequisite: Completion of 78 UOC in LAWS courses.||School of Global and Public Law
+LAWS3070|International Investment Law and Policy||Prerequisite: Completion of 78 UOC in LAWS courses.||School of Private and Commercial Law
+LAWS3072|Corporate Misconduct and White Collar Crime||Prerequisite: Completion of 78 UOC in LAWS courses including Resolving Civil Disputes (LAWS2371).||School of Private and Commercial Law
+LAWS3073|Cities, Planning, Law and Justice||Prerequisite: Completion of 78 UOC in LAWS courses including Land Law (LAWS2383).||School of Law, Society and Criminology
+LAWS3079|Restitution|3|Prerequisite: Completion of 78 UOC in LAWS courses.||School of Private and Commercial Law
+LAWS3080|Insurance in Australia|3|Prerequisite: Completion of 78 UOC in LAWS courses.||School of Private and Commercial Law
+LAWS3084|International Trade Law: The Law and Policy of the WTO|13|Prerequisite: Completion of 78 UOC in LAWS courses.||School of Private and Commercial Law
+LAWS3086|International Law Competitive Moot|S13|Prerequisite: Completion of 78 UOC in LAWS courses.||School of Global and Public Law
+LAWS3087|US Legal Systems (California)|2|Prerequisite: Completion of 78 UOC in LAWS courses.||School of Global and Public Law
+LAWS3102|Advanced Criminal Law|2|Prerequisite: Completion of 78 UOC in LAWS courses.||School of Law, Society and Criminology
+LAWS3105|Penology|2|Prerequisite: Completion of 78 UOC in LAWS courses.||School of Law, Society and Criminology
+LAWS3110|Comparative Constitutional Law|3|Prerequisite: Completion of 78UOC in LAWS courses||School of Global and Public Law
+LAWS3115|People, Land and Community||Prerequisite: Completion of 78 UOC in LAWS courses including Land Law (LAWS2383).||School of Private and Commercial Law
+LAWS3123|Chinese Legal System (SJTU)|3|Prerequisite: Completion of 78 UOC in LAWS courses.||School of Private and Commercial Law
+LAWS3125|Criminal Process and Human Rights||Prerequisite: Completion of 78 UOC in LAWS courses.||School of Law, Society and Criminology
+LAWS3131|Information Technology Law||Prerequisite: Completion of 78 UOC in LAWS courses.||School of Law, Society and Criminology
+LAWS3133|Law of Banking|13|Prerequisite: Completion of 78 UOC in LAWS courses.||School of Private and Commercial Law
+LAWS3135|Conveyancing|3|Prerequisite: Completion of 78 UOC in LAWS courses including LAWS2385 Equity & Trusts. Corequisite: LAWS2383 Land Law||School of Private and Commercial Law
+LAWS3137|Australian Consumer Law|3|Prerequisite: Completion of 78 UOC in LAWS courses. Co-requisite: Resolving Civil Disputes (LAWS2371)||School of Private and Commercial Law
+LAWS3139|Law and Society in Asia|1|Prerequisite: Completion of 78 UOC in LAWS courses.||School of Global and Public Law
+LAWS3144|Animal Law|3|Prerequisite: Completion of 78 UOC in LAWS courses.||School of Private and Commercial Law
+LAWS3146|Human Rights Law (New York)||Prerequisite: Completion of 78 UOC in LAWS courses.||School of Global and Public Law
+LAWS3149|Theories of Law and Biology||Prerequisite: Completion of 78 UOC in LAWS courses.||School of Law, Society and Criminology
+LAWS3150|Contemporary Constitutional Law|2|Prerequisite:Completion of 78 UOC in LAWS courses including Federal Constitutional Law (LAWS2150).||School of Global and Public Law
+LAWS3155|Responses to Corporate Wrongdoing||Prerequisite: Completion of 78 UOC in LAWS courses including Business Associations (LAWS1091).||School of Private and Commercial Law
+LAWS3157|Chinese Regulation of International Business||Prerequisite: Completion of 78 UOC in LAWS courses and LAWS2270.||School of Private and Commercial Law
+LAWS3159|International and Comparative Law Workshop||Prerequisite: Completion of 78 UOC in LAWS courses.||School of Global and Public Law
+LAWS3167|Constitutionalism and the Rule of Law in Asia||Prerequisite: Completion of 78 UOC in LAWS courses.||School of Global and Public Law
+LAWS3170|The Essential Advocate:An Intro to Advocacy|2|Prerequisite: Completion of 78 UOC in LAWS courses including Resolving Civil Disputes (LAWS2371) and Lawyers, Ethics and Justice (LAWS1230) Co-requisite: Court Process, Evidence and Proof (LAWS2351)||School of Law, Society and Criminology
+LAWS3181|International Humanitarian Law|3|Prerequisite: Completion of 78 UOC in LAWS courses.||School of Global and Public Law
+LAWS3182|International Human Rights Law and Advocacy||Prerequisite: Completion of 78 UOC in LAWS courses.||School of Global and Public Law
+LAWS3183|Australian Journal of Human Rights|123|Prerequisite: Completion of 78 UOC in LAWS courses. Students must be in good academic standing||School of Global and Public Law
+LAWS3185|Public Interest Litigation: Origins and Strategies||Prerequisite: Completion of 78 UOC in LAWS courses.||School of Global and Public Law
+LAWS3187|Forced Migration and Human Rights in International Law|2|Prerequisite: Completion of 78 UOC in LAWS courses.||School of Global and Public Law
+LAWS3188|Settlement of International Disputes||Prerequisite: Completion of 78 UOC in LAWS courses.||School of Global and Public Law
+LAWS3192|Takeovers and Capital Markets Law|2|Prerequisite: Completion of 78 UOC in LAWS courses including Business Associations (LAWS1091).||School of Private and Commercial Law
+LAWS3195|Anti-Terrorism Law, Criminal Justice and Human Rights||Prerequisite: Completion of 78 UOC in LAWS courses. Co-requisite: Federal Constitutional Law (LAWS2150)||School of Law, Society and Criminology
+LAWS3196|Designing Technology Solutions for Access to Justice||Prerequisite: Completion of 78 UOC in LAWS courses.||School of Law, Society and Criminology
+LAWS3198|Sentencing and Criminal Justice|2|Completion of 78 UOC of LAWS Courses including LAWS2351Court Process, Evidence and Proof.||School of Law, Society and Criminology
+LAWS3208|Older People and the Law|2|78 UOC of LAWS courses||School of Private and Commercial Law
+LAWS3211|Indigenous People and the Law|1|Prerequisite: Completion of 78 UOC in LAWS courses.||School of Global and Public Law
+LAWS3216|Food Law|3|Prerequisite: Completion of 78 UOC in LAWS courses.||School of Law, Society and Criminology
+LAWS3221|Media Law: General Principles|3|Prerequisite: Completion of 78 UOC in LAWS courses.||School of Global and Public Law
+LAWS3222|Communications Law||Prerequisite: Completion of 78 UOC in LAWS courses.||School of Private and Commercial Law
+LAWS3231|Work Health and Safety Law||Prerequisite: Completion of 78 UOC in LAWS courses.||School of Private and Commercial Law
+LAWS3240|Kingsford Legal Centre Family Law Community Education Clinic (Non-Intensive)||Prerequisite: Completion of 78 UOC in LAWS courses including LAWS1230 Lawyers, Ethics and Justice. Students must be in good academic standing.||School of Law, Society and Criminology
+LAWS3248|Intellectual Property 2: Trade Marks and Patents|3|Prerequisite: Completion of 78 UOC in LAWS courses.||School of Private and Commercial Law
+LAWS3250|Data Privacy Law|2|78 UOC in LAWS Courses||School of Global and Public Law
+LAWS3251|Australian Legal History - Before and After the First Fleet||Prerequisite: Completion of 78 UOC in LAWS courses.||School of Law, Society and Criminology
+LAWS3268|Climate Conscious Lawyering|3|Completion of 78UOC in LAWS courses.||School of Law, Society and Criminology
+LAWS3272|Australian Immigration Law and Practice|3|Prerequisite: Completion of 78 UOC in LAWS courses including Federal Constitutional Law (LAWS2150).||School of Global and Public Law
+LAWS3276|Sir Anthony Mason Research Project in Constitutional Law|3|Prerequisite:Completion of 78 UOC in LAWS courses including Federal Constitutional Law (LAWS2150).||School of Global and Public Law
+LAWS3281|Advanced Statutory Interpretation|2|Prerequisites: Completion of 78 UOC in LAWS courses including Administrative Law (LAWS1160). Co-requisite: Resolving Civil Disputes (LAWS2371)||School of Global and Public Law
+LAWS3282|Advanced Administrative Law|3|Prerequisite: Completion of 78 UOC in LAWS courses including Administrative Law (LAWS1160).||School of Global and Public Law
+LAWS3292|The High Court of Australia||Prerequisite: Completion of 78 UOC in LAWS courses.||School of Global and Public Law
+LAWS3298|Legal Operations and Technology|13|78UOC of LAWS courses||School of Private and Commercial Law
+LAWS3301|Remedies|2|Prerequisite: Completion of 78 UOC in LAWS courses.||School of Private and Commercial Law
+LAWS3302|Land and Environment Court Clinic||Prerequisite: Completion of 78 UOC in LAWS courses including LAWS1160 and LAWS2385. Students must be in good academic standing.||School of Law, Society and Criminology
+LAWS3303|Kingsford Legal Centre Community Law Clinic (Intensive)|13|Prerequisite: Completion of 78 UOC in LAWS courses including LAWS1230 Lawyers, Ethics and Justice and LAWS2371 Resolving Civil Disputes. Students must be in good academic standing|12|School of Law, Society and Criminology
+LAWS3304|Kingsford Legal Centre Community Law Clinic (Non-intensive)|13|Students must be in good academic standing Completion of 78 UOC in LAWS courses including LAWS1230 Lawyers, Ethics and Justice and LAWS2371 Resolving Civil Disputes.||School of Law, Society and Criminology
+LAWS3305|Kingsford Legal Centre Employment Law Clinic (Intensive)|13|Students must be in good academic standing Prerequisite: Completion of 78 UOC in LAWS courses including LAWS1230 Lawyers, Ethics and Justice and LAWS2371 Resolving Civil Disputes.|12|School of Law, Society and Criminology
+LAWS3314|Alternative Dispute Resolution in Practice|3|Prerequisite: Completion of 78 UOC in LAWS courses including Resolving Civil Disputes (LAWS2371).||School of Law, Society and Criminology
+LAWS3316|Expert Evidence||Prerequisite: Completion of 78 UOC in LAWS courses.||School of Law, Society and Criminology
+LAWS3319|Police Powers Clinic|23|Completion of 78 UOC in LAWS courses including LAWS1022 Criminal Laws Students must be in good academic standing||School of Law, Society and Criminology
+LAWS3321|Introduction to the Australian Legal System||Prerequisite: Restricted to students enrolled in Legal Studies LEGLB24053 or LEGLC24053||School of Global and Public Law
+LAWS3327|Law Schools Global League Summer School||Prerequisite: Completion of 78 UOC in LAWS courses.|12|School of Private and Commercial Law
+LAWS3335|Economic Analysis of Law|1|Prerequisite: Completion of 78 UOC in LAWS courses.||School of Global and Public Law
+LAWS3341|Gender and Law||Prerequisite: Completion of 78 UOC in LAWS courses.||School of Law, Society and Criminology
+LAWS3345|CIBEL Elective (China)||Prerequisite: Completion of 78 UOC in LAWS courses.||School of Private and Commercial Law
+LAWS3346|Law and Technology: Comparative Perspectives (UNSW/UZH)|S|Prerequisite: Completion of 78 UOC in LAWS courses.||School of Law, Society and Criminology
+LAWS3348|Transitional Justice (South America)||Prerequisite: Completion of 78 UOC in LAWS courses.||School of Global and Public Law
+LAWS3350|Sport, Law and Society in Australia||Prerequisite: Restricted to students enrolled in Legal Studies LEGLB24053 or LEGLC24053||School of Law, Society and Criminology
+LAWS3351|Managers, Media, Players and Spectators||Prerequisite: Restricted to students enrolled in Legal Studies LEGLB24053 or LEGLC24053.||School of Private and Commercial Law
+LAWS3352|International Relations and Sport||Prerequisite: Students must be enrolled in an Exchange or Study Abroad program||School of Private and Commercial Law
+LAWS3354|International Trade Remedies: Law and Practices||Prerequisite: Completion of 78 UOC in LAWS courses.||School of Private and Commercial Law
+LAWS3361|Environmental Law|13|Prerequisite: Completion of 78 UOC in LAWS courses.||School of Law, Society and Criminology
+LAWS3362|Understanding Human Rights||Prerequisite: Restricted to students enrolled in Legal Studies LEGLB24053 or LEGLC24053.||School of Law, Society and Criminology
+LAWS3368|The Australian Legal System in Comparative Perspective||Prerequisite: Program must be either 6001 or 6021.||School of Global and Public Law
+LAWS3381|Public International Law|3|Prerequisite: Completion of 78 UOC in LAWS courses and Law in the Global Context (LAWS2270).||School of Global and Public Law
+LAWS3382|Conflict of Laws|3|Prerequisite: Completion of 78 UOC in LAWS courses.||School of Global and Public Law
+LAWS3383|Legal Aid and Global Justice Lawyering: Issues in Practice||Prerequisite: Completion of 78 UOC in LAWS courses.||School of Law, Society and Criminology
+LAWS3391|Family Law|12|Prerequisite: Completion of 78 UOC in LAWS courses.||School of Global and Public Law
+LAWS3392|Children and the Law|2|Prerequisite: Completion of 78 UOC in LAWS courses.||School of Global and Public Law
+LAWS3393|Succession|2|Prerequisite: Completion of 78 UOC in LAWS courses including Land Law (LAWS2383).||School of Private and Commercial Law
+LAWS3395|Interpretation of Contracts||Prerequisite: Completion of 78 UOC in LAWS courses.||School of Private and Commercial Law
+LAWS3396|Family Law Advocacy and Practice|3|Prerequisite: Family Law (LAWS3391) and completion of 78 UOC in LAWS courses.||School of Global and Public Law
+LAWS3401|Health and Medical Law|3|Prerequisite: Completion of 78 UOC in LAWS courses.||School of Law, Society and Criminology
+LAWS3402|The Law of Politics||Prerequisite: Completion of 78 UOC in LAWS courses.||School of Global and Public Law
+LAWS3412|Discrimination and the Law|3|Prerequisite: Completion of 78 UOC in LAWS courses.||School of Global and Public Law
+LAWS3413|Housing Law|3|Prerequisite: Completion of 78 UOC in LAWS courses.||School of Private and Commercial Law
+LAWS3423|Research Thesis|123|Prerequisite: Completion of 78 UOC in LAWS courses.||School of Law, Society and Criminology
+LAWS3427|Drug Law and Policy||Prerequisite: Completion of 78 UOC in LAWS courses.||School of Law, Society and Criminology
+LAWS3434|Research Thesis: Extended|123|Students must be currently enrolled in LAWS3423 Research Thesis, demonstrate satisfactory progress as confirmed by their supervisor, and have approval to proceed with the extended thesis.||School of Law, Society and Criminology
+LAWS3441|Law Journal (Issue Editor)|S123|Prerequisite: Completion of 36 UOC in LAWS courses.||School of Law, Society and Criminology
+LAWS3442|The Will of the People||Prerequisite: Completion of 78 UOC in LAWS courses.||School of Law, Society and Criminology
+LAWS3445|Women and Gender Law ILS Pune|S|Prerequisite: Completion of 78 UOC in LAWS courses.||School of Law, Society and Criminology
+LAWS3478|Theft, Fraud and Corruption||Prerequisite: Completion of 78 UOC in LAWS courses.||School of Law, Society and Criminology
+LAWS3480|Renewable Energy Law and Policy|2|Prerequisite: Completion of 78 UOC in LAWS courses||School of Global and Public Law
+LAWS3497|Education and the Law|1|Completion of 78 UOC in LAWS courses.||School of Law, Society and Criminology
+LAWS3499|Licensing Law|123|Students must have completed LAWS1160 Completion of 78UOC in LAWS courses.||School of Global and Public Law
+LAWS3501|Law, Gender and Sexuality|1|Completion of 78 UOC in LAWS courses||School of Law, Society and Criminology
+LAWS3510|International Commercial Mediation Competition|S123|Prerequisite: Completion of 78 UOC in LAWS courses.||School of Private and Commercial Law
+LAWS3512|Native Title Law, Policy and Practice|3|Prerequisite: Completion of 78 UOC in LAWS courses.||School of Private and Commercial Law
+LAWS3513|Indigenous Children and the Law||Prerequisite: Completion of 78 UOC in LAWS courses.||School of Law, Society and Criminology
+LAWS3523|Owning Creativity: Understanding Intellectual Property Law||Prerequisite: Restricted to students enrolled in Legal Studies LEGLB24053 or LEGLC24053.||School of Private and Commercial Law
+LAWS3524|Indigenous Women and the Law|23|Prerequisite: Completion of 78 UOC in LAWS courses.||School of Law, Society and Criminology
+LAWS3533|Big Tech, AI and the Law||Prerequisite: Restricted to students enrolled in Legal Studies LEGLB24053, LEGLC24053 or an approved exchange program. Students enrolled in UNSW Law programs are excluded from this course.||School of Law, Society and Criminology
+LAWS3535|Commercial Law in the Courtroom|2|Completion of 78 UOC in LAWS courses including LAWS2371 Resolving Civil Disputes and LAWS2351 Court Process, Evidence and Proof||School of Private and Commercial Law
+LAWS3541|Pacific Islands Laws (USP)|1|Prerequisite: Completion of 78 UOC in LAWS courses.||School of Private and Commercial Law
+LAWS3549|Child Rights Comparative Clinical Program: India||Prerequisite: Completion of 78 UOC in LAWS courses.||School of Global and Public Law
+LAWS3555|UNSW Law Internships|S123|Students must be in good academic standing. Completion of 78 UOC in LAWS courses.||School of Law, Society and Criminology
+LAWS3560|Royal Commissions|3|Prerequisite: Completion of 78UOC in LAWS courses.||School of Global and Public Law
+LAWS3579|Technological Innovation and International Law|1|Completion of 78 UOC in LAWS courses.||School of Global and Public Law
+LAWS3589|Class Actions and Mega-Litigation||Prerequisite: Completion of 78 UOC in LAWS courses including Resolving Civil Disputes (LAWS2371).||School of Private and Commercial Law
+LAWS3623|The Criminal Trial|3|Prerequisite: Completion of 78 UOC in LAWS courses including Lawyers, Ethics and Justice (LAWS1230).||School of Law, Society and Criminology
+LAWS3654|International Space Law and Geopolitics|2|Completion of 78 UOC in LAWS courses.||School of Global and Public Law
+LAWS3670|Transnational Legal Studies A|S2|Prerequisite: 78UOC in LAWS courses|12|School of Global and Public Law
+LAWS3671|Transnational Legal Studies B|13|Prerequisite: 78UOC in LAWS courses|12|School of Global and Public Law
+LAWS3713|Indigenous Peoples in International Law||Prerequisite: Completion of 78 UOC in LAWS courses including either Law in the Global Context (LAWS2270) or Public International Law (LAWS3381).||School of Global and Public Law
+LAWS3737|Anti-Death Penalty Lawyering|3|Completion of 78UOC of LAWS courses||School of Law, Society and Criminology
+LAWS3751|Taxation Law|1|Prerequisite: Completion of 78 UOC in LAWS courses. Exclusion: TABL2751||School of Private and Commercial Law
+LAWS3758|Roman Law||Prerequisite: Completion of 78 UOC in LAWS courses.||School of Global and Public Law
+LAWS3777|Law Internships: Extended|S123|Completion of 78 UOC of LAWS Courses; and enrolment in LAWS3555 concurrently or consecutively Students must be in good academic standing||School of Law, Society and Criminology
+LAWS3812|Sport and the Law|3|Prerequisite: Completion of 78 UOC in LAWS courses.||School of Private and Commercial Law
+LAWS3838|Climate Diplomacy|3|Completion of 78UOC in LAWS courses.||School of Global and Public Law
+LAWS3850|Special Topics in Private Law||Completion of 78UOC of LAWS courses||School of Private and Commercial Law
+LAWS3851|Special Topics in Commercial Law|2|Completion of 78 UOC of LAWS courses||School of Private and Commercial Law
+LAWS3852|Special Topics in Public Law||Completion of 78 UOC of LAWS courses||School of Global and Public Law
+LAWS3853|Special Topics in Global Law|1|Completion of 78 UOC of LAWS courses||School of Global and Public Law
+LAWS3854|Special Topics in Sociolegal Studies||Completion of 78 UOC of LAWS courses||School of Law, Society and Criminology
+LAWS3855|Special Topics in Criminology||Completion of 78 UOC of LAWS courses||School of Law, Society and Criminology
+LAWS3900|Introduction to Law Honours Research and Writing|12|This course is strictly for students undertaking Law (Honours) programs only.|0|School of Law, Society and Criminology
+LAWS3901|Honours Research Thesis|23|This course is strictly for students undertaking Law (Honours) programs only. Students must complete LAWS3900 prior to commencing this course.||School of Law, Society and Criminology
+LAWS9801|Aspects of Environmental Policy and Law|3|Academic Program must be Environmental Science program 3965 or 3955||School of Law, Society and Criminology

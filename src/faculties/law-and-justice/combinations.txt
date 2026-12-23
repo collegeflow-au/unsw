@@ -1,0 +1,16 @@
+note|degree:3422|Free electives: 36 UOC. Students can take up to a maximum of 36 UOC of free electives. When selecting free electives, students are encouraged to enrol in Criminology & Criminal Justice Prescribed Elective courses in addition to the 18UOC undertaken in the Disciplinary Component of this Program.
+note|degree:3422|General Education: 12 UOC.
+drop|degree:4733|TABLC1|TABL2710 TABL2741|Law students can’t take TABL2710 or TABL2741 on the commerce side.
+note|degree:4733|4733 - TABL Course Restrictions: Law students are NOT permitted to take TABL2710 and TABL2741, as part of the Commerce component of their program. TABL2751 cannot be taken under the Commerce component if LAWS3751 was/will be completed under Law. Law students are NOT permitted to complete any other TABL courses which do not belong to the Taxation major unless special permission has been granted by the Head of the School of Accounting, Auditing and Taxation. Students must complete another 6 UOC of UNSW Business School electives to fulfil the requirement for 96 UOC of UNSW Business School courses within this double degree program.
+note|degree:4733|Students may complete up to a maximum of 60 UOC of any level 1 courses for the Commerce component of the double degree. FINS1612, MGMT1002 and COMM1822 completed within a major/minor may count as level 2 courses for the purpose of not exceeding the level 1 limit within the BCom program.
+drop|degree:4737|TABLC1|TABL2741|Law students can’t take TABL2741.
+note|degree:4737|4737 Actuarial Studies / Law Specific Information: Law students are permitted to complete any TABL course offered in the Taxation major, with the exception of TABL1710 and TABL2741, as part of the Actuarial Studies component of their program but are NOT permitted to complete any other TABL course.
+note|degree:4737|Students must complete a minimum of 96 UOC of UNSW Business School courses.
+note|degree:4737|No more than 60 UOC in Level 1 courses will be counted towards the 3586 Actuarial Studies component of the Double Degree.
+note|degree:4737|Students must have completed 24 UOC before taking any Level 2 courses as part of the 3586 Actuarial Studies program.
+note|degree:4737|Students must have completed 48 UOC before taking any Level 3 courses as part of the 3586 Actuarial Studies program.
+note|degree:4744|Maximum Level 1 UOC: No more than 60 UOC in Level 1 courses will be counted towards the Economics component of the double degree.
+note|degree:4744|4744 Economics / Law Restrictions on TABL Courses as Business Electives in Economics: Students completing Economics/Law (4744) are only permitted to complete TABL courses offered in the Taxation Major as Business Electives.
+note|degree:4744|Students must complete a minimum of 96 UOC of courses from the UNSW Business School.
+drop|degree:4782|CRIMC1 CRIMC2|CRIM2020 CRIM2021|Don’t take CRIM2020 or CRIM2021. LAWS1021 and LAWS1022 cover them. Take other Level 2 criminology electives in their place.
+drop|degree:4787|4033|SOCW3006|Don’t take SOCW3006. Your law courses cover it. Take a Level 3 criminology elective from the Criminology & Criminal Justice degree (3422) in its place.

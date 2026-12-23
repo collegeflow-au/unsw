@@ -1,0 +1,4 @@
+School of Law, Society and Criminology|degrees|3422 3798 3799 4505
+Faculty of Law and Justice|degrees|3765 3786 3787 3997 3998 4701 4702 4706 4717 4721 4722 4733 4737 4744 4755 4763 4770 4782 4787 4795 4797 4873 4875 4877
+School of Law, Society and Criminology|majors|CRIMC1
+School of Law, Society and Criminology|minors|CRIMC2 LEGLC2

@@ -1,0 +1,593 @@
+AERO3110|Aerospace Design 1|2|Prerequisite: (DESN2000 or MMAN2100) AND (ENGG2400 OR MMAN2400)||School of Mechanical and Manufacturing Engineering
+AERO3410|Aerospace Structures|1|Prerequisite: ENGG2400 OR MMAN2400 OR CVEN2301||School of Mechanical and Manufacturing Engineering
+AERO3630|Aerodynamics|1|Prerequisite: (MMAN2600 or ENGG2500) and MMAN2700||School of Mechanical and Manufacturing Engineering
+AERO3660|Flight Performance and Propulsion|1|Prerequisite: (MMAN1300 or ENGG1300 or DPST1072 or CVEN1300 ) AND (MMAN2600 or ENGG2500) AND MMAN2700||School of Mechanical and Manufacturing Engineering
+AERO4110|Aerospace Design 2|3|Prerequisite: AERO3110 AND AERO3410 AND AERO3630 AND AERO3660 AND MMAN3200 Prerequisite: At least 144 Units completed in AEROAH stream||School of Mechanical and Manufacturing Engineering
+AERO4620|Dynamics of Aerospace Vehicles, Systems and Avionics|1|Prerequisite: AERO3660 and (MMAN3200 or ELEC3114)||School of Mechanical and Manufacturing Engineering
+AERO9500|Space Systems Architectures and Orbits|3|||School of Mechanical and Manufacturing Engineering
+AERO9610|The Space Segment|1|||School of Mechanical and Manufacturing Engineering
+AERO9660|Advanced Aerospace Propulsion|3|||School of Mechanical and Manufacturing Engineering
+ATOM2000|Introduction to Atomic Energy|2|Prerequisites: MATS1110 and (PHYS1121 or PHYS1131)||School of Mechanical and Manufacturing Engineering
+ATOM3001|Nuclear Reactor Coolants||Prerequisites: ATOM2000 and MMAN2700 and (ENGG2500 or MMAN2600)||School of Mechanical and Manufacturing Engineering
+ATOM3002|Neutronics||Prerequisites: (ATOM2000 or ENGG3741 or ENGG9741) and (MATH2018 or MATH2019) and ENGG1811 and PHYS2117||School of Mechanical and Manufacturing Engineering
+ATOM3003|Nuclear Reactor Degradation and Lifecycles||Prerequisites: MATS1110 and (ATOM2000 or ENGG3741 or ENGG9741)||School of Mechanical and Manufacturing Engineering
+ATOM4001|Reactor Engineering and Control||Prerequisite: ATOM3001 and ATOM3002||School of Mechanical and Manufacturing Engineering
+ATOM4100|Nuclear Engineering Design||Prerequisites: ATOM3003 and ATOM4001 and DESN3000||School of Mechanical and Manufacturing Engineering
+ATOM9910|Special Topic in Nuclear Engineering||Prerequisite: Completion of 48 UOC||School of Mechanical and Manufacturing Engineering
+BINF2010|Introduction to Bioinformatics|3|Prerequisite: BABS1201 OR DPST1051||School of Computer Science and Engineering
+BINF3010|Applied Bioinformatics|2|Prerequisite: BIOC2201||School of Computer Science and Engineering
+BINF3020|Computational Bioinformatics|3|Prerequisite: COMP2041 AND BINF2010||School of Computer Science and Engineering
+BINF6111|Genome Informatics Engineering Design Workshop||Prerequisite: (COMP1531 or COMP2041) Co-requisite: BINF3010||School of Computer Science and Engineering
+BINF6112|Computational Biology Engineering Design Workshop||Prerequisite: COMP1531 or COMP2041||School of Computer Science and Engineering
+BIOM1010|Engineering in Medicine and Biology||||School of Biomedical Engineering
+BIOM1500|Musculoskeletal Biomechanics|3|Prerequisite: PHYS1121 or PHYS1131||School of Biomedical Engineering
+BIOM2300|Biomaterials and Cell Technologies|1|Prerequisite: BIOM1500 and MATS1101||School of Biomedical Engineering
+BIOM2600|Bioelectronics and Physiological Measurement|2|Prerequisite: ELEC1111 Co-requisite: PHSL2121||School of Biomedical Engineering
+BIOM2601|Biomedical Instrumentation|3|Prerequisite: BIOM2600||School of Biomedical Engineering
+BIOM2700|Biomedical Data Analysis|3|Prerequisite: ENGG1811 and (MATH2018 or MATH2019) and MATH2089||School of Biomedical Engineering
+BIOM3000|Health Technology Innovation||Prerequisite: DESN2000, BIOM3300, BIOM3500 and BIOM3600||School of Biomedical Engineering
+BIOM3001|Biocompatibility||Prerequisite: BIOM2300||School of Biomedical Engineering
+BIOM3300|Mechanics of Biomaterials||Prerequisite: BIOM2300||School of Biomedical Engineering
+BIOM3500|Mechanics of the Human Body||Prerequisite: BIOM1500||School of Biomedical Engineering
+BIOM3600|Biosensors||Prerequisite: BIOM2300, BIOM2601 and BIOM2700||School of Biomedical Engineering
+BIOM4001|Research Thesis A|3|Prerequisite: Completion of 126 UOC and completion of 3rd year core||School of Biomedical Engineering
+BIOM4002|Research Thesis B||Prerequisite: BIOM4001||School of Biomedical Engineering
+BIOM4951|Research Thesis A|12|Prerequisite: Completion of 126 UOC and completion of 3rd year core|4|School of Biomedical Engineering
+BIOM4952|Research Thesis B|123|Prerequisite: BIOM4951|4|School of Biomedical Engineering
+BIOM4953|Research Thesis C|123|Prerequisite: BIOM4952|4|School of Biomedical Engineering
+BIOM9020|Masters Project A|123|Prerequisite: BIOM4953||School of Biomedical Engineering
+BIOM9021|Masters Project B|123|Prerequisite: BIOM9020||School of Biomedical Engineering
+BIOM9027|Medical Imaging|3|||School of Biomedical Engineering
+BIOM9310|Biomaterials and Cell Technologies|13|Prerequisite: Completion of 72 UOC||School of Biomedical Engineering
+BIOM9311|Mass Transfer in Medicine|3|||School of Biomedical Engineering
+BIOM9332|Biocompatibility|2|||School of Biomedical Engineering
+BIOM9333|Cellular and Tissue Engineering|3|||School of Biomedical Engineering
+BIOM9410|Regulatory Requirements of Biomedical Technology|1|Prerequisite: Minimum 144 UOC||School of Biomedical Engineering
+BIOM9420|Clinical Laboratory Science|2|||School of Biomedical Engineering
+BIOM9450|Biomedical and Health Informatics|3|||School of Biomedical Engineering
+BIOM9541|Mechanics of the Human Body|3|||School of Biomedical Engineering
+BIOM9551|Rehabilitation Engineering and Assistive Technology|2|Prerequisite: Successful completion of 96 UOC||School of Biomedical Engineering
+BIOM9561|Mechanical Properties of Biomaterials|3|||School of Biomedical Engineering
+BIOM9610|Bioelectronics and Physiological Measurement|2|Prerequisite: Completion of 72 UOC||School of Biomedical Engineering
+BIOM9621|Biological Signal Analysis|3|||School of Biomedical Engineering
+BIOM9640|Biomedical instrumentation|3|||School of Biomedical Engineering
+BIOM9650|Biosensors and Transducers|1|||School of Biomedical Engineering
+BIOM9660|Bionics and Neuromodulation|2|||School of Biomedical Engineering
+BIOM9701|Dynamics of the Cardiovascular System|1|||School of Biomedical Engineering
+BIOM9711|Modelling Organs, Tissues and Devices|1|||School of Biomedical Engineering
+BIOM9811|Applications of Light in Engineering, Technology and the Life Sciences|1|||School of Biomedical Engineering
+BIOM9910|Health Technology Innovation: Clinical Immersion|2|Prerequisite: Successful completion of at least 48 UOC||School of Biomedical Engineering
+BIOM9914|Masters Project|123|Prerequisite: BIOM4953|12|School of Biomedical Engineering
+BIOM9920|Health Technology Innovation: Healthcare Solutions|3|Prerequisite: BIOM9910 and completion of 96 UOC||School of Biomedical Engineering
+CEIC1000|Sustainable Product Engineering and Design|3|||School of Chemical Engineering
+CEIC2000|Material and Energy Systems|1|Prerequisite: (PHYS1121 OR PHYS1131 OR DPST1021 OR DPST1023) AND (MATH1231 OR MATH1241 OR MATH1251 OR DPST1014)||School of Chemical Engineering
+CEIC2001|Fluid and Particle Mechanics|1|Prerequisite: (PHYS1121 OR PHYS1131 OR DPST1021 OR DPST1023) AND (MATH1231 OR MATH1241 OR MATH1251 OR DPST1014)||School of Chemical Engineering
+CEIC2002|Heat and Mass Transfer|2|Prerequisite:CEIC2001||School of Chemical Engineering
+CEIC2005|Chemical Reaction Engineering|2|Prerequisites: CEIC2000 AND (MATH2089 or MATH2301)||School of Chemical Engineering
+CEIC2007|Chemical Engineering Lab A|3|Prerequisite: CEIC2002 AND CEIC2005||School of Chemical Engineering
+CEIC2009|Material and Energy Balances in the Chemical Process Industry|3|||School of Chemical Engineering
+CEIC3000|Process Modelling and Analysis|1|Prerequisite: CEIC2002 and CEIC2005 and (MATH2089 OR MATH2301 OR CVEN2002) and (MATH2019 or MATH2018)||School of Chemical Engineering
+CEIC3001|Advanced Thermodynamics and Separation|3|Pre-requisites: CEIC2000, CEIC2001, CEIC2002, CEIC2005||School of Chemical Engineering
+CEIC3004|Process Equipment Design|1|Pre-requisites: CEIC2000 and CEIC2001 and CEIC2002 and (CEIC3001 or ENGG4902)||School of Chemical Engineering
+CEIC3005|Process Plant Design|1|Pre-requisites: CEIC2000, CEIC2001, CEIC2002||School of Chemical Engineering
+CEIC3006|Process Dynamics and Control|2|Prerequisites: CEIC2000, (MATH2018 or MATH2019 OR MATH2121 OR MATH2221), (MATH2089 OR MATH2301 OR CVEN2002)||School of Chemical Engineering
+CEIC3007|Chemical Engineering Lab B|2|Prerequisite: CEIC2007 and CEIC3001 and CEIC3005 and MATH2089 Corequisite: CEIC3006||School of Chemical Engineering
+CEIC3711|Sustainable Product Formulation and Development|3|Prerequisites: (CHEM1821 OR CHEM1021 OR DPST1032) AND DESN2000 AND MATH2089||School of Chemical Engineering
+CEIC4000|Environment and Sustainability|23|Prerequisite: Completion of 90 UOC||School of Chemical Engineering
+CEIC4001|Process Design Project|1|Prerequisite: (CEIC3004 and CEIC3005) or (CEIC3005 and CEIC3006) or (CEIC3006 and CEIC3004)|12|School of Chemical Engineering
+CEIC4002|Research Thesis A|3|Prerequisite: Completion of 120 UOC AND (CEIC3005 or CEIC3007 or FOOD3020 or CEIC8104 or CHEM3021 or CHEM3031)||School of Chemical Engineering
+CEIC4003|Research Thesis B||Prerequisite: CEIC4002||School of Chemical Engineering
+CEIC4007|Product Design Project Thesis A|1|Prerequisite: Completion of 120 UOC Prerequisite: CEIC8104 OR CHEM2031 OR CEIC3005 OR DESN2000 OR FOOD3010||School of Chemical Engineering
+CEIC4008|Product Design Project Thesis B|2|Prerequisite: CEIC4007||School of Chemical Engineering
+CEIC4951|Research Thesis A|S123|Prerequisite: Completion of 120 UOC Prerequisite: CEIC3007 or FOOD3020 or CEIC8104|4|School of Chemical Engineering
+CEIC4952|Research Thesis B|S123|Prerequisite: CEIC4951|4|School of Chemical Engineering
+CEIC4953|Research Thesis C|S123|Prerequisite: CEIC4952|4|School of Chemical Engineering
+CEIC4954|Research Thesis Extension|123|Corequisite: CEIC4953 WAM of 65 Prerequisite: CEIC4952||School of Chemical Engineering
+CEIC6711|Complex Fluids Microstructure and Rheology|1|Prerequisite: (CEIC2001 OR FOOD3060) AND (CHEM1821 OR CHEM1021 OR DPST1032 OR CHEM1041)||School of Chemical Engineering
+CEIC6712|Pharmaceutical Design and Engineering|2|Prerequisite: Completion of 120 UOC||School of Chemical Engineering
+CEIC6713|Industry Wastewater Processing in the Context of Environmental, Social and Governance Frameworks|3|Prerequisites: CEIC3004 OR CVEN3502||School of Chemical Engineering
+CEIC6714|Hydrogen Systems Engineering and Economics|3|Prerequisites: CEIC2005 and CEIC3005||School of Chemical Engineering
+CEIC6789|Data-driven Decision Making in Chemical Engineering and Food Science|2|Prerequisite: (MATH1231 OR MATH1241 OR MATH1041) AND (ENGG1811 OR COMP1511 OR COMP1911 OR DPST1091) AND completed 90 UOC||School of Chemical Engineering
+CEIC6799|Special Studies in Chemical Engineering and Food Science||||School of Chemical Engineering
+CEIC8102|Advanced Process Control|3|Prerequisite: CEIC3006 or ELEC3114||School of Chemical Engineering
+CEIC8104|Topics in Polymer Technology|2|Prerequisite: CHEM1821 or CHEM1021 or DPST1032 or CHEM1041||School of Chemical Engineering
+CEIC8105|Advanced Polymer Science and Research|1|Prerequisite: CEIC8104 and CHEM2021||School of Chemical Engineering
+CEIC8204|Entrepreneurship and the Innovation Cycle|2|Prerequisite: Completion of 120 UOC||School of Chemical Engineering
+CEIC8330|Process Engineering in the Petroleum Industry||||School of Chemical Engineering
+CEIC8341|Membrane Processes|3|Prerequisites: CEIC2001, CEIC2002||School of Chemical Engineering
+CEIC9005|Advanced Thesis||Prerequisite: Completion of 120 UOC|18|School of Chemical Engineering
+CHEN6701|Advanced Reaction Engineering|3|Prerequisite: CEIC2005 AND (CEIC3004 OR CHEM2021)||School of Chemical Engineering
+CHEN6703|Advanced Particle Systems Engineering|2|Prerequisite: Completion of 120 UOC||School of Chemical Engineering
+CHEN6706|Advanced Transport Phenomena||Pre-requisites: CEIC2001, CEIC2002, MATH2019, CEIC3000||School of Chemical Engineering
+COMP1010|The Art of Computing||Exclusion: COMP1511/DPST1091||School of Computer Science and Engineering
+COMP1337|Foundations of Cyber Security|1|Prerequisite: Enrolment in 3777 Bachelor of Cyber Security||School of Computer Science and Engineering
+COMP1511|Programming Fundamentals|123|||School of Computer Science and Engineering
+COMP1521|Computer Systems Fundamentals|123|Prerequisite: COMP1511 or DPST1091 or COMP1911 or COMP1917||School of Computer Science and Engineering
+COMP1531|Software Engineering Fundamentals|123|Prerequisite: COMP1511 or DPST1091 or COMP1917 or COMP1921||School of Computer Science and Engineering
+COMP1911|Computing 1A|23|Prerequisite: Enrolment in a non-CSE major (no BINF, COMP, or SENG)||School of Computer Science and Engineering
+COMP1939|Cyber Security Workshop 1 - Penetration Testing|3|Prerequisite: COMP1337 and enrolment in 3777 Bachelor of Cyber Security Prerequisite or Co-requisite: COMP1521||School of Computer Science and Engineering
+COMP2020|Foundations of Artificial Intelligence||Prerequisite: COMP1010 or COMP1511 or COMP1911 or ENGG1811||School of Computer Science and Engineering
+COMP2041|Software Construction: Techniques and Tools|12|Prerequisite: COMP1511 OR DPST1091 OR COMP1917 OR COMP1921||School of Computer Science and Engineering
+COMP2111|Foundations of Formal Methods|2|Prerequisite: MATH1081 and (COMP1511 or DPST1091)||School of Computer Science and Engineering
+COMP2121|Microprocessors and Interfacing|3|Prerequisite: COMP1917 OR COMP1921 OR COMP1511 OR DPST1091 OR COMP1521 OR DPST1092 OR (COMP1911 AND MTRN2500)||School of Computer Science and Engineering
+COMP2218|Human Centric Security|2|Prerequisite: COMP1337||School of Computer Science and Engineering
+COMP2511|Software Design and Architecture|123|Prerequisite: COMP1531 and (COMP2521 or COMP1927)||School of Computer Science and Engineering
+COMP2521|Data Structures and Algorithms|S123|Prerequisite: COMP1511 or DPST1091 or COMP1917 or COMP1921||School of Computer Science and Engineering
+COMP2949|Cyber Security Workshop 2 - Defence|3|Prerequisite: COMP1939 and enrolment in 3777 Bachelor of Cyber Security Prerequisite or Co-requisite: COMP1521||School of Computer Science and Engineering
+COMP3110|Machine Learning Engineering|3|Prerequisite: COMP1531||School of Computer Science and Engineering
+COMP3121|Algorithm Design and Analysis|123|Prerequisite: (MATH1081 or enrolment in 3785) and (COMP1927 or COMP2521)||School of Computer Science and Engineering
+COMP3131|Programming Languages and Compilers|1|Prerequisite: COMP2511 or COMP2911||School of Computer Science and Engineering
+COMP3141|Software System Design and Implementation||Prerequisite: COMP1927 or COMP2521||School of Computer Science and Engineering
+COMP3142|Software Testing and Quality Assurance|2|Prerequisite: COMP1531, COMP2511 and COMP2521||School of Computer Science and Engineering
+COMP3151|Foundations of Concurrency||Prerequisite: COMP1927 OR (COMP1521/DPST1092 AND COMP2521)||School of Computer Science and Engineering
+COMP3153|Algorithmic Verification|3|Pre-requisite: MATH1081 and COMP2111||School of Computer Science and Engineering
+COMP3161|Concepts of Programming Languages|3|Prerequisite: COMP2521 or COMP1927||School of Computer Science and Engineering
+COMP3211|Computer Architecture|2|Prerequisite: COMP3222 or ELEC2141.||School of Computer Science and Engineering
+COMP3222|Digital Circuits and Systems|1|Prerequisite: COMP2121 OR COMP1521 OR DPST1092||School of Computer Science and Engineering
+COMP3231|Operating Systems|2|Prerequisite: (COMP1521 or DPST1092 or COMP2121 or ELEC2142) and (COMP2521 or COMP1927)||School of Computer Science and Engineering
+COMP3311|Database Systems|12|Prerequisite: COMP2521 or COMP1927||School of Computer Science and Engineering
+COMP3331|Computer Networks and Applications|123|Prerequisite: COMP1927 or COMP2521 or MTRN2500||School of Computer Science and Engineering
+COMP3411|Artificial Intelligence|13|Prerequisite: COMP2521 or COMP1927||School of Computer Science and Engineering
+COMP3421|Computer Graphics|3|Prerequisite: COMP2511 or COMP2911||School of Computer Science and Engineering
+COMP3431|Robotic Software Architecture|3|Prerequisite: COMP2521 or COMP1927, and a WAM of at least 70||School of Computer Science and Engineering
+COMP3443|Web Application Security and Testing|1|Prerequisite: COMP1337||School of Computer Science and Engineering
+COMP3444|Privacy Engineering|3|Prerequisite: COMP1337||School of Computer Science and Engineering
+COMP3445|Digital Forensics|3|Prerequisite: COMP1337||School of Computer Science and Engineering
+COMP3446|Cloud Security|1|Prerequisite: COMP1337 OR COMP6441 or COMP6841||School of Computer Science and Engineering
+COMP3453|Applied Cryptography|1|Prerequisite: COMP2521 and MATH1081||School of Computer Science and Engineering
+COMP3511|Human Computer Interaction|2|Prerequisite: Completion of 48 UOC||School of Computer Science and Engineering
+COMP3601|Embedded Systems Design Project|3|Prerequisite for students in COMPBH Computer Engineering: DESN2000 and COMP3222 Prerequisite for all other students: COMP2121 and COMP3222||School of Computer Science and Engineering
+COMP3821|Extended Algorithm Design and Analysis|3|Prerequisite: (Min mark of 70 in COMP1927 or COMP2521) and (min mark of 70 in MATH1081 or enrolment in 3785)||School of Computer Science and Engineering
+COMP3891|Extended Operating Systems|2|Prerequisite: (COMP1521 or DPST1092 or COMP2121) and (COMP2521 or COMP1927) and a WAM of at least 75||School of Computer Science and Engineering
+COMP3900|Computer Science Project|123|Prerequisite: COMP1531, and COMP2521 or COMP1927, and enrolled in a BSc Computer Science major or Advanced Computer Science Honours major with completion of 102 UOC.||School of Computer Science and Engineering
+COMP3901|Special Project A|123|Prerequisite: 80+ WAM in COMP, SENG or BINF courses, completion of all first and second year core requirements a CSE program, and agreement from a suitable CSE academic supervisor.||School of Computer Science and Engineering
+COMP3902|Special Project B|123|Prerequisite: 80+ WAM in COMP, SENG or BINF courses, completion of all first and second year core requirements a CSE program, and agreement from a suitable CSE academic supervisor.|12|School of Computer Science and Engineering
+COMP3959|Cyber Security Workshop 3 - Capstone|3|Prerequisite: COMP2949 and completion of 96 UOC and enrolment in 3777 Bachelor of Cyber Security||School of Computer Science and Engineering
+COMP4121|Advanced Algorithms||Prerequisite: COMP3121 or COMP3821.||School of Computer Science and Engineering
+COMP4128|Programming Challenges|2|Prerequisite: COMP3821, or (COMP3121 and a 75 WAM)||School of Computer Science and Engineering
+COMP4141|Theory of Computation|1|Prerequisite: MATH1081, and COMP1927 or COMP2521||School of Computer Science and Engineering
+COMP4161|Advanced Topics in Software Verification|3|Prerequisite: Completion of 48 UOC||School of Computer Science and Engineering
+COMP4336|Mobile Data Networking|3|Prerequisite: COMP3331.||School of Computer Science and Engineering
+COMP4337|Securing Fixed and Wireless Networks|1|Prerequisite: COMP3331.||School of Computer Science and Engineering
+COMP4418|Knowledge Representation and Reasoning|2|Prerequisite: COMP3411||School of Computer Science and Engineering
+COMP4431|Game Design Workshop||Prerequisite: Completion of 48 UOC||School of Computer Science and Engineering
+COMP4511|User Interface Design and Construction|3|Prerequisite: a mark of at least 70 in COMP3511 and a mark of at least 65 in COMP2511||School of Computer Science and Engineering
+COMP4601|Hardware Acceleration Design Project|2|Prerequisite: COMP3211 and COMP3601||School of Computer Science and Engineering
+COMP4920|Professional Issues and Ethics in Information Technology|13|Prerequisite: Completion of 18 UOC of COMP**** courses||School of Computer Science and Engineering
+COMP4930|Research Thesis A|3|Prerequisite: Completion of 120 UOC and (enrolled in COMPBH or BINFAH or SENGAH)||School of Computer Science and Engineering
+COMP4931|Research Thesis B||Prerequisite: COMP4930||School of Computer Science and Engineering
+COMP4940|Computer Science Thesis A|3|Pre-requisite: - Enrolment in 4515 Computer Science and Engineering (Hons); or - Enrolment in 3779 Advanced Computer Science (Hons) with a WAM of 65 and must have completed: 66 units of Core courses specified in the default Stream (COMPCH), 30 units of Computing Electives (Level 3 or higher) and successfully completed at least 120 UoC overall||School of Computer Science and Engineering
+COMP4941|Computer Science Thesis B||Prerequisite: COMP4940|12|School of Computer Science and Engineering
+COMP4951|Research Thesis A|12|Prerequisite: Enrolled in a CSE BE (Hons) programs, completion of 126 UOC and completion of 3rd year core.|4|School of Computer Science and Engineering
+COMP4952|Research Thesis B|123|Prerequisite: COMP4951|4|School of Computer Science and Engineering
+COMP4953|Research Thesis C|123|Prerequisite: COMP4952|4|School of Computer Science and Engineering
+COMP4961|Computer Science Thesis A|123|Prerequisite: Enrolment in 4515 Computer Science (Hons) or 3779 Advanced Computer Science (Hons)||School of Computer Science and Engineering
+COMP4962|Computer Science Thesis B|123|Prerequisite: COMP4961||School of Computer Science and Engineering
+COMP4963|Computer Science Thesis C|123|Prerequisite: COMP4962||School of Computer Science and Engineering
+COMP6080|Web Front-End Programming|13|Prerequisite: COMP1531 AND (COMP2521 OR COMP1927)||School of Computer Science and Engineering
+COMP6131|Software Security Analysis|2|Prerequisite: MATH1081 and (COMP6771 or a mark of at least 70 in COMP2521)||School of Computer Science and Engineering
+COMP6420|Hardware Security|1|Prerequisite: COMP1521 and (COMP3222 or ELEC2141)||School of Computer Science and Engineering
+COMP6441|Security Engineering and Cyber Security|3|Prerequisite: Completion of 30 UOC||School of Computer Science and Engineering
+COMP6443|Web Application Security and Testing|1|Prerequisite: COMP6441 or COMP6841 or COMP3441||School of Computer Science and Engineering
+COMP6445|Digital Forensics|3|Prerequisite: COMP3441 or COMP6441 or COMP6841||School of Computer Science and Engineering
+COMP6447|System and Software Security Assessment|3|Prerequisite: A mark of at least 65 in COMP6841, or a mark of at least 75 in COMP6441, or COMP3441, or COMP1337||School of Computer Science and Engineering
+COMP6448|Security Engineering Masterclass||Prerequisite: COMP6841 or COMP6441 or COMP1337||School of Computer Science and Engineering
+COMP6451|Cryptocurrency and Distributed Ledger Technologies||Pre-requisite: COMP2521 OR COMP9024||School of Computer Science and Engineering
+COMP6452|Software Architecture for Blockchain Applications|2|Prerequisite: COMP1531 AND (COMP2521 OR COMP1927)||School of Computer Science and Engineering
+COMP6713|Natural Language Processing|1|Prerequisite: COMP3411||School of Computer Science and Engineering
+COMP6714|Information Retrieval and Web Search|3|Prerequisite: (MATH1081 and (COMP1531 or COMP2041)) or (COMP1927 or COMP2521)||School of Computer Science and Engineering
+COMP6721|(In-)Formal Methods: The Lost Art||Pre-requisite: MATH1081 AND COMP2521||School of Computer Science and Engineering
+COMP6733|Internet of Things Experimental Design Studio|2|Prerequisite: 65 WAM and COMP3331||School of Computer Science and Engineering
+COMP6741|Algorithms for Intractable Problems||Prerequisite: COMP3121 or COMP3821.||School of Computer Science and Engineering
+COMP6752|Modelling Concurrent Systems||Pre-requisite: MATH1081||School of Computer Science and Engineering
+COMP6771|Advanced C++ Programming|2|Prerequisite: COMP2511 or COMP2911||School of Computer Science and Engineering
+COMP6841|Extended Security Engineering and Cyber Security|3|Prerequisite: Completion of 30 UOC, and COMP1927 or COMP2521||School of Computer Science and Engineering
+COMP6843|Extended Web Application Security and Testing|1|Prerequisite: COMP6441 or COMP6841 or COMP3441 or COMP1337||School of Computer Science and Engineering
+COMP6845|Extended Digital Forensics and Incident Response|3|Prerequisite: COMP3441 or COMP6441 or COMP6841 or COMP1337||School of Computer Science and Engineering
+COMP6991|Solving Modern Programming Problems with Rust||COMP1927 or COMP2521||School of Computer Science and Engineering
+COMP9242|Advanced Operating Systems|3|Prerequisite: a mark of at least 75 in either COMP3231 or COMP3891.||School of Computer Science and Engineering
+COMP9243|Distributed Systems||Prerequisite: [COMP3231 or COMP3891] and [COMP3331 or TELE3018].||School of Computer Science and Engineering
+COMP9301|Cyber Security Project|S123|(COMP6441 OR COMP6841 OR COMP1337) AND (COMP6443, or COMP6843, or COMP6445, or COMP6845, or COMP6447) AND enrolled in final year of program||School of Computer Science and Engineering
+COMP9302|Cyber Security Project B|123|For undergrad: (COMP6441 OR COMP6841 or COMP1337) AND (COMP6443, or COMP6843, or COMP6445, or COMP6845, or COMP6447) AND enrolled in final year of program.|12|School of Computer Science and Engineering
+COMP9312|Data Analytics for Graphs|23|Prerequisite: COMP1927 or COMP2521, and COMP3311||School of Computer Science and Engineering
+COMP9313|Big Data Management|23|Prerequisite: COMP1927 or COMP2521, and COMP3311||School of Computer Science and Engineering
+COMP9315|Database Systems Implementation|1|Prerequisite: COMP1927 or COMP2521, and COMP3311||School of Computer Science and Engineering
+COMP9319|Web Data Compression and Search|2|Prerequisite: COMP2521 or COMP1927||School of Computer Science and Engineering
+COMP9321|Data Services Engineering|23|Prerequisite: (COMP1531 or COMP2041) and COMP3311||School of Computer Science and Engineering
+COMP9332|Network Routing and Switching||Prerequisite: COMP3331.||School of Computer Science and Engineering
+COMP9334|Capacity Planning of Computer Systems and Networks|1|Prerequisite: COMP1511 OR DPST1091 OR COMP1917 OR COMP1921||School of Computer Science and Engineering
+COMP9417|Machine Learning|123|Prerequisite: (MATH1081 and (COMP1531 or COMP2041)) or (COMP1927 or COMP2521)||School of Computer Science and Engineering
+COMP9418|Advanced Machine Learning|2|Prerequisite: MATH5836 or COMP9417||School of Computer Science and Engineering
+COMP9444|Neural Networks and Deep Learning|23|Prerequisite: COMP1927 or COMP2521 or MTRN3500||School of Computer Science and Engineering
+COMP9447|Security Engineering Workshop|3|Prerequisite: COMP6441 or COMP6841 or COMP3441||School of Computer Science and Engineering
+COMP9491|Applied Artificial Intelligence||Two prerequisite conditions: 1. Students have taken: 6 UOC from the following: COMP3411; and 12 UOC from the following: COMP9444/COMP9417/COMP9517/COMP4418 2. Students must have a WAM of 70 or higher||School of Computer Science and Engineering
+COMP9517|Computer Vision|123|Prerequisite: COMP2521 or COMP1927||School of Computer Science and Engineering
+COMP9727|Recommender Systems|2|Prerequisite: COMP1927 or COMP2020 or COMP2521||School of Computer Science and Engineering
+COMP9814|Extended Artificial Intelligence||Prerequisite: COMP9024.||School of Computer Science and Engineering
+CVEN1701|Climate Change and Environmental Sustainability|3|||School of Civil and Environmental Engineering
+CVEN2002|Civil and Environmental Engineering Computations|2|Prerequisite: MATH1231 OR DPST1014 OR MATH1241||School of Civil and Environmental Engineering
+CVEN2101|Engineering Construction|2|||School of Civil and Environmental Engineering
+CVEN2303|Structural Analysis and Modelling|23|Prerequisites: (ENGG1300 AND ENGG2400) OR (CVEN1300 AND CVEN2301)||School of Civil and Environmental Engineering
+CVEN2401|Sustainable Transport and Highway Engineering||||School of Civil and Environmental Engineering
+CVEN2402|Transport Engineering and Environmental Sustainability||||School of Civil and Environmental Engineering
+CVEN2701|Water and Atmospheric Chemistry|2|Prerequisite: CHEM1011 or CHEM1031 or CHEM1811||School of Civil and Environmental Engineering
+CVEN3101|Engineering Operations and Control|3|||School of Civil and Environmental Engineering
+CVEN3202|Soil Mechanics|3|||School of Civil and Environmental Engineering
+CVEN3203|Applied Geotechnics and Engineering Geology|1|Prerequisite:CVEN2201 or CVEN3202||School of Civil and Environmental Engineering
+CVEN3303|Steel Structures|1|Prerequisites: ENGG1300, ENGG2400 and CVEN2303||School of Civil and Environmental Engineering
+CVEN3304|Concrete Structures|2|Prerequisites: ENGG1300, ENGG2400 and CVEN2303||School of Civil and Environmental Engineering
+CVEN3401|Transport and Highway Engineering|2|||School of Civil and Environmental Engineering
+CVEN3402|Transport Engineering and Environmental Sustainability|2|||School of Civil and Environmental Engineering
+CVEN3501|Water Resources Engineering|1|||School of Civil and Environmental Engineering
+CVEN3502|Water and Wastewater Engineering|2|Prerequisite: ENGG2500 OR CVEN2501||School of Civil and Environmental Engineering
+CVEN3701|Environmental Frameworks, Law and Economics|1|||School of Civil and Environmental Engineering
+CVEN3702|Waste Management|3|||School of Civil and Environmental Engineering
+CVEN4032|Higher Honours Thesis A|3|Prerequisite: Completion of 132 UOC and a minimum WAM of 80|12|School of Civil and Environmental Engineering
+CVEN4033|Higher Honours Thesis B||Prerequisite: CVEN4032|12|School of Civil and Environmental Engineering
+CVEN4040|Research Thesis A|3|Prerequisite: Completion of 132 UOC and a minimum WAM of 70||School of Civil and Environmental Engineering
+CVEN4041|Research Thesis B||Prerequisite: CVEN4040||School of Civil and Environmental Engineering
+CVEN4050|Thesis A|1|Prerequisite: 120 UOCs needed to enrol into this course and BE Hons Programs only||School of Civil and Environmental Engineering
+CVEN4051|Thesis B|2|Prerequisite CVEN4050||School of Civil and Environmental Engineering
+CVEN4102|Operations and Projects|1|Prerequisite: CVEN3101.||School of Civil and Environmental Engineering
+CVEN4103|Engineering Contracts|S|Prerequisite: CVEN3101||School of Civil and Environmental Engineering
+CVEN4104|Sustainability in Construction|3|Prerequisite: CVEN3101.||School of Civil and Environmental Engineering
+CVEN4106|Construction Practicum|3|Prerequisite: CVEN2101 & CVEN3101||School of Civil and Environmental Engineering
+CVEN4201|Rock and Slope Engineering|1|Prerequisite/s: CVEN2201 OR CVEN3202 & CVEN3201 OR CVEN3203||School of Civil and Environmental Engineering
+CVEN4202|Advanced Topics in Geotechnical Engineering|3|Prerequisite/s: CVEN2201 OR CVEN3202 & CVEN3201 OR CVEN3203||School of Civil and Environmental Engineering
+CVEN4204|Ground Improvement and Monitoring Techniques|3|Prerequisite/s: CVEN2201 OR CVEN3202 & CVEN3201 OR CVEN3203||School of Civil and Environmental Engineering
+CVEN4206|Imaging the Earth and Beyond|2|Prerequisites: Completion of 96 UOC||School of Civil and Environmental Engineering
+CVEN4207|Geosystems for Energy and Climate||Prerequisite: CVEN3202||School of Civil and Environmental Engineering
+CVEN4301|Advanced Concrete Structures|1|Prerequisite/s: CVEN3301 OR CVEN2303 AND CVEN3302 OR CVEN3304.||School of Civil and Environmental Engineering
+CVEN4308|Structural Dynamics|3|Prerequisites: CVEN3301 OR CVEN2303 and CVEN2002 (or equivalent).||School of Civil and Environmental Engineering
+CVEN4309|Timber Structures|3|Prerequisite: CVEN2303 and ENGG2400||School of Civil and Environmental Engineering
+CVEN4402|Transport Networks|2|Prerequisite: CVEN2401 or CVEN3401 or CVEN2402 or CVEN3402||School of Civil and Environmental Engineering
+CVEN4404|Traffic Engineering|1|Prerequisite: CVEN2401 or CVEN3401 or CVEN2402 or CVEN3402||School of Civil and Environmental Engineering
+CVEN4405|Human Factors in Engineering|3|||School of Civil and Environmental Engineering
+CVEN4503|Groundwater Resource Investigation|1|Prerequisite: CVEN3501||School of Civil and Environmental Engineering
+CVEN4504|Wastewater Technology and Industrial Application|3|Prerequisite: CVEN3502||School of Civil and Environmental Engineering
+CVEN4507|Resilient Flood Design|2|Prerequisites: CVEN2501, CVEN3501, CVEN3502||School of Civil and Environmental Engineering
+CVEN4701|Planning Sustainable Infrastructure|23|Prerequisite: Completion of 126 UOC and 3rd year core||School of Civil and Environmental Engineering
+CVEN4703|Advanced Water Quality Principles||Prerequisite: CVEN3502||School of Civil and Environmental Engineering
+CVEN4705|Environmental Sustainability - Methods, Tools, Management|1|Exclusion: CVEN9888||School of Civil and Environmental Engineering
+CVEN4706|Air Quality and Pollution|2|||School of Civil and Environmental Engineering
+CVEN4800|Satellite Remote Sensing and Applications||||School of Civil and Environmental Engineering
+CVEN4801|Intelligent Systems in Civil and Environmental Engineering|3|Prerequisite: Completion of 48 UOC and CVEN2002||School of Civil and Environmental Engineering
+CVEN4951|Research Thesis A|12|Prerequisite: completion of 126 UOC and 70WAM and completion of 3rd year core|4|School of Civil and Environmental Engineering
+CVEN4952|Research Thesis B|123|Pre-req: CVEN4951|4|School of Civil and Environmental Engineering
+CVEN4953|Research Thesis C|123|Pre-req: CVEN4952|4|School of Civil and Environmental Engineering
+CVEN4961|Higher Honours Research Thesis A|12|Pre: 132 UOC and Minimum WAM of 80||School of Civil and Environmental Engineering
+CVEN4962|Higher Honours Research Thesis B|123|Prerequisite: CVEN4961||School of Civil and Environmental Engineering
+CVEN4963|Higher Honours Research Thesis C|123|successful completion of CVEN4962|12|School of Civil and Environmental Engineering
+CVEN9405|Transport Planning Practice|3|Prerequisite: CVEN2401 or CVEN3401 or CVEN2402 or CVEN3402||School of Civil and Environmental Engineering
+CVEN9415|Transport Operations|2|Prerequisite: CVEN2401 or CVEN3401 or CVEN2402 or CVEN3402||School of Civil and Environmental Engineering
+CVEN9612|Catchment and Water Resources Modelling|3|Prerequisite: CVEN3501||School of Civil and Environmental Engineering
+CVEN9620|Rivers, Estuaries and Wetlands|3|Prerequisite: CVEN3502||School of Civil and Environmental Engineering
+CVEN9640|Coastal Engineering|1|Prerequisite: ENGG2500||School of Civil and Environmental Engineering
+CVEN9806|Prestressed Concrete Design||Prerequisite: CVEN3304||School of Civil and Environmental Engineering
+CVEN9809|Reinforced Concrete Design|1|Prerequisite: CVEN3304||School of Civil and Environmental Engineering
+CVEN9818|Bridge Engineering|3|Prerequisite: CVEN2303 and CVEN3303 and CVEN3304||School of Civil and Environmental Engineering
+CVEN9820|Computational Structural Mechanics|1|Prerequisite: CVEN2303 and CVEN2002||School of Civil and Environmental Engineering
+CVEN9822|Steel and Composite Structures|1|Prerequisite: CVEN2303, CVEN3303 and CVEN3304||School of Civil and Environmental Engineering
+CVEN9824|Advanced Materials Technology|2|Prerequisite: MATS1101 and ENGG2400||School of Civil and Environmental Engineering
+CVEN9826|Advanced Mechanics of Structures and Materials|2|Prerequisite: ENGG2400 and MATH2018 and minimum 75 WAM||School of Civil and Environmental Engineering
+CVEN9840|Structural Health Monitoring Fundamentals and Practices|3|Prerequisite: CVEN2303 and CVEN2002||School of Civil and Environmental Engineering
+CVEN9881|Hazardous Waste Management|2|||School of Civil and Environmental Engineering
+CVEN9884|Environmental Chemical and Microbial Processes||Exclusion: BIOS1301||School of Civil and Environmental Engineering
+DESN1000|Introduction to Engineering Design and Innovation|13|||Faculty of Engineering
+DESN2000|Engineering Design and Professional Practice|23|Please refer to the course overview section for information on prerequisite requirements. Prerequisite Conditions: Students must meet the prerequisites according to their Engineering specialisation: • School of Biomedical Engineering: (DESN1000 or DPST1071) and BIOM1500 and enrolled in BIOMMH. • School of Chemical Engineering: (DESN1000 or DPST1071) and CEIC2000 and (CHEM1821 or CHEM1021 or CHEM1041) and enrolled in (CEICAH or CEICDH). • School of Civil and Environmental Engineering: (DESN1000 or DPST1071) and enrolled in (CVENAH or CVENBH or GMATDH). • School of Computer Science and Engineering: [COMP1521 and (DESN1000 or DPST1071) and enrolled in COMPBH], or [COMP2521 and (DESN1000 or DPST1071) and enrolled in (SENGAH or BINFAH)]. • School of Electrical Engineering and Telecommunications: (DESN1000 or DPST1071) and ELEC2141 and (COMP1511 or COMP1521) and enrolled in (ELECAH or ELECCH or TELEAH). • School of Mechanical and Manufacturing Engineering: (DESN1000 or DPST1071) and MMAN1130 and enrolled in (AEROAH or MECHAH or MANFBH or MTRNAH or MTRNBH or ENGGFH). • School of Minerals and Energy Resources Engineering: [(DESN1000 or DPST1071) and enrolled in (MINEAH or MEREAH)], or [CEIC2001 and (DESN1000 or DPST1071) and enrolled in PETRAH]. • School of Photovoltaic and Renewable Energy Engineering: (DESN1000 or DPST1071) and SOLA2051 and enrolled in (SOLAAH or SOLABH).||Faculty of Engineering
+ELEC1111|Electrical Circuit Fundamentals|S123|||School of Electrical Engineering & Telecommunications
+ELEC2117|Electrical Systems Design|3|Prerequisite:(ELEC1111 OR DPST1081 OR ELEC1112) AND (ELEC2141 OR ELEC1041) AND (COMP1511 OR DPST1091 OR COMP1911 OR COMP1917)||School of Electrical Engineering & Telecommunications
+ELEC2133|Analogue Electronics|2|Prerequisite: ELEC2134||School of Electrical Engineering & Telecommunications
+ELEC2134|Circuits and Signals|13|Co-Requisite: ELEC1111 OR DPST1081 OR ELEC1112||School of Electrical Engineering & Telecommunications
+ELEC2141|Digital Circuit Design|1|Co-requisite: ELEC1111 OR DPST1081 OR ELEC1112||School of Electrical Engineering & Telecommunications
+ELEC2911|Power Engineering for Renewable Energy|3|Prerequisite: ELEC1111 and completion of 48 UOC||School of Electrical Engineering & Telecommunications
+ELEC3104|Digital Signal Processing|3|Prerequisite: ELEC2134||School of Electrical Engineering & Telecommunications
+ELEC3105|Electrical Energy|2|Prerequisite/s: ELEC2134 and ELEC3115||School of Electrical Engineering & Telecommunications
+ELEC3106|Electronics|1|Prerequisite/s: ELEC2133 and ELEC2141||School of Electrical Engineering & Telecommunications
+ELEC3111|Distributed Energy Generation|3|Prerequisite: ELEC2134||School of Electrical Engineering & Telecommunications
+ELEC3114|Control Systems|2|Prerequisite: ELEC2134 and MATH2099||School of Electrical Engineering & Telecommunications
+ELEC3115|Electromagnetic Engineering|1|Pre-requisite: (MATH2069 or MATH2018 or MATH2019) and (PHYS1231 or PHYS1221 or DPST1022 or DPST1024)||School of Electrical Engineering & Telecommunications
+ELEC3117|Electrical Engineering Design|2|Prerequisite: ELEC2133||School of Electrical Engineering & Telecommunications
+ELEC3145|Real Time Instrumentation||Pre-req:(comp1911 or comp1917) and (elec2141 or mtrn3200 or comp3222)||School of Electrical Engineering & Telecommunications
+ELEC3705|Fundamentals of Quantum Engineering|3|Prerequisite: MATH2099 and (PHYS1231 or DPST1024 or PHYS1221)||School of Electrical Engineering & Telecommunications
+ELEC4120|Thesis A||Prerequisite: ELEC3117 and 120 units of credit||School of Electrical Engineering & Telecommunications
+ELEC4121|Thesis B||Prerequisite: ELEC4120||School of Electrical Engineering & Telecommunications
+ELEC4122|Strategic Leadership and Ethics|1|Prerequisite: Completion of 120 UOC||School of Electrical Engineering & Telecommunications
+ELEC4123|Electrical Design Proficiency|13|||School of Electrical Engineering & Telecommunications
+ELEC4445|Entrepreneurial Engineering|3|Prerequisite: 132 units of credit.||School of Electrical Engineering & Telecommunications
+ELEC4601|Digital and Embedded Systems Design|1|Prereq: ELEC3106||School of Electrical Engineering & Telecommunications
+ELEC4602|Microelectronic Design and Technology|3|Prereq: ELEC3106||School of Electrical Engineering & Telecommunications
+ELEC4603|Solid State Electronics|2|Prereq: ELEC2133||School of Electrical Engineering & Telecommunications
+ELEC4604|RF Circuit Design - Theory and Applications|1|Prereq: ELEC3106 and ELEC3115||School of Electrical Engineering & Telecommunications
+ELEC4605|Quantum Devices and Computers|3|Pre-Requisite: Elec3705||School of Electrical Engineering & Telecommunications
+ELEC4611|Power System Equipment|1|Prereq: ELEC3105||School of Electrical Engineering & Telecommunications
+ELEC4612|Power System Analysis|3|Prereq: ELEC3105||School of Electrical Engineering & Telecommunications
+ELEC4613|Electrical Drive Systems|2|Prereq: ELEC3105||School of Electrical Engineering & Telecommunications
+ELEC4614|Power Electronics|1|Prereq: ELEC2133||School of Electrical Engineering & Telecommunications
+ELEC4617|Power System Protection|2|Pre-Requisite: ELEC3105||School of Electrical Engineering & Telecommunications
+ELEC4621|Advanced Digital Signal Processing|1|Prereq: ELEC3104||School of Electrical Engineering & Telecommunications
+ELEC4622|Multimedia Signal Processing|2|Prerequisite: ELEC3104||School of Electrical Engineering & Telecommunications
+ELEC4631|Continuous - Time Control System Design|2|Prereq: ELEC3114||School of Electrical Engineering & Telecommunications
+ELEC4632|Computer Control Systems|3|Prereq: ELEC3114||School of Electrical Engineering & Telecommunications
+ELEC4633|Real-Time Engineering|1|Prereq: ELEC3114 or ELEC3145||School of Electrical Engineering & Telecommunications
+ELEC4951|Research Thesis A|12|Prerequisite: Completion of 126 UOC and completion of 3rd year core|4|School of Electrical Engineering & Telecommunications
+ELEC4952|Research Thesis B|123|Prerequisite: Completion of Research Thesis A (4951)|4|School of Electrical Engineering & Telecommunications
+ELEC4953|Research Thesis C|123|Prerequisite: Completion of Research Thesis B (4952)|4|School of Electrical Engineering & Telecommunications
+ELEC9451|Masters Project A|12|Prerequisite: 48 UOC|4|School of Electrical Engineering & Telecommunications
+ELEC9452|Masters Project B|123|Prerequisite: Masters Project A (9451)|4|School of Electrical Engineering & Telecommunications
+ELEC9453|Masters Project C|123|Prerequisite: Masters Project B (9452)|4|School of Electrical Engineering & Telecommunications
+ELEC9701|Mixed Signal Microelectronic Design|3|||School of Electrical Engineering & Telecommunications
+ELEC9702|Radio Frequency Integrated Circuit Design||||School of Electrical Engineering & Telecommunications
+ELEC9703|Microsystems Design and Technology|1|||School of Electrical Engineering & Telecommunications
+ELEC9704|VLSI Technology||||School of Electrical Engineering & Telecommunications
+ELEC9711|Power Electronics for Renewable and Distributed Generation|3|||School of Electrical Engineering & Telecommunications
+ELEC9712|High Voltage Systems|3|||School of Electrical Engineering & Telecommunications
+ELEC9713|Industrial and Commercial Power Systems|1|||School of Electrical Engineering & Telecommunications
+ELEC9714|Electricity Industry Planning and Economics|2|||School of Electrical Engineering & Telecommunications
+ELEC9715|Electricity Industry Operation and Control|1|||School of Electrical Engineering & Telecommunications
+ELEC9716|Electrical Safety||||School of Electrical Engineering & Telecommunications
+ELEC9719|Real-Time Digital Simulations|1|||School of Electrical Engineering & Telecommunications
+ELEC9721|Digital Signal Processing Theory and Applications|2|||School of Electrical Engineering & Telecommunications
+ELEC9722|Digital Image Processing||||School of Electrical Engineering & Telecommunications
+ELEC9723|Speech Processing||||School of Electrical Engineering & Telecommunications
+ELEC9725|Satellite Navigation: Systems, Signals & Receivers|1|||School of Electrical Engineering & Telecommunications
+ELEC9731|Robust and Linear Control Systems|1|||School of Electrical Engineering & Telecommunications
+ELEC9732|Analysis and Design of Non-linear Control|3|||School of Electrical Engineering & Telecommunications
+ELEC9741|Electrical Engineering Data Science|2|Prerequisite: ELEC3104 and ELEC3114||School of Electrical Engineering & Telecommunications
+ELEC9781|Special Topics in Electrical Engineering 1|123|||School of Electrical Engineering & Telecommunications
+ELEC9782|Special Topics in Electrical Engineering 2|123|||School of Electrical Engineering & Telecommunications
+ENGG0360|Communicating in Engineering|2|||Faculty of Engineering
+ENGG1100|Grand Challenges for Engineering||||Faculty of Engineering
+ENGG1200|Undergraduate Special Projects|S123|||Faculty of Engineering
+ENGG1300|Engineering Mechanics|S23|Prerequisite: (MATH1131 OR DPST1013 OR MATH1141) AND (PHYS1121 OR PHYS1131 OR PHYS1141 OR DPST1021 OR DPST1023)||School of Mechanical and Manufacturing Engineering
+ENGG1400|Infrastructure Systems Engineering||||School of Civil and Environmental Engineering
+ENGG1811|Computing for Engineers|123|Prerequisite: Enrolment in a non-CSE major (no BINF, COMP, or SENG)||School of Computer Science and Engineering
+ENGG2400|Mechanics of Solids 1|12|Prerequisite: ENGG1300 OR DPST1072 OR CVEN1300 OR MMAN1300||Faculty of Engineering
+ENGG2500|Fluid Mechanics for Engineers|13|Prerequisite: (MATH1131 OR DPST1013 OR MATH1141) AND (PHYS1121 OR PHYS1131 OR PHYS1141 OR DPST1021 OR DPST1023)||Faculty of Engineering
+ENGG2600|Engineering Vertically Integrated Project|123|Please refer to the course overview section for information on prerequisite requirements. Prerequisite conditions: UNSW Engineering students: (Successful completion of DESN1000 or enrolled in a Food Science or Computer Science plan) AND successful completion of at least 42 UOC AND enrolled in a program offered by the Faculty of Engineering. UNSW Medicine students (program 3805 or 3856) must have demonstrated adequate performance with teamwork in every course during their first year to be eligible to participate in Vertically Integrated Courses: ENGG2600, ENGG3600, ENGG4600. Medicine students must also be eligible to overload during year 3 based on the general education requirements for BSc (Med) Hons. Students from other UNSW Faculties may apply to join the ChallENG program as a General Education elective. Students should ensure their program requires a General Education elective prior to application. Note: WAM will be considered in all student applications for enrolment in this course.|2|Faculty of Engineering||6
+ENGG2997|Engineering Work Integrated Learning|23|Successful completion of at least 72 UOC in program Enrolled in a Faculty of Engineering program that does not require Industrial Training - 3061, 3778, 3781, 3782, 3783, 3784, 3786, 3788, 3789, 3791, 3673, 3674, 3738, 3787, 3792, 3779.||Faculty of Engineering
+ENGG3001|Fundamentals of Humanitarian Engineering|2|Prerequisite: Completion of 96 UOC||School of Civil and Environmental Engineering
+ENGG3600|Engineering Vertically Integrated Project|S123|Please refer to the course overview section for information on prerequisite requirements. Prerequisite conditions: UNSW Engineering students prerequisites: (Successful completion of DESN1000 or enrolled in a Food Science or Computer Science plan) AND successful completion of at least 72 UOC AND enrolled in a program offered by the Faculty of Engineering. UNSW Medicine students (program 3805 or 3856) must have demonstrated adequate performance with teamwork in every course during their first year to be eligible to participate in Vertically Integrated Courses: ENGG2600, ENGG3600, ENGG4600. Medicine students must also be eligible to overload during year 3 based on the general education requirements for BSc (Med) Hons. Students from other UNSW Faculties may apply to join the ChallENG program as a General Education elective. Students should ensure their program requires a General Education elective prior to application. Note: WAM will be considered in all student applications for enrolment in this course.|2|Faculty of Engineering||6
+ENGG3741|Introduction to Nuclear Engineering|1|Prerequisite: Completion of 96 UOC||School of Mechanical and Manufacturing Engineering
+ENGG4060|Student Initiated Project||Prerequisite 96 UOC||School of Civil and Environmental Engineering
+ENGG4102|Humanitarian Engineering Project|3|Pre-requisite: ENGG3001||School of Civil and Environmental Engineering
+ENGG4103|International Humanitarian Response|2|Prerequisite: ENGG3001||School of Civil and Environmental Engineering
+ENGG4111|Energy Storage|3|Students should have completed at least 100 UOC||School of Chemical Engineering
+ENGG4600|Engineering Vertically Integrated Project|123|Please refer to the course overview section for information on prerequisite requirements. Prerequisite conditions: UNSW Engineering students prerequisites: (Successful completion of DESN1000 or enrolled in a Food Science or Computer Science plan) AND successful completion of at least 114 UOC AND enrolled in a program offered by the Faculty of Engineering. UNSW Medicine students (program 3805 or 3856) must have demonstrated adequate performance with teamwork in every course during their first year to be eligible to participate in Vertically Integrated Courses: ENGG2600, ENGG3600, ENGG4600. Medicine students must also be eligible to overload during year 3 based on the general education requirements for BSc (Med) Hons. Students from other UNSW Faculties may apply to join the ChallENG program as a General Education elective. Students should ensure their program requires a General Education elective prior to application. Note: WAM will be considered in all student applications for enrolment in this course.|2|Faculty of Engineering||6
+ENGG4841|Systems Engineering Fundamentals||Completion of 102 UOC||School of Mechanical and Manufacturing Engineering
+ENGG4902|Engineering Co-op IT 2A|123||12|Faculty of Engineering
+ENGG4903|Engineering Co-op IT 2B|23|||Faculty of Engineering
+ENGG4904|Engineering Co-op IT 3A|23|||Faculty of Engineering
+ENGG4905|Engineering Co-op IT 3B|13||12|Faculty of Engineering
+ENGG4908|Co-op Internship|123|||Faculty of Engineering
+ENGG4909|Engineering Co-op IT 1|3||12|Faculty of Engineering
+ENGG4999|Engineering Professional Practice|123||0|Faculty of Engineering
+ENGG9741|Introduction to Nuclear Engineering|1|||School of Mechanical and Manufacturing Engineering
+ENGG9742|Reactor Physics for Engineers|2|Prerequisite: ENGG3741||School of Mechanical and Manufacturing Engineering
+ENGG9743|Nuclear Fuel Cycle|2|Prerequisite: ENGG3741 or ENGG9741 or YENG9741||School of Mechanical and Manufacturing Engineering
+ENGG9744|Nuclear Safety, Security and Safeguards|3|Prerequisite: ENGG3741||School of Mechanical and Manufacturing Engineering
+FOOD1120|Food Science, Society and Sustainability|2|||School of Chemical Engineering
+FOOD1130|Sustainable Food Product Manufacturing|3|||School of Chemical Engineering
+FOOD2320|Food Microbiology|3|||School of Chemical Engineering
+FOOD3010|Food Products and Ingredients Technology|1|Prerequisite: CHEM1821 or CHEM1021 or DPST1032 or CHEM1041 Corequisite: CEIC2001 or CHEM2921||School of Chemical Engineering
+FOOD3020|Food Properties and Functions Laboratory|12|Prerequisites: FOOD1120 Corequisite: CHEM2921 AND FOOD3010||School of Chemical Engineering
+FOOD3030|Food Safety and Quality Assurance|2|Prerequisites: FOOD2320, FOOD3010||School of Chemical Engineering
+FOOD3060|Food Processing Principles|2|Prerequisites: (PHYS1111 or PHYS1121 or PHYS1131) AND (MATH1031 or MATH1131 or MATH1141)||School of Chemical Engineering
+FOOD3220|Nutrition|1|Prerequisite: BIOC2181 or BIOC2101||School of Chemical Engineering
+FOOD3801|Unit Operations in Food Processing|3|Prerequisite: FOOD3060 OR (CEIC2001 AND CEIC2002)||School of Chemical Engineering
+FOOD4104|Food and Health Security|2|Prerequisites: FOOD1120 and FOOD3220||School of Chemical Engineering
+FOOD4110|Advanced Food Chemistry|3|Prerequisite: CHEM2921||School of Chemical Engineering
+FOOD4403|Advanced Nutrition|2|Prerequisite: FOOD3220||School of Chemical Engineering
+FOOD4450|Industry Applications of Food Processing Unit Operations|2|Prerequisite: FOOD3060 OR (CEIC2001 AND CEIC2002)||School of Chemical Engineering
+FOOD8010|Food Products and Ingredients Technology|1|||School of Chemical Engineering
+FOOD8020|Food Properties and Functions Laboratory|12|||School of Chemical Engineering
+FOOD9102|Sensory Analysis of Foods|3|||School of Chemical Engineering
+GENE1001|Imaging Planetary-Mass Objects|3|||School of Civil and Environmental Engineering
+GENE1500|Creative Entrepreneurship|123|||Faculty of Engineering
+GMAT1110|Surveying and Geospatial Engineering|2|||School of Civil and Environmental Engineering
+GMAT2120|Surveying and Geospatial Technology|3|Pre-requisite: GMAT2500 AND GMAT2700||School of Civil and Environmental Engineering
+GMAT2500|Surveying Computations A|1|Prerequisites: GMAT1110||School of Civil and Environmental Engineering
+GMAT2550|Surveying Computations B|3|Prerequisite: GMAT2500 and (MATH1231 or MATH1241 or DPST1014)||School of Civil and Environmental Engineering
+GMAT2700|Foundations of Geodesy & Geospatial Ref Frames|2|Prerequisites: GMAT1110||School of Civil and Environmental Engineering
+GMAT3100|Surveying Applications and Design|1|Pre: GMAT2120 AND GMAT2550||School of Civil and Environmental Engineering
+GMAT3150|Surveying Field Projects|1|Pre: GMAT2500 AND GMAT2550||School of Civil and Environmental Engineering
+GMAT3220|Geospatial Information Systems|1|Prerequisite: GMAT1110||School of Civil and Environmental Engineering
+GMAT3420|Cadastral Surveying and Land Law|3|Pre: GMAT2500||School of Civil and Environmental Engineering
+GMAT3500|Remote Sensing and Photogrammetry|3|||School of Civil and Environmental Engineering
+GMAT3700|Geodetic Positioning and Applications|2|Pre:GMAT2700 AND GMAT2550||School of Civil and Environmental Engineering
+GMAT4060|Thesis A||Prerequisite: GMAT3100, GMAT3500, GMAT3700||School of Civil and Environmental Engineering
+GMAT4061|Thesis B||GMAT4060 Thesis A||School of Civil and Environmental Engineering
+GMAT4150|Field Projects 2|3|Prerequisite: GMAT3150||School of Civil and Environmental Engineering
+GMAT4220|Geospatial Information Science|2|Pre:GMAT3220||School of Civil and Environmental Engineering
+GMAT4400|Land Management Project|1|Pre: GMAT2500||School of Civil and Environmental Engineering
+GMAT9600|Principles of Remote Sensing|3|||School of Civil and Environmental Engineering
+GMAT9606|Microwave Remote Sensing||||School of Civil and Environmental Engineering
+GSOE9141|Smart Grids and Distribution Networks||||School of Electrical Engineering & Telecommunications
+GSOE9210|Engineering Decision Structures|3|||School of Computer Science and Engineering
+GSOE9445|Entrepreneurial Engineering|3|||School of Electrical Engineering & Telecommunications
+GSOE9712|Engineering Statistics and Experiment Design|1|||School of Mechanical and Manufacturing Engineering
+GSOE9758|Network Systems Architecture|1|||School of Electrical Engineering & Telecommunications
+GSOE9820|Engineering Project Management|13|||Faculty of Engineering
+GSOE9830|Economic Decision Analysis in Engineering|2|||School of Mechanical and Manufacturing Engineering
+MANF3510|Process Technology and Automation|2|Prerequisite: MMAN1130 or MMAN2130||School of Mechanical and Manufacturing Engineering
+MANF4100|Design and Analysis of Product-Process Systems|1|Prerequisite: (DESN1000 OR DPST1071) AND (MMAN1130 OR MMAN2130)||School of Mechanical and Manufacturing Engineering
+MANF4150|Concurrent Engineering of Smart Product and Manufacturing Systems in Industry 4.0|1|||School of Mechanical and Manufacturing Engineering
+MANF4430|Reliability and Maintenance Engineering|1|Prerequisite MATH2089||School of Mechanical and Manufacturing Engineering
+MANF4611|Process Modelling and Simulation|2|Prerequisite: MATH2089||School of Mechanical and Manufacturing Engineering
+MANF6860|Strategic Manufacturing Management|1|||School of Mechanical and Manufacturing Engineering
+MANF9400|Industrial Management||||School of Mechanical and Manufacturing Engineering
+MANF9420|Operations and Supply Chain Management in Engineering||None||School of Mechanical and Manufacturing Engineering
+MANF9472|Production Planning and Control|2|||School of Mechanical and Manufacturing Engineering
+MANF9550|Robotic 3D Printing||Successful completion of 96 UOC and minimum WAM 65%||School of Mechanical and Manufacturing Engineering
+MECH3110|Mechanical Design 1|1|Prerequisite: (MMAN2400 or ENGG2400) and (MMAN2100 or DESN2000)||School of Mechanical and Manufacturing Engineering
+MECH3610|Advanced Thermofluids|2|Prerequisite: (ENGG2500 OR MMAN2600) AND MMAN2700||School of Mechanical and Manufacturing Engineering
+MECH4100|Mechanical Design 2|2|Prerequisite: MECH3110||School of Mechanical and Manufacturing Engineering
+MECH4305|Fundamental and Advanced Vibration Analysis|3|Prerequisite: (MATH2019 OR MATH2018) AND (MMAN3300 or MMAN2300)||School of Mechanical and Manufacturing Engineering
+MECH4320|Engineering Mechanics 3||Prerequisite: (MATH2019 OR MATH2018) AND (MMAN3300 or MMAN2300)||School of Mechanical and Manufacturing Engineering
+MECH4620|Computational Fluid Dynamics|13|Prerequisite: (ENGG2500 OR MMAN2600) AND MMAN2700||School of Mechanical and Manufacturing Engineering
+MECH4770|Fundamentals and Design of Electrochemical Energy Storage Systems|2|||School of Mechanical and Manufacturing Engineering
+MECH4880|Refrigeration and Air Conditioning 1|3|Prerequisite: (ENGG2500 OR MMAN2600) AND MMAN2700||School of Mechanical and Manufacturing Engineering
+MECH4900|Mechanics of Fracture and Fatigue|2|Prerequisite: MECH3400 or MMAN3400 or AERO3410||School of Mechanical and Manufacturing Engineering
+MECH9325|Fundamentals of Acoustics & Noise|12|||School of Mechanical and Manufacturing Engineering
+MECH9420|Composite Materials and Mechanics|1|Prerequisite: ENGG2400 OR MMAN2400 OR CVEN2301||School of Mechanical and Manufacturing Engineering
+MECH9650|Applied Bio and Microfluidics|3|Completion of 138 UOC and a WAM of >=65||School of Mechanical and Manufacturing Engineering
+MECH9720|Solar Thermal Energy Design|2|Prerequisite: Completion of 96 UOC||School of Mechanical and Manufacturing Engineering
+MECH9761|Automobile Engine Technology|3|||School of Mechanical and Manufacturing Engineering
+MERE1001|Introduction to Carbon Capture Utilisation and Storage|2|||School of Minerals & Energy Resources Engineering
+MERE2001|Sedimentary and Energy Resources Geology||||School of Minerals & Energy Resources Engineering
+MERE2002|Energy Resource Geology & Geophysics|2|||School of Minerals & Energy Resources Engineering
+MERE2810|Mineral Resource Geology & Geophysics|2|Prerequsite: GEOS1111 or enrolled in MINEAH||School of Minerals & Energy Resources Engineering
+MERE3001|Formation Evaluation|1|Prerequisite: (PHYS1121 or PHYS1131) and (MERE2810 or MERE2001 or MERE2002)||School of Minerals & Energy Resources Engineering
+MERE3002|Drilling and Completion Engineering|2|Prerequisite: (PHYS1121 or PHYS1131) and (MERE2810 or MERE2001 or MERE2002)||School of Minerals & Energy Resources Engineering
+MERE3003|Reservoir Engineering|2|Prerequisite: (PHYS1121 or PHYS1131) and (MERE2810 or MERE2001 or MERE2002)||School of Minerals & Energy Resources Engineering
+MERE4901|Research Thesis A|3|Prerequisite: Completion of 126 UOC and (MINE3430 or MERE5004 or PTRL3030)||School of Minerals & Energy Resources Engineering
+MERE4902|Research Thesis B||Prerequisite: MERE4901||School of Minerals & Energy Resources Engineering
+MERE4951|Research Thesis A|12|Prerequisite: Completion of 126 UOC and (MINE3430, MERE5004 or PTRL3030)|4|School of Minerals & Energy Resources Engineering
+MERE4952|Research Thesis B|123|Prerequisite: MERE4951|4|School of Minerals & Energy Resources Engineering
+MERE4953|Research Thesis C|123|Pre: MERE4952|4|School of Minerals & Energy Resources Engineering
+MERE5003|Transient Flow Analysis|3|Prerequisite: MERE3003 or PTRL3001||School of Minerals & Energy Resources Engineering
+MERE5004|Reservoir Characterisation and Data Science|3|Prerequisite: MATH2089 and (MERE2810 or MERE2001 or MERE2002)||School of Minerals & Energy Resources Engineering
+MERE5005|Resources Project Economics|2|Prerequisite: Completion of 72 UOC||School of Minerals & Energy Resources Engineering
+MERE5006|Decommissioning and Sustainability|1|Prerequisite: MERE3002 or PTRL3015||School of Minerals & Energy Resources Engineering
+MERE5007|Geostorage Modelling|1|Prerequisite: MERE3003 or PTRL3001||School of Minerals & Energy Resources Engineering
+MERE5008|Geostorage Project|2|Prerequisite: MERE5007||School of Minerals & Energy Resources Engineering
+MERE8810|Data Analytics and Automated Technologies for Minerals and Energy Resources||Prereq: Completion of 48 UoC||School of Minerals & Energy Resources Engineering
+MINE1010|Mineral Resources Engineering|13|||School of Minerals & Energy Resources Engineering
+MINE2820|Minerals Processing|2|Prerequisite: (Completion of 48 UOC and GEOS1111 and enrolment in MINEAH or MINEC1) OR (CEIC3004 and enrolment in CEICAH)||School of Minerals & Energy Resources Engineering
+MINE3220|Resource Estimation|1|Prerequisite: MINE2010 or CVEN3201 or DESN2000||School of Minerals & Energy Resources Engineering
+MINE3230|Mine Planning|2|Prerequisite: MINE3220 and MINE3430||School of Minerals & Energy Resources Engineering
+MINE3310|Mining Geomechanics|1|Prerequisite: ENGG2400 OR CVEN2301 OR MINE2310||School of Minerals & Energy Resources Engineering
+MINE3430|Mining Systems|1|Prerequisite: DESN2000||School of Minerals & Energy Resources Engineering
+MINE3510|Mine Ventilation|3|Prerequisite: ENGG2500 OR MINE2500 OR CVEN2501 OR MATS2005 OR CEIC2001||School of Minerals & Energy Resources Engineering
+MINE3630|Rock Breakage|3|Prerequsite: MINE3430||School of Minerals & Energy Resources Engineering
+MINE3910|Socio-Environmental Aspects of Mining|2|Prerequsite: MINE3430||School of Minerals & Energy Resources Engineering
+MINE4250|Mine Design and Feasibility Project|1|Prerequisite: MINE3230||School of Minerals & Energy Resources Engineering
+MINE4310|Mine Geotechnical Engineering|1|Prerequisite: MINE3310||School of Minerals & Energy Resources Engineering
+MINE4710|Mine Management|2|Prerequsite: MINE3430||School of Minerals & Energy Resources Engineering
+MINE4910|Mining in a Global Environment||Prerequsite: MINE3910||School of Minerals & Energy Resources Engineering
+MINE5040|Mining Methods, Mine Planning and Applied Geomechanics|2|Prerequisite: MINE3310||School of Minerals & Energy Resources Engineering
+MINE5050|Ground Control Principles and Practice in Underground Mining|3|Prerequisite: MINE3310||School of Minerals & Energy Resources Engineering
+MINE5060|Operational Geotechnical Management (Underground Coal Mining)||Prerequisite: MINE3310||School of Minerals & Energy Resources Engineering
+MINE8120|Hazard Identification, Risk and Safety Management in Mining|23|Prerequisite: MINE3430||School of Minerals & Energy Resources Engineering
+MINE8130|Technology Management and Innovation in Mining||Prerequisite: Completion of 96 UOC||School of Minerals & Energy Resources Engineering
+MINE8680|Geotechnical Data Collection and Analysis|2|Prerequisite: MINE3310||School of Minerals & Energy Resources Engineering
+MINE8710|Mine Slope Stability|3|Prerequisite: MINE3310||School of Minerals & Energy Resources Engineering
+MINE8870|Space Resources Engineering||Prerequisite: Completion of 48 UOC||School of Minerals & Energy Resources Engineering
+MINE8930|Uranium Mining Fundamentals|1|Co-requisite: MINE3910||School of Minerals & Energy Resources Engineering
+MINE8940|Mine Slope Monitoring Technologies||Prerequisite: MINE3310||School of Minerals & Energy Resources Engineering
+MINE8950|Sustainable Tailings Management||||School of Minerals & Energy Resources Engineering
+MMAN1130|Design and Manufacturing|23|||School of Mechanical and Manufacturing Engineering
+MMAN2300|Engineering Mechanics 2|23|Exclusion: MECH2300, MECH3300 AND Prerequisite: (CVEN1300 or MINE1300 or MMAN1300 or ENGG1300 or DPST1072) AND (MATH2019 or MATH2018 or (MATH2111 and MATH2221) or (MATH2011 and MATH2121) or (MATH2069 and MATH2121))||School of Mechanical and Manufacturing Engineering
+MMAN2600|Fluid Mechanics||Prerequisite: (MATH1131 or DPST1013 or MATH1141) and (PHYS1121 or PHYS1131 or DPST1023 or PHYS1141)||School of Mechanical and Manufacturing Engineering
+MMAN2700|Thermodynamics|13|Prerequisite: (MATH1131 or DPST1013 or MATH1141) and (PHYS1121 or PHYS1131 or DPST1021 or DPST1023 or PHYS1141)||School of Mechanical and Manufacturing Engineering
+MMAN3000|Professional Practice and Innovation in Engineering|23|||School of Mechanical and Manufacturing Engineering
+MMAN3200|Linear Systems and Control|2|Prerequisite: ELEC1111 and MMAN2300 Exclusion: MECH3211, MTRN3212||School of Mechanical and Manufacturing Engineering
+MMAN3400|Mechanics of Solids 2|1|Prerequisite: (MATH2019 OR MATH2018) AND (ENGG2400 OR MMAN2400)||School of Mechanical and Manufacturing Engineering
+MMAN4010|Thesis A|3|Prerequisite: 132 Units of Credits||School of Mechanical and Manufacturing Engineering
+MMAN4020|Thesis B||Prerequisite: MMAN4010||School of Mechanical and Manufacturing Engineering
+MMAN4200|Additive Manufacturing|2|||School of Mechanical and Manufacturing Engineering
+MMAN4250|Micro/Nanofabrication and Technology|2|Prerequisite: Completion of 120 UOC||School of Mechanical and Manufacturing Engineering
+MMAN4400|Engineering Management|3|Prerequisite: Completion of 96 UOC||School of Mechanical and Manufacturing Engineering
+MMAN4410|Finite Element Methods|23|pre-requisite MMAN2400 or ENGG2400||School of Mechanical and Manufacturing Engineering
+MMAN4951|Thesis A|12|Prerequisite: Completion of 132 UOC|4|School of Mechanical and Manufacturing Engineering
+MMAN4952|Thesis B|123|Prerequisite: MMAN4951|4|School of Mechanical and Manufacturing Engineering
+MMAN4953|Thesis C|123|Prerequisite: MMAN4952|4|School of Mechanical and Manufacturing Engineering
+MMAN9350|Digital and Artificial Intelligence Technologies for Engineering Applications|2|Prerequisite: COMP1511 or COMP1911 or ENGG1811||School of Mechanical and Manufacturing Engineering
+MTRN2500|Computing for Mechatronic Engineers|3|Prerequisite: COMP2521||School of Mechanical and Manufacturing Engineering
+MTRN3020|Modelling and Control of Mechatronic Systems|1|Prerequisite: MTRN3210 or MMAN3200 or ELEC3114||School of Mechanical and Manufacturing Engineering
+MTRN3100|Robot Design|2|Prerequisite: MTRN2500 and ELEC1111 and (MTRN3210 or MMAN3200 or ELEC3114)||School of Mechanical and Manufacturing Engineering
+MTRN3210|Feedback Control Systems|1|Prerequisite: MMAN2300 AND ELEC1111||School of Mechanical and Manufacturing Engineering
+MTRN3500|Computing Applications in Mechatronics Systems|3|Prerequisite: MTRN2500||School of Mechanical and Manufacturing Engineering
+MTRN4010|Advanced Autonomous Systems|1|Prerequisite: MATH2089 and (COMP2521 or MTRN2500) and (MTRN3210 or MMAN3200 or ELEC3114)||School of Mechanical and Manufacturing Engineering
+MTRN4030|Optimisation Methods for Engineering Systems||Prerequisite: MATH2089||School of Mechanical and Manufacturing Engineering
+MTRN4110|Robot Design||Prerequisite: MTRN2500 and ELEC1111 and (MMAN3200 or ELEC3114)||School of Mechanical and Manufacturing Engineering
+MTRN4230|Robotics|2|Prerequisite: COMP1511 and MMAN2300 and (MTRN3210 or MMAN3200 or ELEC3114)||School of Mechanical and Manufacturing Engineering
+MTRN4231|Robotics Project|3|Prerequisite: MTRN4230||School of Mechanical and Manufacturing Engineering
+MTRN4242|Wearable and Flexible Robotics|1|Prerequisite: Completion of 96 UOC||School of Mechanical and Manufacturing Engineering
+MTRN9400|Control of Robotic Systems|3|Prerequisite: MMAN3200 OR MTRN3210 OR ELEC3114 OR ELEC4631||School of Mechanical and Manufacturing Engineering
+PHTN4661|Optical Circuits and Fibres|1|Prereq: ELEC3115||School of Electrical Engineering & Telecommunications
+PHTN4662|Photonic Networks|2|Prerequisite: TELE3113 or ELEC3115||School of Electrical Engineering & Telecommunications
+PTRL2010|Business Practices in the Petroleum Industry||||School of Minerals & Energy Resources Engineering
+PTRL2019|Reservoir Engineering A||Prerequisite: MATH1231 OR DPST1014 OR MATH1241||School of Minerals & Energy Resources Engineering
+PTRL2020|Petrophysics||Prerequisite:PTRL2019||School of Minerals & Energy Resources Engineering
+PTRL3001|Reservoir Engineering B||Prerequisite:PTRL2019||School of Minerals & Energy Resources Engineering
+PTRL3015|Well Drilling Equipment and Operations||||School of Minerals & Energy Resources Engineering
+PTRL3022|Design Project for Petroleum Engineers||Prerequisite:CEIC2001||School of Minerals & Energy Resources Engineering
+PTRL3025|Petroleum Economics||||School of Minerals & Energy Resources Engineering
+PTRL3030|Reservoir Characterisation||||School of Minerals & Energy Resources Engineering
+PTRL3040|Numerical Reservoir Simulation||Prerequisite:PTRL3001||School of Minerals & Energy Resources Engineering
+PTRL3050|Well Pressure Testing||Pre-requisite: PTRL2019||School of Minerals & Energy Resources Engineering
+PTRL4010|Integrated Oil and Gas Field Evaluation A||Pre-requisite: PTRL2114||School of Minerals & Energy Resources Engineering
+PTRL4011|Integrated Oil/Gas Field Evaluation B (Thesis)||Pre-requisite: PTRL3025 AND PTRL4010||School of Minerals & Energy Resources Engineering
+PTRL4012|Enhanced Oil and Gas Recovery||Pre-requisite: PTRL3040||School of Minerals & Energy Resources Engineering
+PTRL4017|Well Technology||Prerequisite: PTRL3015||School of Minerals & Energy Resources Engineering
+PTRL4020|Natural Gas Engineering||Pre-requisite: PTRL2019||School of Minerals & Energy Resources Engineering
+PTRL4021|Petroleum Production Engineering||Prerequisite:PTRL3001||School of Minerals & Energy Resources Engineering
+PTRL4024|Drilling Fluids and Cementing||Prerequisite: MERE2001, PTRL3015||School of Minerals & Energy Resources Engineering
+PTRL5100|Subsurface Geomechanics|1|Prerequisites: ENGG2400||School of Minerals & Energy Resources Engineering
+PTRL5119|Geothermal Engineering|3|||School of Minerals & Energy Resources Engineering
+SENG2021|Requirements and Design Workshop|1|Prerequisite: SENG1031 or COMP1531, and enrolment in a BE or BE(Hons) Software Engineering major.||School of Computer Science and Engineering
+SENG2991|Software Work Placement 1|1|Prerequisite: COMP1511, COMP1531 and COMP2521, and enrolment in the SENGAH Software Engineering specialisation of the 3707 Bachelor of Engineering (Honours) program.||School of Computer Science and Engineering
+SENG3011|Software Engineering Workshop 3|1|Prerequisite: SENG2021||School of Computer Science and Engineering
+SENG3993|Software Work Placement 2|12|Prerequisite: SENG2991, SENG2021, DESN2000, COMP2511 and COMP2041, and enrolment in the SENGAH Software Engineering specialisation of the 3707 Bachelor of Engineering (Honours) program.||School of Computer Science and Engineering
+SENG3994|Software Work Placement 3|23|Prerequisite: SENG2991, (SENG3991or SENG3993) and SENG3001, and enrolment in the SENGAH Software Engineering specialisation of the 3707 Bachelor of Engineering (Honours) program.||School of Computer Science and Engineering
+SOLA1070|Sustainable Energy|2|||School of Photovoltaic and Renewable Engineering
+SOLA2051|Project in Photovoltaics and Renewable Energy|2|||School of Photovoltaic and Renewable Engineering
+SOLA2053|Sustainable and Renewable Energy Technologies||||School of Photovoltaic and Renewable Engineering
+SOLA2060|Introduction to Electronic Devices|1|Prerequisite: ELEC1111||School of Photovoltaic and Renewable Engineering
+SOLA2540|Applied Photovoltaics|13|Prerequisite 48 UOC||School of Photovoltaic and Renewable Engineering
+SOLA3010|Low Energy Buildings and Photovoltaics|2|||School of Photovoltaic and Renewable Engineering
+SOLA3020|Photovoltaic Technology and Manufacturing|2|Prerequisite: SOLA2060 or SOLA3507||School of Photovoltaic and Renewable Engineering
+SOLA3507|Solar Cells|1|Prerequisite SOLA2060 or SOLA2540||School of Photovoltaic and Renewable Engineering
+SOLA4012|Photovoltaic Systems Design|2|Prerequisite: SOLA2540||School of Photovoltaic and Renewable Engineering
+SOLA4237|Consumer Energy Resources Operation and Integration|3|Prerequisite: Completion of 120 UOC||School of Photovoltaic and Renewable Engineering
+SOLA4910|Thesis Part A|3|Prerequisite 96 UOC||School of Photovoltaic and Renewable Engineering
+SOLA4911|Thesis Part B||Prerequisite: SOLA4910||School of Photovoltaic and Renewable Engineering
+SOLA4951|Research Thesis A|123|Prerequisite: Completion of 126 UOC and completion of 3rd year core|4|School of Photovoltaic and Renewable Engineering
+SOLA4952|Research Thesis B|123|Prerequisite: Completion of Research Thesis A (4951)|4|School of Photovoltaic and Renewable Engineering
+SOLA4953|Research Thesis C|123|Prerequisite: Completion of Research Thesis B (4952)|4|School of Photovoltaic and Renewable Engineering
+SOLA5050|Renewable Energy Industry and Policy|1|Prerequisite: Completion of 96 UOC||School of Photovoltaic and Renewable Engineering
+SOLA5051|Life Cycle Assessment|2|||School of Photovoltaic and Renewable Engineering
+SOLA5052|Bioenergy and Renewable Fuels|3|||School of Photovoltaic and Renewable Engineering
+SOLA5053|Wind Energy Converters|1|96 UOC||School of Photovoltaic and Renewable Engineering
+SOLA5056|Sustainable Energy for Developing Countries|3|||School of Photovoltaic and Renewable Engineering
+SOLA5057|Energy Efficiency|2|||School of Photovoltaic and Renewable Engineering
+SOLA5508|High Efficiency Silicon Solar Cells||Prerequisite SOLA2060 or SOLA2540||School of Photovoltaic and Renewable Engineering
+SOLA5509|Fundamentals of Photovoltaic Materials Processing||||School of Photovoltaic and Renewable Engineering
+SOLA9101|Advanced Photovoltaics|1|Prerequisite: SOLA9001||School of Photovoltaic and Renewable Engineering
+SOLA9102|Advanced Solar Cell Characterisation|3|Prerequisite: SOLA9001||School of Photovoltaic and Renewable Engineering
+SOLA9103|Renewable Energy System Modelling & Analysis|2|Prerequisite: SOLA2540 OR SOLA9001||School of Photovoltaic and Renewable Engineering
+SOLA9104|Hybrid Renewable Energy Systems|3|SOLA4012||School of Photovoltaic and Renewable Engineering
+TELE3113|Analogue and Digital Communications|1|Prereq: ELEC2134||School of Electrical Engineering & Telecommunications
+TELE3118|Network Technologies|3|Prerequisite: ELEC2142 OR COMP2121 OR DESN2000||School of Electrical Engineering & Telecommunications
+TELE4641|Network Security and Privacy|3|Prerequisite: TELE3113 or TELE3118 or COMP3331||School of Electrical Engineering & Telecommunications
+TELE4642|Network Performance|2|Prereq: TELE3118||School of Electrical Engineering & Telecommunications
+TELE4651|Wireless Communication Technologies|3|Prereq: TELE3113||School of Electrical Engineering & Telecommunications
+TELE4652|Mobile and Satellite Communications Systems|2|Prerequisite: TELE3113||School of Electrical Engineering & Telecommunications
+TELE4653|Digital Modulation and Coding|1|Prereq: TELE3113||School of Electrical Engineering & Telecommunications
+TELE9752|Network Operations and Control|2|||School of Electrical Engineering & Telecommunications
+TELE9753|Advanced Wireless Communications|1|||School of Electrical Engineering & Telecommunications
+TELE9754|Coding and Information Theory|3|||School of Electrical Engineering & Telecommunications
+TELE9755|Microwave Circuits, Theory and Techniques|3|||School of Electrical Engineering & Telecommunications
+TELE9756|Advanced Networking|3|||School of Electrical Engineering & Telecommunications
+TELE9757|Quantum Communications|1|UG students should have a 65 WAM or higher, or be enrolled in ELECCH major||School of Electrical Engineering & Telecommunications
+TELE9781|Special Topics in Telecommunications 1|123|||School of Electrical Engineering & Telecommunications
+TELE9782|Special Topics in Telecommunications 2|123|||School of Electrical Engineering & Telecommunications
+WENG1000|Programming Fundamentals (Bengaluru)||||School of Computer Science and Engineering|Northern Autumn
+WENG1001|Computer Systems Fundamentals (Bengaluru)||Prerequisite: WENG1000||School of Computer Science and Engineering
+WENG1002|Software Engineering Fundamentals (Bengaluru)||Prerequisite: WENG1000||School of Computer Science and Engineering|Northern Spring
+WENG2000|Software Construction: Techniques and Tools (Bengaluru)||Prerequisite: WENG1000||School of Computer Science and Engineering|Northern Autumn
+WENG2001|Software Design and Architecture (Bengaluru)||Prerequisite: WENG1002 and WENG2002||School of Computer Science and Engineering|Northern Autumn
+WENG2002|Data Structures and Algorithms (Bengaluru)||Prerequisite: WENG1000||School of Computer Science and Engineering|Northern Spring
+WENG3000|Algorithm Design and Analysis (Bengaluru)||Prerequisite: WSCI1000 and WENG2002||School of Computer Science and Engineering|Northern Autumn
+WENG3002|Database Systems (Bengaluru)||Prerequisite: WENG2002||School of Computer Science and Engineering
+WENG3004|Artificial Intelligence (Bengaluru)||Prerequisite: WENG2002||School of Computer Science and Engineering
+WENG3005|Computer Science Project (Bengaluru)||Prerequisite: WENG1002 and WENG2002 and enrolled in a BSc Computer Science major with completion of 102 UOC.||School of Computer Science and Engineering
+WENG3006|Big Data Management (Bengaluru)||Prerequisite: WENG2002 and WENG3002||School of Computer Science and Engineering
+WENG3007|Machine Learning (Bengaluru)||Prerequisite: (WSCI1000 and (WENG1002 or WENG2000)) or WENG2002||School of Computer Science and Engineering
+WENG4000|Professional Issues and Ethics in Information Technology (Bengaluru)||Prerequisite: Completion of 18 UOC of WENG**** courses||School of Computer Science and Engineering
+WENG6000|Web Front-End Programming (Bengaluru)||Prerequisite: WENG1002 and WENG2002||School of Computer Science and Engineering
+WENG6001|Natural Language Processing (Bengaluru)||Prerequisite: WSCI1000 and WENG3004||School of Computer Science and Engineering
+WENG6002|Advanced C++ Programming (Bengaluru)||Prerequisite: WENG2001||School of Computer Science and Engineering
+WENG6003|Security Engineering and Cyber Security (Bengaluru)||Prerequisite: Completion of 30 UOC||School of Computer Science and Engineering
+WENG6004|Neural Networks and Deep Learning (Bengaluru)||Prerequisite: WENG2002||School of Computer Science and Engineering

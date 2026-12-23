@@ -1,0 +1,73 @@
+[ACCTA2] Accounting|Accounting|30
+core|12|Core Courses|ACCT2511 COMM1140|Students completing a Bachelor of Actuarial Studies and completing a minor in Accounting should take COMM1240 instead of COMM1140.
+elective|18|Prescribed Electives|ACCT2522 ACCT2542 ACCT3563 ACCT3583 ACCT3601 ACCT3610 ACCT3625 ACCT3672 ACCT3708 ACCT3861 ACCT3995 TABL2741|Students must complete 18 UOC (3 courses) from the following list.
+
+[COMMG2] Business Sustainability and Social Impact|Business Sustainability and Social Impact|30
+core|24|Core Courses|ACCT2562 ACCT3625 COMM2000 COMM3001
+pick|6|One of the following|COMM1150 COMM1900
+
+[COMMI2] AI in Business and Society|AI in Business and Society|24
+core|18|Core Courses|ARTS2115 INFS2604 LAWJ2000
+pick|6|One of the following|ACTL3142 ACTL4306 COMP3411 DDES1050 COMM3614 INFS3822 MARK3086 MATH3856
+
+[COMMJ2] Business Analytics|Business Analytics|30
+core|24|Compulsory Core|COMM1190 COMM2822 COMM3050 COMM2501|Students in Comm/Actl should complete MATH1151 or MATH1251 instead of COMM1190. All other students should complete COMM1190. Students in the Bachelor of Commerce/Information Systems program should complete INFS1603 instead of COMM1822/COMM2822 to meet major/minor requirements. Students should complete an additional 6 UOC course in the prescribed elective list for the major/minor.
+elective|6 or more|Modelling Electives|ACCT3672 ECON2206 ECON2209 ECON3210 INFS2822 MARK3054 MGMT3730 RISK2002 RISK3003
+
+[ECONA2] Economics|Economics|30
+core|12|Core Courses|ECON1101 ECON1102
+elective|18|Prescribed Electives|ECON2101 ECON2102 ECON2103 ECON2107 ECON2111 ECON2112 ECON2126 ECON3127 ECON2206 ECON2209 ECON3101 ECON3104 ECON3106 ECON3107 ECON3110 ECON3116 ECON3121 ECON3123 ECON3124 ECON3125 ECON3202 ECON3203 ECON3206 ECON3208 ECON3209|Students select 18 UOC of Level 2 or 3 Economics courses. Some courses require additional prerequisites. Courses with no additional prerequisites other than ECON1101 and/or ECON1102 are: ECON2103, ECON2104, ECON2107, ECON2111, ECON2126, ECON2127, ECON2313, ECON2322, ECON3109, ECON3119. Other courses in the list below require additional prerequisites. Please view the course entries in the Undergraduate Handbook or contact the Program Authority for further information.
+
+[ECONF2] Business Economics|Business Economics|30
+core|12|Core Courses|COMM1100 ECON1202|Students in Comm/Actl should take COMM1900 instead of COMM1100. Students in Actl should take ECON1101. All other students should complete COMM1100.
+pick|6|Prescribed Electives List 1|ECON2101 ECON2112 ECON2126 ECON3127 ECON2206
+pick|6|Prescribed Electives List 2|ECON2102 ECON2103 ECON2107 ECON2111 ECON2209
+note|Prescribed Electives List 3, 6 or more UOC: any level 3 course offered by School of Economics.
+
+[ECONO2] Behavioural Economics|Behavioural Economics|30
+pick|6|Flexible Level 1 Core|COMM1100 ECON1101|Note: Students in Economics and Actuarial Studies programs should complete ECON1101
+pick|6|Quantitative Core|ECON1202 MATH1031 MATH1131 MATH1141 MATH1151|Note: Students not in Actuarial Studies, Engineering and Science programs are recommended to complete ECON1202
+pick|6|Level 2 Elective|ECON2101 ECON2112
+elective|12|Level 2 and 3 Electives|ECON2126 ECON2206 ECON3124
+
+[FINSA2] Finance|Finance|30
+core|18|Core Courses|COMM1180 FINS2618 FINS2615
+elective|12 or more|Prescribed Electives|FINS2622 FINS2624 FINS2643 FINS3610 FINS3611 FINS3612 FINS3614 FINS3616 FINS3623 FINS3625 FINS3626 FINS3630 FINS3631 FINS3633 FINS3635 FINS3636 FINS3637 FINS3640 FINS3641 FINS3644 FINS3645 FINS3646 FINS3647 FINS3648 FINS3650 FINS3655 FINS3657 FINS3666|Students must take at least 12UOC of the following courses and may only count ONE Financial Technology course (FINS3645, FINS3646, FINS3647, FINS3648 or FINS3657) towards their minor in Finance.
+
+[FINSR2] Financial Technology|Financial Technology|30
+core|12|Core Courses|COMM1190 FINS2618|Students in Comm/Actl should complete MATH1151 or MATH1251 instead of COMM1190. All other students should complete COMM1190.
+elective|6 to 18|Prescribed Electives List 1|FINS3645 FINS3646 FINS3647 FINS3648 FINS3657
+elective|up to 12|Prescribed Electives List 2|FINS2615 FINS2624 FINS2643 FINS3610 FINS3611 FINS3612 FINS3614 FINS3623 FINS3630 FINS3631 FINS3633 FINS3637 FINS3640 FINS3641 FINS3650 FINS3666
+
+[IBUSA2] International Business|International Business|30
+core|30|Core Courses|COMM1150 MGMT2101 MGMT2102 MGMT3101 MGMT3102|Students in Comm/Econ and Comm/Actl should take COMM1900 instead of COMM1150. Students in Econ and Actl should take ECON1102. All other students should complete COMM1150. Please note: courses completed under the minor do not form of a nominated major.
+
+[INFSA2] Information Systems|Information Systems|30
+core|30|Core Courses|COMM1190 INFS1602 INFS1603 INFS2603 INFS3604|Students in Actuarial degrees should complete MATH1151 or MATH1251 instead of COMM1190. All other students should complete COMM1190. Please note: Courses completed under a minor cannot form part of a nominated major.
+
+[INFSG2] Cybersecurity Management|Cybersecurity Management|30
+core|24|Core Courses|COMM1190 INFS1701 INFS2701 INFS3929
+pick|6|One of the following|COMP6441 COMP6841|Students enrolled in the double-degree program 3784 Bachelor of Commerce/Bachelor of Science (Computer Science) may take either COMP6441 or COMP6841. Please also see information section below for further guidance for 3784 students. In all other cases, students will take COMP6441.
+note|Arrangements for 3584 Commerce / Information Systems Students: Students may choose INFSG2 as their minor for the Bachelor of Commerce component. However, all overlapping courses cannot be applied to both INFSG2 and the Bachelor of Information Systems (BIS) program. INFS1701 and INFS2701 must be counted towards INFSG2, and students must complete two additional level 2/3 Prescribed Information Systems Electives to replace INFS1701 and INFS2701 in the BIS program.
+note|Arrangements for 3784 Commerce / Computer Science Students: For students enrolled in the double-degree program Bachelor of Commerce/Bachelor of Science (Computer Science, non-Security Engineering major), COMP6441/COMP6841 is counted as a Business school course. For students enrolled in the double degree program Bachelor of Commerce/Bachelor of Science (Computer Science- Security Engineering major), COMP6441/COMP6841 must be counted towards the Computer Science - Security Engineering major. Students must instead complete either INFS3922 or INFS3959 to fulfil the 30 UOC INFSG2 minor requirement.
+
+[MARKA2] Marketing|Marketing|30
+core|18|Core Course|COMM1100 MARK2012 MARK2051
+elective|12|Prescribed Electives|MARK2052 MARK2053 MARK2055 MARK2060 MARK2071 MARK2085 MARK3054 MARK3081 MARK3082 MARK3085 MARK3091 MARK3092 MARK3096|At least one of the elective courses must be at level 3 (i.e. MARK3XXX). The minor does not form part of the nominated major.
+
+[MARKD2] Marketing Analytics|Marketing Analytics|30
+elective|18 or more|Core Courses|COMM1190 MARK2012 MARK3054 MARK3086
+elective|12|Prescribed Elective Courses|MARK2052 MARK3082 MARK3085 MARK3087 MARK3088 MARK3089|Students must take 12 UOC from the following courses, or may take the remaining core course as one of the prescribed electives. At least one of the elective courses must be at level 3 (i.e. MARK3XXX). The minor does not form part of the nominated major.
+
+[MGMTH2] Human Resource Management|Human Resource Management|30
+pick|6|Core Course (COMM)|COMM1100 COMM1170 COMM1900
+core|18|Core Courses (MGMT)|MGMT2004 MGMT2718 MGMT3701
+pick|6|Elective Core Course (MGMT)|MGMT3724 MGMT3730
+
+[MGMTJ2] Innovation, Strategy and Entrepreneurship|Innovation, Strategy and Entrepreneurship|30
+core|6|Gateway Core Course|COMM1120
+core|24|Specialisation Core Courses|COMM1040 MGMT2001 MGMT2010 MGMT3001
+
+[TABLC2] Taxation|Taxation|30
+core|18|Core Courses|COMM1150 TABL2710 TABL2751
+elective|12|Prescribed Electives|TABL2741 TABL2756 TABL2793 TABL3033 TABL3755 TABL3757 TABL3766 TABL4722

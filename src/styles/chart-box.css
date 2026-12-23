@@ -1,0 +1,80 @@
+/* The boxes on the chart, and how they look when marked, selected or faded.
+   !important is needed because Mermaid puts its own styles inside each drawing. */
+
+.chart .nodeLabel,
+.chart .label,
+.chart foreignObject {
+  overflow: visible;
+  font-family: var(--font-body) !important;
+}
+
+.chart-box .nodeLabel {
+  color: var(--colour-text) !important;
+}
+
+.chart-box--course {
+  cursor: pointer;
+}
+
+.chart-box--course .nodeLabel p {
+  margin: 0;
+}
+
+.chart-box--course > rect {
+  fill: var(--colour-card) !important;
+  stroke: var(--colour-line) !important;
+  stroke-width: var(--line-card) !important;
+}
+
+.chart-box--list > rect {
+  fill: var(--colour-page) !important;
+  stroke: var(--colour-text) !important;
+  stroke-dasharray: 5 4;
+  stroke-width: var(--line-list-box) !important;
+}
+
+/* There only for a minor. This comes before the marks, so that a marked course shows its mark. The
+   box of choices is heavier, because a thin dashed line would look faint in red. */
+.chart-box--minor > rect {
+  stroke: var(--colour-to-do) !important;
+}
+
+.chart-box--choice > rect {
+  stroke-width: var(--line-strong) !important;
+}
+
+.chart-box--done > rect {
+  stroke: var(--colour-done) !important;
+  stroke-width: var(--line-strong) !important;
+}
+
+.chart-box--now > rect,
+.chart-box--plan > rect {
+  stroke: var(--colour-planned) !important;
+  stroke-width: var(--line-strong) !important;
+}
+
+.chart-box--selected > rect {
+  fill: var(--colour-yellow) !important;
+  stroke: var(--colour-black) !important;
+  stroke-width: var(--line-strong) !important;
+}
+
+.chart-box--selected .course-card,
+.chart-box--selected .course-card__tag--rule {
+  color: var(--colour-black);
+}
+
+.chart-box--course:hover > rect {
+  stroke: var(--colour-text) !important;
+}
+
+/* While a course is selected, only it and the boxes its arrows touch stay bright. */
+.chart--selecting .chart-box:not(.chart-box--lit) {
+  opacity: var(--opacity-faded);
+}
+
+/* Even faded, a chart full of yellow tags would draw the eye away from the lit boxes. */
+.chart--selecting .chart-box:not(.chart-box--lit) .course-card__tag {
+  background: none;
+}

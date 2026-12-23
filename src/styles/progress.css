@@ -1,0 +1,49 @@
+/* The progress bar in the side panel, and the "i" that explains it. */
+
+.progress {
+  margin: var(--space-12) 0 var(--space-16);
+}
+
+.progress__bar {
+  display: flex;
+  height: var(--space-12);
+  overflow: hidden;
+  border-radius: var(--radius-bar);
+  background: var(--colour-remaining);
+}
+
+.progress__completed {
+  background: var(--colour-done);
+}
+
+.progress__planned {
+  background: var(--colour-planned-bar);
+}
+
+.progress__count {
+  display: flex;
+  gap: var(--space-8);
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-8) 0;
+  cursor: pointer;
+  font-size: var(--font-size-15);
+}
+
+.progress__info {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: var(--size-icon);
+  height: var(--size-icon);
+  border: var(--border-thin) solid var(--colour-text);
+  border-radius: var(--radius-pill);
+  font-size: var(--font-size-14);
+  font-weight: var(--font-weight-bold);
+}
+
+.progress__count:hover .progress__info,
+.progress__about[open] .progress__info {
+  background: var(--colour-text);
+  color: var(--colour-page);
+}

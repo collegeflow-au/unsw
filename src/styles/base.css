@@ -1,0 +1,73 @@
+/* The page as a whole, and how buttons and focus look everywhere. */
+
+* {
+  box-sizing: border-box;
+  min-width: 0;
+}
+
+/* !important because a class that sets display would show it again. */
+[hidden] {
+  display: none !important;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  margin: 0;
+  overflow: hidden;
+  background: var(--colour-page);
+  color: var(--colour-text);
+  font: var(--font-size-16) / var(--line-height-body) var(--font-body);
+}
+
+button,
+input {
+  border-radius: var(--radius-none);
+  color: inherit;
+  font: inherit;
+}
+
+button {
+  min-height: var(--size-control);
+  padding: 0 var(--space-12);
+  border: var(--border-thin) solid var(--colour-text);
+  background: var(--colour-page);
+  cursor: pointer;
+}
+
+button:hover {
+  background: var(--colour-text);
+  color: var(--colour-page);
+}
+
+/* The parts of the side panel that unfold show their own sign for it. */
+summary {
+  list-style: none;
+}
+
+summary::-webkit-details-marker {
+  display: none;
+}
+
+:focus-visible {
+  outline: var(--border-strong) solid var(--colour-link);
+  outline-offset: var(--space-2);
+}
+
+.page-main {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) var(--size-side-panel);
+  min-height: 0;
+}
+
+@media (max-width: 820px) {
+  .page-main {
+    position: relative;
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

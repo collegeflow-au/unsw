@@ -1,0 +1,184 @@
+note|degree:3155/3521/3584/3671|Some courses count towards both halves of this degree, so you meet both in less than 192 UOC. Free electives make up the rest.
+swap|degree:3155|3502|COMM1100|COMM1900|You take COMM1900 in place of COMM1100.
+drop|degree:3155|3502|COMM1110 COMM1140 COMM1150 COMM1190|You don’t need COMM1100, COMM1110, COMM1140, COMM1150 or COMM1190. Your actuarial courses cover them.
+swap|degree:3155|ECONF1 ECONO1|ECON1202|MATH1151|MATH1151 counts in place of ECON1202 in your major.
+swap|degree:3521|3502|COMM1100|COMM1900|You take COMM1900 in place of COMM1100 and COMM1150.
+drop|degree:3521|3502|COMM1110 COMM1150|You don’t need COMM1100, COMM1110 or COMM1150. Your Level 1 economics courses cover them.
+drop|degree:3521|3543|COMM1120 COMM1140 COMM1190 COMM1900|Commerce’s first-year courses cover the one business course the economics degree asks for.
+drop|degree:3584|3979|COMM1100 COMM1110 COMM1120 COMM1140 COMM1150 COMM1180 COMM1190|Commerce’s first-year courses cover the business courses the information systems degree asks for.
+note|degree:3584|You need only one work experience course, on either side of the degree.
+swap|degree:3584|COMMJ1|COMM2822|INFS1603|For Business Analytics, take INFS1603 instead of COMM2822, and one more elective from the major.
+drop|degree:3584 INFSG1|3979|INFS1701 INFS2701|INFS1701 and INFS2701 count towards Cybersecurity. Take two more information systems electives at Level 2 or 3 in their place on the information systems side.
+drop|degree:3584 INFSG1|INFSG1|INFS2822 INFS3701|INFS2822 and INFS3701 count towards the information systems side, so they can’t be Cybersecurity electives.
+covers|degree:3529|3502|COMM1110|MATH1041 MATH1231 MATH1241 MATH1251 PSYC1111|You don’t need COMM1110 if your science major has MATH1041, MATH1231, MATH1241, MATH1251 or PSYC1111. Take another Business School elective if you need it to reach 96 UOC of business courses.
+covers|degree:3529|ECONF1 ECONO1|ECON1202|MATH1011 MATH1031 MATH1131 MATH1141 MATH1151|Your science major’s first maths course counts in place of ECON1202. Don’t take ECON1202 as well: take one more elective from the economics major instead.
+covers|degree:3593|3502|COMM1110|MATH1031 MATH1041 MATH1131 MATH1141|You don’t need COMM1110 if your science major has MATH1031, MATH1041, MATH1131 or MATH1141. Take another Business School elective if you need it to reach 96 UOC of business courses.
+note|degree:3529/3593|SCIF3000 can be your final-year synthesis course, and your work experience course can come from either side of the degree.
+covers|degree:3563|3543|ECON1202|MATH1031 MATH1131 MATH1141 MATH1151|MATH1031, MATH1131, MATH1141 or MATH1151 counts in place of ECON1202.
+covers|degree:3563|3543|ECON1203|MATH1041 MATH2089 MATH2099 MATH2801 MATH2901 ACTL2131|MATH1041, MATH2089, MATH2099, MATH2801, MATH2901 or ACTL2131 counts in place of ECON1203.
+covers|degree:3566|3543|ECON1202|MATH1031 MATH1131 MATH1141|MATH1031, MATH1131 or MATH1141 counts in place of ECON1202. You get no credit for taking ECON1202 as well.
+covers|degree:3566|3543|ECON1203|MATH1041 MATH1231 MATH1241|MATH1041, MATH1231 or MATH1241 counts in place of ECON1203. You get no credit for taking ECON1203 as well.
+swap|degree:3588|3543|ECON1202|MATH1151|MATH1151 counts in place of ECON1202.
+swap|degree:3588|3543|ECON1203|MATH1251|MATH1251 counts in place of ECON1203.
+drop|degree:3588|3543|COMM1120 COMM1140 COMM1190 COMM1900|Your actuarial courses cover the one business course the economics degree asks for.
+drop|degree:3671|3979|COMM1100 COMM1110 COMM1190|You don’t need COMM1100, COMM1110 or COMM1190. Your first-year economics and maths courses cover them.
+swap|degree:3671|3979|COMM1140|COMM1240|COMM1240 counts in place of COMM1140 on the information systems side.
+drop|degree:3671|3979|COMM1120|COMM1180 counts towards both sides of the degree.
+note|degree:3671|If you choose INFS3603, you don’t have to take COMM2501. ACTL3142 can stand in for INFS3873.
+swap|degree:3154|ANATA1 BINFE1 BIOPA1 CHEMA1 CLIME1 MATHM1 MATHN1 MATHT1 MATSB1 MICRJ1 PATHA1 PHARA1 PHSLA1 PHYSL1 VISNA1|MATH1141|MATH1151|MATH1151 replaces MATH1141 in your science major.
+swap|degree:3154|BINFE1 CHEMA1 MATHM1 MATHN1 MATHT1 MATSB1 PHYSL1|MATH1241|MATH1251|MATH1251 replaces MATH1241 in your science major.
+swap|degree:3154|ANATA1 BIOCC1 BIOCM1 BIOPA1 BIOSM1 BIOSO1 BIOTA1 CHEMA1 GEOGG1 GEOLS1 MICRB1 MICRJ1 MSCIM1 NEURS1 PATHA1 PHARA1 PHSLA1|MATH1041|ACTL2131 MATH2801 MATH2901|ACTL2131, MATH2801 or MATH2901 replaces MATH1041 in your science major.
+note|degree:3154|MATH1151 and MATH1251 count towards the science side, so take 12 more UOC of Business School electives to reach 96 UOC of business courses.
+swap|3586/3587|COMPZ1 MATHE1|MATH1131|MATH1151|MATH1151 counts as MATH1141, so it stands in for MATH1131 in a data science major.
+swap|3586/3587|MATHE1|MATH1231|MATH1251|MATH1251 counts as MATH1241, so it stands in for MATH1231 in a data science major.
+swap|3586/3587|ACCTA1|COMM1140|COMM1240|For Accounting, COMM1240 counts in place of COMM1140.
+tag|3586/3587 ACCTA1|ACTL2111|Counts to degree and major|ACTL2111 can count towards both the actuarial degree and the Accounting major.
+swap|3586/3587|INFSA1|COMM1190|MATH1151 MATH1251|For Information Systems, take MATH1151 or MATH1251 instead of COMM1190.
+swap|degree:3155|COMMJ1 FINSR1 INFSG1 MARKD1|COMM1190|MATH1151 MATH1251|MATH1151 or MATH1251 counts in place of COMM1190 in your major.
+swap|degree:3155|ECONF1 MARKA1|COMM1100|COMM1900|COMM1900 counts in place of COMM1100 in your major.
+swap|degree:3155|IBUSA1 TABLC1|COMM1150|COMM1900|COMM1900 counts in place of COMM1150 in your major.
+swap|degree:3521|MARKA1|COMM1100|COMM1900|COMM1900 counts in place of COMM1100 in your major.
+swap|degree:3521|IBUSA1 TABLC1|COMM1150|COMM1900|COMM1900 counts in place of COMM1150 in your major.
+swap|degree:3586/3587/3588/3671/3154/3589/3674/4737|ECONF1 MARKA1|COMM1100|ECON1101|ECON1101 counts in place of COMM1100 in your major.
+swap|degree:3586/3587/3588/3671/3154/3589/3674/4737|IBUSA1 TABLC1|COMM1150|ECON1102|ECON1102 counts in place of COMM1150 in your major.
+swap|degree:3543|MARKA1|COMM1100|ECON1101|ECON1101 counts in place of COMM1100 in your major.
+swap|degree:3543|IBUSA1 TABLC1|COMM1150|ECON1102|ECON1102 counts in place of COMM1150 in your major.
+swap|degree:3543|FINSA1|COMM1180|COMM1140+ECON1102|For Finance, take COMM1140 and ECON1102 instead of COMM1180.
+note|3558 IBUSA1|International Business needs one more elective, four in total, because MGMT2102 is already compulsory in your degree.
+both|ACCTA1/ACCTB1 FINSA1/FINSD1|ACCT3563 FINS3626|Counts to both majors|ACCT3563 and FINS3626 can each count towards both Accounting and Finance.
+both|ACCTA1/ACCTB1 ECONF1/INFSA1/MARKA1/MARKB1|ACCT3563|Counts to both majors|ACCT3563 can count towards both Accounting and your other major.
+tag|COMMJ1 INFSA1/INFSB1|INFS1603 COMM2822|Take only one of these two|With Business Analytics and Information Systems, take INFS1603 or COMM2822 for the core, not both, and one more elective from the major.
+note|COMMI1|One elective (6 UOC) from your degree can also count towards AI in Business and Society.
+note|degree:3588 ECONT1/ECONU1/ECONV1|For each economics major, take four more economics courses, at least three of them at Level 3.
+shared|2:ECONT1/ECONU1/ECONV1|ECON1101 ECON1102 ECON2101 ECON2206|Shared: 2 can count twice|Two economics majors: six courses (36 UOC) of the second major must be ones the first doesn’t use, so two courses at most count towards both.
+shared|degree:3588 2:ECONT1/ECONU1/ECONV1|*|Counts to one major only|Courses outside the economics core that both majors list count towards only one of them.
+shared|2:ECONT1/ECONU1/ECONV1|*|Shared: 2 can count twice|
+shared|3502/3558 2:ACCTA1/ECONO1/COMMJ1/ECONF1/COMMG1/INFSG1/FINSA1/FINSR1/MGMTH1/INFSA1/MGMTJ1/IBUSA1/MARKA1/MARKD1/TABLC1|COMM1100 COMM1110 COMM1120 COMM1140 COMM1150 COMM1170 COMM1180 COMM1190 COMM1900|Shared: 1 can count twice|Two commerce majors: one shared first-year course (6 UOC) can count towards both.
+shared|3502/3558 2:ACCTA1/ECONO1/COMMJ1/ECONF1/COMMG1/INFSG1/FINSA1/FINSR1/MGMTH1/INFSA1/MGMTJ1/IBUSA1/MARKA1/MARKD1/TABLC1|*|Counts to one major only|Any later course that both commerce majors list, including a work experience course, counts towards only one of them. Take another elective at the same level or higher for the other.
+overlap|2:ECONT1/ECONU1/ECONV1|2|
+overlap|3502/3558 2:ACCTA1/ECONO1/COMMJ1/ECONF1/COMMG1/INFSG1/FINSA1/FINSR1/MGMTH1/INFSA1/MGMTJ1/IBUSA1/MARKA1/MARKD1/TABLC1|1|
+swap|degree:3155|COMMJ2 FINSR2|COMM1190|MATH1151 MATH1251|MATH1151 or MATH1251 counts in place of COMM1190 in your minor.
+swap|3586/3587|INFSA2|COMM1190|MATH1151 MATH1251|MATH1151 or MATH1251 counts in place of COMM1190 in your minor.
+swap|degree:3155|ECONF2|COMM1100|COMM1900|COMM1900 counts in place of COMM1100 in your minor.
+swap|degree:3586/3587/3588/3671/3154/3589/3674/4737|ECONF2|COMM1100|ECON1101|ECON1101 counts in place of COMM1100 in your minor.
+swap|3543/3586/3587|ECONO2|COMM1100|ECON1101|Economics and Actuarial Studies students take ECON1101, not COMM1100, for the Behavioural Economics minor.
+swap|degree:3155/3521|IBUSA2|COMM1150|COMM1900|COMM1900 counts in place of COMM1150 in your minor.
+swap|degree:3543/3563/3566/3586/3587/3588/3671/3154/3589|IBUSA2|COMM1150|ECON1102|ECON1102 counts in place of COMM1150 in your minor.
+swap|3586/3587|ACCTA2|COMM1140|COMM1240|COMM1240 counts in place of COMM1140 in your minor.
+swap|degree:3154|MATHC2 MATHD2 PHYSC2|MATH1141|MATH1151|MATH1151 replaces MATH1141 in your minor.
+swap|degree:3154|MATHC2 MATHD2 PHYSC2|MATH1241|MATH1251|MATH1251 replaces MATH1241 in your minor.
+drop|3979|COMMJ2|COMM2822|You take INFS1603 for the information systems half, so you don’t need COMM2822 for the Business Analytics minor. Take one more modelling elective instead.
+drop|INFSA1/INFSB1/INFSA2|COMMJ2|COMM2822|INFS1603 and COMM2822 give no credit together. You take INFS1603 for Information Systems, and one more modelling elective for the Business Analytics minor in place of COMM2822.
+drop|INFSA2|COMMJ1|COMM2822|INFS1603 and COMM2822 give no credit together. You take INFS1603 for the Information Systems minor, and one more elective for the Business Analytics major in place of COMM2822.
+note|degree:3543/3563/3566/3586/3587/3588/3671/3154/3589/3674/4737 MARKA2|The Marketing minor asks for COMM1100, which gives no credit alongside the ECON1101 you have to take. The Marketing major lets ECON1101 stand in for it, but the minor’s page doesn’t say so. Ask UNSW: if it does, the minor adds one course fewer than shown here.
+note|degree:3155/3521 MARKA2|The Marketing minor asks for COMM1100, which gives no credit alongside the ECON1101 you have to take. The Marketing major lets COMM1900 stand in for it, but the minor’s page doesn’t say so. Ask UNSW: if it does, the minor adds one course fewer than shown here.
+note|degree:3155/3521 TABLC2|The Taxation minor asks for COMM1150, which gives no credit alongside the ECON1102 you have to take. The Taxation major lets COMM1900 stand in for it, but the minor’s page doesn’t say so. Ask UNSW: if it does, the minor adds one course fewer than shown here.
+separate|INFSA2|INFSA2|majors|The Handbook says courses in the Information Systems minor can’t also be part of a major.
+separate|MGMTH2|MGMTH2|majors|The Handbook says courses in the Human Resource Management minor can’t also be part of a major.
+separate|MARKA2|MARKA2|majors|The Handbook says the Marketing minor “does not form part of the nominated major”, so its courses aren’t counted towards your major here.
+separate|MARKD2|MARKD2|majors|The Handbook says the Marketing Analytics minor “does not form part of the nominated major”, so its courses aren’t counted towards your major here.
+separate|IBUSA2|IBUSA2|majors|The Handbook says courses in the International Business minor aren’t part of a nominated major, so none are counted towards yours here.
+separate|degree:3584|INFSG2|3979|The Handbook doesn’t let courses count towards both the Cybersecurity Management minor and the information systems half. INFS1701 and INFS2701 go to the minor, and you take two more information systems electives.
+reserve|3558|24|
+faculty|degree:3154/3529/3593/3523/3564/3589|
+outside|INFSG2|COMP6441|
+level-one|degree:3502/3543/3586/3979/3970/3962/3956/3959/3435/3632/3965/3981/3521/3584/3155/3588/3671|72|
+level-one|degree:3554/3558/3587|84|
+drop|degree:3523|3502|COMM1110|You don’t need COMM1110. Your science maths courses cover it.
+drop|degree:3523|ECONF1 ECONO1|ECON1202|You don’t need ECON1202. Your science maths courses cover it.
+covers|degree:3563 PSYCA1|3543|ECON1203|PSYC2001|PSYC2001 counts in place of ECON1203 when you also major in Psychology.
+covers|degree:3564|3543|ECON1202|MATH1141|MATH1141 counts in place of ECON1202.
+covers|degree:3564|3543|ECON1203|MATH1241|MATH1241 counts in place of ECON1203.
+covers|degree:3566 PSYCA1|3543|ECON1203|PSYC2001|PSYC2001 counts in place of ECON1203 when you also major in Psychology.
+swap|degree:3589|MATHA1 MATHP1 MATHU1|MATH1141|MATH1151|MATH1151 replaces MATH1141 in your mathematics major.
+swap|degree:3589|MATHA1 MATHP1 MATHU1|MATH1241|MATH1251|MATH1251 replaces MATH1241 in your mathematics major.
+drop|degree:3835|3981|MATH1041|Don’t take MATH1041. COMM1110 on the commerce side covers it.
+covers|degree:3835|ECONF1 ECONO1|ECON1202|MATH1031|MATH1031 on the aviation side counts in place of ECON1202. Take one more elective from the commerce major instead.
+drop|degree:3134|3502|COMM1110|You don’t need COMM1110. Your engineering maths courses cover it.
+drop|degree:3134|ECONF1 ECONO1|ECON1202|You don’t need ECON1202. Your engineering maths courses cover it.
+note|degree:3563|If your science major has only one maths course, also take a second one, or ECON1202 or ECON1203.
+note|degree:3566|If your science major has only one maths course, also take ECON1202 or ECON1203. These count towards the economics side only, and can’t replace a maths course on the science side.
+note|degree:3564|MATH1141 and MATH1241 count towards the mathematics side, so take more economics courses to reach at least 78 UOC of them.
+note|degree:3589|MATH1151 and MATH1251 count towards the science side, so take 12 more UOC of Business School electives to reach 96 UOC of business courses.
+note|degree:3589|You can take MATH2901 and MATH2931 instead of ACTL2131. If you count them towards science, take more Business School electives to reach 96 UOC of business courses.
+level-one|degree:3999/3131|60|
+overlap|3991 2:ANATE1/PATHC1/MICRK1/MICRH1/PHARC1/PHSLC1/BIOCH1/BIOCI1/NEURB1|0 at Level 3|
+apart|BIOSM1/BIOSN1 BIOSO1/BIOSP1|The Handbook doesn’t allow Ecology and Conservation together with Biology and Biodiversity.
+apart|BINFE1/BINFD1/BIOTA1/BIOTB1/BIOCC1/BIOCG1/MICRB1/MICRE1/BIOCM1/BIOCL1 BIOCD2|The Handbook doesn’t allow the Molecular Biology minor with a major from the School of Biotechnology and Biomolecular Sciences.
+note|ENVST1|The Handbook also lists CHEM3901 as a Level 3 core course, but it has no 2027 page, so it isn’t on the chart. Ask UNSW what to take instead.
+swap|degree:3761/3762/3767 MATHM1/MATHN1/MATHT1|CVENAH|CVEN2002|MATH2301+MATH2801|MATH2301 and MATH2801 take the place of CVEN2002 in Civil Engineering, because you major in mathematics.
+swap|degree:3761/3762/3767 MATHJ1/MATHG1/MATHK1/MATHU1/MATHA1/MATHP1|CVENAH|CVEN2002|MATH2301+MATH2901|MATH2301 and MATH2901 take the place of CVEN2002 in Civil Engineering, because you major in mathematics.
+swap|degree:3761/3762/3767 MATHM1/MATHN1/MATHT1|MTRNBH|MATH2089|MATH2301+MATH2801|MATH2301 and MATH2801 take the place of MATH2089 in Robotics and Mechatronics, because you major in mathematics.
+swap|degree:3761/3762/3767 MATHJ1/MATHG1/MATHK1/MATHU1/MATHA1/MATHP1|MTRNBH|MATH2089|MATH2301+MATH2901|MATH2301 and MATH2901 take the place of MATH2089 in Robotics and Mechatronics, because you major in mathematics.
+swap|degree:3761/3762/3767 MATHM1/MATHN1/MATHT1|ELECAH|MATH2069|MATH2011+MATH2521|MATH2011 and MATH2521 take the place of MATH2069 in Electrical Engineering, because you major in mathematics.
+swap|degree:3761/3762/3767 MATHJ1/MATHG1/MATHK1/MATHU1/MATHA1/MATHP1|ELECAH|MATH2069|MATH2111+MATH2621|MATH2111 and MATH2621 take the place of MATH2069 in Electrical Engineering, because you major in mathematics.
+swap|degree:3761/3762/3767 MATHM1/MATHN1/MATHT1|ELECAH|MATH2099|MATH2501+MATH2801|MATH2501 and MATH2801 take the place of MATH2099 in Electrical Engineering, because you major in mathematics.
+swap|degree:3761/3762/3767 MATHJ1/MATHG1/MATHK1/MATHU1/MATHA1/MATHP1|ELECAH|MATH2099|MATH2601+MATH2901|MATH2601 and MATH2901 take the place of MATH2099 in Electrical Engineering, because you major in mathematics.
+swap|degree:3761/3762/3767 MATHM1/MATHN1/MATHT1/MATHJ1/MATHG1/MATHK1/MATHU1/MATHA1/MATHP1|SENGAH|MATH2859|MATH2801 MATH2901|MATH2801 or MATH2901 takes the place of MATH2859 in Software Engineering, because you major in mathematics.
+swap|degree:3761/3762/3767 MATHM1/MATHN1/MATHT1/MATHJ1/MATHG1/MATHK1/MATHU1/MATHA1/MATHP1|SENGAH|MATH2400|MATH3411|MATH3411 takes the place of MATH2400 in Software Engineering, because you major in mathematics.
+drop|degree:3761/3762/3767 MATHM1/MATHN1/MATHT1/MATHJ1/MATHG1/MATHK1/MATHU1/MATHA1/MATHP1|AEROAH BIOMMH CEICAH CEICDH COMPBH CVENAH CVENBH ELECCH ENGGFH GMATDH MANFBH MECHAH MEREAH MINEAH MTRNBH SOLAAH SOLABH TELEAH|MATH2018 MATH2019 MATH2069 MATH2089 MATH2099|The second-year maths courses of your mathematics major take the place of the ones in engineering. The Handbook names the exact swap only for Civil, Mechatronic, Electrical and Software Engineering, so check the others with the School of Mathematics and Statistics.
+drop|degree:3767 AEROAH/BIOMMH/CEICAH/CEICDH/COMPBH/ELECAH/ELECCH/ENGGFH/MANFBH/MECHAH/MEREAH/MINEAH/MTRNBH/SENGAH/SOLAAH/SOLABH/TELEAH/BINFAH|BIOSM1 BIOSO1 GEOGG1 GEOLS1 MSCIM1|MATH1041 BEES2041|You don’t need MATH1041 or BEES2041. First-year maths and the second-year statistics course in engineering cover them.
+apart|degree:3767 BINFE1 BINFAH|The Handbook doesn’t allow the science Bioinformatics major together with Bioinformatics Engineering.
+note|degree:3767 PHYSL1|You may need to take second-year maths courses of the Physics major in place of the ones in engineering. Ask the School of Physics.
+note|degree:3767|The Handbook says every engineering specialisation goes with every science major in five years of full-time study, apart from Biotechnology and Neuroscience, which can need 246 UOC. It leaves some of the course swaps to UNSW, so this page can count a few more UOC than you will need.
+note|degree:3762|The Handbook leaves some of the course swaps between engineering and science to UNSW, so this page can count more UOC than you will need.
+apart|degree:3773 CEICAH CEICM1/CVENJ1/CVENK1/ELECF1/MECHD1/MINEC1/MTRNJ1/SOLAC1/SOLAD1|The Handbook allows only some pairs of specialisations in this degree.
+apart|degree:3773 CEICDH CEICM1/CVENJ1/CVENK1/ELECF1/MECHD1/MINEC1/MTRNJ1/SOLAC1/SOLAD1/ENGGC1|The Handbook allows only some pairs of specialisations in this degree.
+apart|degree:3773 CVENAH CEICM1/CVENJ1/ELECF1/MECHD1/MTRNJ1/SOLAC1/SOLAD1/ENGGC1/ENGGD1/FOODB1|The Handbook allows only some pairs of specialisations in this degree.
+apart|degree:3773 CVENBH CEICM1/CVENK1/ELECF1/MECHD1/MINEC1/MTRNJ1/SOLAC1/SOLAD1/FOODB1|The Handbook allows only some pairs of specialisations in this degree.
+apart|degree:3773 ELECAH CEICM1/CVENJ1/CVENK1/ELECF1/MECHD1/MINEC1/ENGGC1/FOODB1|The Handbook allows only some pairs of specialisations in this degree.
+apart|degree:3773 ENGGFH MINEC1/ENGGC1/FOODB1|The Handbook allows only some pairs of specialisations in this degree.
+apart|degree:3773 MANFBH CEICM1/CVENJ1/CVENK1/ELECF1/MECHD1/MINEC1/MTRNJ1/SOLAC1/SOLAD1/ENGGC1/ENGGD1|The Handbook allows only some pairs of specialisations in this degree.
+apart|degree:3773 MECHAH CEICM1/CVENJ1/CVENK1/ELECF1/MECHD1/MINEC1/MTRNJ1/SOLAC1/SOLAD1/ENGGC1/FOODB1|The Handbook allows only some pairs of specialisations in this degree.
+apart|degree:3773 MEREAH CVENK1/MTRNJ1/SOLAC1/SOLAD1/ENGGC1/FOODB1|The Handbook allows only some pairs of specialisations in this degree.
+apart|degree:3773 MINEAH CVENK1/MINEC1/MTRNJ1/SOLAC1/SOLAD1/ENGGD1/FOODB1|The Handbook allows only some pairs of specialisations in this degree.
+apart|degree:3773 MTRNBH CEICM1/CVENJ1/CVENK1/MECHD1/MINEC1/MTRNJ1/SOLAC1/SOLAD1/ENGGC1/ENGGD1/FOODB1|The Handbook allows only some pairs of specialisations in this degree.
+apart|degree:3773 SOLAAH CEICM1/CVENJ1/CVENK1/MECHD1/MINEC1/MTRNJ1/SOLAC1/SOLAD1/ENGGC1/FOODB1|The Handbook allows only some pairs of specialisations in this degree.
+apart|degree:3773 SOLABH CEICM1/CVENJ1/CVENK1/MECHD1/MINEC1/MTRNJ1/SOLAC1/SOLAD1/ENGGC1/FOODB1|The Handbook allows only some pairs of specialisations in this degree.
+drop|degree:3784|3502|COMM1110|You don’t need COMM1110. Your computer science degree covers it.
+covers|degree:3734/3764|INFSA1|INFS1603|COMP3311|If you take COMP3311 for engineering, don’t take INFS1603. Take one more elective from the Information Systems major instead.
+covers|degree:3734/3764/3784|COMMJ1|COMM2822|COMP3311|If you take COMP3311 on the other side of the degree, don’t take COMM2822. Take one more elective from the Business Analytics major instead.
+drop|degree:3795|3979|COMM1110|You don’t need COMM1110. Your computer science maths courses cover it.
+swap|degree:3795|3979|INFS2822|COMP1531|COMP1531 counts in place of INFS2822.
+covers|degree:3795|3979|INFS1603|COMP3311|If your major asks for COMP3311, don’t take INFS1603. Take one more Level 2 or 3 information systems elective instead.
+note|degree:3795|If you take COMP9313 or COMP9315, take another Level 2 or 3 information systems elective in place of INFS2608.
+credit|degree:3795|12|The 12 UOC of information systems electives can be electives of your computer science major.
+credit|degree:3795|6|
+swap|degree:3785|AEROAH BIOMMH CEICAH CEICDH CVENAH CVENBH ELECAH ELECCH ENGGFH GMATDH MANFBH MECHAH MEREAH MINEAH MTRNBH SOLAAH SOLABH TELEAH|ENGG1811|COMP1511|You take COMP1511 in place of ENGG1811 or COMP1911. It counts towards both halves.
+drop|degree:3785|COMPA1 COMPD1 COMPI1 COMPJ1 COMPN1 COMPS1 COMPY1|MATH1081|You don’t need MATH1081. The Level 2 maths course in your engineering specialisation counts in its place.
+note|degree:3738|Take COMP1511 as the first-year computing course on the engineering side.
+swap|degree:4034|3422|SOSS3003|SOSS3008|SOSS3008 counts in place of SOSS3003, so it counts towards both halves.
+tag|degree:4034|SOSS1000 SOSS1001 ARTS2871|Counts to both degrees|SOSS1000, SOSS1001 and ARTS2871 (18 UOC) count towards both halves.
+drop|degree:4763|3422|CRIM2020 CRIM2021|Don’t take CRIM2020 or CRIM2021. LAWS1021 and LAWS1022 cover them. Take 12 more UOC of criminology electives instead, 30 UOC in all.
+covers|degree:3923/3924|ECONA1|ECON1202|MATH1031 MATH1131 MATH1141|Your science major’s first maths course counts in place of ECON1202. If it is your only maths course, take ECON1203 as well.
+covers|degree:3923/3924|ECONA1|ECON1203|MATH1231 MATH1241|MATH1231 or MATH1241 counts in place of ECON1203.
+note|degree:3573/3598|Your work experience course can be a commerce one or an arts one.
+note|degree:3462|Your work experience course can be a commerce one or an education one.
+note|degree:3784|Your work experience course can be a commerce one or a computer science one.
+note|degree:4733|Your work experience course can be a commerce one or a law one.
+note|degree:3764|Engineering Professional Practice (ENGG4999) or a commerce course can be your work experience course.
+note|degree:3734/3764|DESN3000 can be your Final Year Synthesis course, but you still need 96 UOC of business courses.
+note|degree:3961 MATHB2|With Mathematics for Engineers as your minor, the whole degree can come down from 264 to 240 UOC.
+apart|3341 FILMB2|The Handbook doesn’t offer the Film Studies minor to media students.
+apart|3341 MDIAN1/MDIAN2 FILMB1/FILMB2|The Handbook doesn’t allow Cinema Studies in media together with Film Studies in arts.
+apart|3341 MDIAQ1/MDIAQ2 MECTC1/MECTC2|The Handbook doesn’t allow Media Studies in media together with Media, Culture and Technology in arts.
+apart|degree:4831 DARTD1/DARTE1 ARTHB2|The Handbook doesn’t allow the Art History and Theory minor with Art Theory or Visual Arts.
+apart|4830 MUSCP1/MUSCQ1/MUSCR1/MUSCS1 MUSCJ1/MUSCK1/MUSCJ2|The Handbook doesn’t allow a music specialisation in fine arts together with Music Studies.
+apart|3409 CHINE1/CHINE2 CHINF1/CHINF2|The Handbook asks for two different areas in arts, and counts Chinese Studies and Advanced Chinese Studies as one.
+apart|3409 FRENF1/FRENF2 FRENG1/FRENG2|The Handbook asks for two different areas in arts, and counts French Studies and Advanced French Studies as one.
+apart|3409 JAPNF1/JAPNF2 JAPNG1/JAPNG2|The Handbook asks for two different areas in arts, and counts Japanese Studies and Advanced Japanese Studies as one.
+apart|3409 KOREF1/KOREF2 KOREG1/KOREG2|The Handbook asks for two different areas in arts, and counts Korean Studies and Advanced Korean Studies as one.
+separate|degree:3325|*|majors|
+separate|degree:3325|*|3325|The Handbook doesn’t let courses of your degree or major count towards an optional minor as well.
+separate|degree:3341|*|majors|
+separate|degree:3341|*|3341|The Handbook doesn’t let courses of your degree or major count towards an optional minor as well.
+separate|degree:4825|*|majors|
+separate|degree:4825|*|4825|The Handbook doesn’t let courses of your degree or major count towards an optional minor as well.
+separate|degree:4830|*|majors|
+separate|degree:4830|*|4830|The Handbook doesn’t let courses of your degree or major count towards an optional minor as well.
+note|3409/degree:3325/degree:3341/degree:4825/degree:4830|The Handbook also offers minors in Italian Studies and Indonesian Studies. You take their courses at the University of Sydney, so they aren’t on this page.
+note|4701|The Handbook asks for 96 UOC of core law courses but lists 78 UOC. Law (Honours) also has LAWS1075, LAWS1150 and LAWS2385 as core courses, so ask UNSW Law & Justice about those.
+note|ATSIAH|The Handbook asks for 30 UOC of thesis courses but lists 18 UOC. Ask UNSW how the rest is made up.
+swap|degree:4782|CRIMC1 CRIMC2|CRIM2020|CRIM2014 CRIM2031 CRIM2032 CRIM2034 CRIM2037 CRIM2038 CRIM2041|
+swap|degree:4782|CRIMC1|CRIM2021|CRIM2014 CRIM2031 CRIM2032 CRIM2034 CRIM2037 CRIM2038 CRIM2041|
+note|3409|The Handbook counts a 48 UOC major, a 36 UOC minor and 12 UOC of electives as the 96 UOC of arts. So for every course that counts towards both your major and your minor, expect to take another arts course. Ask UNSW how many you can share.

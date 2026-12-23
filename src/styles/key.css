@@ -1,0 +1,40 @@
+/* "How to read it" in the side panel: the key to icons and arrows. */
+
+.key {
+  display: grid;
+  grid-template-columns: 62px 1fr;
+  gap: var(--space-8) var(--space-12);
+  align-items: center;
+  margin: var(--space-12) 0;
+  font-size: var(--font-size-15);
+}
+
+.key__sample {
+  justify-self: center;
+}
+
+.key__line {
+  display: block;
+  width: var(--size-key-sample);
+  border-top: var(--border-strong) solid var(--colour-text);
+}
+
+.key__line--alternative {
+  border-top: var(--border-strong) dotted var(--colour-alternative-4);
+}
+
+.key__line--same-term {
+  border-color: var(--colour-arrow-same-term);
+}
+
+.key__list {
+  padding: var(--space-2) var(--space-8);
+  border: var(--border-thin) dashed var(--colour-text);
+  font-size: var(--font-size-13);
+  font-style: normal;
+  white-space: nowrap;
+}
+
+.key__list--minor {
+  border: var(--border-thin) solid var(--colour-to-do);
+}

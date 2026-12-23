@@ -1,0 +1,5 @@
+[ATSIC2] Indigenous Studies|Indigenous Studies|36
+elective|6 or more|Level 1 Core Courses|ATSI1011 ATSI1012
+elective|6 or more|Level 2 Prescribed Electives|ARTS2331 ATSI2003 ATSI2004 ATSI2011 ATSI2014 ATSI2017
+elective|6 or more|Level 3 Prescribed Electives|ATSI3002 ATSI3003 ATSI3005 ATSI3017
+note|Students must have completed 30 UOC before taking any of the following courses. ATSI2003 - Indigenous Material Culture-Objects and Their Journey ATSI2004 - Popular Culture of Indigenous Australia ATSI2011 - Indigenous Australian Political History ATSI2014 - Indigenous People and Policy

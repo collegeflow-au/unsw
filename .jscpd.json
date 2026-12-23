@@ -1,0 +1,11 @@
+{
+  "path": ["src", "build.mjs", "tools"],
+  "format": ["javascript", "css"],
+  "ignore": ["**/node_modules/**", "public/**"],
+  "minLines": 8,
+  "minTokens": 50,
+  "threshold": 0,
+  "exitCode": 1,
+  "reporters": ["console"],
+  "gitignore": true
+}

@@ -1,0 +1,22 @@
+#!/bin/sh
+# Runs before every commit. If lint, formatting or tests fail, the commit is refused.
+# Fix the problem and commit again ("npm run format" fixes formatting automatically).
+
+# GitHub Desktop and some terminals don't have Node on their PATH, so add the usual Windows spot.
+PATH="$PATH:/c/Program Files/nodejs"
+
+run_check() {
+  case "$(uname -s)" in
+    # On Windows, plain "npm" starts "bash", which can be an unfinished Linux-subsystem launcher.
+    # Going through the Windows command prompt runs the normal npm instead.
+    MINGW* | MSYS* | CYGWIN*) cmd //c "npm run check" ;;
+    *) npm run check ;;
+  esac
+}
+
+echo "Checking the code before committing (npm run check)..."
+if ! run_check; then
+  echo ""
+  echo "Commit refused: the check above failed. Fix it, or run 'npm run format' for formatting problems."
+  exit 1
+fi

@@ -1,0 +1,113 @@
+/* The degree in the side panel: the rules for the combination, then what it asks for as parts that
+   fold inside each other, like the Handbook's "Program Structure". */
+
+.combination-rules {
+  margin: 0;
+  padding-left: var(--space-18);
+  font-size: var(--font-size-15);
+}
+
+.combination-rules li + li {
+  margin-top: var(--space-6);
+}
+
+.combination-rules + .structure {
+  margin-top: var(--space-10);
+}
+
+.structure__part {
+  margin-bottom: var(--space-6);
+  border: var(--border-thin) solid var(--colour-line);
+}
+
+.structure__title {
+  display: flex;
+  gap: var(--space-8);
+  align-items: center;
+  min-height: var(--size-control);
+  padding: var(--space-6) var(--space-10);
+  cursor: pointer;
+  font-size: var(--font-size-15);
+  line-height: var(--line-height-label);
+}
+
+/* The two halves of the degree stand out from the parts inside them. */
+.structure > .structure__part > .structure__title {
+  background: var(--colour-level-column);
+  font-size: var(--font-size-16);
+  font-weight: var(--font-weight-bold);
+}
+
+.structure__name {
+  flex: 1;
+  font-weight: var(--font-weight-medium);
+}
+
+.structure__title:hover .structure__name {
+  text-decoration: underline;
+}
+
+.structure__units {
+  flex: none;
+  color: var(--colour-text-soft);
+  font-size: var(--font-size-14);
+  font-weight: var(--font-weight-regular);
+}
+
+/* An arrowhead that points down when closed and up when open */
+.structure__title::after {
+  flex: none;
+  width: var(--space-8);
+  height: var(--space-8);
+  margin: 0 var(--space-3);
+  border: solid var(--colour-text);
+  border-width: 0 var(--space-2) var(--space-2) 0;
+  content: "";
+  transform: translateY(-25%) rotate(45deg);
+}
+
+.structure__part[open] > .structure__title::after {
+  transform: translateY(25%) rotate(225deg);
+}
+
+.structure__content {
+  padding: var(--space-8);
+  border-top: var(--border-thin) solid var(--colour-line);
+}
+
+.structure__content > :last-child {
+  margin-bottom: 0;
+}
+
+.structure__courses {
+  border: var(--border-thin) solid var(--colour-line);
+  border-bottom: 0;
+}
+
+.course-row {
+  display: flex;
+  gap: var(--space-8);
+  align-items: center;
+  width: 100%;
+  padding: var(--space-6) var(--space-8);
+  border: 0;
+  border-bottom: var(--border-thin) solid var(--colour-line);
+  background: var(--colour-card);
+  font-size: var(--font-size-14);
+  line-height: var(--line-height-label);
+  text-align: left;
+}
+
+.course-row__code {
+  font-family: var(--font-code);
+}
+
+.course-row__units {
+  flex: none;
+  margin-left: auto;
+  color: var(--colour-text-soft);
+}
+
+.course-row:hover .course-row__units {
+  color: inherit;
+}

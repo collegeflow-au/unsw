@@ -1,0 +1,677 @@
+[AEROAH] Aerospace Engineering|Aerospace Engineering|168
+core|24|Level 1 Core Courses|ELEC1111 DESN1000 ENGG1300 MMAN1130
+pick|6|One of the following|MATH1131 MATH1141
+pick|6|One of the following|MATH1231 MATH1241
+pick|6|One of the following|PHYS1121 PHYS1131
+pick|6|One of the following|COMP1511 COMP1911 ENGG1811
+core|36|Level 2 Core Courses|DESN2000 ENGG2400 ENGG2500 MATH2089 MMAN2300 MMAN2700
+pick|6|One of the following|MATH2018 MATH2019
+core|36|Level 3 Core Courses|AERO3110 AERO3410 AERO3630 AERO3660 MMAN3000 MMAN3200
+core|12|Level 4 Core Courses|AERO4110 AERO4620
+core|12|Thesis Courses|MMAN4951 MMAN4952 MMAN4953
+elective|6 or more|Recommended Discipline Electives|AERO9500 AERO9610 AERO9660 ENGG3741 MECH4305 MECH4320 MECH4620 MECH4900 MECH9420 MMAN4200 MMAN4400 MMAN4410 MMAN9350|NOTE: All discipline electives should be chosen from the "Recommended Discipline Electives" list and/or the "Discipline Electives" list. At least 6 UOC of discipline electives must be chosen from the "Recommended Discipline Electives" list.
+elective|12|Discipline Electives|COMP3331 ELEC4633 ENGG2600 ENGG3001 ENGG3600 ENGG4600 ENGG4841 MANF4100 MANF4430 MANF4611 MANF6860 MANF9400 MANF9420 MANF9472 MECH4770 MECH4100 MECH4880 MECH9325 MECH9650 MECH9720 MECH9761 MTRN4231 MTRN9400 SOLA5052 SOLA5053 SOLA5056 SOLA5057|NOTE: - At most 2 discipline electives (12 UOC) without an AERO, MECH, MANF or MMAN prefix can be taken. - At most 1 discipline elective (6 UOC) may be substituted with another course in the School if the substituting course is NOT a core course for the specialisation and is at Level 3 or higher. - Postgraduate courses or/and courses offered outside of the School may require manual enrolment. - 2 UOC and 3 UOC courses are run over consecutive terms for a final total of 6 UOC.
+
+[AEROD1] Aerospace Engineering|Aerospace Engineering|96
+elective|18 or more|Level 1 Courses|DESN1000 ELEC1111 ENGG1300 MMAN1130 MATH1131 MATH1141 MATH1231 MATH1241 PHYS1121 PHYS1131 COMP1511 COMP1911 ENGG1811|only one of MATH1131, MATH1141 counts. only one of MATH1231, MATH1241 counts. only one of PHYS1121, PHYS1131 counts. only one of COMP1511, COMP1911, ENGG1811 counts.
+elective|18 or more|Level 2 Courses|DESN2000 ENGG2400 ENGG2500 MATH2089 MMAN2300 MMAN2700 MATH2018 MATH2019|only one of MATH2018, MATH2019 counts.
+elective|24 or more|Level 3 and 4 Prescribed Electives|AERO3110 AERO3410 AERO3630 AERO3660 AERO4110 AERO4620 AERO9500 AERO9610 AERO9660 COMP3331 ELEC4633 ENGG3001 ENGG4841 MANF4100 MANF4430 MANF4611 MANF6860 MANF9400 MANF9420 MANF9472 MECH4770 MECH4100 MECH4305 MECH4320 MECH4620 MECH4880 MECH4900 MECH9325 MECH9420 MECH9650 MECH9720 MECH9761 MMAN3000 MMAN3200 MMAN4200 MMAN4400 MMAN4410 MMAN9350 MTRN9400 SOLA5052 SOLA5053 SOLA5056 SOLA5057
+note|Course Substitution: A student may be able to substitute a maximum of 12 UOC of core courses subject to the approval of their School and the Associate Dean (Academic Programs) of the Faculty of Engineering. Students who have transferred to 3706 from a single or dual Bachelor of Engineering (Hons) may count courses not listed here towards the requirements of their major if they are considered equivalent or have been superceded by other courses. This is only possible if the course(s) were listed in the handbook for their Engineering major, and they are completing an Engineering Science major in the same discipline.
+
+[BINFAH] Bioinformatics Engineering|Bioinformatics Engineering|168
+core|36|Level 1 Core Courses|BABS1201 COMP1511 COMP1521 COMP1531 DESN1000 MATH1081
+pick|6|One of the following|CHEM1011 CHEM1031
+pick|6|One of the following|PHYS1111 PHYS1121 PHYS1131
+pick|6|One of the following|MATH1131 MATH1141
+pick|6|One of the following|MATH1231 MATH1241
+core|36|Level 2 Core Courses|BINF2010 BIOC2201 COMP2041 COMP2511 COMP2521 DESN2000
+pick|6|One of the following|MATH2801 MATH2901
+pick|6|One of the following|BABS2202 BABS2204 BABS2264 BIOC2101 MICR2011
+core|30|Level 3 Core Courses|BABS3121 BINF3010 BINF3020 COMP3121 COMP3311
+core|18|Level 4 Core Courses|COMP4920 COMP4951 COMP4952 COMP4953
+elective|up to 12|Discipline Electives|ENGG2600 ENGG3600 ENGG4600|any level 3 Computer Science course, any level 4 Computer Science course, any level 6 Computer Science course, any level 9 Computer Science course, any level 3 Biotechnology & Biomolecular Sciences course, any level 3 Microbiology course, any level 3 Biochemistry course. Note: 2 UOC and 3 UOC courses are run over consecutive terms for a final total of 6 UOC.
+
+[BINFBH] Computational Biology|Computational Biology|48
+honours-core|18|Thesis|COMP4961 COMP4962 COMP4963
+honours-elective|up to 24|any level 4 Computer Science course|COMP4121 COMP4128 COMP4141 COMP4161 COMP4336 COMP4337 COMP4418 COMP4431 COMP4511 COMP4601 COMP4920 COMP4930 COMP4931 COMP4940 COMP4941 COMP4951 COMP4952 COMP4953 COMP4961 COMP4962 COMP4963
+honours-elective|up to 24|any level 6 Computer Science course|COMP6080 COMP6131 COMP6420 COMP6441 COMP6443 COMP6445 COMP6447 COMP6448 COMP6451 COMP6452 COMP6713 COMP6714 COMP6721 COMP6733 COMP6741 COMP6752 COMP6771 COMP6841 COMP6843 COMP6845 COMP6991
+honours-elective|up to 24|any level 9 Computer Science course|COMP9242 COMP9243 COMP9301 COMP9302 COMP9312 COMP9313 COMP9315 COMP9319 COMP9321 COMP9332 COMP9334 COMP9417 COMP9418 COMP9444 COMP9447 COMP9491 COMP9517 COMP9727 COMP9814
+honours-pick|6|One of the following|COMP3821 COMP3891
+note|any level 4 Bioinformatics course.
+note|Coursework: 30 UOC in all, from any level 4 Computer Science course; any level 6 Computer Science course; any level 9 Computer Science course.
+
+[BINFC1] Bioinformatics Engineering|Bioinformatics Engineering|96
+elective|18 or more|Level 1 Courses|BABS1201 COMP1511 COMP1521 COMP1531 DESN1000 MATH1081 MATH1131 MATH1141 MATH1231 MATH1241 PHYS1111 PHYS1121 PHYS1131 CHEM1011 CHEM1031|only one of MATH1131, MATH1141 counts. only one of MATH1231, MATH1241 counts. only one of PHYS1111, PHYS1121, PHYS1131 counts. only one of CHEM1011, CHEM1031 counts.
+elective|18 or more|Level 2 Courses|BINF2010 BIOC2201 COMP2041 COMP2511 COMP2521 DESN2000 MATH2801 MATH2901 BABS2202 BABS2204 BABS2264 BIOC2101 MICR2011|only one of MATH2801, MATH2901 counts. only one of BABS2202, BABS2204, BABS2264, BIOC2101, MICR2011 counts.
+elective|0 or more|Level 3 and 4 Prescribed Electives|BABS3121 BINF3010 BINF3020 COMP3121 COMP3311 COMP4920|any level 3 Computer Science course, any level 4 Computer Science course, any level 6 Computer Science course, any level 9 Computer Science course, any level 3 Biotechnology & Biomolecular Sciences course, any level 3 Biochemistry course.
+note|Course Substitution: A student may be able to substitute a maximum of 12 UOC of core courses subject to the approval of their School and the Associate Dean (Academic Programs) of the Faculty of Engineering. Students who have transferred to 3706 from a single or dual Bachelor of Engineering (Hons) may count courses not listed here towards the requirements of their major if they are considered equivalent or have been superceded by other courses. This is only possible if the course(s) were listed in the handbook for their Engineering major, and they are completing an Engineering Science major in the same discipline.
+
+[BINFD1] Bioinformatics (Advanced Science)|Bioinformatics (Advanced Science)|84
+core|12|Level 1 Core Courses|BABS1201 COMP1511
+pick|6|One of the following|CHEM1011 CHEM1031
+pick|6|One of the following|MATH1131 MATH1141
+pick|6|One of the following|MATH1231 MATH1241
+core|18|Level 2 Core Courses|BINF2010 BIOC2201 COMP2041
+pick|6|One of the following|BABS2202 BABS2204 BABS2264 BIOC2101 MICR2011
+pick|6|One of the following|MATH2801 MATH2901
+core|12|Level 3 Core Courses|BINF3010 BINF3020
+elective|12|Level 3 Prescribed Electives|BABS3081 BABS3121 BABS3151 BABS3199 BABS3281 BABS3291 BIOC3111 BIOC3271 BIOC3671 BABS3021 MICR3621|only one of BIOC3271, BIOC3671 counts. only one of BABS3021, MICR3621 counts.
+note|Recommended Electives: Students are encouraged to take the following electives. BABS1112 OR GENS1112 BABS2202 BABS2204 OR BABS2264 BABS3021 OR MICR3621 BABS3081 BABS3121 BABS3151 BABS3281 BABS3291 BIOC2101 BIOC3111 BIOC3271 OR BIOC3671 CHEM1021 OR CHEM1041 COMP2521 COMP3311 COMP9444 COMP9417 MATH1081
+
+[BINFE1] Bioinformatics|Bioinformatics|78
+core|12|Level 1 Core Courses|BABS1201 COMP1511
+pick|6|One of the following|CHEM1011 CHEM1031
+pick|6|One of the following|MATH1131 MATH1141
+pick|6|One of the following|MATH1231 MATH1241
+core|18|Level 2 Core Courses|BINF2010 BIOC2201 COMP2041
+pick|6|One of the following|BABS2202 BABS2204 BABS2264 BIOC2101 MICR2011
+pick|6|One of the following|MATH2801 MATH2901
+core|12|Level 3 Core Courses|BINF3010 BINF3020
+pick|6|One of the following|BABS3021 BABS3081 BABS3121 BABS3281 BABS3291 BABS3151 BIOC3111 BIOC3271 BIOC3671 MICR3621
+note|Recommended Electives: Students are encouraged to take the following electives. BABS1112 OR GENS1112 BABS2202 BABS2204 OR BABS2264 BABS3021 OR MICR3621 BABS3081 BABS3121 BABS3151 BABS3281 BABS3291 BIOC2101 BIOC3111 BIOC3271 OR BIOC3671 CHEM1021 OR CHEM1041 COMP2521 COMP9417 COMP3311 COMP9444 MATH1081
+
+[BIOMM1] Biomedical Engineering|Biomedical Engineering|96
+elective|18|Level 1 Courses|BIOM1500 DESN1000 ELEC1111 ENGG1811 MATS1101 MATH1131 MATH1141 MATH1231 MATH1241 PHYS1121 PHYS1131|only one of MATH1131, MATH1141 counts. only one of MATH1231, MATH1241 counts. only one of PHYS1121, PHYS1131 counts.
+elective|18|Level 2 Courses|BIOM2300 BIOM2600 BIOM2601 BIOM2700 DESN2000 MATH2089 PHSL2121 MATH2018 MATH2019|only one of MATH2018, MATH2019 counts.
+elective|24|Level 3 and 4 Prescribed Electives|BIOM3000 BIOM3001 BIOM3300 BIOM3500 BIOM3600 BIOM9410 BIOM9711
+note|Course Substitution: A student may be able to substitute a maximum of 12 UOC of core courses subject to the approval of their School and the Associate Dean (Academic Programs) of the Faculty of Engineering. Students who have transferred to 3706 from a single or dual Bachelor of Engineering (Hons) may count courses not listed here towards the requirements of their major if they are considered equivalent or have been superceded by other courses. This is only possible if the course(s) were listed in the handbook for their Engineering major, and they are completing an Engineering Science major in the same discipline.
+
+[BIOMMH] Biomedical Engineering|Biomedical Engineering|168
+core|30|Level 1 Core Courses|BIOM1500 DESN1000 ELEC1111 ENGG1811 MATS1101
+pick|6|One of the following|MATH1131 MATH1141
+pick|6|One of the following|MATH1231 MATH1241
+pick|6|One of the following|PHYS1121 PHYS1131
+core|42|Level 2 Core Courses|BIOM2300 BIOM2600 BIOM2601 BIOM2700 DESN2000 MATH2089 PHSL2121
+pick|6|One of the following|MATH2018 MATH2019
+core|30|Level 3 Core Courses|BIOM3000 BIOM3001 BIOM3300 BIOM3500 BIOM3600
+core|24|Level 4 Core Courses|BIOM4951 BIOM4952 BIOM4953 BIOM9410 BIOM9711
+elective|18|Discipline Electives|BIOM9027 BIOM9311 BIOM9333 BIOM9450 BIOM9551 BIOM9621 BIOM9660 BIOM9701 BIOM9811 BIOM9910 BIOM9920 CEIC6712 MATS4019
+
+[CEICAH] Chemical Engineering|Chemical Engineering|168
+core|24|Level 1 Core Courses|CHEM1811 CHEM1821 DESN1000 ENGG1811
+pick|6|One of the following|MATH1131 MATH1141
+pick|6|One of the following|MATH1231 MATH1241
+pick|6|One of the following|PHYS1121 PHYS1131
+core|42|Level 2 Core Courses|CEIC2000 CEIC2001 CEIC2002 CEIC2005 CEIC2007 DESN2000 MATH2089
+pick|6|One of the following|MATH2018 MATH2019
+core|36|Level 3 Core Courses|CEIC3000 CEIC3001 CEIC3004 CEIC3005 CEIC3006 CEIC3007
+core|30|Level 4 Core Courses|CEIC4000 CEIC4001 CEIC4951 CEIC4952 CEIC4953
+elective|6 or more|Discipline (Depth) Electives|CEIC6711 CEIC6789 CEIC8102 CEIC8105 CHEN6701 CHEN6703 CHEN6706
+elective|6 or more|Breadth Electives|CEIC6712 CEIC6714 CEIC8104 CEIC8204 CEIC8330 CEIC8341 CHEM2041 ELEC4445 ENGG3001 ENGG3741 ENGG4111 FOOD3010 FOOD4450 MECH4770 MINE2820
+elective|up to 6|Practice Electives|CEIC4954 ENGG2600 ENGG3600 ENGG4060 ENGG4102 ENGG4103 ENGG4600|Note on Vertically Integrated Project courses (ENGG2600, ENGG3600, ENGG4600): With the support of their project mentors, students can make the case to the School of Chemical Engineering that their role within a project and the anticipated learning outcomes of their involvement permits the course to fulfil either the breadth or depth requirements as listed in the "DISCIPLINE (DEPTH) ELECTIVES" and "BREADTH ELECTIVES" sections. 2 UOC and 3 UOC courses are run over consecutive terms for a final total of 6 UOC.
+note|Recommended Free Electives: Students are strongly encouraged to take CEIC1000 Sustainable Product Engineering and Design as a free elective if they have free electives in their program. Otherwise, students are strongly advised to select an additional course from the above elective lists for any other free electives.
+
+[CEICD1] Chemical Product Engineering|Chemical Product Engineering|96
+elective|18 or more|Level 1 Courses|CHEM1811 CHEM1821 DESN1000 ENGG1811 COMP1911 COMP1511 MATH1131 MATH1141 MATH1231 MATH1241 PHYS1121 PHYS1131|only one of ENGG1811, COMP1911, COMP1511 counts. only one of MATH1131, MATH1141 counts. only one of MATH1231, MATH1241 counts. only one of PHYS1121, PHYS1131 counts.
+elective|18 or more|Level 2 Courses|CEIC2000 CEIC2001 CEIC2002 CEIC2005 CHEM2021 CHEM2031 CHEM2041 DESN2000 ENGG2600 MATH2089 MATH2018 MATH2019|only one of MATH2018, MATH2019 counts.
+elective|24 or more|Level 3 and 4 Prescribed Elective Courses|CEIC3001 CEIC3711 CEIC4000 CEIC6711 CEIC6712 CEIC6714 CEIC6789 CEIC8104 CEIC8105 CEIC8330 CEIC8341 ENGG3001 ENGG3600 ENGG4060 ENGG4111 FOOD4450 CEIC8204 ELEC4445 CHEM3021 CHEM3031|only one of CEIC8204, ELEC4445 counts. only one of CHEM3021, CHEM3031 counts.
+note|Course Substitution: A student may be able to substitute a maximum of 12 UOC of core courses subject to the approval of their School and the Associate Dean (Academic Programs) of the Faculty of Engineering. Students who have transferred to 3706 from a single or dual Bachelor of Engineering (Hons) may count courses not listed here towards the requirements of their major if they are considered equivalent or have been superceded by other courses. This is only possible if the course(s) were listed in the handbook for their Engineering major, and they are completing an Engineering Science major in the same discipline.
+
+[CEICDH] Chemical Product Engineering|Chemical Product Engineering|168
+core|18|Level 1 Core Courses|CHEM1811 CHEM1821 DESN1000
+pick|6|One of the following|MATH1131 MATH1141
+pick|6|One of the following|MATH1231 MATH1241
+pick|6|One of the following|PHYS1121 PHYS1131
+pick|6|One of the following|COMP1511 COMP1911 ENGG1811
+core|54|Level 2 Core Courses|CEIC2000 CEIC2001 CEIC2002 CEIC2005 CHEM2021 CHEM2031 CHEM2041 DESN2000 MATH2089
+pick|6|One of the following|MATH2018 MATH2019
+core|18|Level 3 Core Courses|CEIC3001 CEIC3711 CEIC8104
+pick|6|One of the following|CHEM3021 CHEM3031
+core|24|Level 4 Core Courses|CEIC4000 CEIC4007 CEIC4008 CEIC6711
+pick|6|One of the following|CEIC8204 ELEC4445
+elective|12 or more|Discipline Electives|CEIC4951 CEIC4952 CEIC4953 CEIC4954 CEIC6712 CEIC6714 CEIC6789 CEIC8105 CEIC8330 CEIC8341 CHEN6701 CHEN6703 ENGG2600 ENGG3001 ENGG3600 ENGG3741 ENGG4060 ENGG4102 ENGG4111 ENGG4600 FOOD3010 FOOD3801 FOOD4450 MECH4770
+note|Recommended Free Electives: Students are strongly encouraged to take CEIC1000 Sustainable Product Engineering and Design as a free elective if they have free electives in their program. Students are strongly advised to select an additional discipline elective from the discipline elective list.
+
+[CEICM1] Chemical Engineering|Chemical Engineering|96
+elective|18 or more|Level 1 Courses|CHEM1811 CHEM1821 DESN1000 ENGG1811 MATH1131 MATH1141 MATH1231 MATH1241 PHYS1121 PHYS1131|only one of MATH1131, MATH1141 counts. only one of MATH1231, MATH1241 counts. only one of PHYS1121, PHYS1131 counts.
+elective|18 or more|Level 2 Courses|CEIC2000 CEIC2001 CEIC2002 CEIC2005 CEIC2007 DESN2000 MATH2089 MATH2018 MATH2019|only one of MATH2018, MATH2019 counts.
+elective|24 or more|Level 3 and 4 Prescribed Electives|CEIC3000 CEIC3001 CEIC3004 CEIC3005 CEIC3006 CEIC3007 CEIC4000 CEIC4954 CEIC6711 CEIC6712 CEIC6714 CEIC6789 CEIC8102 CEIC8104 CEIC8204 CEIC8330 CEIC8341 CHEM2041 CHEN6701 CHEN6703 CHEN6706 ELEC4445 ENGG3001 ENGG4103 ENGG4111 FOOD3010 FOOD4450
+note|Course Substitution: A student may be able to substitute a maximum of 12 UOC of core courses subject to the approval of their School and the Associate Dean (Academic Programs) of the Faculty of Engineering. Students who have transferred to 3706 from a single or dual Bachelor of Engineering (Hons) may count courses not listed here towards the requirements of their major if they are considered equivalent or have been superceded by other courses. This is only possible if the course(s) were listed in the handbook for their Engineering major, and they are completing an Engineering Science major in the same discipline.
+
+[COMPA1] Computer Science|Computer Science|96
+core|48|Core Courses|COMP1511 COMP1521 COMP1531 COMP2511 COMP2521 COMP3900 COMP4920 MATH1081
+pick|6|One of the following|MATH1131 MATH1141
+pick|6|One of the following|MATH1231 MATH1241
+pick|6|One of the following|COMP3121 COMP3821
+elective|up to 30|Computing Electives|ENGG2600 ENGG3600 ENGG4600 COMP2041 COMP2111|any level 3 Computer Science course, any level 4 Computer Science course, any level 6 Computer Science course, any level 9 Computer Science course. NOTE: A student may take up to 6 UOC of VIP courses (ENGG2600, ENGG3600, ENGG4600) as a computing elective. Counting further VIP courses as computing electives is only possible if approved by the Program Authority and Deputy Head of School. 2 UOC courses are run over consecutive terms for a final total of 6 UOC.
+
+[COMPAH] Computer Science|Computer Science|48
+honours-core|18|Thesis|COMP4961 COMP4962 COMP4963
+honours-elective|0 or more|any level 4 Computer Science course|COMP4121 COMP4128 COMP4141 COMP4161 COMP4336 COMP4337 COMP4418 COMP4431 COMP4511 COMP4601 COMP4920 COMP4930 COMP4931 COMP4940 COMP4941 COMP4951 COMP4952 COMP4953 COMP4961 COMP4962 COMP4963
+honours-elective|0 or more|any level 6 Computer Science course|COMP6080 COMP6131 COMP6420 COMP6441 COMP6443 COMP6445 COMP6447 COMP6448 COMP6451 COMP6452 COMP6713 COMP6714 COMP6721 COMP6733 COMP6741 COMP6752 COMP6771 COMP6841 COMP6843 COMP6845 COMP6991
+honours-elective|0 or more|any level 9 Computer Science course|COMP9242 COMP9243 COMP9301 COMP9302 COMP9312 COMP9313 COMP9315 COMP9319 COMP9321 COMP9332 COMP9334 COMP9417 COMP9418 COMP9444 COMP9447 COMP9491 COMP9517 COMP9727 COMP9814
+honours-pick|6|One of the following|COMP3821 COMP3891
+note|Coursework: 30 or more UOC in all, from any level 4 Computer Science course; any level 6 Computer Science course; any level 9 Computer Science course.
+
+[COMPBH] Computer Engineering|Computer Engineering|168
+core|36|Level 1 Core Courses|COMP1511 COMP1521 COMP1531 DESN1000 ELEC1111 MATH1081
+pick|6|One of the following|MATH1131 MATH1141
+pick|6|One of the following|MATH1231 MATH1241
+pick|6|One of the following|PHYS1121 PHYS1131
+pick|6|One of the following|PHYS1221 PHYS1231
+core|36|Level 2 Core Courses|COMP2511 COMP2521 DESN2000 ELEC2133 ELEC2134 MATH2099
+core|24|Level 3 Core Courses|COMP3211 COMP3222 COMP3231 COMP3601
+core|24|Level 4 Core Courses|COMP4601 COMP4920 COMP4951 COMP4952 COMP4953
+elective|up to 24|Discipline Electives|COMP6420 ENGG2600 ENGG3600 ENGG4600 ELEC3106 ELEC3114 ELEC4602 TELE4642|any level 3 Computer Science course, any level 4 Computer Science course, any level 6 Computer Science course, any level 9 Computer Science course. Students must take 24 UOC of the following courses, with a minimum of 12 UOC of Level 4 (or above) courses. See Level 4 UOC Minimum section below. 2 UOC and 3 UOC courses are run over consecutive terms for a final total of 6 UOC.
+note|Level 4 UOC Minimum: Students must complete a minimum of 36 UOC of Level 4 courses including core courses and at least 12 UOC of Level 4 (or above) Discipline Electives, including: COMP4601 - Design Project B COMP4920 - Professional Issues and Ethics in Information Technology COMP4951 - Research Thesis A COMP4952 - Research Thesis B COMP4953 - Research Thesis C ELEC4602 Microelectronic Design and Technology TELE4642 Network Performance any COMP4***, COMP6***, or COMP9*** course open to undergraduate students
+
+[COMPCH] Computer Science|Computer Science|144
+core|66|Core Courses|COMP1511 COMP1521 COMP1531 COMP2511 COMP2521 COMP3821 COMP3900 COMP4920 MATH1081 MATH1141 MATH1241
+elective|up to 18|Engineering Vertically Integrated Project|ENGG2600 ENGG3600 ENGG4600|Note: 2 UOC courses are run over consecutive terms for a final total of 6 UOC.
+elective|up to 30|any Level 3 Computer Science course|COMP3110 COMP3121 COMP3131 COMP3141 COMP3142 COMP3151 COMP3153 COMP3161 COMP3211 COMP3222 COMP3231 COMP3311 COMP3331 COMP3411 COMP3421 COMP3431 COMP3443 COMP3444 COMP3445 COMP3446 COMP3453 COMP3511 COMP3601 COMP3821 COMP3891 COMP3900 COMP3901 COMP3902 COMP3959
+elective|up to 30|any Level 4 Computer Science course|COMP4121 COMP4128 COMP4141 COMP4161 COMP4336 COMP4337 COMP4418 COMP4431 COMP4511 COMP4601 COMP4920 COMP4930 COMP4931 COMP4940 COMP4941 COMP4951 COMP4952 COMP4953 COMP4961 COMP4962 COMP4963
+elective|up to 30|any Level 6 Computer Science course|COMP6080 COMP6131 COMP6420 COMP6441 COMP6443 COMP6445 COMP6447 COMP6448 COMP6451 COMP6452 COMP6713 COMP6714 COMP6721 COMP6733 COMP6741 COMP6752 COMP6771 COMP6841 COMP6843 COMP6845 COMP6991
+elective|up to 30|any Level 9 Computer Science course|COMP9242 COMP9243 COMP9301 COMP9302 COMP9312 COMP9313 COMP9315 COMP9319 COMP9321 COMP9332 COMP9334 COMP9417 COMP9418 COMP9444 COMP9447 COMP9491 COMP9517 COMP9727 COMP9814
+core|18|Thesis|COMP4961 COMP4962 COMP4963
+note|Computing Electives: 30 UOC in all, from Engineering Vertically Integrated Project; any Level 3 Computer Science course; any Level 4 Computer Science course; any Level 6 Computer Science course; any Level 9 Computer Science course.
+note|Advanced Computing Electives, 30 UOC: any Level 4 Computer Science course, any Level 6 Computer Science course, any Level 9 Computer Science course.
+
+[COMPD1] Computer Science (Database Systems)|Computer Science (Database Systems)|96
+core|54|Core Courses|COMP1511 COMP1521 COMP1531 COMP2511 COMP2521 COMP3311 COMP3900 COMP4920 MATH1081
+pick|6|One of the following|MATH1131 MATH1141
+pick|6|One of the following|MATH1231 MATH1241
+pick|6|One of the following|COMP3121 COMP3821
+elective|up to 6|Computing Elective|ENGG2600 ENGG3600 ENGG4600 COMP2041 COMP2111|any level 3 Computer Science course, any level 4 Computer Science course, any level 6 Computer Science course, any level 9 Computer Science course. NOTE: A student may take up to 6 UOC of VIP courses (ENGG2600, ENGG3600, ENGG4600) as a computing elective. Counting further VIP courses as computing electives is only possible if approved by the Program Authority and Deputy Head of School. 2 UOC courses are run over consecutive terms for a final total of 6 UOC.
+elective|18|Database Systems Prescribed Electives|COMP6714 COMP9312 COMP9313 COMP9315 COMP9319 COMP9321
+
+[COMPF1] Computer Engineering|Computer Engineering|96
+elective|18 or more|Level 1 Courses|COMP1511 COMP1521 COMP1531 DESN1000 ELEC1111 MATH1131 MATH1141 MATH1231 MATH1241 PHYS1121 PHYS1131|only one of MATH1131, MATH1141 counts. only one of MATH1231, MATH1241 counts. only one of PHYS1121, PHYS1131 counts.
+elective|18 or more|Level 2 Courses|COMP2511 COMP2521 DESN2000 ELEC2133 ELEC2134 MATH2069 MATH2099
+elective|0 or more|Level 3 and 4 Prescribed Electives|COMP9321 COMP3222 COMP3231 COMP3601 COMP4601 COMP4920 COMP6420|any level 3 Computer Science course, any level 4 Computer Science course, any level 6 Computer Science course, any level 9 Computer Science course.
+note|Course Substitution: A student may be able to substitute a maximum of 12 UOC of core courses subject to the approval of their School and the Associate Dean (Academic Programs) of the Faculty of Engineering. Students who have transferred to 3706 from a single or dual Bachelor of Engineering (Hons) may count courses not listed here towards the requirements of their major if they are considered equivalent or have been superceded by other courses. This is only possible if the course(s) were listed in the handbook for their Engineering major, and they are completing an Engineering Science major in the same discipline.
+
+[COMPI1] Computer Science (Artificial Intelligence)|Computer Science (Artificial Intelligence)|96
+core|54|Core Courses|COMP1511 COMP1521 COMP1531 COMP2511 COMP2521 COMP3411 COMP3900 COMP4920 MATH1081
+pick|6|One of the following|MATH1131 MATH1141
+pick|6|One of the following|MATH1231 MATH1241
+pick|6|One of the following|COMP3121 COMP3821
+elective|18|Artificial Intelligence Prescribed Electives|COMP3110 COMP3431 COMP4418 COMP6713 COMP9417 COMP9418 COMP9444 COMP9517 COMP9727 COMP9491
+elective|up to 6|Computing Electives|ENGG2600 ENGG3600 ENGG4600 COMP2041 COMP2111|any level 3 Computer Science course, any level 4 Computer Science course, any level 6 Computer Science course, any level 9 Computer Science course. NOTE: A student may take up to 6 UOC of VIP courses (ENGG2600, ENGG3600, ENGG4600) as a computing elective. Counting further VIP courses as computing electives is only possible if approved by the Program Authority and Deputy Head of School. 2 UOC courses are run over consecutive terms for a final total of 6 UOC.
+
+[COMPIH] Artificial Intelligence|Artificial Intelligence|144
+core|66|Core Courses|COMP1511 COMP1521 COMP1531 COMP2511 COMP2521 COMP3821 COMP3900 COMP4920 MATH1081 MATH1141 MATH1241
+core|6|Artificial Intelligence Core Course|COMP3411
+elective|up to 18|Engineering Vertically Integrated Project|ENGG2600 ENGG3600 ENGG4600|Note: 2 UOC courses are run over consecutive terms for a final total of 6 UOC.
+elective|up to 24|any Level 3 Computer Science course|COMP3110 COMP3121 COMP3131 COMP3141 COMP3142 COMP3151 COMP3153 COMP3161 COMP3211 COMP3222 COMP3231 COMP3311 COMP3331 COMP3411 COMP3421 COMP3431 COMP3443 COMP3444 COMP3445 COMP3446 COMP3453 COMP3511 COMP3601 COMP3821 COMP3891 COMP3900 COMP3901 COMP3902 COMP3959
+elective|up to 24|any Level 4 Computer Science course|COMP4121 COMP4128 COMP4141 COMP4161 COMP4336 COMP4337 COMP4418 COMP4431 COMP4511 COMP4601 COMP4920 COMP4930 COMP4931 COMP4940 COMP4941 COMP4951 COMP4952 COMP4953 COMP4961 COMP4962 COMP4963
+elective|up to 24|any Level 6 Computer Science course|COMP6080 COMP6131 COMP6420 COMP6441 COMP6443 COMP6445 COMP6447 COMP6448 COMP6451 COMP6452 COMP6713 COMP6714 COMP6721 COMP6733 COMP6741 COMP6752 COMP6771 COMP6841 COMP6843 COMP6845 COMP6991
+elective|up to 24|any Level 9 Computer Science course|COMP9242 COMP9243 COMP9301 COMP9302 COMP9312 COMP9313 COMP9315 COMP9319 COMP9321 COMP9332 COMP9334 COMP9417 COMP9418 COMP9444 COMP9447 COMP9491 COMP9517 COMP9727 COMP9814
+elective|18|Artificial Intelligence Prescribed Electives|COMP3110 COMP3431 COMP4418 COMP6713 COMP9417 COMP9418 COMP9444 COMP9491 COMP9517 COMP9727
+core|18|Thesis|COMP4961 COMP4962 COMP4963
+elective|up to 48|Alternative Electives|MATH3161 MATH3171 MATH3191 ELEC3114 MMAN3200 MTRN4030 PSYC2071 PSYC3221|With permission from the Director of Studies, one of the following courses may be substituted as an Artificial Intelligence Elective
+note|Computing Electives: 24 UOC in all, from Engineering Vertically Integrated Project; any Level 3 Computer Science course; any Level 4 Computer Science course; any Level 6 Computer Science course; any Level 9 Computer Science course.
+note|Advanced Computing Electives, 12 UOC: any Level 4 Computer Science course, any Level 6 Computer Science course, any Level 9 Computer Science course.
+note|Recommended Electives: Although not a requirement, students in the Artificial Intelligence specialisation might like to consider the following AI-related courses for either Free Electives or General Education: ARTS1690 The Structure of Language ARTS1691 The Use of Language ARTS2692 Syntax ARTS2690 Language and Meaning ARTS3367 Philosophy of Mind and Psychology PSYC1001 Psychology 1A
+note|Minimum Elective Requirement: To satisfy degree requirements, students must complete a minimum of 30 UOC of COMP4*** courses, COMP6*** courses and/or COMP9*** courses open to undergraduate students towards: Artificial Intelligence Prescribed Electives; Computing Electives; and/or Advanced Computing Electives.
+
+[COMPJ1] Computer Science (Programming Languages)|Computer Science (Programming Languages)|96
+core|60|Core Course|COMP1511 COMP1521 COMP1531 COMP2511 COMP2521 COMP3121 COMP3161 COMP3900 COMP4920 MATH1081
+pick|6|One of the following|MATH1131 MATH1141
+pick|6|One of the following|MATH1231 MATH1241
+elective|up to 6|Computing Electives|ENGG2600 ENGG3600 ENGG4600 COMP2041|any level 3 Computer Science course, any level 4 Computer Science course, any level 6 Computer Science course, any level 9 Computer Science course. NOTE: A student may take up to 6 UOC of VIP courses (ENGG2600, ENGG3600, ENGG4600) as a computing elective. Counting further VIP courses as computing electives is only possible if approved by the Program Authority and Deputy Head of School. 2 UOC courses are run over consecutive terms for a final total of 6 UOC.
+elective|18|Programming Languages Prescribed Electives|COMP3131 COMP3141 COMP3151 COMP6131 COMP6771 COMP6991
+
+[COMPN1] Computer Science (Computer Networks)|Computer Science (Computer Networks)|96
+core|54|Core Courses|COMP1511 COMP1521 COMP1531 COMP2511 COMP2521 COMP3331 COMP3900 COMP4920 MATH1081
+pick|6|One of the following|MATH1131 MATH1141
+pick|6|One of the following|MATH1231 MATH1241
+pick|6|One of the following|COMP3121 COMP3821
+elective|up to 6|Computing Electives|ENGG2600 ENGG3600 ENGG4600 COMP2041 COMP2111|any level 3 Computer Science course, any level 4 Computer Science course, any level 6 Computer Science course, any level 9 Computer Science course. NOTE: A student may take up to 6 UOC of VIP courses (ENGG2600, ENGG3600, ENGG4600) as a computing elective. Counting further VIP courses as computing electives is only possible if approved by the Program Authority and Deputy Head of School. 2 UOC courses are run over consecutive terms for a final total of 6 UOC.
+elective|18|Computer Networks Prescribed Electives|COMP4336 COMP4337 COMP6733 COMP9332 COMP9334
+
+[COMPS1] Computer Science (Embedded Systems)|Computer Science (Embedded Systems)|96
+core|54|Core Courses|COMP1511 COMP1521 COMP1531 COMP2511 COMP2521 COMP3222 COMP3900 COMP4920 MATH1081
+pick|6|One of the following|MATH1131 MATH1141
+pick|6|One of the following|MATH1231 MATH1241
+pick|6|One of the following|COMP3121 COMP3821
+elective|up to 6|Computing Elective|ENGG2600 ENGG3600 ENGG4600 COMP2041 COMP2111|any level 3 Computer Science course, any level 4 Computer Science course, any level 6 Computer Science course, any level 9 Computer Science course. NOTE: A student may take up to 6 UOC of VIP courses (ENGG2600, ENGG3600, ENGG4600) as a computing elective. Counting further VIP courses as computing electives is only possible if approved by the Program Authority and Deputy Head of School. 2 UOC courses are run over consecutive terms for a final total of 6 UOC.
+elective|18|Embedded Systems Prescribed Electives|COMP2121 COMP3211 COMP3231 COMP3331 COMP3601 COMP3891 COMP4601 COMP6420 COMP9242 COMP9517
+
+[COMPTH] Theoretical Computer Science|Theoretical Computer Science|144
+core|66|Core Courses|COMP1511 COMP1521 COMP1531 COMP2511 COMP2521 COMP3821 COMP3900 COMP4920 MATH1081 MATH1141 MATH1241
+core|6|Theoretical Computer Science Core Course|COMP2111
+pick|6|Engineering Vertically Integrated Project|ENGG2600 ENGG3600 ENGG4600|Note: 2 UOC courses are run over consecutive terms for a final total of 6 UOC.
+elective|up to 18|any Level 3 Computer Science course|COMP3110 COMP3121 COMP3131 COMP3141 COMP3142 COMP3151 COMP3153 COMP3161 COMP3211 COMP3222 COMP3231 COMP3311 COMP3331 COMP3411 COMP3421 COMP3431 COMP3443 COMP3444 COMP3445 COMP3446 COMP3453 COMP3511 COMP3601 COMP3821 COMP3891 COMP3900 COMP3901 COMP3902 COMP3959
+elective|up to 18|any Level 4 Computer Science course|COMP4121 COMP4128 COMP4141 COMP4161 COMP4336 COMP4337 COMP4418 COMP4431 COMP4511 COMP4601 COMP4920 COMP4930 COMP4931 COMP4940 COMP4941 COMP4951 COMP4952 COMP4953 COMP4961 COMP4962 COMP4963
+elective|up to 18|any Level 6 Computer Science course|COMP6080 COMP6131 COMP6420 COMP6441 COMP6443 COMP6445 COMP6447 COMP6448 COMP6451 COMP6452 COMP6713 COMP6714 COMP6721 COMP6733 COMP6741 COMP6752 COMP6771 COMP6841 COMP6843 COMP6845 COMP6991
+elective|up to 18|any Level 9 Computer Science course|COMP9242 COMP9243 COMP9301 COMP9302 COMP9312 COMP9313 COMP9315 COMP9319 COMP9321 COMP9332 COMP9334 COMP9417 COMP9418 COMP9444 COMP9447 COMP9491 COMP9517 COMP9727 COMP9814
+elective|18|Theoretical Computer Science Prescribed Electives|COMP3141 COMP3151 COMP3153 COMP3161 COMP3453 COMP4121 COMP4141 COMP4161 COMP4418 COMP6451 COMP6741
+core|18|Thesis|COMP4961 COMP4962 COMP4963
+elective|up to 30|Alternative Electives|MATH5425 MATH5505 MATH5515 MATH5525 MATH5535|With permission from the Director of Studies, one of the following courses may be substituted as a Theoretical Computer Science Prescribed Elective.
+note|Computing Electives: 24 UOC in all, from Engineering Vertically Integrated Project; any Level 3 Computer Science course; any Level 4 Computer Science course; any Level 6 Computer Science course; any Level 9 Computer Science course.
+note|Advanced Computing Electives, 12 UOC: any level 4 Computer Science course, any level 6 Computer Science course, any level 9 Computer Science course.
+note|Minimum Elective Requirement: To satisfy degree requirements, students must complete a minimum of 30 UOC of COMP4*** courses, COMP6*** courses and/or COMP9*** courses open to undergraduate students towards: Theoretical Computer Science Prescribed Electives; Computing Electives; and/or Advanced Computing Electives.
+
+[COMPY1] Computer Science (Security Engineering)|Computer Science (Security Engineering)|96
+core|54|Core Courses|COMP1511 COMP1521 COMP1531 COMP2511 COMP2521 COMP3121 COMP3900 COMP4920 MATH1081
+pick|6|One of the following|MATH1131 MATH1141
+pick|6|One of the following|MATH1231 MATH1241
+pick|6|One of the following|COMP6441 COMP6841
+elective|up to 6|Computing Elective|ENGG2600 ENGG3600 ENGG4600 COMP2041 COMP2111|any level 3 Computer Science course, any level 4 Computer Science course, any level 6 Computer Science course, any level 9 Computer Science course. NOTE: A student may take up to 6 UOC of VIP courses (ENGG2600, ENGG3600, ENGG4600) as a computing elective. Counting further VIP courses as computing electives is only possible if approved by the Program Authority and Deputy Head of School. 2 UOC courses are run over consecutive terms for a final total of 6 UOC.
+elective|18|Security Engineering Prescribed Electives|COMP3453 COMP4337 COMP6131 COMP6420 COMP6443 COMP6445 COMP6447 COMP6448 COMP6843 COMP6845 COMP9447 MATH3411 TELE4641
+note|Prescribed Electives Requirement: Students must complete a minimum of 6 UOC of the following courses. COMP6445 - Digital Forensics COMP6845 - Extended Digital Forensics and Incident Response COMP6447 - System and Software Security Assessment COMP6449 - Security Engineering Professional Practice
+
+[COMPYH] Security Engineering|Security Engineering|144
+core|66|Core Courses|COMP1511 COMP1521 COMP1531 COMP2511 COMP2521 COMP3821 COMP3900 COMP4920 MATH1081 MATH1141 MATH1241
+pick|6|Security Engineering Core course|COMP6441 COMP6841
+elective|up to 18|Engineering Vertically Integrated Project|ENGG2600 ENGG3600 ENGG4600|Note: 2 UOC courses are run over consecutive terms for a final total of 6 UOC.
+elective|up to 24|any Level 3 Computer Science course|COMP3110 COMP3121 COMP3131 COMP3141 COMP3142 COMP3151 COMP3153 COMP3161 COMP3211 COMP3222 COMP3231 COMP3311 COMP3331 COMP3411 COMP3421 COMP3431 COMP3443 COMP3444 COMP3445 COMP3446 COMP3453 COMP3511 COMP3601 COMP3821 COMP3891 COMP3900 COMP3901 COMP3902 COMP3959
+elective|up to 24|any Level 4 Computer Science course|COMP4121 COMP4128 COMP4141 COMP4161 COMP4336 COMP4337 COMP4418 COMP4431 COMP4511 COMP4601 COMP4920 COMP4930 COMP4931 COMP4940 COMP4941 COMP4951 COMP4952 COMP4953 COMP4961 COMP4962 COMP4963
+elective|up to 24|any Level 6 Computer Science course|COMP6080 COMP6131 COMP6420 COMP6441 COMP6443 COMP6445 COMP6447 COMP6448 COMP6451 COMP6452 COMP6713 COMP6714 COMP6721 COMP6733 COMP6741 COMP6752 COMP6771 COMP6841 COMP6843 COMP6845 COMP6991
+elective|up to 24|any Level 9 Computer Science course|COMP9242 COMP9243 COMP9301 COMP9302 COMP9312 COMP9313 COMP9315 COMP9319 COMP9321 COMP9332 COMP9334 COMP9417 COMP9418 COMP9444 COMP9447 COMP9491 COMP9517 COMP9727 COMP9814
+elective|12|Security Electives|COMP3453 COMP4337 COMP6131 COMP6420 COMP6443 COMP6445 COMP9447 COMP6448 COMP6843 COMP6845 MATH3411 TELE4641
+pick|6|Prescribed Security Electives|COMP6445 COMP6447 COMP6845
+core|18|Thesis|COMP4961 COMP4962 COMP4963
+note|Computing Electives: 24 UOC in all, from Engineering Vertically Integrated Project; any Level 3 Computer Science course; any Level 4 Computer Science course; any Level 6 Computer Science course; any Level 9 Computer Science course.
+note|Advanced Computing Electives, 12 UOC: any Level 4 Computer Science course, any Level 6 Computer Science course, any Level 9 Computer Science course.
+note|Minimum Elective Requirement: To satisfy degree requirements, students must complete a minimum of 30 UOC of COMP4*** courses, COMP6*** courses and/or COMP9*** courses open to undergraduate students towards: Security Engineering Prescribed Electives; Computing Electives; and/or Advanced Computing Electives.
+
+[COMPZ1] Computational Data Science|Computational Data Science|66
+core|18|Level 1 Core Courses|COMP1511 MATH1081 MATH1131
+core|12|Level 2 Core Courses|COMP2041 COMP2521
+core|18|Level 3 Core Courses|COMP3121 COMP9313 COMP9417
+elective|18|Prescribed Electives|ACTL3142 ACTL3143 ACTL4305 ACTL4306 ACTL4307 COMP3411 COMP4121 COMP4418 COMP6441 COMP6713 COMP6714 COMP6841 COMP9315 COMP9319 COMP9418 COMP9444 COMP9517 COMP9727 ECON1102 ECON2101 ECON2103 ECON2107 ECON2111 ECON2206 ECON2209 ECON3107 ECON3123 ECON3206 ECON3208 INFS1602 INFS3603 MARK2012 MARK3054 MARK3085 MATH2011 MATH2111 MATH2831 MATH2871 MATH2931 MATH3041 MATH3161 MATH3411 MATH3821 MATH3871
+
+[CVENAH] Civil Engineering|Civil Engineering|168
+core|24|Level 1 Core Courses|DESN1000 ENGG1300 ENGG1811 MATS1101
+pick|6|One of the following|MATH1131 MATH1141
+pick|6|One of the following|MATH1231 MATH1241
+pick|6|One of the following|PHYS1121 PHYS1131
+core|36|Level 2 Core Courses|CVEN2002 CVEN2101 CVEN2303 DESN2000 ENGG2400 ENGG2500
+pick|6|One of the following|MATH2018 MATH2019
+core|48|Level 3 Core Courses|CVEN3101 CVEN3202 CVEN3203 CVEN3303 CVEN3304 CVEN3401 CVEN3501 CVEN3502
+elective|up to 24|Engineering Construction and Management|CVEN4102 CVEN4103 CVEN4104 CVEN4106
+elective|up to 36|Environmental Engineering|CVEN3701 CVEN4701 CVEN4705 CVEN4706 CVEN4801 CVEN9881
+elective|up to 30|Geotechnical Engineering|CVEN4201 CVEN4202 CVEN4204 CVEN4206 CVEN4207
+elective|up to 18|Humanitarian Engineering|ENGG3001 ENGG4102 ENGG4103
+elective|up to 66|Structural Engineering|CVEN4301 CVEN4308 CVEN4309 CVEN9806 CVEN9809 CVEN9818 CVEN9820 CVEN9822 CVEN9824 CVEN9826 CVEN9840
+elective|up to 30|Surveying and Geospatial Engineering|CVEN4800 GMAT1110 GMAT3220 GMAT9600 GMAT9606
+elective|up to 36|Transport Engineering|CVEN4402 CVEN4404 CVEN4405 CVEN9405 CVEN9415 ENGG1400
+elective|up to 42|Water Engineering|CVEN4503 CVEN4504 CVEN4507 CVEN4703 CVEN9612 CVEN9620 CVEN9640
+elective|up to 18|General|CODE2170 ENGG3741 ENGG4060
+elective|up to 18|Practice Electives|ENGG2600 ENGG3600 ENGG4600|Students may take 6 UOC, up to a maximum of 18 UOC of the following courses subject to stream and program requirements. Students studying a single degree in CVENAH may select additional UOC from the Discipline and/or Practice Elective list to satisfy their program requirements. In some situations students in double degrees where there is double counting may also have additional UOC free for practice electives. NOTE: 2 UOC and 3 UOC courses are run over consecutive terms for a final total of 6 UOC.
+elective|0 or 12|Thesis|CVEN4050 CVEN4051
+elective|0 or 12|Research Thesis|CVEN4951 CVEN4952 CVEN4953
+elective|0 or 24|Higher Honours Research Thesis|CVEN4961 CVEN4962 CVEN4963
+note|Discipline Electives: 12 or more UOC in all, from Engineering Construction and Management; Environmental Engineering; Geotechnical Engineering; Humanitarian Engineering; Structural Engineering; Surveying and Geospatial Engineering; Transport Engineering; Water Engineering; General.
+note|Discipline Electives: Note: Students studying CVENAH in a single degree may also take courses from this list to satisfy program requirements.
+note|Thesis Courses: choose one of these options: Thesis; Research Thesis; Higher Honours Research Thesis.
+note|Thesis Courses: Note: School approval is required to take the alternative thesis options CVEN4951/4952/4953 or CVEN4961/4962/4963 Students who take CVEN4951 Research Thesis A or CVEN4961 Higher Honours Thesis A must take CVEN4701 Planning Sustainable Infrastructure as one of their discipline electives.
+
+[CVENBH] Environmental Engineering|Environmental Engineering|168
+core|24|Level 1 Core Courses|BIOS1301 CVEN1701 DESN1000 ENGG1811
+pick|6|One of the following|MATH1131 MATH1141
+pick|6|One of the following|MATH1231 MATH1241
+pick|6|One of the following|PHYS1121 PHYS1131
+pick|6|One of the following|CHEM1011 CHEM1811
+core|30|Level 2 Core Courses|CEIC2009 CVEN2002 CVEN2701 DESN2000 ENGG2500
+pick|6|One of the following|MATH2018 MATH2019
+core|48|Level 3 Core Courses|CVEN3101 CVEN3202 CVEN3203 CVEN3402 CVEN3501 CVEN3502 CVEN3701 CVEN3702
+core|6|Level 4 Core Courses|CVEN4701
+elective|0 or 12|Thesis|CVEN4050 CVEN4051
+elective|0 or 12|Research Thesis|CVEN4951 CVEN4952 CVEN4953
+elective|0 or 24|Higher Honours Research Thesis|CVEN4961 CVEN4962 CVEN4963
+elective|up to 18|Discipline Electives|CVEN4103 CVEN4104 CVEN4201 CVEN4202 CVEN4204 CVEN4206 CVEN4207 CVEN4402 CVEN4404 CVEN4405 CVEN4503 CVEN4504 CVEN4507 CVEN4703 CVEN4705 CVEN4706 CVEN4800 CVEN4801 CVEN9405 CVEN9415 CVEN9612 CVEN9620 CVEN9640 CVEN9881 ENGG3001 ENGG3741 ENGG4060 ENGG4102 ENGG4103 GMAT3220 GMAT9600 GMAT9606|Note: Students studying CVENBH in a single degree may also take courses from this list to satisfy program requirements.
+elective|up to 12|Practice Electives|ENGG2600 ENGG3600 ENGG4600|Students may take 6 UOC, up to a maximum of 12 UOC of the following courses subject to specialisation and program requirements. Students studying a single degree in CVENBH are required to select additional UOC from the Discipline and/or Practice Elective list to satisfy their program requirements. In some situations students in double degrees where there is double counting may also have additional UOC free for practice electives. NOTE: 2 UOC and 3 UOC courses are run over consecutive terms for a final total of 6 UOC.
+note|Thesis Courses: choose one of these options: Thesis; Research Thesis; Higher Honours Research Thesis.
+note|Thesis Courses: Note: School approval is required to take the alternative thesis options CVEN4951/4952/4953 or CVEN4961/4962/4963
+
+[CVENJ1] Civil Engineering|Civil Engineering|96
+elective|18 or more|Level 1 Courses|DESN1000 ENGG1300 ENGG1811 MATS1101 MATH1131 MATH1141 MATH1231 MATH1241 PHYS1121 PHYS1131|only one of MATH1131, MATH1141 counts. only one of MATH1231, MATH1241 counts. only one of PHYS1121, PHYS1131 counts.
+elective|18 or more|Level 2 Courses|CVEN2002 CVEN2101 CVEN2303 DESN2000 ENGG2400 ENGG2500 MATH2018 MATH2019|only one of MATH2018, MATH2019 counts.
+elective|24 or more|Level 3 and 4 Prescribed Electives|CODE2170 CVEN3101 CVEN3202 CVEN3203 CVEN3303 CVEN3304 CVEN3401 CVEN3501 CVEN3502 CVEN3701 CVEN4102 CVEN4103 CVEN4104 CVEN4106 CVEN4201 CVEN4202 CVEN4204 CVEN4206 CVEN4207 CVEN4301 CVEN4308 CVEN4309 CVEN4402 CVEN4404 CVEN4405 CVEN4503 CVEN4504 CVEN4507 CVEN4701 CVEN4703 CVEN4705 CVEN4706 CVEN4800 CVEN4801 CVEN9405 CVEN9415 CVEN9612 CVEN9620 CVEN9640 CVEN9806 CVEN9809 CVEN9818 CVEN9820 CVEN9822 CVEN9824 CVEN9826 CVEN9840 CVEN9881 ENGG1400 ENGG3001 ENGG3741 ENGG4060 ENGG4102 ENGG4103 GMAT1110 GMAT3220 GMAT9600 GMAT9606
+note|Course Substitution: A student may be able to substitute a maximum of 12 UOC of core courses subject to the approval of their School and the Associate Dean (Academic Programs) of the Faculty of Engineering. Students who have transferred to 3706 from a single or dual Bachelor of Engineering (Hons) may count courses not listed here towards the requirements of their major if they are considered equivalent or have been superceded by other courses. This is only possible if the course(s) were listed in the handbook for their Engineering major, and they are completing an Engineering Science major in the same discipline.
+
+[CVENK1] Environmental Engineering|Environmental Engineering|96
+elective|18 or more|Level 1 Courses|BIOS1301 DESN1000 ENGG1811 MATH1131 MATH1141 MATH1231 MATH1241 PHYS1121 PHYS1131 CHEM1011 CHEM1811|only one of MATH1131, MATH1141 counts. only one of MATH1231, MATH1241 counts. only one of PHYS1121, PHYS1131 counts. only one of CHEM1011, CHEM1811 counts.
+elective|18 or more|Level 2 Courses|CEIC2009 CVEN2002 CVEN2701 DESN2000 ENGG2500 MATH2018 MATH2019|only one of MATH2018, MATH2019 counts.
+elective|24 or more|Level 3 and 4 Prescribed Electives|CVEN3101 CVEN3202 CVEN3203 CVEN3402 CVEN3501 CVEN3502 CVEN3701 CVEN3702 CVEN4103 CVEN4104 CVEN4201 CVEN4202 CVEN4204 CVEN4206 CVEN4207 CVEN4402 CVEN4404 CVEN4405 CVEN4503 CVEN4504 CVEN4507 CVEN4701 CVEN4703 CVEN4705 CVEN4706 CVEN4800 CVEN4801 CVEN9405 CVEN9415 CVEN9612 CVEN9620 CVEN9640 CVEN9881 ENGG3001 ENGG4103 GMAT3220 GMAT9600 GMAT9606
+note|Course Substitution: A student may be able to substitute a maximum of 12 UOC of core courses subject to the approval of their School and the Associate Dean (Academic Programs) of the Faculty of Engineering. Students who have transferred to 3706 from a single or dual Bachelor of Engineering (Hons) may count courses not listed here towards the requirements of their major if they are considered equivalent or have been superceded by other courses. This is only possible if the course(s) were listed in the handbook for their Engineering major, and they are completing an Engineering Science major in the same discipline.
+
+[ELECAH] Electrical Engineering|Electrical Engineering|168
+core|24|Level 1 Core Courses|COMP1521 ELEC1111 DESN1000 PHYS1231
+pick|6|One of the following|MATH1131 MATH1141
+pick|6|One of the following|MATH1231 MATH1241
+pick|6|One of the following|PHYS1121 PHYS1131
+pick|6|One of the following|COMP1511 COMP1911
+core|36|Level 2 Core Courses|DESN2000 ELEC2133 ELEC2134 ELEC2141 MATH2069 MATH2099
+core|42|Level 3 Core Courses|ELEC3104 ELEC3105 ELEC3106 ELEC3114 ELEC3115 ELEC3117 TELE3113
+core|24|Level 4 Core Courses|ELEC4122 ELEC4123 ELEC4951 ELEC4952 ELEC4953
+elective|up to 6|Breadth Electives|COMP2041 COMP3211 COMP3231 ELEC3111 ELEC3145 ELEC3705 ENGG2600 ENGG3001 ENGG3600 ENGG3741 ENGG4060 ENGG4102 ENGG4600 MATH3101 MATH3121 MATH3161 MATH3201 MATH3261 MATH3411 TELE3118 TELE4641|Students can take up to a maximum of 6 UOC of the following courses. 2 UOC and 3 UOC courses are run over consecutive terms for a final total of 6 UOC.
+elective|12 to 24|Discipline Electives|ELEC4445 ELEC4601 ELEC4602 ELEC4603 ELEC4604 ELEC4605 ELEC4611 ELEC4612 ELEC4613 ELEC4614 ELEC4617 ELEC4621 ELEC4622 ELEC4631 ELEC4632 ELEC4633 PHTN4661 PHTN4662 TELE4642 TELE4651 TELE4652 TELE4653
+
+[ELECC1] Quantum Engineering|Quantum Engineering|96
+core|24|Level 1 Core Courses|COMP1511 ELEC1111 DESN1000 PHYS1231|18 or more UOC in all, from Level 1 Core Courses.
+pick|6|One of the following|MATH1131 MATH1141
+pick|6|One of the following|MATH1231 MATH1241
+pick|6|One of the following|PHYS1121 PHYS1131
+elective|18 or more|Level 2 Core Courses|DESN2000 ELEC2133 ELEC2134 ELEC2141 MATH2069 MATH2099
+elective|24 or more|Level 3 or Level 4 Prescribed Electives|COMP2041 COMP3211 COMP3231 ELEC3104 ELEC3106 ELEC3114 ELEC3115 ELEC3117 ELEC3145 ELEC3705 ELEC4122 ELEC4123 ELEC4605 ENGG3001 MATH3101 MATH3121 MATH3161 MATH3201 MATH3411 PHYS3118 TELE3113 TELE3118 TELE9757
+note|Course Substitution: A student may be able to substitute a maximum of 12 UOC of core courses subject to the approval of their School and the Associate Dean (Academic Programs) of the Faculty of Engineering. Students who have transferred to 3706 from a single or dual Bachelor of Engineering (Hons) may count courses not listed here towards the requirements of their major if they are considered equivalent or have been superceded by other courses. This is only possible if the course(s) were listed in the handbook for their Engineering major, and they are completing an Engineering Science major in the same discipline.
+
+[ELECCH] Quantum Engineering|Quantum Engineering|168
+core|24|Level 1 Core Courses|COMP1511 ELEC1111 DESN1000 PHYS1231
+pick|6|One of the following|MATH1131 MATH1141
+pick|6|One of the following|PHYS1121 PHYS1131
+pick|6|One of the following|MATH1231 MATH1241
+core|36|Level 2 Core Courses|DESN2000 ELEC2133 ELEC2134 ELEC2141 MATH2069 MATH2099
+core|42|Level 3 Core Courses|ELEC3104 ELEC3106 ELEC3114 ELEC3115 ELEC3117 ELEC3705 PHYS3118
+core|36|Level 4 Core Courses|ELEC4122 ELEC4123 ELEC4605 ELEC4951 ELEC4952 ELEC4953 TELE9757
+elective|up to 12|Breadth Electives|COMP2041 COMP3211 COMP3231 ELEC3145 ENGG2600 ENGG3001 ENGG3600 ENGG4600 MATH3101 MATH3121 MATH3161 MATH3201 MATH3411 TELE3113 TELE3118
+elective|up to 12|Discipline (Depth) Electives List|ELEC4445 ELEC4601 ELEC4602 ELEC4603 ELEC4621 ELEC4622 ELEC4631 ELEC4632 ELEC4633 PHTN4661 PHTN4662 TELE4642 TELE4651 TELE4652 TELE4653
+
+[ELECF1] Electrical Engineering|Electrical Engineering|96
+elective|18 or more|Level 1 Courses|ELEC1111 DESN1000 COMP1521 PHYS1231 MATH1131 MATH1141 MATH1231 MATH1241 PHYS1121 PHYS1131 COMP1911 COMP1511|only one of MATH1131, MATH1141 counts. only one of MATH1231, MATH1241 counts. only one of PHYS1121, PHYS1131 counts. only one of COMP1911, COMP1511 counts.
+elective|18 or more|Level 2 Courses|DESN2000 ELEC2133 ELEC2134 MATH2069 MATH2099
+elective|24 or more|Level 3 and 4 Prescribed Elective Courses|COMP2041 COMP3211 COMP3231 ELEC3104 ELEC3105 ELEC3106 ELEC3111 ELEC3114 ELEC3115 ELEC3117 ELEC3145 ELEC3705 ELEC4122 ELEC4123 ELEC4445 ELEC4601 ELEC4602 ELEC4603 ELEC4604 ELEC4605 ELEC4611 ELEC4612 ELEC4613 ELEC4614 ELEC4617 ELEC4621 ELEC4622 ELEC4631 ELEC4632 ELEC4633 ENGG3001 ENGG4600 MATH3101 MATH3121 MATH3161 MATH3201 MATH3261 MATH3411 PHTN4661 PHTN4662 TELE3113 TELE3118 TELE4641 TELE4642 TELE4651 TELE4652 TELE4653
+note|Course Substitution: A student may be able to substitute a maximum of 12 UOC of core courses subject to the approval of their School and the Associate Dean (Academic Programs) of the Faculty of Engineering. Students who have transferred to 3706 from a single or dual Bachelor of Engineering (Hons) may count courses not listed here towards the requirements of their major if they are considered equivalent or have been superceded by other courses. This is only possible if the course(s) were listed in the handbook for their Engineering major, and they are completing an Engineering Science major in the same discipline.
+
+[ENGGC1] Water Process Engineering|Water Process Engineering|96
+pick|6|One of the following|MATH1131 MATH1141
+pick|6|One of the following|PHYS1121 PHYS1131
+pick|6|One of the following|CEIC1000 CVEN1701
+core|18|Level 2 Courses|CEIC2000 CEIC2002 CVEN2701
+pick|6|One of the following|CEIC2001 ENGG2500
+core|18|Level 3 Courses|CEIC3004 CVEN3501 CVEN3502
+core|12|Level 4 Courses|CVEN4703
+elective|24|Water Process Engineering Electives|CEIC6711 CEIC8341 CEIC6789 CVEN4503 CVEN4504 CVEN4705 CHEM2041 MICR2011 MICR3071
+
+[ENGGD1] Energy Engineering|Energy Engineering|96
+core|12|Level 1 Core Courses|DESN1000 ENGG1811
+pick|6|One of the following|MATH1131 MATH1141
+pick|6|One of the following|PHYS1121 PHYS1131
+elective|12 or more|Level 1 Elective Courses|ELEC1111 MINE1010 CEIC1000 SOLA1070 CLIM1001 CVEN1701 MMAN1130
+elective|12|Foundation Electives|ELEC2134 ELEC2911 SOLA5051 SOLA5057
+elective|6 or more|Engineering & Technical Management Elective|SOLA5050 SOLA5056 ENGG9744 PTRL3025 MINE3910 MINE4710
+elective|up to 30|Energy Systems Electives|ELEC3111 ELEC4611 ELEC4612 ELEC4617 ELEC9711 ELEC9712 ELEC9713 ELEC9714 ELEC9715 ELEC9716 GSOE9141
+elective|up to 30|Energy Generation Electives|SOLA2540 SOLA4012 SOLA5052 SOLA5053 CEIC8330 MECH9720 ENGG9741 PTRL2019 PTRL2020 MERE2001 PTRL3015 MERE2002 MINE3220 MINE3430
+elective|up to 30|Energy Conversion and Storage Electives|CHEM3071 CHEN6703 CEIC6714 ENGG4111 MECH3610
+note|Discipline (Depth) Electives, 30 UOC: Any Level 3 or higher Engineering course.
+note|Discipline (Depth) Electives: 30 UOC in all, from Energy Systems Electives; Energy Generation Electives; Energy Conversion and Storage Electives.
+note|Discipline (Depth) Electives: Students must take a total of at least 30 UOC of electives with courses from at least two of the following groups of electives:
+
+[ENGGF1] Nuclear Engineering|Nuclear Engineering|96
+core|24|Level 1 Courses|DESN1000 ENGG1811 MATS1110 MMAN1130|18 or more UOC in all, from Level 1 Courses.
+pick|6|One of the following|MATH1131 MATH1141
+pick|6|One of the following|MATH1231 MATH1241
+pick|6|One of the following|PHYS1121 PHYS1131
+core|36|Level 2 Courses|ATOM2000 DESN2000 ENGG2500 MATH2089 MMAN2700 PHYS2117|18 or more UOC in all, from Level 2 Courses.
+pick|6|One of the following|MATH2018 MATH2019
+elective|24 or more|Level 3 and 4 Prescribed Electives|ARTS3100 ATOM3001 ATOM3002 ATOM3003 ATOM4001 ATOM4100 ENGG9743 ENGG9744 MMAN3000
+note|Course Substitution: A student may be able to substitute a maximum of 12 UOC of core courses subject to the approval of their School and the Associate Dean (Academic Programs) of the Faculty of Engineering. Students who have transferred to 3706 from a single or dual Bachelor of Engineering (Hons) may count courses not listed here towards the requirements of their major if they are considered equivalent or have been superseded by other courses. This is only possible if the course(s) were listed in the handbook for their Engineering major, and they are completing an Engineering Science major in the same discipline.
+
+[ENGGFH] Nuclear Engineering|Nuclear Engineering|168
+core|24|Level 1 Core Courses|DESN1000 ENGG1811 MATS1110 MMAN1130
+pick|6|One of the following|MATH1131 MATH1141
+pick|6|One of the following|MATH1231 MATH1241
+pick|6|One of the following|PHYS1121 PHYS1131
+core|36|Level 2 Core Courses|ATOM2000 DESN2000 ENGG2500 MATH2089 MMAN2700 PHYS2117
+pick|6|One of the following|MATH2018 MATH2019
+core|30|Level 3 Core Courses|ARTS3100 ATOM3001 ATOM3002 ATOM3003 MMAN3000
+core|18|Level 4 Core Courses|ATOM4001 ATOM4100 ENGG9744
+core|12|Thesis Courses|MMAN4951 MMAN4952 MMAN4953
+elective|24|Discipline Electives|AERO9500 AERO9610 ATOM9910 AVIA3011 ENGG2600 ENGG3600 ENGG4600 ENGG4841 ENGG9743 MANF4100 MANF4430 MANF4611 MANF6860 MANF9400 MANF9420 MANF9472 MECH4770 MMAN4200 MMAN4400 MMAN9350 SOLA5052 SOLA5053 SOLA5056 SOLA5057
+
+[FOODB1] Food Engineering|Food Engineering|96
+core|12|Level 1 Courses|DESN1000 ENGG1811
+pick|6|One of the following|CHEM1811 CHEM1011
+pick|6|One of the following|CHEM1821 CHEM1021
+core|6|Level 2 Courses|CHEM2921
+pick|6|One of the following|CEIC2001 ENGG2500
+pick|6|One of the following|CEIC2002 MMAN2700
+elective|18|Level 3 Courses|FOOD3010 FOOD3020 FOOD3030 FOOD3801
+core|12|Level 4 Courses|FOOD4450 CEIC6711
+elective|24|Discipline (Depth) Electives|FOOD1120 FOOD2320 FOOD3220 FOOD4104 FOOD4110 FOOD4403 FOOD9102 BIOC2201 CHEM2041 MICR2011 BIOC2101 BIOC2181|only one of BIOC2101, BIOC2181 counts.
+note|Information Rule: CEICDH Major Combination - 3773: Students in a CEICDH Chemical Product Engineering major already complete CEIC6711 and should take FOOD2320 instead. Recommended Electives Students are recommended to take FOOD1120, FOOD2320 and FOOD4110 as elective courses. It is highly recommended that students use the Free Elective courses to take additional discipline electives either from their primary engineering stream or from this Food Engineering stream.
+
+[FOODH1] Food Science|Food Science|78
+core|12|Level 1 Core Courses|BABS1201 FOOD1120
+pick|6|One of the following|MATH1031 MATH1131
+pick|6|One of the following|CHEM1011 CHEM1031 CHEM1811
+pick|6|One of the following|CHEM1021 CHEM1041 CHEM1821
+core|18|Level 2 Core Courses|CHEM2921 FOOD2320 MICR2011
+pick|6|One of the following|BIOC2101 BIOC2181
+core|12|Level 3 Core Courses|FOOD3010 FOOD3020
+elective|12 or more|Discipline Electives|FOOD3030 FOOD3220 FOOD4110
+note|Recommended Elective: This course is not required but recommended as a good complementary course for this major: MATH1041 Statistics for Life and Social Sciences (6 UOC)
+
+[FOODJH] Food Science and Technology|Food Science and Technology|180
+core|36|Level 1 Core Courses|BABS1201 CHEM1811 CHEM1821 ENGG1811 FOOD1120 FOOD1130
+pick|6|One of the following|PHYS1121 PHYS1131 PHYS1111
+pick|6|One of the following|MATH1131 MATH1141 MATH1031
+pick|6|One of the following|MATH1041 MATH1231 MATH1241
+core|30|Level 2 Core Courses|BIOC2201 CHEM2041 CHEM2921 FOOD2320 MICR2011
+pick|6|One of the following|BIOC2101 BIOC2181
+core|36|Level 3 Core Courses|FOOD3010 FOOD3020 FOOD3030 FOOD3220 FOOD3801 FOOD3060
+core|30|Level 4 Core Courses|CEIC4007 CEIC4008 CEIC6711 FOOD4110 CEIC6789
+pick|6|One of the following|CEIC4000 PHCM3001
+elective|up to 18|Discipline Electives|BABS3031 BABS3071 BIOC3261 CEIC6712 CEIC8204 ENGG2600 ENGG2997 ENGG3001 ENGG3600 ENGG4102 ENGG4600 FOOD4104 FOOD4403 FOOD4450 PHSL2101 PHSL2201|18 UOC in all, from Discipline Electives; Research Option - 12 UOC; Research Option - 18 UOC. 2 UOC courses are run over consecutive terms for a final total of 6 UOC.
+elective|0 or 12|Research Option - 12 UOC|CEIC4951 CEIC4952 CEIC4953
+elective|0 or 18|Research Option - 18 UOC|CEIC4951 CEIC4952 CEIC4953 CEIC4954
+note|Research-based Discipline Electives: Students planning for future research career may elect to take a 12 UOC or a 18 UOC combination of research courses.
+note|Recommended electives: The following electives are recommended for students in this stream. • FOOD4450 Advanced Food Processing • BABS3031 Biotechnology and Bioengineering • BABS3071 Commercial Biotechnology • BIOC3261 Human Biochemistry • ENGG2600 Engineering Vertically Integrated Project • ENGG3600 Engineering Vertically Integrated Project • ENGG4600 Engineering Vertically Integrated Project • FOOD4104 Food and Health Security • FOOD4403 Advanced Nutrition • PHSL2101 Physiology 1A • PHSL2201 Physiology 1B
+
+[FOODKH] Food Science and Nutrition|Food Science and Nutrition|180
+core|36|Level 1 Core Courses|BABS1201 CHEM1811 CHEM1821 ENGG1811 FOOD1120 FOOD1130
+pick|6|One of the following|PHYS1121 PHYS1131 PHYS1111
+pick|6|One of the following|MATH1131 MATH1141 MATH1031
+pick|6|One of the following|MATH1041 MATH1231 MATH1241
+core|54|Level 2 Core Courses|BIOC2101 BIOC2201 CHEM2041 CHEM2921 FOOD2320 MICR2011 PHSL2101 PHSL2201 PHCM2001
+core|30|Level 3 Core Courses|FOOD3010 FOOD3020 FOOD3030 FOOD3220 FOOD3060
+core|24|Level 4 Core Courses|CEIC4007 CEIC4008 FOOD4110 FOOD4403
+pick|6|One of the following|CEIC4000 PHCM3001
+elective|up to 12|Discipline Electives|BABS3031 BABS3071 BIOC3261 CEIC6712 CEIC6789 CEIC8204 ENGG2600 ENGG2997 ENGG3001 ENGG3600 ENGG4102 ENGG4600 FOOD3801 FOOD4104 PHCM1001 PHCM1004 PHCM2005 PHCM2006|12 UOC in all, from Discipline Electives; Research-based Discipline Electives. 2 UOC courses are run over consecutive terms for a final total of 6 UOC.
+elective|0 or 12|Research-based Discipline Electives|CEIC4951 CEIC4952 CEIC4953|Students planning for a future research career may elect to take the following 12 UOC of research courses.
+note|Recommended electives: The following electives are recommended for students in this stream. • FOOD4104 Food and Health Security • PHCM1001 International Indigenous Health • PHCM2003 Health Promotion • PHCM2005 Principles of Prevention and Public Health Surveillance • PHCM2006 Public Health Policy and Programs • BIOC3261 Human Biochemistry
+
+[GMATDH] Surveying|Surveying|168
+core|18|Level 1 Core Courses|DESN1000 ENGG1811 GMAT1110
+pick|6|One of the following|MATH1131 MATH1141
+pick|6|One of the following|MATH1231 MATH1241
+pick|6|One of the following|PHYS1121 PHYS1131
+core|42|Level 2 Core Courses|CVEN2002 DESN2000 ENGG2500 GMAT2120 GMAT2500 GMAT2550 GMAT2700
+pick|6|One of the following|MATH2018 MATH2019
+core|42|Level 3 Core Courses|CVEN3101 GMAT3100 GMAT3150 GMAT3220 GMAT3420 GMAT3500 GMAT3700
+core|12|Level 4 Core Courses|GMAT4150 GMAT4400|choose one of these options: Thesis; Research Thesis; Higher Honours Research Thesis. Students must take 24 UOC of the following courses if taking Thesis A/B or Research Thesis A/B/C. Students must take 36 UOC of the following courses if taking Higher Honours Research Thesis A/B/C. Note: GMAT4400 is required for applications for registration through the NSW Board of Surveying and Spatial Information (BOSSI).
+elective|0 or 12|Thesis|CVEN4050 CVEN4051
+elective|0 or 12|Research Thesis|CVEN4951 CVEN4952 CVEN4953
+elective|0 or 24|Higher Honours Research Thesis|CVEN4961 CVEN4962 CVEN4963
+elective|6 or 18|Discipline Electives|AVIA2125 AVIA2225 CVEN2101 CVEN3401 CVEN3501 CVEN4206 CVEN4801 ENGG1400 ENGG3001 ENGG4060 ENGG4102 ENGG4103 GEOS3911 GMAT4220 PLAN7140|Students must take 18 UOC of the following courses if taking Thesis A/B or Research Thesis A/B/C. Students must take 6 UOC of the following courses if taking Higher Honours Research Thesis A/B/C. Students who wish to take any courses outside of this list need to get approval from the Program Authority. Notes: - Students studying GMATDH in a single degree may also take courses from this list to satisfy program requirements. - Only students who have completed DESN2000 can count CVEN3401 as a discipline elective. - GMAT4220 is the recommended elective for this program.
+elective|up to 6|Practice Electives|ENGG2600 ENGG3600 ENGG4600|Students may take one or more courses from the following list but are not required to do so. Students studying a single degree in GMATDH may select additional UOC from the Discipline and/or Practice Elective list to satisfy their program requirements. In some situations students in double degrees where there is double counting may also have additional UOC free for practice electives. Note: 2 UOC and 3 UOC courses are run over consecutive terms for a final total of 6 UOC.
+
+[GMATF1] Surveying Engineering|Surveying Engineering|96
+elective|18 or more|Level 1 Courses|DESN1000 ENGG1811 GMAT1110 MATH1131 MATH1141 MATH1231 MATH1241 PHYS1121 PHYS1131|only one of MATH1131, MATH1141 counts. only one of MATH1231, MATH1241 counts. only one of PHYS1121, PHYS1131 counts.
+elective|18 or more|Level 2 Courses|CVEN2002 DESN2000 ENGG2500 GMAT2120 GMAT2500 GMAT2550 GMAT2700 MATH2018 MATH2019|only one of MATH2018, MATH2019 counts.
+elective|24 or more|Level 3 and 4 Prescribed Electives|CVEN2101 CVEN3101 CVEN3401 CVEN3501 CVEN4206 CVEN4801 ENGG1400 ENGG3001 GEOS3911 GMAT3100 GMAT3150 GMAT3220 GMAT3420 GMAT3500 GMAT3700 GMAT4150 GMAT4220 GMAT4400 PLAN7140
+note|Course Substitution: A student may be able to substitute a maximum of 12 UOC of core courses subject to the approval of their School and the Associate Dean (Academic Programs) of the Faculty of Engineering. Students who have transferred to 3706 from a single or dual Bachelor of Engineering (Hons) may count courses not listed here towards the requirements of their major if they are considered equivalent or have been superceded by other courses. This is only possible if the course(s) were listed in the handbook for their Engineering major, and they are completing an Engineering Science major in the same discipline.
+
+[MANFBH] Mechanical and Manufacturing Engineering|Mechanical and Manufacturing Engineering|168
+core|24|Level 1 Core Courses|ELEC1111 DESN1000 ENGG1300 MMAN1130|Note: ENGG1811 is the preferred Computing course for the MANFBH Specialisation.
+pick|6|One of the following|MATH1131 MATH1141
+pick|6|One of the following|MATH1231 MATH1241
+pick|6|One of the following|PHYS1121 PHYS1131
+pick|6|One of the following|COMP1511 COMP1911 ENGG1811
+core|36|Level 2 Core Courses|DESN2000 ENGG2400 ENGG2500 MATH2089 MMAN2300 MMAN2700
+pick|6|One of the following|MATH2018 MATH2019
+core|24|Level 3 Core Courses|MANF3510 MECH3110 MMAN3000 MMAN3200
+core|30|Level 4 Core Courses|MANF4100 MANF4150 MANF4430 MANF4611 MMAN4400
+core|12|Thesis Courses|MMAN4951 MMAN4952 MMAN4953
+elective|up to 12|Recommended Disciplinary Electives|MANF6860 MANF9400 MANF9420 MANF9472 MMAN4200 MMAN4250 MMAN4410 MMAN9350 ENGG3741 MATS1110|Students must take up to a maximum of 12 UOC of disciplinary electives from the "recommended elective list" and/or "disciplinary elective list".
+elective|12|Discipline Electives|AERO9500 AERO9610 AERO9660 COMP3331 ELEC4633 ENGG2600 ENGG3001 ENGG3600 ENGG4600 ENGG4841 MECH4770 MECH4100 MECH4305 MECH4320 MECH4620 MECH4880 MECH4900 MECH9325 MECH9420 MECH9650 MECH9720 MECH9761 MTRN4231 MTRN4242 MTRN9400 SOLA5052 SOLA5053 SOLA5056 SOLA5057|NOTE: - At most 2 disciplinary electives (12 UOC) without a AERO, MECH, MANF or MMAN prefix can be taken. - At most 1 disciplinary elective (6 UOC) may be substituted with another course in the School if the substituting course is NOT a core course for the specialisation and is at Level 3 or higher. - Postgraduate courses or/and courses offered outside of the School may require manual enrolment. - 2 UOC and 3 UOC courses are run over consecutive terms for a final total of 6 UOC.
+
+[MECHAH] Mechanical Engineering|Mechanical Engineering|168
+core|24|Level 1 Core Courses|ELEC1111 DESN1000 ENGG1300 MMAN1130|Note: ENGG1811 is the preferred computing course for the MECH Specialisation.
+pick|6|One of the following|MATH1131 MATH1141
+pick|6|One of the following|MATH1231 MATH1241
+pick|6|One of the following|PHYS1121 PHYS1131
+pick|6|One of the following|COMP1511 COMP1911 ENGG1811
+core|36|Level 2 Core Courses|DESN2000 ENGG2400 ENGG2500 MATH2089 MMAN2300 MMAN2700
+pick|6|One of the following|MATH2018 MATH2019
+core|30|Level 3 Core Courses|MECH3110 MECH3610 MMAN3000 MMAN3200 MMAN3400
+core|6|Level 4 Core Courses|MECH4100
+core|12|Thesis Courses|MMAN4951 MMAN4952 MMAN4953
+elective|18|Recommended Discipline Electives|MECH4305 MECH4320 MECH4620 MECH4880 MECH4900 MECH9325 MECH9420 MECH9650 MECH9720 MECH9761 MMAN4200 MMAN4400 MMAN4410 MMAN9350 ENGG3741 MATS1110|NOTE: All disciplinary electives should be chosen from the "recommended elective list" and/or "disciplinary elective list". At least 18 UOC of disciplinary electives must be chosen from the "recommended elective list".
+elective|12|Discipline Electives|AERO9500 AERO9610 AERO9660 COMP3331 ELEC4633 ENGG2600 ENGG3001 ENGG3600 ENGG4600 ENGG4841 MANF4100 MANF4430 MANF4611 MANF6860 MANF9400 MANF9420 MANF9472 MECH4770 MECH4100 MMAN4250 MTRN4231 MTRN4242 MTRN9400 SOLA5052 SOLA5053 SOLA5056 SOLA5057|NOTE: - At most 2 disciplinary electives (12 UOC) without a AERO, MECH, MANF or MMAN prefix can be taken. - At most 1 disciplinary elective (6 UOC) may be substituted with another course in the School if the substituting course is NOT a core course for the specialisation and is at Level 3 or higher. - Postgraduate courses or/and courses offered outside of the School may require manual enrolment. - 2 UOC and 3 UOC courses are run over consecutive terms for a final total of 6 UOC.
+note|Students in the BE(Hons)/BiomedE program must complete the following Biomedical Engineering Thesis courses in place of the thesis courses offered their BE (Hons) specialisations: BIOM4951, BIOM4952 and BIOM4953.
+
+[MECHD1] Mechanical Engineering|Mechanical Engineering|96
+elective|18 or more|Level 1 Courses|DESN1000 ELEC1111 ENGG1300 MMAN1130 MATH1131 MATH1141 MATH1231 MATH1241 PHYS1121 PHYS1131 COMP1511 COMP1911 ENGG1811|only one of MATH1131, MATH1141 counts. only one of MATH1231, MATH1241 counts. only one of PHYS1121, PHYS1131 counts. only one of COMP1511, COMP1911, ENGG1811 counts.
+elective|18 or more|Level 2 Courses|DESN2000 ENGG2400 ENGG2500 MATH2089 MMAN2300 MMAN2700 MATH2018 MATH2019|only one of MATH2018, MATH2019 counts.
+elective|24 or more|Level 3 and 4 Prescribed Electives|AERO9500 AERO9610 AERO9660 COMP3331 ELEC4633 ENGG3001 ENGG4841 MANF4100 MANF4430 MANF4611 MANF6860 MANF9400 MANF9420 MANF9472 MECH3110 MECH3610 MECH4770 MECH4100 MECH4305 MECH4320 MECH4620 MECH4880 MECH4900 MECH9325 MECH9420 MECH9650 MECH9720 MECH9761 MMAN3000 MMAN3200 MMAN3400 MMAN4200 MMAN4250 MMAN4400 MMAN4410 MMAN9350 MTRN4242 MTRN9400 SOLA5052 SOLA5053 SOLA5056 SOLA5057
+note|Course Substitution: A student may be able to substitute a maximum of 12 UOC of core courses subject to the approval of their School and the Associate Dean (Academic Programs) of the Faculty of Engineering. Students who have transferred to 3706 from a single or dual Bachelor of Engineering (Hons) may count courses not listed here towards the requirements of their major if they are considered equivalent or have been superceded by other courses. This is only possible if the course(s) were listed in the handbook for their Engineering major, and they are completing an Engineering Science major in the same discipline.
+
+[MECHE1] Mechanical and Manufacturing Engineering|Mechanical and Manufacturing Engineering|96
+elective|18 or more|Level 1 Courses|DESN1000 ELEC1111 ENGG1300 MMAN1130 MATH1131 MATH1141 MATH1231 MATH1241 PHYS1121 PHYS1131 COMP1511 COMP1911 ENGG1811|only one of MATH1131, MATH1141 counts. only one of MATH1231, MATH1241 counts. only one of PHYS1121, PHYS1131 counts. only one of COMP1511, COMP1911, ENGG1811 counts.
+elective|18 or more|Level 2 Courses|DESN2000 ENGG2400 ENGG2500 MATH2089 MMAN2300 MMAN2700 MATH2018 MATH2019|only one of MATH2018, MATH2019 counts.
+elective|24 or more|Level 3 and 4 Prescribed Electives|AERO9500 AERO9610 AERO9660 COMP3331 ELEC4633 ENGG3001 ENGG4841 MANF3510 MANF4100 MANF4150 MANF4430 MANF4611 MANF6860 MANF9400 MANF9420 MANF9472 MECH3110 MECH4770 MECH4100 MECH4305 MECH4320 MECH4620 MECH4880 MECH4900 MECH9325 MECH9420 MECH9650 MECH9720 MECH9761 MMAN3000 MMAN3200 MMAN4200 MMAN4250 MMAN4400 MMAN4410 MMAN9350 MTRN4242 MTRN9400 SOLA5052 SOLA5053 SOLA5056 SOLA5057
+note|Course Substitution: A student may be able to substitute a maximum of 12 UOC of core courses subject to the approval of their School and the Associate Dean (Academic Programs) of the Faculty of Engineering. Students who have transferred to 3706 from a single or dual Bachelor of Engineering (Hons) may count courses not listed here towards the requirements of their major if they are considered equivalent or have been superseded by other courses. This is only possible if the course(s) were listed in the handbook for their Engineering major, and they are completing an Engineering Science major in the same discipline.
+
+[MEREA1] Geoenergy and Geostorage Engineering|Geoenergy and Geostorage Engineering|96
+elective|18 or more|Level 1 Courses|DESN1000 ENGG1300 ENGG1811 GEOS1111 MATH1131 MATH1141 MATH1231 MATH1241 PHYS1121 PHYS1131|only one of MATH1131, MATH1141 counts. only one of MATH1231, MATH1241 counts. only one of PHYS1121, PHYS1131 counts.
+elective|18 or more|Level 2 Courses|DESN2000 ENGG2400 ENGG2500 MATH2089 MERE2002 MMAN2700 MATH2018 MATH2019|only one of MATH2018, MATH2019 counts.
+elective|24 or more|Level 3 and 4 Prescribed Elective Courses|MERE3001 MERE3002 MERE3003 MERE5004 MERE5003 MERE5005 MERE5006 MERE5007 MERE5008 PTRL5100
+note|Course Substitution: A student may be able to substitute a maximum of 12 UOC of core courses subject to the approval of their School and the Associate Dean (Academic Programs) of the Faculty of Engineering. Students who have transferred to 3706 from a single or dual Bachelor of Engineering (Hons) may count courses not listed here towards the requirements of their major if they are considered equivalent or have been superseded by other courses. This is only possible if the course(s) were listed in the handbook for their Engineering major, and they are completing an Engineering Science major in the same discipline.
+
+[MEREAH] Geoenergy and Geostorage Engineering|Geoenergy and Geostorage Engineering|168
+core|24|Level 1 Core Courses|DESN1000 ENGG1300 ENGG1811 GEOS1111
+pick|6|One of the following|MATH1131 MATH1141
+pick|6|One of the following|MATH1231 MATH1241
+pick|6|One of the following|PHYS1121 PHYS1131
+core|36|Level 2 Core Courses|DESN2000 ENGG2400 ENGG2500 MATH2089 MERE2002 MMAN2700
+pick|6|One of the following|MATH2018 MATH2019
+core|42|Level 3 Core Courses|MERE3001 MERE3002 MERE3003 MERE5003 MERE5004 MERE5005 PTRL5100
+core|30|Level 4 Core Courses|MERE4951 MERE4952 MERE4953 MERE5006 MERE5007 MERE5008
+elective|12|Discipline (Depth) Electives|AVIA3013 CVEN3502 ENGG2600 ENGG3600 ENGG4600 PTRL5119 CEIC8204 ELEC4445|only one of CEIC8204, ELEC4445 counts. NOTE: 2 UOC and 3 UOC courses are run over consecutive terms for a final total of 6 UOC.
+note|Free electives: 0 or more UOC. Students who have free electives in their program are encouraged to select the following courses. CHEM1811 MERE1001
+note|Engineering Professional Practice Requirement: Students must each complete at least 60 days approved Engineering Professional Practice concurrent with enrolment in the program.
+
+[MINEAH] Mining Engineering|Mining Engineering|168
+core|24|Level 1 Core Courses|DESN1000 ENGG1300 ENGG1811 GEOS1111
+pick|6|One of the following|MATH1131 MATH1141
+pick|6|One of the following|MATH1231 MATH1241
+pick|6|One of the following|PHYS1121 PHYS1131
+core|36|Level 2 Core Courses|DESN2000 ENGG2400 MATH2089 CEIC2001 MERE2810 MINE2820
+pick|6|One of the following|MATH2018 MATH2019
+core|42|Level 3 Core Courses|MINE3220 MINE3230 MINE3310 MINE3430 MINE3510 MINE3630 MINE3910
+core|30|Level 4 Core Courses|MERE4951 MERE4952 MERE4953 MINE4250 MINE4310 MINE4710
+elective|12|Discipline (Depth) Electives List|ENGG2600 ENGG3600 ENGG4600 ENGG3001 MERE8810 MINE5040 MINE5050 MINE5060 MINE8120 MINE8130 MINE8680 MINE8710 MINE8870 MINE8930 MINE8940 MINE8950|NOTE: 2 UOC and 3 UOC courses are run over consecutive terms for a final total of 6 UOC.
+note|Free Electives: Students who have free electives in their program are encouraged to select MINE1010 as one of their free electives.
+note|Engineering Professional Practice Requirement: Students must each complete at least 60 days approved Engineering Professional Practice Requirement concurrent with enrolment in the program.
+
+[MINEC1] Mining Engineering|Mining Engineering|96
+elective|18 or more|Level 1 Courses|DESN1000 ENGG1300 ENGG1811 GEOS1111 MATH1131 MATH1141 MATH1231 MATH1241 PHYS1121 PHYS1131|only one of MATH1131, MATH1141 counts. only one of MATH1231, MATH1241 counts. only one of PHYS1121, PHYS1131 counts.
+elective|18 or more|Level 2 Courses|CEIC2001 DESN2000 ENGG2400 MATH2089 MERE2810 MINE2820 MATH2018 MATH2019|only one of MATH2018, MATH2019 counts.
+elective|24 or more|Level 3 and 4 Prescribed Electives|MINE3220 MINE3230 MINE3310 MINE3430 MINE3510 MINE3630 MINE3910 MINE4250 MINE4310 MINE4710 MERE8810 MINE8130 MINE8870 MINE8950 ENGG3001
+note|Course Substitution: A student may be able to substitute a maximum of 12 UOC of core courses subject to the approval of their School and the Associate Dean (Academic Programs) of the Faculty of Engineering. Students who have transferred to 3706 from a single or dual Bachelor of Engineering (Hons) may count courses not listed here towards the requirements of their major if they are considered equivalent or have been superceded by other courses. This is only possible if the course(s) were listed in the handbook for their Engineering major, and they are completing an Engineering Science major in the same discipline.
+
+[MTRNBH] Robotics and Mechatronics Engineering|Robotics and Mechatronics Engineering|168
+core|30|Level 1 Core Courses|COMP1511 DESN1000 ELEC1111 ENGG1300 MMAN1130
+pick|6|One of the following|MATH1131 MATH1141
+pick|6|One of the following|MATH1231 MATH1241
+pick|6|One of the following|PHYS1121 PHYS1131
+core|36|Level 2 Core Courses|COMP2521 DESN2000 ELEC2141 MATH2089 MMAN2300 MTRN2500
+pick|6|One of the following|MATH2018 MATH2019
+pick|6|One of the following|ENGG2400 ENGG2500 MMAN2700
+core|30|Level 3 Core Courses|MMAN3000 MTRN3020 MTRN3100 MTRN3500 MTRN3210
+core|12|Level 4 Core Courses|MTRN4010 MTRN4230
+core|12|Thesis Courses|MMAN4951 MMAN4952 MMAN4953
+elective|6|Recommended Discipline Electives|COMP3141 COMP3331 COMP3431 COMP9417 COMP9444 COMP9517 ELEC4633 ENGG3741 MANF4611 MMAN4400 MMAN9350 MTRN4231 MTRN9400
+elective|12|Discipline Electives|AERO9500 AERO9610 AERO9660 ENGG2400 ENGG2500 ENGG2600 ENGG3001 ENGG3600 ENGG4600 ENGG4841 MANF3510 MANF4100 MANF4430 MANF6860 MANF9400 MANF9420 MANF9472 MECH4770 MECH4100 MECH4305 MECH4320 MECH4620 MECH4880 MECH4900 MECH9325 MECH9420 MECH9650 MECH9720 MECH9761 MMAN2700 MMAN4200 MMAN4250 MTRN4242 SOLA5052 SOLA5053 SOLA5056 SOLA5057|NOTE: - At most 2 disciplinary electives (12 UOC) without an AERO, MECH, MANF or MMAN prefix can be taken. - Postgraduate courses and/or courses offered outside of the School may require manual enrolment. - 2 UOC and 3 UOC courses are run over consecutive terms for a final total of 6 UOC.
+note|Students in the BE(Hons)/BiomedE program must complete the following Biomedical Engineering Thesis courses in place of the thesis courses offered their BE (Hons) specialisations: BIOM4951, BIOM4952 and BIOM4953.
+
+[MTRNJ1] Robotics and Mechatronics Engineering|Robotics and Mechatronics Engineering|96
+elective|18 or more|Level 1 Core Courses|COMP1511 DESN1000 ELEC1111 ENGG1300 MMAN1130 MATH1131 MATH1141 MATH1231 MATH1241 PHYS1121 PHYS1131|only one of MATH1131, MATH1141 counts. only one of MATH1231, MATH1241 counts. only one of PHYS1121, PHYS1131 counts.
+elective|18 or more|Level 2 Core Courses|COMP2521 DESN2000 ELEC2141 MATH2089 MMAN2300 MTRN2500 MATH2018 MATH2019 ENGG2400 ENGG2500 MMAN2700|only one of MATH2018, MATH2019 counts. only one of ENGG2400, ENGG2500, MMAN2700 counts.
+elective|24|Level 3 and 4 Prescribed Electives|AERO9500 AERO9610 AERO9660 COMP3141 COMP3331 COMP3431 COMP9417 COMP9444 COMP9517 ELEC4633 ENGG2400 ENGG2500 ENGG2600 ENGG3001 ENGG3600 ENGG3741 ENGG4600 ENGG4841 MANF3510 MANF4100 MANF4430 MANF4611 MANF6860 MANF9400 MANF9420 MANF9472 MECH4770 MECH4100 MECH4305 MECH4320 MECH4620 MECH4880 MECH4900 MECH9325 MECH9420 MECH9650 MECH9720 MECH9761 MMAN2700 MMAN3000 MMAN4200 MMAN4250 MMAN4400 MMAN9350 MTRN3020 MTRN3100 MTRN3210 MTRN3500 MTRN4010 MTRN4230 MTRN4231 MTRN4242 MTRN9400 SOLA5052 SOLA5053 SOLA5056 SOLA5057
+note|Course Substitution: A student may be able to substitute a maximum of 12 UOC of core courses subject to the approval of their School and the Associate Dean (Academic Programs) of the Faculty of Engineering. Students who have transferred to 3706 from a single or dual Bachelor of Engineering (Hons) may count courses not listed here towards the requirements of their major if they are considered equivalent or have been superseded by other courses. This is only possible if the course(s) were listed in the handbook for their Engineering major, and they are completing an Engineering Science major in the same discipline.
+
+[SENGAH] Software Engineering|Software Engineering|168
+core|30|Level 1 Core Courses|COMP1511 COMP1521 COMP1531 DESN1000 MATH1081
+pick|6|One of the following|MATH1131 MATH1141
+pick|6|One of the following|MATH1231 MATH1241
+core|42|Level 2 Core Courses|COMP2041 COMP2111 COMP2511 COMP2521 DESN2000 MATH2400 MATH2859 SENG2021
+core|24|Level 3 Core Courses|COMP3142 COMP3311 COMP3331 SENG3011
+core|18|Level 4 Core Courses|COMP4920 COMP4951 COMP4952 COMP4953
+elective|up to 36|Discipline Electives|COMP6131 ENGG2600 ENGG3600 ENGG4600|any level 3 Computer Science course, any level 4 Computer Science course, any level 6 Computer Science course, any level 9 Computer Science course, any level 3 Information Systems course, any level 4 Information Systems course, any level 3 Mathematics course, any level 4 Mathematics course, any level 6 Mathematics course, any level 3 Electrical Engineering course, any level 4 Electrical Engineering course, any level 3 Telecommunications course, any level 4 Telecommunications course. 2 UOC and 3 UOC courses are run over consecutive terms for a final total of 6 UOC.
+note|Free electives: 6 UOC.
+note|Level 4 (or higher) COMP UOC Minimum: Students must complete a minimum of 30 UOC of the following courses. COMP4920 - Professional Issues and Ethics in Information Technology any level 4 Computer Science (COMP) course any level 6 Computer Science (COMP) course any level 9 Computer Science (COMP) course COMP4951 - Research Thesis A COMP4952 - Research Thesis B COMP4953 - Research Thesis C
+
+[SENGD1] Software Engineering|Software Engineering|96
+elective|18 or more|Level 1 Courses|COMP1511 COMP1521 COMP1531 DESN1000 MATH1081 MATH1131 MATH1141 MATH1231 MATH1241|only one of MATH1131, MATH1141 counts. only one of MATH1231, MATH1241 counts.
+elective|18 or more|Level 2 Courses|COMP2041 COMP2111 COMP2511 COMP2521 DESN2000 MATH2400 MATH2859 SENG2021
+elective|0 or more|Level 3 and 4 Prescribed Electives|COMP3141 COMP3142 COMP3311 COMP3331 SENG3011 COMP4920 COMP6131|any level 3 Computer Science course, any level 4 Computer Science course, any level 6 Computer Science course, any level 9 Computer Science course, any level 3 Information Systems course, any level 4 Information Systems course, any level 3 Mathematics course, any level 4 Mathematics course, any level 6 Mathematics course, any level 3 Electrical Engineering course, any level 4 Electrical Engineering course, any level 3 Telecommunications course, any level 4 Telecommunications course.
+note|Course Substitution: A student may be able to substitute a maximum of 12 UOC of core courses subject to the approval of their School and the Associate Dean (Academic Programs) of the Faculty of Engineering. Students who have transferred to 3706 from a single or dual Bachelor of Engineering (Hons) may count courses not listed here towards the requirements of their major if they are considered equivalent or have been superceded by other courses. This is only possible if the course(s) were listed in the handbook for their Engineering major, and they are completing an Engineering Science major in the same discipline.
+
+[SOLAAH] Photovoltaics and Solar Energy|Photovoltaics and Solar Energy|168
+core|18|Level 1 Core Courses|DESN1000 ELEC1111 SOLA1070|Note: Students doing a Computing Strand should take COMP1911.
+pick|6|One of the following|MATH1131 MATH1141
+pick|6|One of the following|MATH1231 MATH1241
+pick|6|One of the following|PHYS1121 PHYS1131
+pick|6|One of the following|PHYS1221 PHYS1231
+pick|6|One of the following|COMP1511 COMP1911 ENGG1811
+core|30|Level 2 Core Courses|DESN2000 MATH2089 SOLA2051 SOLA2060 SOLA2540|Note: Students selecting Mathematics Strand and Physics Stand, and BE/BSc students majoring in 'Mathematics' or 'Physics' should replace MATH2019 with MATH2011 Several Variable Calculus and MATH2121 Theory and Applications of Differential Equations.
+pick|6|One of the following|MATH2018 MATH2019
+core|18|Level 3 Core Courses|SOLA3010 SOLA3020 SOLA3507
+core|30|Level 4 Core Courses|ELEC4122 SOLA4012 SOLA4951 SOLA4952 SOLA4953 SOLA5057
+elective|18|Strand Electives|ARCH1361 BENV1072 CEIC2000 CEIC2001 CEIC2002 CODE2170 COMP2041 COMP2511 ELEC2133 ELEC2134 ELEC3104 ELEC3105 ELEC3106 ELEC3114 ELEC3115 ELEC3117 ELEC4614 MATH2011 MATH2121 MATH3041 MATH3101 MATH3121 MATH3261 MECH3610 MECH4620 MECH9720 MMAN2600 MMAN2700 PHYS2111 PHYS3111 PHYS3113 PHYS3118 TELE3113|Students must choose 18 UOC of elective courses in a particular area of focus (Strand) such as Computing, Electronics, Electric Energy, Communications and Control, Mathematics, Mechanical Engineering, Chemical Engineering, Physics, Faculty of Built Environment. Students may submit a request to the Engineering Student Support Services Office to formulate their own Strands subject to the approval of the Undergraduate Coordinator. Note: - The Strand options listed are subject to change and may not be available every year. - Strand options are for students commencing the second year of their program; third year students should complete the strand courses they have already nominated and consult the School Office as required.
+elective|up to 18|Discipline (Depth) Electives|ENGG4111 SOLA4237 SOLA5050 SOLA5051 SOLA5056 SOLA9101 SOLA9102|NOTE: Students studying SOLAAH in a single degree may also take courses from this list to satisfy program requirements.
+elective|up to 6|Breadth Elective|ENGG2600 ENGG3001 ENGG3600 ENGG4102 ENGG4600 SOLA5052 SOLA5053|Students studying a single degree in SOLAAH may select additional UOC from the Discipline (Depth) and/or Breadth Elective list to satisfy their program requirements. In some situations students in double degrees where there is double counting may also have additional UOC free for practice electives. NOTE: 2 UOC and 3 UOC courses are run over consecutive terms for a final total of 6 UOC.
+
+[SOLABH] Renewable Energy Engineering|Renewable Energy Engineering|168
+core|18|Level 1 Core Courses|DESN1000 SOLA1070 ELEC1111
+pick|6|One of the following|MATH1131 MATH1141
+pick|6|One of the following|MATH1231 MATH1241
+pick|6|One of the following|PHYS1121 PHYS1131
+pick|6|One of the following|PHYS1221 PHYS1231
+pick|6|One of the following|COMP1911 ENGG1811 COMP1511
+core|36|Level 2 Core Courses|DESN2000 MATH2089 MMAN2700 SOLA2051 SOLA2060 SOLA2540|Note: Students selecting Mathematics Strand and Physics Stand, and BE/BSc students majoring in 'Mathematics' or 'Physics' should replace MATH2019 with MATH2011 Several Variable Calculus and MATH2121 Theory and Applications of Differential Equations.
+pick|6|One of the following|MATH2018 MATH2019
+core|24|Level 3 Core Courses|SOLA5053 SOLA5057 SOLA5050 ELEC2911
+core|24|Level 4 Core Courses|ELEC4122 SOLA4012 SOLA4951 SOLA4952 SOLA4953
+elective|up to 18|Humanitarian and Sustainability|ENGG3001 ENGG4102 SOLA5056
+elective|up to 18|Low Energy Systems|ENGG2500 MECH3610 SOLA3010
+elective|up to 12|Renewable Energy Systems|ELEC2134 SOLA2060
+elective|up to 12|Discipline (Depth) Electives|ENGG4111 SOLA4237 SOLA5051 SOLA5052 MECH9720|Level 3 or above Faculty of Engineering course with permission from the Specialisation Authority.. Students may choose any level 3 or above Photovoltaics and Solar Energy course included in the list of Strand Electives.
+note|Strand Electives: 18 UOC in all, from Humanitarian and Sustainability; Low Energy Systems; Renewable Energy Systems.
+note|Strand Electives: Students should choose 18 UOC of elective courses in one of the three areas to develop depth and focus to their education in renewable energy. Areas include: Humanitarian and Sustainability, Low Energy Systems, and Renewable Energy Systems. It is recommended that students choose at least 12 UOC Strand Electives from the same area in Engineering.
+
+[SOLAC1] Photovoltaics and Solar Energy|Photovoltaics and Solar Energy|96
+elective|18 or more|Level 1 Courses|DESN1000 ELEC1111 SOLA1070 MATH1131 MATH1141 MATH1231 MATH1241 PHYS1121 PHYS1131 PHYS1221 PHYS1231 COMP1911 ENGG1811|only one of MATH1131, MATH1141 counts. only one of MATH1231, MATH1241 counts. only one of PHYS1121, PHYS1131 counts. only one of PHYS1221, PHYS1231 counts. only one of COMP1911, ENGG1811 counts.
+elective|18 or more|Level 2 Courses|DESN2000 MATH2089 SOLA2051 SOLA2060 MATH2018 MATH2019|only one of MATH2018, MATH2019 counts.
+elective|24 or more|Level 3 and 4 Prescribed Electives|CEIC2000 CEIC2001 CEIC2002 CODE2170 COMP2041 COMP2121 COMP2511 ENGG3001 ELEC2133 ELEC2134 ELEC3104 ELEC3105 ELEC3106 ELEC3114 ELEC3115 ELEC3117 ELEC4122 ELEC4614 ENGG4111 MATH2011 MATH2121 MATH3041 MATH3101 MATH3121 MATH3261 MECH3610 MECH4620 MECH9720 MMAN2600 MMAN2700 PHYS2111 PHYS3111 PHYS3113 PHYS3118 SOLA3010 SOLA3020 SOLA3507 SOLA4012 SOLA4237 SOLA5050 SOLA5051 SOLA5052 SOLA5053 SOLA5056 SOLA5057 SOLA9101 SOLA9102 TELE3113
+note|Course Substitution: A student may be able to substitute a maximum of 12 UOC of core courses subject to the approval of their School and the Associate Dean (Academic Programs) of the Faculty of Engineering. Students who have transferred to 3706 from a single or dual Bachelor of Engineering (Hons) may count courses not listed here towards the requirements of their major if they are considered equivalent or have been superceded by other courses. This is only possible if the course(s) were listed in the handbook for their Engineering major, and they are completing an Engineering Science major in the same discipline.
+
+[SOLAD1] Renewable Energy Engineering|Renewable Energy Engineering|96
+elective|18 or more|Level 1 Courses|DESN1000 ELEC1111 SOLA1070 MATH1131 MATH1141 MATH1231 MATH1241 PHYS1121 PHYS1131 PHYS1221 PHYS1231 COMP1911 ENGG1811 COMP1511|only one of MATH1131, MATH1141 counts. only one of MATH1231, MATH1241 counts. only one of PHYS1121, PHYS1131 counts. only one of PHYS1221, PHYS1231 counts. only one of COMP1911, ENGG1811, COMP1511 counts.
+elective|18 or more|Level 2 Courses|DESN2000 MATH2089 MMAN2700 SOLA2051 SOLA2060 SOLA2540 MATH2018 MATH2019|only one of MATH2018, MATH2019 counts.
+elective|0 or more|Level 3 and 4 Prescribed Electives|ELEC2134 ELEC2911 ELEC4122 ENGG2500 ENGG3001 ENGG4102 ENGG4111 MECH3610 MECH9720 SOLA3010 SOLA4012 SOLA4237 SOLA5053 SOLA5057 SOLA5051 SOLA5052 SOLA5056 SOLA9103 SOLA9104|any Level 3 or above Faculty of Engineering course.
+note|Course Substitution: A student may be able to substitute a maximum of 12 UOC of core courses subject to the approval of their School and the Associate Dean (Academic Programs) of the Faculty of Engineering. Students who have transferred to 3706 from a single or dual Bachelor of Engineering (Hons) may count courses not listed here towards the requirements of their major if they are considered equivalent or have been superceded by other courses. This is only possible if the course(s) were listed in the handbook for their Engineering major, and they are completing an Engineering Science major in the same discipline.
+
+[TELEAH] Telecommunications|Telecommunications|168
+core|24|Level 1 Core Courses|COMP1521 ELEC1111 DESN1000 PHYS1231
+pick|6|One of the following|MATH1131 MATH1141
+pick|6|One of the following|MATH1231 MATH1241
+pick|6|One of the following|PHYS1121 PHYS1131
+pick|6|One of the following|COMP1511 COMP1911
+core|36|Level 2 Core Courses|DESN2000 ELEC2133 ELEC2134 ELEC2141 MATH2069 MATH2099
+core|42|Level 3 Core Courses|ELEC3104 ELEC3106 ELEC3114 ELEC3115 ELEC3117 TELE3113 TELE3118
+core|30|Level 4 Core Courses|ELEC4122 ELEC4123 ELEC4951 ELEC4952 ELEC4953 TELE4641
+elective|up to 6|Breadth Electives|COMP2041 COMP3211 COMP3231 ELEC3105 ELEC3111 ELEC3145 ELEC3705 ENGG2600 ENGG3001 ENGG3600 ENGG4060 ENGG4102 ENGG4600 MATH3101 MATH3121 MATH3161 MATH3201 MATH3261 MATH3411
+elective|6 or more|Discipline (Depth) Electives|ELEC4445 ELEC4601 ELEC4602 ELEC4603 ELEC4604 ELEC4605 ELEC4611 ELEC4612 ELEC4613 ELEC4614 ELEC4617 ELEC4621 ELEC4622 ELEC4631 ELEC4632 ELEC4633 PHTN4661 PHTN4662 TELE4642 TELE4651 TELE4652 TELE4653
+note|Engineering Professional Practice Requirement: Students must complete 60 days of Engineering Professional Practice.
+
+[TELEE1] Telecommunications|Telecommunications|96
+elective|18 or more|Level 1 Courses|ELEC1111 DESN1000 PHYS1231 COMP1521 MATH1131 MATH1141 MATH1231 MATH1241 PHYS1121 PHYS1131 COMP1911 COMP1511|only one of MATH1131, MATH1141 counts. only one of MATH1231, MATH1241 counts. only one of PHYS1121, PHYS1131 counts. only one of COMP1911, COMP1511 counts.
+elective|18 or more|Level 2 Courses|DESN2000 ELEC2133 ELEC2134 MATH2069 MATH2099
+elective|24 or more|Level 3 and 4 Prescribed Electives|ELEC3104 ELEC3105 ELEC3106 ELEC3114 ELEC3115 ELEC3117 TELE3113 ELEC4122 ELEC4123 COMP2041 COMP3211 COMP3231 ELEC3111 ELEC3145 ELEC3705 ENGG3001 MATH3101 MATH3121 MATH3161 MATH3201 MATH3261 MATH3411 ELEC4445 ELEC4601 ELEC4602 ELEC4603 ELEC4604 ELEC4605 ELEC4611 ELEC4612 ELEC4613 ELEC4614 ELEC4617 ELEC4621 ELEC4622 ELEC4631 ELEC4632 ELEC4633 PHTN4661 PHTN4662 TELE4642 TELE4651 TELE4652 TELE4653
+note|Course Substitution: A student may be able to substitute a maximum of 12 UOC of core courses subject to the approval of their School and the Associate Dean (Academic Programs) of the Faculty of Engineering. Students who have transferred to 3706 from a single or dual Bachelor of Engineering (Hons) may count courses not listed here towards the requirements of their major if they are considered equivalent or have been superceded by other courses. This is only possible if the course(s) were listed in the handbook for their Engineering major, and they are completing an Engineering Science major in the same discipline.
+
+[WENGA1] Computer Science (Bengaluru)|Computer Science (Bengaluru)|96
+core|66|Core Courses|WENG1000 WENG1001 WENG1002 WENG2001 WENG2002 WENG3005 WENG4000 WSCI1000 WSCI1001 WSCI1002 WENG3000
+elective|30|Computing Electives|WENG2000 WENG3002 WENG3004 WENG6000 WENG6001 WENG6003 WENG6004
+
+[WENGB1] Computational Data Science (Bengaluru)|Computational Data Science (Bengaluru)|66
+core|18|Level 1 Core Courses|WENG1000 WSCI1000 WSCI1001
+core|12|Level 2 Core Courses|WENG2000 WENG2002
+core|18|Level 3 Core Courses|WENG3000 WENG3006 WENG3007
+elective|18|Prescribed Elective Courses|WENG3004 WENG6001 WENG6003 WENG6004 WSCI2002

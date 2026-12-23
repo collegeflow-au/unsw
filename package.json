@@ -1,0 +1,35 @@
+{
+  "name": "collegeflow",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "prepare": "git config core.hooksPath .githooks || exit 0",
+    "build": "node build.mjs",
+    "start": "node tools/serve.mjs 3000",
+    "test": "node --test \"tests/**/*.test.js\"",
+    "lint": "eslint .",
+    "lint:css": "stylelint \"src/**/*.css\"",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "unused": "knip --no-progress",
+    "duplicates": "jscpd",
+    "check": "npm run lint && npm run lint:css && npm run format:check && npm run unused && npm run duplicates && npm test",
+    "e2e": "playwright test --project=chromium",
+    "e2e:watch": "playwright test --ui --project=chromium",
+    "drawing:record": "playwright test --project=drawing --update-snapshots=all",
+    "drawing:compare": "playwright test --project=drawing --update-snapshots=none"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@eslint/js": "^10.0.1",
+    "@playwright/test": "^1.66.1",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.1",
+    "jscpd": "^5.4.4",
+    "knip": "^6.57.0",
+    "mermaid": "11.4.1",
+    "prettier": "^3.10.3",
+    "stylelint": "^18.2.0",
+    "stylelint-config-recommended": "^19.1.0"
+  }
+}

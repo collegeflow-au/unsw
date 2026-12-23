@@ -1,0 +1,427 @@
+WCAN1000|Organisational Behaviour (Bengaluru)||||UC School of Business|Northern Autumn
+WCAN1001|Business Economics (Bengaluru)||||UC School of Business|Northern Autumn
+WCAN1002|Introduction to Accounting (Bengaluru)||||UC School of Business|Northern Spring
+WCAN1003|Foundations of Management (Bengaluru)||||UC School of Business|Northern Autumn
+WCAN1100|Fundamentals of Data Analysis (Bengaluru)||||UC Science|Northern Autumn
+WCAN2000|Business Law (Bengaluru)||||UC School of Business|Northern Spring
+WCAN2002|Managing People Across Cultures (Bengaluru)||||UC School of Business|Northern Spring
+WCAN2003|International Business (Bengaluru)||||UC School of Business|Northern Spring
+WCAN2004|Introduction to Research in Business (Bengaluru)||||UC School of Business
+WCAN2005|Leadership (Bengaluru)||Prerequisite: WCAN1000 Organisational Behaviour (Bengaluru)||UC School of Business
+WCAN2006|Innovation and Organisation (Bengaluru)||||UC School of Business|Northern Autumn
+WCAN2200|Introductory Business Ethics (Bengaluru)||||UC School of Humanities and Social Sciences
+WCAN2300|Introduction to Cyber-Security: Policy & Operations (Bengaluru)||||School of Systems and Computing
+WCAN3000|Human Resource Management (Bengaluru)||||UC School of Business
+WCAN3001|Business Capstone (Bengaluru)||B Business Program (Bengaluru) (4406) and WCAN1003||UC School of Business
+WCAN3003|Logistics Management (Bengaluru)||||UC School of Business
+WCAN3004|Financial Management (Bengaluru)||Prerequisite: WCAN1002 Introduction to Accounting||UC School of Business|Northern Autumn
+WCAN3006|Marketing and Communications (Bengaluru)||||UC School of Business
+WCAN3007|Management and Governance in Developing Countries (Bengaluru)||||UC School of Business
+WCAN3008|Project Management (Bengaluru)||||UC School of Business|Northern Autumn
+ZBUS1101|Organisational Behaviour||||UC School of Business|Semester 2
+ZBUS1102|Business Economics||||UC School of Business|Semester 2
+ZBUS1103|Introduction to Accounting||||UC School of Business|Semester 1
+ZBUS1104|Foundations of Management||||UC School of Business|Semester 1
+ZBUS2101|Business Law||||UC School of Business|Semester 2
+ZBUS2202|Australia and the World Economy||Prerequisite: ZBUS1102||UC School of Business|Semester 1
+ZBUS2206|Managing People Across Cultures||||UC School of Business|Semester 1
+ZBUS2207|Governing Australia: Managing the Public Sector||||UC School of Business
+ZBUS2208|Innovation and Organisation||||UC School of Business|Semester 1, Semester 2
+ZBUS2302|Leadership||Prerequisite: ZBUS1101||UC School of Business|Semester 2
+ZBUS2333|Data Analytics and Visualisation||||UC School of Business|Semester 1
+ZBUS2401|Financial Management||Prerequisite: ZBUS1103||UC School of Business
+ZBUS2820|International Business||||UC School of Business|Semester 2
+ZBUS2901|Business Research||Prerequisite: Enrolment in CDF Program (4462).||UC School of Business
+ZBUS2902|Introduction to Research in Business||Prerequisite: Enrolment in CDF Program (4462).||UC School of Business
+ZBUS3101|Legal Aspects of Risk Management||||UC School of Business|Semester 1
+ZBUS3102|Project Management||||UC School of Business|Semester 1
+ZBUS3103|Human Resource Management||||UC School of Business|Semester 2
+ZBUS3104|Business Capstone||Business Program (4405 or 4462) and ZBUS1104||UC School of Business|Semester 2
+ZBUS3106|Business and Sustainable Development||||UC School of Business|Semester 2
+ZBUS3107|Illicit Business in the Modern World||||UC School of Business|Semester 2
+ZBUS3108|Business Strategy Implementation||||UC School of Business
+ZBUS3203|The Making of Economic Policy||Prerequisite: ZBUS1102||UC School of Business
+ZBUS3207|Management and Governance in Developing Countries||||UC School of Business|Semester 1
+ZBUS3208|Marketing and Communications||||UC School of Business|Semester 2
+ZBUS3302|Defence Economics||Prerequisite: ZBUS1102 Business Economics||UC School of Business|Semester 2
+ZBUS3303|Logistics Management||||UC School of Business|Semester 1
+ZBUS3310|Emotion at Work||||UC School of Business
+ZBUS3378|Entrepreneurship: Theory, Process and Practice||||UC School of Business
+ZBUS3901|Research Project in Business 2||Prerequisite: Enrolment in CDF Program (4462).||UC School of Business|Semester 1, Semester 2
+ZBUS3902|Research Project in Business 3||Prerequisite: Enrolment in CDF Program (4462).||UC School of Business|Semester 1, Semester 2
+ZBUS4001|Literature Review (Honours)||Enrolment in Business (Honours) Program 4512.||UC School of Business|Semester 1, Semester 2
+ZBUS4002|Research Methods (Honours)||Enrolment in Business (Honours) Program 4512.||UC School of Business|Semester 1, Semester 2
+ZBUS4101|Business Research 1 (Honours)||Enrolment in Business (Honours) Program 4512.|12|UC School of Business|Semester 1, Semester 2
+ZBUS4102|Business Research 2 (Honours)||Enrolment in Business (Honours) Program 4512.|24|UC School of Business|Semester 1, Semester 2
+ZEIT1102|Introduction to Programming||||School of Systems and Computing|Semester 1
+ZEIT1110|Computer Games||||School of Systems and Computing|Semester 2
+ZEIT1190|Computing and Cyber Security Research 1A||Prerequisite: Enrolment in CDF Program||School of Systems and Computing
+ZEIT1191|Computing and Cyber Security Research 1B||Prerequisite: Enrolment in CDF Program||School of Systems and Computing
+ZEIT1206|Electrical Circuits||Prerequisite ZEIT1208 and ZPEM1303||School of Engineering and Technology|Semester 2
+ZEIT1208|Introduction to Electrical Engineering||||School of Engineering and Technology|Semester 1
+ZEIT1290|Electrical Engineering Research 1A||Prerequisite: Enrolment in CDF Program||School of Engineering and Technology
+ZEIT1291|Electrical Engineering Research 1B||Prerequisite: Enrolment in CDF Program||School of Engineering and Technology
+ZEIT1307|Computational Problem Solving||ZEIT1102||School of Engineering and Technology|Semester 2
+ZEIT1501|Engineering Practice and Design||||School of Engineering and Technology|Semester 2
+ZEIT1503|Engineering Mechanics||||School of Engineering and Technology|Semester 2
+ZEIT1504|Introduction to Mechanical, Aeronautical and Naval Architecture Engineering||||School of Engineering and Technology|Semester 1
+ZEIT1600|Introduction to Civil Engineering||||School of Engineering and Technology|Semester 1
+ZEIT1690|Civil Engineering Research 1A||Prerequisite: Enrolment in CDF Program||School of Engineering and Technology
+ZEIT1800|Introduction to Aviation Technology||||UC Science|Semester 1
+ZEIT1803|Introduction to Human Factors in Aviation||||UC Science|Semester 2
+ZEIT1901|Engineering Research 1A||Prerequisite: Enrolment in CDF Program||School of Engineering and Technology
+ZEIT1902|Engineering Research 1B||Prerequisite: Enrolment in CDF Program||School of Engineering and Technology
+ZEIT2102|Computer Technology||Prerequisite: ZEIT1102||School of Systems and Computing|Semester 2
+ZEIT2103|Data Structures and Representation||Prerequisite: ZEIT1102||School of Systems and Computing|Semester 1
+ZEIT2104|Computers and Security||Prerequisite: ZINT2100||School of Systems and Computing|Semester 1
+ZEIT2105|Systems Analysis and Design||||School of Systems and Computing|Semester 2
+ZEIT2111|Special Topic||||School of Systems and Computing
+ZEIT2120|Artificial Intelligence Applications and Implications||||School of Systems and Computing|Semester 2
+ZEIT2190|Computing and Cyber Security Research 2||||School of Systems and Computing|Semester 2
+ZEIT2207|Analog Electronics||Prerequisites: ZEIT1206 and ZPEM1304||School of Engineering and Technology|Semester 1
+ZEIT2208|Digital Electronics and Microcontrollers||Prerequisites: ZEIT1208 and ZEIT1102||School of Engineering and Technology|Semester 1
+ZEIT2209|Electrical Engineering Design Project 1||Prerequisites: ZEIT2207 and ZEIT2208||School of Engineering and Technology|Semester 2
+ZEIT2500|Thermofluids||Prerequisite: ZEIT1503||School of Engineering and Technology|Semester 1
+ZEIT2501|Mechanical and Electronic Design||Prerequisite: ZEIT1501||School of Engineering and Technology|Semester 1
+ZEIT2502|Fundamentals of Flight||Prerequisite: ZPEM1302 or ZPEM1304||School of Engineering and Technology|Semester 2
+ZEIT2503|Fluid Mechanics||Prerequisite: ZEIT1503, ZEIT2500, ZPEM1303 and ZPEM1304||School of Engineering and Technology|Semester 2
+ZEIT2504|Mechanics of Solids||Prerequisite: ZEIT1503||School of Engineering and Technology|Semester 2
+ZEIT2601|Soil Mechanics and Engineering Geology||Prerequisite: ZEIT1503||School of Engineering and Technology|Semester 2
+ZEIT2602|Hydraulic Engineering||Prerequisite: ZEIT1503||School of Engineering and Technology|Semester 2
+ZEIT2603|Civil Engineering Materials||Prerequisite: ZPEM1102||School of Engineering and Technology|Semester 1
+ZEIT2700|Mechanics of Machines||Prerequisite: ZEIT1503||School of Engineering and Technology|Semester 2
+ZEIT2802|Aircraft Systems for Aviators||||UC Science|Semester 1
+ZEIT2805|Airport Operations and Systems||||UC Science|Semester 2
+ZEIT2901|Engineering Research 2A||Prerequisite: Enrolment in CDF Program||School of Engineering and Technology|Semester 1
+ZEIT2902|Engineering Research 2B||Prerequisite: Enrolment in CDF Program||School of Engineering and Technology
+ZEIT3101|IT Project 2||Prerequisite: ZEIT3118||School of Systems and Computing|Semester 2
+ZEIT3102|Cryptography||Prerequisites: ZPEM1306 OR ZPEM1303 OR ZPEM1301||School of Systems and Computing|Semester 2
+ZEIT3103|Digital Forensics||Prerequisite: ZEIT2102||School of Systems and Computing|Semester 1
+ZEIT3112|Special Topic 2||Students must contact the course convenor to arrange a topic and supervisor to gain permission to enroll in this course.||School of Systems and Computing
+ZEIT3113|Computer Languages and Algorithms||Prerequisite:ZEIT2103||School of Systems and Computing
+ZEIT3114|Internetworking||Prerequisite: ZEIT2102 or ZEIT2902||School of Systems and Computing
+ZEIT3118|IT Project 1||Prerequisite: ZEIT2105 Systems Analysis and Design and 96 Units of Credit||School of Systems and Computing|Semester 1
+ZEIT3119|Web Development and Security||Prerequisites: ZEIT2103 AND ZINT2100||School of Systems and Computing|Semester 1
+ZEIT3120|Programming for Security||ZEIT2103 - Data structures AND ZEIT2104 Computers and Security||School of Systems and Computing|Semester 1
+ZEIT3121|Securing Networks||Prerequisite: ZEIT2104 Computers and Security||School of Systems and Computing|Semester 2
+ZEIT3190|Computing and Cyber Security Research 3A||||School of Systems and Computing|Semester 1
+ZEIT3191|Computing and Cyber Security Research 3B||||School of Systems and Computing|Semester 2
+ZEIT3215|Signals and Systems||Prerequisites: ZEIT2207 and ZPEM2309||School of Engineering and Technology|Semester 1
+ZEIT3216|Design of Electronic Circuits 3||Prerequisite: ZEIT2207||UC Engineering & Information Technology
+ZEIT3218|Communication Systems||Prerequisites: ZEIT3215 and ZPEM2310||School of Engineering and Technology|Semester 2
+ZEIT3220|Engineering Electromagnetics||Prerequisite: ZPEM2502, ZPEM2309, ZPEM2310||School of Engineering and Technology|Semester 1
+ZEIT3221|Signal Processing and Control||Prerequisite: ZEIT3215 and ZPEM2310||School of Engineering and Technology|Semester 2
+ZEIT3223|Embedded Systems||Prerequisite: ZEIT2208 and ZEIT2209||School of Engineering and Technology|Semester 2
+ZEIT3224|Electric Machines and Power Electronics||Prerequisites: ZEIT1206 and ZPEM2502||School of Engineering and Technology|Semester 1
+ZEIT3300|Engineering and Technology Vertically Integrated Project (UNSW Canberra)||Students must have successfully completed at least 84 UOC and be eligible to overload. Course Convenor approval required.|3|School of Engineering and Technology|Semester 1, Semester 2
+ZEIT3404|Simulation||Prerequisite: ZPEM1307||School of Systems and Computing|Semester 2
+ZEIT3500|Engineering Structures||Prerequisite: ZEIT2504||School of Engineering and Technology|Semester 2
+ZEIT3501|Engineering Materials||Prerequisite: ZINT2501||School of Engineering and Technology|Semester 1
+ZEIT3502|Vibration and Control Engineering||Pre: ZPEM2309, ZPEM2310||School of Engineering and Technology|Semester 1
+ZEIT3503|Aerodynamics||Prerequisite: ZEIT2500, ZEIT2503, ZPEM2309 and ZPEM2310||School of Engineering and Technology|Semester 1
+ZEIT3505|Flight Dynamics and Aircraft Control||Prerequisite: ZEIT2502||School of Engineering and Technology|Semester 2
+ZEIT3506|Managing the Development of Engineered Systems||||School of Engineering and Technology|Semester 2
+ZEIT3507|Applied Thermodynamics and Propulsion||Prerequisite: ZEIT2500 and ZEIT2503||School of Engineering and Technology|Semester 2
+ZEIT3600|Structural Analysis||Prerequisite: ZEIT2504||School of Engineering and Technology|Semester 1
+ZEIT3601|Environmental Engineering||Prerequisite: ZEIT2602||School of Engineering and Technology|Semester 2
+ZEIT3602|Geotechnical Design||Prerequisite: ZEIT2601||School of Engineering and Technology|Semester 1
+ZEIT3603|Design of Steel and Timber Structures||Prerequisite: ZEIT2504||School of Engineering and Technology|Semester 2
+ZEIT3605|Design of Concrete and Prestressed Concrete Structures||Prerequisite: ZEIT3600||School of Engineering and Technology|Semester 2
+ZEIT3606|Foundation and Pavement Engineering||Prerequisite: ZEIT3602||School of Engineering and Technology|Semester 2
+ZEIT3607|Transport Planning and Engineering||||School of Engineering and Technology|Semester 1
+ZEIT3701|Heat Transfer and Refrigeration||Prerequisite: ZEIT2503||School of Engineering and Technology|Semester 2
+ZEIT3750|Hydrostatics, Stability and Practice||Students enrolled in B. Engineering programs offered by School of Engineering and Technology at UNSW Canberra Student enrolled in 4484 B. Engineering (Naval Architecture) (Honours) offered by School of Engineering and Technology at UNSW Canberra Students enrolled in B. Science Maritime Major or Minor offered by School of Science at UNSW Canberra||School of Engineering and Technology|Semester 1
+ZEIT3751|Ship Hydrodynamics||Prerequisite: ZEIT3750||School of Engineering and Technology
+ZEIT3752|Ship Structures||Prerequisite: ZEIT3501 and ZEIT2504||School of Engineering and Technology
+ZEIT3753|Ship Design Fundamentals||Prerequisite: ZEIT3750||School of Engineering and Technology
+ZEIT3754|Resistance and Propulsion||Students enrolled in 4484 B. Engineering (Naval Architecture) (Honours) offered by School of Engineering and Technology at UNSW Canberra Pre-requisite: ZEIT2503||School of Engineering and Technology|Semester 1
+ZEIT3755|Marine Engineering and Systems||Students enrolled in 4484 B. Engineering (Naval Architecture) (Honours) offered by School of Engineering and Technology at UNSW Canberra Prerequisite: ZEIT3750 and ZEIT3754||School of Engineering and Technology|Semester 2
+ZEIT3756|Seakeeping and Manoeuvring||Students enrolled in 4484 B. Engineering (Naval Architecture) (Honours) offered by School of Engineering and Technology at UNSW Canberra Pre-requisite: ZEIT3754||School of Engineering and Technology|Semester 2
+ZEIT3758|Naval Architecture Fundamentals||Pre requisite: ZEIT3750 Naval Architecture Practice, Ship Hydrostatics and Stability||School of Engineering and Technology
+ZEIT3759|Principles of Naval Architecture and Marine Engineering||1. The course is available to students enrolled in 4400 (BA), 4405 (BBus), 4410 (BSc), 4427 (BCCS) and may be taken as an elective 2. Students must have completed at least 48 UOC to enrol in this course||School of Engineering and Technology
+ZEIT3801|Advanced Aviation Safety||Prerequisite: ZEIT1803||UC Science|Semester 1
+ZEIT3802|BTech Project and Practical Experience||Prerequisite: ZEIT1503||School of Engineering and Technology|Semester 2
+ZEIT3803|Air Traffic Management||||UC Science|Semester 1
+ZEIT3804|Aviation Science Project||||UC Science|Semester 2
+ZEIT3901|Engineering Research 3A||Prerequisite: Enrolment in CDF Program||School of Engineering and Technology|Semester 1
+ZEIT3902|Engineering Research 3B||Prerequisite: Enrolment in CDF Program||School of Engineering and Technology|Semester 2
+ZEIT4003|Computational Fluid Dynamics||Prerequisite: ZEIT2500 and ZEIT2503 or ZEIT2602||School of Engineering and Technology|Semester 1
+ZEIT4004|Geosynthetics and Ground Improvement||Prerequisite: ZEIT3602||School of Engineering and Technology|Semester 2
+ZEIT4005|Naval Architecture||||School of Engineering and Technology
+ZEIT4006|Structural Integrity Assessment||Prerequisite: ZEIT3500||School of Engineering and Technology|Semester 1
+ZEIT4007|Rotorcraft Engineering||Prerequisite: ZEIT1503||School of Engineering and Technology|Semester 1
+ZEIT4008|Integrated Mechanical Design||Prerequisite: ZEIT3700||School of Engineering and Technology
+ZEIT4011|Occasional Elective 1||||School of Engineering and Technology
+ZEIT4012|Occasional Elective 2||||School of Engineering and Technology
+ZEIT4013|Hypersonics and Advanced Propulsion||Prerequisite: ZEIT2500, ZEIT2503||School of Engineering and Technology|Semester 2
+ZEIT4014|Impact Dynamics||||School of Engineering and Technology|Semester 1
+ZEIT4101|Computer Science Honours Special Topic 1|||12|School of Systems and Computing
+ZEIT4102|Computer Science Honours Special Topic 2||||School of Systems and Computing
+ZEIT4103|Computer Science Honours Special Topic 3|||24|School of Systems and Computing
+ZEIT4104|Computer Science Honours Special Topic 4||||School of Systems and Computing
+ZEIT4115|Computing and Cyber Security Honours Research 1|||12|School of Systems and Computing|Semester 1
+ZEIT4116|Computing and Cyber Security Honours Research 2|||12|School of Systems and Computing|Semester 2
+ZEIT4117|Computing and Cyber Security Honours Special Topic 1||||School of Systems and Computing|Semester 1
+ZEIT4118|Computing and Cyber Security Honours Special Topic 2||||School of Systems and Computing|Semester 1
+ZEIT4119|Computing and Cyber Security Honours Special Topic 3||||School of Systems and Computing|Semester 2
+ZEIT4120|Computing and Cyber Security Honours Special Topic 4||||School of Systems and Computing|Semester 2
+ZEIT4150|Fundamentals of Artificial Intelligence||||School of Systems and Computing|Semester 1
+ZEIT4151|Machine Learning||||School of Systems and Computing|Semester 2
+ZEIT4152|Human-Artificial-Intelligence Teaming||||School of Systems and Computing
+ZEIT4153|Natural Computation||||School of Systems and Computing
+ZEIT4154|Deep Learning||||School of Systems and Computing|Semester 2
+ZEIT4160|Autonomous Robots||||School of Engineering and Technology
+ZEIT4161|Introduction to Robotics and Autonomous Systems||||School of Engineering and Technology
+ZEIT4162|Advanced Robotics and Autonomous Systems||||School of Engineering and Technology
+ZEIT4216|Occasional Option 2||||School of Engineering and Technology
+ZEIT4217|Occasional Option 3||||School of Engineering and Technology
+ZEIT4218|Occasional Option 4||||School of Engineering and Technology
+ZEIT4225|Satellite Communications||||School of Engineering and Technology|Summer Canberra
+ZEIT4226|Digital Image Processing and Target Detection||||School of Engineering and Technology
+ZEIT4227|Radar Techniques and Applications||ZEIT3215 or in parallel with ZEIT3215||School of Engineering and Technology|Semester 1
+ZEIT4230|Electrical Engineering Design Project 2A||Prerequisites: ZEIT2209 and ZEIT3221||School of Engineering and Technology|Semester 1
+ZEIT4231|Smart Grids and Renewable Energy||||School of Engineering and Technology|Semester 2
+ZEIT4232|Electrical Engineering Design Project 2B||Prerequisite: ZEIT4230||School of Engineering and Technology|Semester 2
+ZEIT4297|Engineering Project Extension||This course is only available to those students who have finished their ZEIT4500 Engineering Project A with a high standard (normally at least a DN grade) as a 6 UoC expansion of the original project as a technical elective course.||School of Engineering and Technology|Semester 1, Semester 2
+ZEIT4500|Engineering Project A||||School of Engineering and Technology|Semester 1, Semester 2, Summer Canberra
+ZEIT4501|Engineering Project B||||School of Engineering and Technology|Semester 1, Semester 2, Summer Canberra
+ZEIT4502|Aircraft and Systems Design 2||Prerequisite: ZEIT3504||School of Engineering and Technology|Semester 2
+ZEIT4504|Electrical and Mechanical Plant||Prerequisite: ZEIT2501||School of Engineering and Technology|Semester 2
+ZEIT4506|Space Mission Design||||School of Engineering and Technology|Semester 1
+ZEIT4507|Space Situational Awareness||Prerequisite: ZEIT4506 Orbital Mechanics||School of Engineering and Technology
+ZEIT4508|Aircraft and Systems Design 1||Prerequisite: ZEIT2502||School of Engineering and Technology|Semester 1
+ZEIT4600|Civil Design Practice||||School of Engineering and Technology|Semester 1
+ZEIT4601|Civil Design Practice Extension||Prerequisite: ZEIT3600, ZEIT4600||School of Engineering and Technology|Semester 2
+ZEIT4603|Finite Element Method||Prerequisite: ZEIT3500 or ZEIT3600||School of Engineering and Technology|Semester 1
+ZEIT4604|Hydrology and Environmental Engineering Practice||Prerequisite: ZEIT3601||School of Engineering and Technology|Semester 1
+ZEIT4607|Engineering Economics||Prerequisite: ZPEM2310||School of Engineering and Technology|Summer Canberra
+ZEIT4702|Instrumentation and Avionics||ZPEM2310||School of Engineering and Technology|Semester 2
+ZEIT4703|Land Mobility and Weapons||Prerequisite: ZEIT1503||School of Engineering and Technology
+ZEIT4706|Mechanical Design 1||Pre-requisite: ZEIT2501||School of Engineering and Technology|Semester 1
+ZEIT4707|Mechanical Design 2||Prerequisite: ZEIT4706||School of Engineering and Technology|Semester 2
+ZEIT4750|Ship Design 1||Prerequisite: ZEIT3751, ZEIT3752 and either ZEIT3753 or ZEIT3902||School of Engineering and Technology|Semester 1
+ZEIT4751|Ship Design 2||Prerequisite: ZEIT4750 and ZEIT4752||School of Engineering and Technology|Semester 2
+ZEIT4752|Ship Propulsion and Marine Engineering||||School of Engineering and Technology|Semester 1
+ZEIT4753|Ship Structures||Prerequisite: ZEIT2504 and ZEIT3501 Students enrolled in 4484 B. Engineering (Naval Architecture) (Honours) offered by School of Engineering and Technology at UNSW Canberra||School of Engineering and Technology
+ZEIT4754|Ship Design||Students enrolled in 4484 B. Engineering (Naval Architecture) (Honours) offered by School of Engineering and Technology at UNSW Canberra Prerequisite: ZEIT3750, ZEIT3754, ZEIT3755 and ZEIT3756||School of Engineering and Technology
+ZEIT4755|Ship Building, Acquisition and Sustainment||Students enrolled in 4484 B. Engineering (Naval Architecture) (Honours) offered by School of Engineering and Technology at UNSW Canberra Prerequisite: ZEIT4753||School of Engineering and Technology
+ZEIT4756|Warship and Submarine Design||Students enrolled in 4484 B. Engineering (Naval Architecture) (Honours) offered by School of Engineering and Technology at UNSW Canberra Prerequisite: ZEIT4754||School of Engineering and Technology
+ZEIT4760|Nuclear Propulsion and Its Assurance||Prerequisite: ZPEM2310||School of Engineering and Technology|Semester 2
+ZEIT4801|Aviation Honours Special Topic 1||||UC Science|Semester 1, Semester 2
+ZEIT4802|Aviation Honours Special Topic 2||||UNSW Canberra|Semester 1, Semester 2
+ZEIT4901|Engineering Research 4A||Prerequisite: Enrolment in CDF Program|12|School of Engineering and Technology|Semester 1
+ZEIT4902|Engineering Research 4B||Prerequisite: Enrolment in CDF Program|12|School of Engineering and Technology|Semester 2
+ZGEN2215|Law, Force and Legitimacy||Prerequisite: 36 Units of Credit in Level 1 courses||UC School of Humanities and Social Sciences|Semester 2
+ZGEN2222|Introduction to Strategic Studies||Prerequisite: 36 Units of Credit in Level 1 courses||UC School of Humanities and Social Sciences|Semester 2
+ZGEN2240|Introduction to Military Ethics||Prerequisite: 36 Units of Credit in Level 1 courses||UC School of Humanities and Social Sciences|Semester 1, Summer Canberra
+ZGEN2801|Strategic Leadership and Adaptive Management||Prerequisite: 36 Units of Credit in Level 1 courses||UC School of Business|Semester 1, Summer Canberra
+ZHSS1101|English and Media Studies 1A: Culture and Communication||||UC School of Humanities and Social Sciences
+ZHSS1102|English and Media Studies 1B: Cultures of Conflict||||UC School of Humanities and Social Sciences
+ZHSS1201|History 1A: Global History||||UC School of Humanities and Social Sciences|Semester 1
+ZHSS1202|History 1B: Making of the Modern World: From the End of the Cold War to the Present||||UC School of Humanities and Social Sciences|Semester 2
+ZHSS1301|Indonesian 1A||||UC School of Humanities and Social Sciences
+ZHSS1302|Indonesian 1B||Prerequisite: ZHSS1301||UC School of Humanities and Social Sciences
+ZHSS1303|Indonesian 1C||||UC School of Humanities and Social Sciences
+ZHSS1304|Indonesian 1D||Prerequisite: ZHSS1303||UC School of Humanities and Social Sciences
+ZHSS1401|International and Political Studies 1A: Ideals, Interests and Power||||UC School of Humanities and Social Sciences|Semester 1
+ZHSS1402|International and Political Studies 1B: World Politics||||UC School of Humanities and Social Sciences|Semester 2
+ZHSS1501|Foundations of Indo-Pacific Studies: Cooperation, Competition, Cultures||||UC School of Humanities and Social Sciences|Semester 1
+ZHSS1502|The Contemporary Indo-Pacific Region: Cultures, Challenges, Statecraft||||UC School of Humanities and Social Sciences|Semester 2
+ZHSS1701|Military Philosophy 1A – Classical and Early Modern Strategy and Strategists||||UC School of Humanities and Social Sciences|Semester 1
+ZHSS1702|Military Philosophy 1B – Modern Strategy and Strategists||||UC School of Humanities and Social Sciences|Semester 2
+ZHSS1801|Military Studies 1A - The Evolution of Warfare||||UC School of Humanities and Social Sciences|Semester 1
+ZHSS1802|Military Studies 1B – War and the Modern World||||UC School of Humanities and Social Sciences|Semester 2
+ZHSS2108|Dream and Disillusionment: American Literature||Prerequisite: ZHSS1101 and ZHSS1102||UC School of Humanities and Social Sciences
+ZHSS2120|Heroism, Banditry and Manhood in Popular Culture||Prerequisite: ZHSS1101 and ZHSS1102||UC School of Humanities and Social Sciences
+ZHSS2133|Another Country: Australian Literature||Prerequisite: ZHSS1101 and ZHSS1102||UC School of Humanities and Social Sciences
+ZHSS2210|The Origins of Modern War||Prerequisite: ZHSS1201 and ZHSS1202||UC School of Humanities and Social Sciences
+ZHSS2224|The Road to Ruin? Germany 1700-1933||Prerequisite: ZHSS1201 and ZHSS1202||UC School of Humanities and Social Sciences|Semester 1
+ZHSS2229|Russian History: Medieval to Modern Times||Prerequisite: ZHSS1201||UC School of Humanities and Social Sciences|Semester 2
+ZHSS2230|Contemporary African History||Prerequisite: ZHSS1201 and ZHSS1202||UC School of Humanities and Social Sciences
+ZHSS2231|US Military History: Colonial Times to the Present||||UC School of Humanities and Social Sciences
+ZHSS2234|Civil Wars: Societies in Conflict||||UC School of Humanities and Social Sciences
+ZHSS2235|Conflict in the Asia-Pacific||||UC School of Humanities and Social Sciences
+ZHSS2236|The Cold War||||UC School of Humanities and Social Sciences
+ZHSS2237|Global History||ZHSS1201 & ZHSS1202||UC School of Humanities and Social Sciences
+ZHSS2238|Australian History: An Unconventional Story||ZHSS1201 & ZHSS1202||UC School of Humanities and Social Sciences
+ZHSS2301|Indonesian 2A||Prerequisite: ZHSS1302||UC School of Humanities and Social Sciences
+ZHSS2302|Indonesian 2B||Prerequisite: ZHSS2301||UC School of Humanities and Social Sciences
+ZHSS2303|Indonesian 2C||Prerequisite: ZHSS1304||UC School of Humanities and Social Sciences
+ZHSS2304|Indonesian 2D||Prerequisite: ZHSS2303||UC School of Humanities and Social Sciences
+ZHSS2403|China Rising: State and Society||Prerequisite: ZHSS1401 and ZHSS1402, or ZHSS1501 and ZHSS1502||UC School of Humanities and Social Sciences|Semester 1
+ZHSS2410|Modern Political Ideologies||Prerequisite: ZHSS1401 and ZHSS1402||UC School of Humanities and Social Sciences|Semester 1
+ZHSS2423|Western Political Thinkers||Prerequisite: ZHSS1401 and ZHSS1402||UC School of Humanities and Social Sciences
+ZHSS2424|The Application of Air Power||Prerequisite: ZHSS1401 and ZHSS1402||UC School of Humanities and Social Sciences|Semester 2
+ZHSS2425|The Theory and Application of Land Power||||UC School of Humanities and Social Sciences|Semester 1, Semester 2, Summer Canberra
+ZHSS2427|Politics of the Great Powers||Prerequisites: ZHSS1201 and ZHSS1202 or ZHSS1401 and ZHSS1402||UC School of Humanities and Social Sciences
+ZHSS2428|The Great Clashes that Define Us: Ideology in Australia||||UC School of Humanities and Social Sciences
+ZHSS2505|Indonesia: State and Society||||UC School of Humanities and Social Sciences|Semester 2
+ZHSS2506|Development Policy & Social Contexts in Indonesia||||UC School of Humanities and Social Sciences
+ZHSS2507|Japan and North East Asian Dynamics||||UC School of Humanities and Social Sciences
+ZHSS2509|Introduction to Indo-Pacific Societies||Prerequisite: ZHSS1501 and ZHSS1502||UC School of Humanities and Social Sciences
+ZHSS2510|Indonesian A||||UC School of Humanities and Social Sciences
+ZHSS2511|Indonesian B||Prerequisite: ZHSS2510||UC School of Humanities and Social Sciences
+ZHSS2544|India in the Indo-Pacific - Ideas, Actors and Foreign Policy||ZHSS1502 ZHSS1501||UC School of Humanities and Social Sciences|Semester 2
+ZHSS2600|Practical Ethics for the 21st Century||Prerequisite: Any 2 of ZHSS1201, ZHSS1202, ZHSS1301, ZHSS1302, ZHSS1401, ZHSS1402, ZBUS1101, ZBUS1103 or ZGEN2240 with Head of School consent.||UC School of Humanities and Social Sciences
+ZHSS2601|Introductory Business Ethics||||UC School of Humanities and Social Sciences|Semester 2
+ZHSS2700|Introduction to Cyber Power||||UC School of Humanities and Social Sciences
+ZHSS2801|Studies in Contemporary Conflict||||UC School of Humanities and Social Sciences
+ZHSS2803|Evolution of Military Technology||||UC School of Humanities and Social Sciences
+ZHSS2901|Humanities & Social Sciences Special Topic 1||Prerequisite: Enrolment in CDF Program (4461)||UC School of Humanities and Social Sciences
+ZHSS2902|Humanities and Social Sciences Research Project 1||Prerequisite: Enrolment in CDF Program (4461)||UC School of Humanities and Social Sciences
+ZHSS3104|Studies in the Media||Prerequisite: ZHSS1101 and ZHSS1102||UC School of Humanities and Social Sciences
+ZHSS3121|Classic Literary Texts||Prerequisite: ZHSS1101 and ZHSS1102||UC School of Humanities and Social Sciences
+ZHSS3138|War Literature and Film||Prerequisite: ZHSS1101 and ZHSS1102||UC School of Humanities and Social Sciences
+ZHSS3139|Reading Theory||Prerequisite: ZHSS1101 and ZHSS1102||UC School of Humanities and Social Sciences
+ZHSS3140|Literatures of the World||Prerequisite: ZHSS1101 and ZHSS1102||UC School of Humanities and Social Sciences
+ZHSS3141|Literature of the Modern||Prerequisite: ZHSS1101 and ZHSS1102||UC School of Humanities and Social Sciences
+ZHSS3202|Preliminary Honours History: Methodology, Research and Writing||Prerequisite: 24 units of credit in upper-level History passed at Credit level or higher; Corequisite: 6 units of credit in upper-level History.||UC School of Humanities and Social Sciences
+ZHSS3204|Introduction to Space: Security, History and Politics||||UC School of Humanities and Social Sciences
+ZHSS3211|The Second World War||Prerequisite: ZHSS1201 and ZHSS1202||UC School of Humanities and Social Sciences|Semester 2
+ZHSS3212|Australian Military History 1788 to the Present||||UC School of Humanities and Social Sciences|Semester 1
+ZHSS3217|Genocide: Crime of Crimes||Prerequisite: ZHSS1201 and ZHSS1202 OR ZHSS1401 and ZHSS1402||UC School of Humanities and Social Sciences
+ZHSS3231|First World War||Prerequisite: ZHSS1201 or ZHSS1202 or with Head of School approval||UC School of Humanities and Social Sciences
+ZHSS3233|Naval History and Sea Power in the Modern Age||Prerequisite: ZHSS1201 and ZHSS1202||UC School of Humanities and Social Sciences
+ZHSS3234|Nazi Germany 1933-45||Prerequisite: Either ZHSS1201 or ZHSS1202, or both ZHSS1401 and ZHSS1402||UC School of Humanities and Social Sciences
+ZHSS3237|The French Revolutionary and Napoleonic Wars, 1792-1815||||UC School of Humanities and Social Sciences
+ZHSS3238|Winners and Losers in World Economic History||||UC School of Humanities and Social Sciences
+ZHSS3240|Uses and Abuses of History||ZHSS1201 & ZHSS1202||UC School of Humanities and Social Sciences
+ZHSS3241|Secrets and Spies: Intelligence Activities Throughout History||ZHSS1201 & ZHSS1202||UC School of Humanities and Social Sciences
+ZHSS3301|Indonesian 3A||Prerequisite: ZHSS2302||UC School of Humanities and Social Sciences
+ZHSS3302|Indonesian 3B||Prerequisite: ZHSS3301||UC School of Humanities and Social Sciences
+ZHSS3412|Politics of Australian Security||Prerequisite: ZHSS1401 and ZHSS1402||UC School of Humanities and Social Sciences
+ZHSS3414|Regional Security Issues||Prerequisite: ZHSS1401 and ZHSS1402||UC School of Humanities and Social Sciences|Semester 2
+ZHSS3416|Building Southeast Asia: Politics, Society and Culture||||UC School of Humanities and Social Sciences|Semester 1
+ZHSS3417|Ethnic Conflict and World Politics||Prerequisite: ZHSS1401 and ZHSS1402||UC School of Humanities and Social Sciences
+ZHSS3418|Complex Peacekeeping Operations||Pre-requisites: ZHSS1401 and ZHSS1402||UC School of Humanities and Social Sciences
+ZHSS3421|Topics in Political Philosophy||Prerequisite: ZHSS1401, ZHSS1402 or ZHSS2600||UC School of Humanities and Social Sciences|Semester 2
+ZHSS3425|Air Power in Small and Irregular Wars||Prerequisite: ZHSS1401 and ZHSS1402||UC School of Humanities and Social Sciences
+ZHSS3427|National Military Power and Joint Warfare||Prerequisite: ZHSS1401 and ZHSS1402 or ZHSS1201 and ZHSS1202||UC School of Humanities and Social Sciences
+ZHSS3431|The Politics of International Human Rights||Prerequisite: ZHSS1401 and ZHSS1402||UC School of Humanities and Social Sciences
+ZHSS3433|International Politics and Ethics of War||||UC School of Humanities and Social Sciences
+ZHSS3434|Australia: Who really holds power?||||UC School of Humanities and Social Sciences
+ZHSS3435|Contemporary Security Studies||Prerequisite: ZHSS1401 and ZHSS1402||UC School of Humanities and Social Sciences|Semester 2
+ZHSS3436|Global Climate & Environmental Security||||UC School of Humanities and Social Sciences
+ZHSS3437|Politics of the USA||||UC School of Humanities and Social Sciences
+ZHSS3438|The United Nations in Global Politics||||UC School of Humanities and Social Sciences
+ZHSS3501|Contemporary Islam: Community and Changes in Indonesia and Beyond||||UC School of Humanities and Social Sciences
+ZHSS3502|Civil-State-Military Relations in Indonesia||||UC School of Humanities and Social Sciences
+ZHSS3505|Class and Gender in Indonesia||||UC School of Humanities and Social Sciences
+ZHSS3506|Indispensable Nation: The United States in the Indo-Pacific||Prerequisite: ZHSS1501 and ZHSS1502||UC School of Humanities and Social Sciences
+ZHSS3507|Maritime Security and the Rules-Based Order in the Indo-Pacific||||UC School of Humanities and Social Sciences
+ZHSS3508|Australia and International Rules-Based Order||||UC School of Humanities and Social Sciences|Semester 1
+ZHSS3750|Building the Fleet: History, Politics and Naval Technology||||UC School of Humanities and Social Sciences|Semester 1
+ZHSS3901|Humanities & Social Sciences Research Project 2||Prerequisite: Enrolment in CDF Program (4461)||UC School of Humanities and Social Sciences|Semester 1
+ZHSS3902|Humanities & Social Sciences Research Project 3||Prerequisite: Enrolment in CDF Program (4461)||UC School of Humanities and Social Sciences|Semester 2
+ZHSS4001|Arts Honours Research 1||||UC School of Humanities and Social Sciences|Semester 1
+ZHSS4002|Arts Honours Research 2|||24|UC School of Humanities and Social Sciences|Semester 2
+ZHSS4003|Arts Honours Special Topic 1|||9|UC School of Humanities and Social Sciences|Semester 1
+ZHSS4004|Arts Honours Special Topic 2|||9|UC School of Humanities and Social Sciences
+ZHSS4005|History Honours Research 1|||15|UC School of Humanities and Social Sciences|Semester 1
+ZHSS4006|History Honours Research 2|||15|UC School of Humanities and Social Sciences|Semester 2
+ZHSS4007|Historiography Honours|||9|UC School of Humanities and Social Sciences|Semester 1
+ZHSS4008|History Honours Special Topic|||9|UC School of Humanities and Social Sciences|Semester 2
+ZHSS4009|International and Political Studies Honours Special Topic|||9|UC School of Humanities and Social Sciences|Semester 1
+ZHSS4010|English and Media Studies Honours Special Topic|||9|UC School of Humanities and Social Sciences|Semester 1
+ZHSS4011|Indonesian Studies Special Topic|||9|UC School of Humanities and Social Sciences
+ZHSS4012|Arts Honours Research 3|||12|UC School of Humanities and Social Sciences
+ZINT2100|Introduction to Cyber-Security: Policy & Operations||||School of Systems and Computing|Semester 1, Semester 2
+ZINT2501|Engineering Materials and Chemistry||||UC Science|Semester 1
+ZPEM1101|Chemistry 1A||||UC Science|Semester 1
+ZPEM1102|Chemistry 1B||||UC Science|Semester 2
+ZPEM1201|Geography 1A: Situational Awareness between Environment and Society||||UC Science|Semester 1
+ZPEM1202|Geography 1B: Power, Geopolitics, and Climate Change||||UC Science|Semester 2
+ZPEM1301|Mathematics 1A||||UC Science|Semester 1, Summer Canberra
+ZPEM1302|Mathematics 1B||Prerequisite: ZPEM1301||UC Science|Semester 2
+ZPEM1303|Engineering Mathematics 1A||||UC Science|Semester 1, Summer Canberra
+ZPEM1304|Engineering Mathematics 1B||Prerequisite: ZPEM1303||UC Science|Semester 2
+ZPEM1306|Introduction to Discrete Mathematics||||UC Science|Semester 1
+ZPEM1402|Introduction to Oceanography||||UC Science
+ZPEM1501|Physics 1A: Mechanics, Waves and Thermodynamics||||UC Science|Semester 1
+ZPEM1502|Physics 1B: Electromagnetism and Modern Physics||Prerequisite: ZPEM1501 or ZPEM1503||UC Science|Semester 2
+ZPEM1503|Engineering Physics 1A||||UC Science|Semester 1
+ZPEM1504|Engineering Physics 1B||Prerequisite: ZPEM1503||UC Science|Semester 2
+ZPEM1508|Nuclear Science and Applications||||UC Science|Semester 2
+ZPEM1901|Contemporary Issues in Science||Prerequisite: Enrolment in CDF Program||UC Science|Semester 2
+ZPEM2102|Organic Chemistry 2||Prerequisite: ZPEM1101 and ZPEM1102||UC Science|Semester 1
+ZPEM2113|Inorganic Chemistry and Spectroscopy||Prerequisite: ZPEM1101 and ZPEM1102||UC Science|Semester 2
+ZPEM2114|Biological Chemistry||Prerequisite: ZPEM2102||UC Science|Semester 2
+ZPEM2207|Social Geography||||UC Science|Semester 1
+ZPEM2211|Special Topic in Geography 2||||UC Science
+ZPEM2213|The Art and Science of Doing Geography||||UC Science|Semester 2
+ZPEM2214|Human Geographies of Environmental Change||||UC Science|Semester 1
+ZPEM2302|Mathematical Tools for Science||Prerequisite: ZPEM1302 or ZPEM1304 Exclusion: ZPEM2312||UC Science|Semester 1
+ZPEM2309|Engineering Mathematics 2A||Prerequisite: ZPEM1304||UC Science|Semester 1
+ZPEM2310|Engineering Mathematics 2B||Prerequisite: ZPEM2309 Exclusion: ZPEM2312||UC Science|Semester 2
+ZPEM2311|Mathematical Modelling||Prerequisite: ZPEM1302||UC Science|Semester 2
+ZPEM2312|Fundamentals of Data Analysis||Exclusion: ZPEM2302 and ZPEM2310||UC Science|Semester 1
+ZPEM2313|Discrete Mathematics with Applications||Prerequisite: ZPEM1302 or ZPEM1304||UC Science|Semester 2
+ZPEM2400|Introduction to Oceanography||Prerequisite: 36 Units of Credit in Level 1 courses||UC Science|Summer Canberra
+ZPEM2401|Australian Waters and their Dynamics||Prerequisite: ZPEM1302 or ZPEM1304; and ZPEM1501 and ZPEM1502||UC Science|Semester 1
+ZPEM2405|Special Topic in Physics and Oceanography 2||Prerequisite: ZPEM2401||UC Science|Semester 2
+ZPEM2502|Physics 2B: Electrons, Photons and Matter||Prerequisite: ZPEM1301 or ZPEM1303, ZPEM1302 or ZPEM1304, ZPEM1501 or ZPEM1503, ZPEM1502 or ZPEM1504, ZPEM2302 or ZPEM2309||UC Science|Semester 2
+ZPEM2506|Physics 2A: Meteorology and Atmospheric Physics||ZPEM1301 or ZPEM1303, ZPEM1302 or ZPEM1304, ZPEM1501 or ZPEM1503.||UC Science|Semester 1
+ZPEM2508|Chemical, Biological, Radiological, Nuclear, Explosives||Prerequisite: ZPEM1301 or ZPEM1303||UC Science|Semester 1
+ZPEM2509|Astrophysics||Prerequisite: ZPEM1301 or ZPEM1303, ZPEM1302 or ZPEM1304, ZPEM1501, ZPEM1502||UC Science|Semester 2
+ZPEM2513|Nuclear Safety Fundamentals||Prerequisite: 36 Units of Credit in Level 1 courses||UC Science|Summer Canberra
+ZPEM2901|Research Project 1||Prerequisite: Enrolment in CDF Program||UC Science|Semester 1, Semester 2
+ZPEM3103|Quantum Theory and Applications in Spectroscopy||Prerequisite: ZPEM1301, ZPEM1302, ZPEM2113 or ZPEM2502||UC Science|Semester 1
+ZPEM3107|Explosives||Prerequisite: ZPEM2102 and ZPEM2113, and declared Chemistry major (ACHMA1)||UC Science|Semester 1
+ZPEM3121|Supramolecular Chemistry||Prerequisite: ZPEM2102 and ZPEM2113||UC Science|Semester 2
+ZPEM3202|Cultural Geography||||UC Science|Semester 1
+ZPEM3204|Environmental Hazards||||UC Science|Semester 2
+ZPEM3208|Geographic Research Methods||Prerequisite: ZPEM1201 or ZPEM1202||UC Science|Semester 2
+ZPEM3222|Coastal Geography||||UC Science|Semester 1
+ZPEM3301|Topics in Mathematics||ZPEM1301 and ZPEM1302||UC Science|Semester 1
+ZPEM3306|Waves and Fluids||Prerequisite: ZPEM2302||UC Science|Semester 2
+ZPEM3311|Mathematical Methods for Differential Equations||Prerequisite: ZPEM2311||UC Science|Semester 2
+ZPEM3313|Applied Nonlinear Dynamics||||UC Science
+ZPEM3326|Time Series Analysis and Signal Processing||||UC Science
+ZPEM3401|Ocean Circulation and Mixing||Prerequisite: ZPEM2302, ZPEM2401 and ZPEM2506||UC Science|Semester 1
+ZPEM3404|Ocean Waves and Modelling||Prerequisites: ZPEM2302, ZPEM2401 and ZPEM2506||UC Science|Semester 2
+ZPEM3503|Advanced Materials||Prerequisites: ZPEM2502, ZPEM2506||UC Science|Semester 1
+ZPEM3528|Nuclear Physics||Prerequisites: ZPEM2502, ZPEM2506||UC Science|Semester 2
+ZPEM3532|Advanced Topics in Physics and Oceanography||Prerequisites: ZPEM2302||UC Science|Semester 2
+ZPEM3901|Research Project 2||Prerequisite: Enrolment in CDF Program||UC Science|Semester 1, Semester 2
+ZPEM3902|Research Project 3||Prerequisite: Enrolment in CDF Program||UC Science|Semester 1, Semester 2
+ZPEM4001|Science Honours Research 1|||12|UC Science|Semester 1, Semester 2
+ZPEM4002|Science Honours Research 2|||24|UC Science|Semester 1, Semester 2
+ZPEM4003|Science Honours Research 3|||18|UC Science|Semester 1, Semester 2
+ZPEM4004|Science Honours Research 4||||UC Science|Semester 1, Semester 2
+ZPEM4101|Chemistry Honours Special Topic 1||||UC Science|Semester 1, Semester 2
+ZPEM4102|Chemistry Honours Special Topic 2||||UC Science|Semester 1, Semester 2
+ZPEM4201|Geography Honours Special Topic 1||||UC Science|Semester 1, Semester 2
+ZPEM4202|Geography Honours Special Topic 2||||UC Science|Semester 1, Semester 2
+ZPEM4205|Human Geography Honours Special Topic||Currently enrolled in 4511 B Arts (Honours)|9|UC Science|Semester 1, Semester 2
+ZPEM4301|Mathematics and Statistics Honours Special Topic 1||||UC Science|Semester 1, Semester 2
+ZPEM4302|Mathematics and Statistics Honours Special Topic 2||||UC Science|Semester 1, Semester 2
+ZPEM4401|Oceanography Honours Special Topic 1||||UC Science|Semester 1, Semester 2
+ZPEM4402|Oceanography Honours Special Topic 2||||UC Science|Semester 1, Semester 2
+ZPEM4501|Physics Honours Special Topic 1||||UC Science|Semester 1, Semester 2
+ZPEM4502|Physics Honours Special Topic 2||||UC Science|Semester 1, Semester 2
+ZSPS1110|Cyber Crime and Ethics|3|||Canberra School of Professional Studies
+ZSPS1111|Introduction to Information Technology and Networking|1|||Canberra School of Professional Studies
+ZSPS1112|Programming Fundamentals|1|||Canberra School of Professional Studies
+ZSPS1113|Computer Architecture and Operating Systems|3|Prerequisite: ZSPS1111 Introduction to Information Technology & Networking||Canberra School of Professional Studies
+ZSPS1337|Introduction to Cyber Security|1|||Canberra School of Professional Studies
+ZSPS2110|Data Structures & Algorithmic Knowledge|1|||Canberra School of Professional Studies
+ZSPS2111|Knowledge Representation and Databases|1|||Canberra School of Professional Studies
+ZSPS2112|Web Application and Security|1|Prerequisites: ZSPS1111, ZSPS1337||Canberra School of Professional Studies
+ZSPS2113|Ethical Hacking & Penetration Testing|3|Prerequisites: ZSPS1111, ZSPS1337||Canberra School of Professional Studies
+ZSPS2114|Cyber Defence|3|Prerequisites: ZSPS1111, ZSPS1337||Canberra School of Professional Studies
+ZSPS2115|Computational Mathematics and Applied Cryptography|3|||Canberra School of Professional Studies
+ZSPS2116|Enterprise Cyber Security Governance and Policy|2|||Canberra School of Professional Studies
+ZSPS2117|Cyber Security Entrepreneurship|2|||Canberra School of Professional Studies
+ZSPS2118|Machine Learning for Cyber Security|2|||Canberra School of Professional Studies
+ZSPS2119|Cyber Security Industry Project 1|2|||Canberra School of Professional Studies
+ZSPS2121|Deep Learning for Cyber Security|2|Prerequisite: ZSPS2118 Machine Learning for Cyber Security||Canberra School of Professional Studies
+ZSPS2122|Trustworthy AI for Cyber Security|2|Prerequisite: ZSPS2118 Machine Learning for Cyber Security||Canberra School of Professional Studies
+ZSPS3110|Human-Centric Cyber Security|1|Prerequisites: ZSPS1111 Introduction to Information Technology and Networking, and ZSPS1337 Introduction to Cyber Security||Canberra School of Professional Studies
+ZSPS3111|Digital Forensics|3|Prerequisites: ZSPS1111 Introduction to Information Technology and Networking, and ZSPS1337 Introduction to Cyber Security||Canberra School of Professional Studies
+ZSPS3112|Internet of Things and Network Security|3|Prerequisites: ZSPS1111, ZSPS1337||Canberra School of Professional Studies
+ZSPS3113|Cloud Computing and Security|3|Prerequisites: ZSPS1111, ZSPS1337||Canberra School of Professional Studies
+ZSPS3114|Critical Infrastructure Protection|1|Prerequisites: ZSPS1111, ZSPS1337||Canberra School of Professional Studies
+ZSPS3115|Advanced Ethical Hacking and Penetration Testing|3|Prerequisites: ZSPS1111, ZSPS1337, ZSPS2113||Canberra School of Professional Studies
+ZSPS3116|Cyber Risk Management & Incident Response||Prerequisite: ZSPS1337||Canberra School of Professional Studies
+ZSPS3117|Cyber Security Industry Project 2|2|Prerequisite: ZSPS2119 Cyber Security Industry Project 1||Canberra School of Professional Studies
+ZSPS3118|Cyber Operations|2|||Canberra School of Professional Studies

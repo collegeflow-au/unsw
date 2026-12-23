@@ -1,0 +1,71 @@
+/* The status icons, coloured like myPlan's. Their shapes are in src/ui/icons.js.
+   !important is needed because Mermaid's own styles colour every shape inside its boxes. */
+
+.icon {
+  display: block;
+  flex: none;
+  width: var(--size-icon);
+  height: var(--size-icon);
+  overflow: visible; /* clipping softens the edges when the chart is zoomed out */
+}
+
+.icon__box {
+  stroke: none !important;
+}
+
+.icon__box--done {
+  fill: var(--colour-done) !important;
+}
+
+.icon__box--planned {
+  fill: var(--colour-planned) !important;
+}
+
+.icon__line {
+  fill: none !important;
+  stroke: var(--colour-white) !important;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2 !important;
+}
+
+.icon__line--tick {
+  stroke-width: 2.6 !important;
+}
+
+.icon__outline,
+.icon__ring {
+  fill: var(--colour-white) !important;
+  stroke: var(--colour-to-do) !important;
+}
+
+.icon__outline {
+  stroke-width: 1.6 !important;
+}
+
+.icon__ring {
+  stroke-width: 2 !important;
+}
+
+.icon__stem {
+  fill: none !important;
+  stroke: var(--colour-to-do) !important;
+  stroke-linecap: round;
+  stroke-width: 2.4 !important;
+}
+
+.icon__dot {
+  fill: var(--colour-to-do) !important;
+  stroke: none !important;
+}
+
+.icon__number {
+  fill: var(--colour-to-do-number) !important;
+  font-family: var(--font-body);
+  font-size: var(--font-size-icon-number);
+  text-anchor: middle;
+}
+
+.icon__number--long {
+  font-size: var(--font-size-icon-number-long);
+}

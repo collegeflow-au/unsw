@@ -1,0 +1,8 @@
+[4519] Arts (Honours)|BA (Hons)|48
+
+[6114] University Preparation Program|University Preparation Program|48
+
+[7016] Humanities|Humanities|48
+
+[7019] Indigenous Preparatory Program|Indigenous Preparatory Program|12
+pick|12|Core Courses|ATSI7001 ATSI7002 ATSI7003 ATSI7004 ATSI7006 ATSI7007

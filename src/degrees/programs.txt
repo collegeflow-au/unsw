@@ -1,0 +1,190 @@
+[3053] Biotechnology (Honours)|BBiotech|168
+core|24|Level 1 core courses|BABS1201 BABS1202 CHEM1011 CHEM1021
+pick|6|One of the following|MATH1031 MATH1131 MATH1141
+pick|6|One of the following|MATH1041 MATH1231 MATH1241
+core|24|Level 2 core courses|BABS2011 BIOC2101 BIOC2201 MICR2011
+core|24|Level 3 core courses|BABS3031 BABS3061 BABS3071 BABS3200
+honours-elective|48|Honours year|BABS4516 BABS4506 BABS4512|Note: Students completing 48 UOC of Honours by the end of 2027 should enrol in BABS4516 (16 UOC) three times and once per term for a total of 48 UOC. Students starting Honours from T2 2027 onwards should consult with the School to determine appropriate course enrolment, including the pattern and combination of BABS Honours courses.
+note|You also need 36 UOC of Level 2 and 3 electives in biology, chemistry, medical science or another science.
+note|At most 48 UOC of Level 1 courses count, apart from 12 UOC of general education.
+
+[3131] Materials Science and Engineering (Honours)|BE(Hons)|168|Engineering
+core|0|Engineering Professional Practice|ENGG4999|Students must complete a minimum of 60 days of Engineering Professional Practice to graduate. Engineering Professional Practice must be undertaken concurrently with enrolment in the program. Students are also required to complete a short formal presentation summarising their work experience and reflecting on the key Stage 1 Engineering Competencies that they gained exposure to and practiced. Presentations are held at an industry networking event hosted by the School of Materials Science and Engineering and attended by students, academic and professional staff and industry representatives. For more information on Engineering Professional Practice, please visit https://www.unsw.edu.au/engineering/student-life/engineering-professional-practice
+note|Level 1 courses can make up at most 60 UOC.
+
+[3435] Psychological Science|BPsychSc|78
+core|18|Level 1 core courses|PSYC1001 PSYC1011 PSYC1111
+core|30|Level 2 core courses|PSYC2001 PSYC2061 PSYC2071 PSYC2081 PSYC2101
+core|12|Level 3 core courses|PSYC3001 PSYC3011
+elective|18|Level 3 psychology electives|PSYC3051 PSYC3202 PSYC3211 PSYC3221 PSYC3241 PSYC3311 PSYC3361 PSYC3371 PSYC3121 PSYC3301 PSYC3331 PSYC3341|At least 6 UOC from each of the Handbook’s lists A and B.
+least|6|PSYC3051 PSYC3202 PSYC3211 PSYC3221 PSYC3241 PSYC3311 PSYC3361 PSYC3371|from list A
+least|6|PSYC3121 PSYC3301 PSYC3331 PSYC3341 PSYC3361 PSYC3371|from list B
+note|The Handbook adds 18 UOC of free electives, which makes 96 UOC. A complementary major is taken in your free electives.
+note|At most 72 UOC of Level 1 courses count towards the degree, with general education included.
+
+[3502] Commerce|BCom|96
+core|48|Integrated First Year courses|COMM1100 COMM1110 COMM1120 COMM1140 COMM1150 COMM1170 COMM1180 COMM1190
+core|0|myBCom|COMM0999 COMM1999 COMM3999|Professional development that carries no units.
+list|6|Work Integrated Learning (WIL) course|COMM2222 COMM2233 COMM2244 COMM3020 COMM3030 COMM3060 COMM3101 COMM3202 TABL3033 CDEV3000 CDEV3012 CDEV3300
+list|6|Final Year Synthesis (FYS)|COMM2233 COMM2244 ACCT3583 ACTL3192 COMM3000 COMM3020 COMM3030 COMM3060 COMM3501 COMM3624 COMM3900 INFS3020 MGMT3004 TABL3033 CDEV3000 CDEV3300 CDEV3500|Or take COMM3090, which carries no units.
+note|One course can be your work experience, your synthesis and a major elective at once.
+note|A major needs at least 18 UOC at Level 3.
+
+[3543] Economics|BEc|96|BEcon
+core|48|Economics core|ECON1101 ECON1102 ECON1202 ECON1203 ECON1401 ECON2101 ECON2102 ECON2206
+pick|6|Introductory business course|COMM1120 COMM1140 COMM1190 COMM1900
+list|30|Economics electives|ECON2103 ECON2107 ECON2111 ECON2112 ECON2126 ECON2209 ECON2403 ECON3101 ECON3104 ECON3106 ECON3107 ECON3110 ECON3116 ECON3121 ECON3123 ECON3124 ECON3125 ECON3127 ECON3202 ECON3203 ECON3206 ECON3208 ECON3209 ECON3210 COMM3000 ACTL3191 ACTL3192|At least 18 UOC at Level 3. Courses for an economics major count towards these.
+least|18|ECON3101 ECON3104 ECON3106 ECON3107 ECON3110 ECON3116 ECON3121 ECON3123 ECON3124 ECON3125 ECON3127 ECON3202 ECON3203 ECON3206 ECON3208 ECON3209 ECON3210|at Level 3
+most|6|COMM3000|COMM3000
+most|6|ACTL3191 ACTL3192|ACTL3191 or ACTL3192
+note|You also need 12 UOC of Business School electives.
+note|Finish the Level 1 economics courses before any at Level 3.
+
+[3554] Commerce (Co-op)|BCom(Co-op)|132
+core|48|Integrated First Year courses|COMM1100 COMM1110 COMM1120 COMM1140 COMM1150 COMM1170 COMM1180 COMM1190
+core|0|myBCom|COMM0999 COMM1999 COMM3999|Professional development that carries no units.
+list|6|Final Year Synthesis (FYS)|COMM2233 COMM2244 ACCT3303 ACCT3583 ACTL3192 COMM3000 COMM3020 COMM3030 COMM3060 COMM3501 COMM3900 FINS3303 INFS3303 MARK3303 MGMT3004 TABL3033|Or take COMM3090, which carries no units.
+
+[3558] Commerce (International)|BCom(Int)|144|BCom(Intl) International
+core|48|Integrated First Year courses|COMM1100 COMM1110 COMM1120 COMM1140 COMM1150 COMM1170 COMM1180 COMM1190
+core|0|myBCom|COMM0999 COMM1999 COMM3999|Professional development that carries no units.
+core|12|International depth courses|MGMT2102 MGMT3110|MGMT2102 comes before your year overseas, and MGMT3110 after it.
+list|6|Work Integrated Learning (WIL) course|COMM2222 COMM2233 COMM2244 COMM3020 COMM3030 COMM3101 COMM3202 TABL3033 CDEV3000 CDEV3012 CDEV3300
+list|6|Final Year Synthesis (FYS)|COMM2233 COMM2244 ACCT3583 ACTL3192 COMM3000 COMM3020 COMM3030 COMM3501 COMM3900 MGMT3004 MGMT3110 TABL3033 CDEV3500|Or take COMM3090, which carries no units.
+list|6|International-labelled course|ACCT3601 ECON2111 ECON3104 ECON3116 FINS3616 FINS3650 MARK2071 MGMT2101 MGMT3102 MGMT3701 TABL2756|Needed only if your major lists any of these.
+note|You also need 24 UOC in one international studies area, such as a language, and a 48 UOC year overseas.
+
+[3565] Commerce (Co-op) (Honours)|BCom(Hons)|180
+core|48|Integrated First Year courses|COMM1100 COMM1110 COMM1120 COMM1140 COMM1150 COMM1170 COMM1180 COMM1190
+core|0|myBCom|COMM0999 COMM1999 COMM3999|Professional development that carries no units.
+core|36|Industry placements|FINS2101 FINS3202 FINS3303
+list|6|Final Year Synthesis (FYS)|COMM2233 COMM2244 ACCT3583 ACTL3192 COMM3000 COMM3020 COMM3030 COMM3060 COMM3501 COMM3900 FINS3303 MGMT3004 TABL3033|Or take COMM3090, which carries no units.
+
+[3586] Actuarial Studies|BActSt|96|BActuarialSt
+core|48|Level 1 core courses|ACTL1101 COMM1170 COMM1180 COMM1240 ECON1101 ECON1102 MATH1151 MATH1251
+core|24|Level 2 core courses|ACTL2102 ACTL2111 ACTL2131 COMM2501
+core|6|Level 3 core courses|ACTL3142
+elective|18|Level 3 actuarial electives|ACTL3141 ACTL3143 ACTL3151 ACTL3162 ACTL3182 ACTL3191 ACTL3192 ACTL3301
+note|MATH2901 and MATH2931 together can replace ACTL2131.
+note|A major is on top of the courses above, so it can take you over the degree’s UOC.
+note|The Handbook also lists a Financial Economics major (ECONJ1), but it has no 2027 page.
+
+[3587] Actuarial Studies (Co-op)|BActSt(Co-op)|156|BActuarialSt
+core|48|Level 1 core courses|ACTL1101 COMM1170 COMM1180 COMM1240 ECON1101 ECON1102 MATH1151 MATH1251
+core|30|Level 2 core courses|ACTL2101 ACTL2102 ACTL2111 ACTL2131
+core|60|Level 3 core courses|ACTL3141 ACTL3142 ACTL3151 ACTL3162 ACTL3182 ACTL3202 ACTL3301 ACTL3303
+core|18|Level 4 core courses|ACTL4001 ACTL4002 ACTL4305
+note|MATH2901 and MATH2931 together can replace ACTL2131.
+note|A major is on top of the courses above, so it can take you over the degree’s UOC.
+note|The Handbook also lists a Financial Economics major (ECONJ1), but it has no 2027 page.
+
+[3632] Psychology (Honours)|BPsych|144
+core|24|Level 1 core courses|PSYC1001 PSYC1011 PSYC1021 PSYC1111
+core|30|Level 2 core courses|PSYC2001 PSYC2061 PSYC2071 PSYC2081 PSYC2101
+core|12|Level 3 core courses|PSYC3001 PSYC3011
+elective|30|Level 3 psychology electives|PSYC3051 PSYC3202 PSYC3211 PSYC3221 PSYC3241 PSYC3311 PSYC3361 PSYC3371 PSYC3121 PSYC3301 PSYC3331 PSYC3341|At least 12 UOC from each of the Handbook’s lists A and B.
+least|12|PSYC3051 PSYC3202 PSYC3211 PSYC3221 PSYC3241 PSYC3311 PSYC3361 PSYC3371|from list A
+least|12|PSYC3121 PSYC3301 PSYC3331 PSYC3341 PSYC3361 PSYC3371|from list B
+honours-core|48|Honours year|PSYC4072 PSYC4073 PSYC4093 PSYC4103|For the coursework component, students must enrol in PSYC4093 in T1 and PSYC4103 in T2. For the thesis component, students must enrol in PSYC4072 in T1 and PSYC4073 in T2 and T3.
+note|At most 72 UOC of Level 1 courses count towards the degree, with general education included.
+
+[3928] Aviation (Remotely Piloted Aircraft Systems)|BAv(RPAS)|132|BAviation Drones
+core|48|Level 1 core courses|AVIA1111 AVIA1301 AVIA1401 AVIA1901 COMM1120 MATH1031 MATH1041
+core|48|Level 2 core courses|AVIA2011 AVIA2111 AVIA2112 AVIA2113 AVIA2117 AVIA2125 AVIA2225 AVIA2610
+core|30|Level 3 core courses|AVIA3101 AVIA3125 AVIA3401 AVIA3601 AVIA3710
+pick|6|Level 3 prescribed electives|AVIA3011 AVIA3199
+
+[3956] Advanced Mathematics (Honours)|BSc(AdvMath)|144|Adv Maths BSc(Hons)
+note|The major, the honours year and up to 6 UOC of science electives make up the 144 UOC.
+note|You can’t take a double major in this degree.
+note|At least 24 UOC of Level 1 and 30 UOC of Level 3 science courses.
+note|At most 72 UOC of Level 1 courses count towards the degree, with general education included.
+
+[3959] Data Science and Decisions|BDataSci|120
+core|24|Level 1 core courses|COMP1511 COMP2521 DATA1001 ECON1101
+pick|6|One of the following|MATH1131 MATH1141
+pick|6|One of the following|MATH1231 MATH1241
+core|6|Level 2 core courses|ECON2112
+pick|6|One of the following|MATH2501 MATH2601
+pick|6|One of the following|MATH2801 MATH2901
+core|18|Level 3 core courses|COMP3311 DATA3001 ECON3203
+note|18 to 24 UOC of the courses above count towards your major too.
+note|At most 72 UOC of Level 1 courses count towards the degree, with general education included.
+
+[3962] Advanced Science (Honours)|BAdvSci|144|Adv BSc(Hons) BSc
+core|12|Core courses|SCIF0000 SCIF1001 SCIF2001 SCIF3010
+note|Science electives make up the rest of the 144 UOC of science, which includes the honours year.
+note|Take the higher version of a Level 2 or 3 course when your major offers one.
+note|You can take a second major or up to two minors, but not both.
+
+[3964] Information Systems (Co-op) (Honours)|BIS(Co-op)|180|BInfoSys
+core|18|Integrated First Year courses|COMM1100 COMM1110 COMM1190
+pick|6|One of the following|COMM1140 COMM1150
+pick|6|One of the following|COMM1120 COMM1180
+core|60|Information Systems core courses|INFS1602 INFS1603 INFS1701 INFS2603 INFS2701 INFS2822 INFS3605 INFS3700 INFS3701 INFS3703
+core|36|Industry placements|INFS2101 INFS3202 INFS3303
+elective|6|Information systems electives|INFS2608 INFS2631 INFS2702 COMM3614 INFS3020 INFS3300 INFS3603 INFS3604 INFS3822 INFS3830 INFS3873 INFS3922 INFS3929 INFS3959
+honours-core|36|Honours year core courses|INFS4800 INFS4801 INFS4802 INFS4886 INFS4887
+honours-elective|12|Honours year electives|INFS4777 INFS4831 INFS4854 INFS4929
+
+[3965] Environmental Management|BEnvMgmt|120
+core|24|Level 1 core courses|BIOS1301 ECON1107 GEOS1211 GEOS1701
+core|18|Level 2 core courses|BEES2041 GEOS2821 LAWS9801
+core|12|Level 3 core courses|BIOS6671 GEOS3911
+pick|6|One of the following|BIOS3061 BIOS3161 BIOS3601 GEOS3761
+elective|up to 18|Prescribed Electives|ARTS1240 ARTS1241 ARTS2240 ARTS2244 ARTS3241 ARTS3242 MGMT2721 MGMT2726|Without the Geography major, GEOS2241, GEOS2641 and GEOS3921 count here too.
+note|A course that is both compulsory here and in your major counts once, so take more of the electives above to reach 120 UOC.
+note|You can’t take a double major in this degree.
+note|At most 72 UOC of Level 1 courses count towards the degree, with general education included.
+
+[3970] Science|BSc|96
+core|6|Core courses|SCIF0000 SCIF1000 SCIF3010
+list|12|Employability experiences|ATSI2017 AVIA3012 AVIA3013 AVIA3199 AVIA3299 BABS3199 BABS3299 BABS3301 BEES3199 BEES3223 BEES3299 BIOS2123 BIOS6671 CHEM3199 CHEM3299 GEOS2131 GEOS2291 GEOS2821 GEOS3911 MATH2991 MATH3041 MATH3599 MATH3856 MATH3699 MATS3007 MATS3199 MATS3299 PSYC3011 PHYS2116 PHYS3117 PHYS3199 PHYS3299 PHYS4200 PSYC3199 PSYC3299 PSYC3361 SCIF2041 SCIF3000 SCIF3041 SCIF3199 SOMS2003 SOMS3001 SOMS3050 SOMS3199 SOMS3299|Places in work and research courses aren’t guaranteed.
+note|Science electives make up the rest of the 96 UOC of science.
+note|You can take a second major or up to two minors, but not both.
+
+[3979] Information Systems|BIS|120|BInfoSys
+core|18|Integrated First Year courses|COMM1100 COMM1110 COMM1190
+pick|6|One of the following|COMM1140 COMM1150
+pick|6|One of the following|COMM1120 COMM1180
+core|72|Information Systems core courses|INFS1602 INFS1603 INFS1701 INFS2603 INFS2608 INFS2701 INFS2822 INFS3604 INFS3605 INFS3700 INFS3701 INFS3703
+elective|12|Information systems electives|INFS2631 INFS2702 COMM3614 INFS3020 INFS3300 INFS3603 INFS3822 INFS3830 INFS3873 INFS3922 INFS3929 INFS3959
+list|6|Work Integrated Learning (WIL) course|COMM2222 COMM2233 COMM2244 COMM3020 COMM3030 COMM3101 COMM3202
+
+[3980] Aviation (Flying)|BAv(Flying)|132|BAviation Pilot
+core|48|Level 1 core courses|AVIA1111 AVIA1201 AVIA1301 AVIA1401 AVIA1901 MATH1031 MATH1041
+core|42|Level 2 core courses|AVIA2111 AVIA2112 AVIA2113 AVIA2114 AVIA2115 AVIA2116 AVIA2117
+core|36|Level 3 core courses|AVIA3111 AVIA3112 AVIA3113 AVIA3114 AVIA3401 AVIA3710
+pick|6|Level 3 prescribed electives|AVIA3011 AVIA3199 AVIA3005
+
+[3981] Aviation (Management)|BAv(Mgmt)|96|BAviation
+core|36|Level 1 core courses|AVIA1011 AVIA1201 AVIA1401 AVIA1901 MATH1031 MATH1041
+core|18|Level 2 core courses|AVIA2702 AVIA2851 AVIA2902
+core|24|Level 3 core courses|AVIA3101 AVIA3201 AVIA3401 AVIA3710
+pick|6|Level 2 prescribed electives|AVIA2011 AVIA2125 AVIA2325 AVIA2501 AVIA2601 AVIA2610 MGMT2721
+elective|12|Level 3 prescribed electives|AVIA3011 AVIA3012 AVIA3013 AVIA3199 AVIA3299 AVIA3410 AVIA3601 AVIA3610 AVIA3900 SCIF3000|Students are encouraged to extend their Work Integrated Learning (WIL) experience further as part of any free elective load they may have.
+note|At most 72 UOC of Level 1 courses count towards the degree, with general education included.
+
+[3991] Medical Science|BMedSc|120
+core|36|Level 1 core courses|ANAT1521 BABS1201 CHEM1011 CHEM1021 MATH1041 SCIF1111
+pick|6|One of the following|BABS2202 BABS2204 BIOS1101
+core|48|Level 2 core courses|ANAT2241 BIOC2101 BIOC2201 MICR2011 PATH2201 PHAR2011 PHSL2101 PHSL2201
+elective|24 or more|Level 3 prescribed electives|ANAT3121 ANAT3131 ANAT3141 ANAT3411 BABS3021 BABS3041 BABS3061 BABS3071 BABS3081 BABS3121 BABS3151 BABS3281 BABS3291 BABS3301 BINF3010 BIOC3111 BIOC3261 BIOC3271 BIOC3671 MICR3061 MICR3071 MICR3621 NEUR3101 NEUR3121 NEUR3221 PATH3205 PATH3206 PATH3207 PATH3209 PATH3210 PHAR3101 PHAR3102 PHAR3202 PHAR3251 PHSL3211 PHSL3221 SOMS3001 SOMS3232|Note: only 6UoC from BABS3301 or SOMS3001 can be taken. Please Note: When making their course choices, students who intend to do Honours should review the requirements and information on the websites of the School of Biotechnology and Biomolecular Sciences or the School of Medical Sciences prior to enrolment in Stage 3.
+note|You also need a 6 UOC science elective. The Handbook recommends psychology, physics or maths.
+note|A major is optional. With two, no Level 3 course can count towards both.
+
+[3999] Medicinal Chemistry (Honours)|BMedChem|168
+core|42|Level 1 core courses|BABS1201 BABS1202 CHEM1051 CHEM1061 CHEM1151 MATH1031 MATH1041
+core|36|Level 2 core courses|BIOC2101 BIOC2201 CHEM2011 CHEM2021 CHEM2041 PHAR2011
+core|30|Level 3 core courses|CHEM3021 CHEM3051 CHEM3041 PHAR3101 PHAR3102
+elective|12|Medicinal Chemistry Electives|BABS2204 BABS3021 BABS3041 BABS3071 BABS3081 BABS3121 BABS3281 BINF2010 BIOC3111 BIOC3261 BIOC3271 CHEM2031 CHEM3031 CHEM3998 MICR2011 PHAR3202 PHAR3251 PHSL2101 PHSL2201 PHYS1111 PHYS1121 PHYS1131 SCIF3199
+honours-elective|48|Honours year|CHEM4508 CHEM4516|Any combination that adds up to 48 UOC.
+note|At most 60 UOC of Level 1 courses count towards the degree, with general education included.
+
+[4702] Law (Honours)|LLB(Hons)|144
+core|96|Core Courses|LAWS1021 LAWS1022 LAWS1052 LAWS1055 LAWS1061 LAWS1075 LAWS1091 LAWS1141 LAWS1150 LAWS1160 LAWS1230 LAWS2150 LAWS2270 LAWS2351 LAWS2371 LAWS2383 LAWS2385
+elective|6 or more|Prescribed Theory Elective|LAWS2320 LAWS2326 LAWS2384 LAWS2820
+core|6|Law Honours Research Core Courses|LAWS3900 LAWS3901|Students must enrol in LAWS3900 and LAWS3901 Law Honours Research Thesis in consecutive terms, either Term 1 & 2 or Term 2 & 3.
+note|Law Electives, 36 UOC: any Law (LAWS) course.
+note|Law Electives: Students must complete 36 UOC of Law Electives as specified in the Law Elective List in the 4701 LLB program. Note: With the permission of the Director of Undergraduate Studies and the course teacher, undergraduate students may enrol in one or more courses offered in the Master of Laws by Coursework degree. Not more than half the students' total elective courses may be taken from the postgraduate offerings.
+note|Nura-Gili Pre-Law Program: Indigenous students who have entered the Bachelor of Law program through the Nura Gili Pre-Law program must complete the following two courses (6 UOC): - LAWS1213 Foundations Enrichment 1 (3 UOC) - LAWS1214 Foundations Enrichment 2 (3 UOC) These courses are taken in place of 6 UOC of electives and are not available to other students.

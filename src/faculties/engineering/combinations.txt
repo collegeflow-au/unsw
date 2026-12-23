@@ -1,0 +1,42 @@
+note|degree:3061|General Education: 12 UOC.
+note|degree:3061|Students must have completed 102 UOC before taking any of the following courses. any level 4 course
+note|degree:3061|Students must have completed 48 UOC before taking any of the following courses. any level 3 course
+note|degree:3635|Students must have completed 102 UOC before taking any of the following courses. any level 4 course
+note|degree:3635|Students must have completed 72 UOC before taking any of the following courses. any level 3 course
+note|degree:3706|Free electives: 36 UOC.
+note|degree:3706|General Education: 12 UOC.
+note|degree:3707|Free electives: 12 UOC. Students must take 12 UOC of Free Electives
+note|degree:3707|General Education: 12 UOC. Students must take 12 UOC of General Education courses. The following courses cannot count towards this requirement: - Courses offered by the Faculty of Engineering (except ENGG0360 or GENE1500) - Courses that start with CHEM, MATH, or PHYS (except PHYS1160)
+note|degree:3707|Optional Minor: Students who choose to complete a minor must declare the minor before their final term of study. Students should check requirements for the minor and in which Engineering (Honours) specialisations it is available.
+note|degree:3707|Students must have completed 102 UOC before taking any of the following courses. any level 4 course
+note|degree:3707|Students must have completed 42 UOC before taking any of the following courses. any level 3 course
+note|degree:3732|Mathematics for Engineers Minor: The Mathematics for Engineers minor (MATHB2) is only available in this program (3732) and program 3961. Students must complete 24 units of credit of MATH courses, with at least 12 units of credit at level 2. For the purpose of this minor one of CVEN2002 or CVEN2702 will count as a level 2 Mathematics course where this course is required in the student's chosen Engineering major.
+drop|degree:3734|3502|COMM1110|You don’t need COMM1110. Mathematics 1A and 1B on the engineering side cover it.
+drop|degree:3734|ECONF1 ECONO1|ECON1202|You don’t need ECON1202. Mathematics 1A and 1B on the engineering side cover it.
+note|degree:3734|FINS1612, MGMT1002 and COMM1822 completed within a major/minor may count as level 2 courses for the purpose of not exceeding the level 1 limit within the BCom program.
+note|degree:3736|Students must have completed 102 UOC before taking any of the following courses. any level 4 course
+note|degree:3736|Students must have completed 48 UOC before taking any of the following courses. any level 3 course
+drop|degree:3764|3502|COMM1110|You don’t need COMM1110. Your engineering maths courses cover it.
+drop|degree:3764|ECONF1 ECONO1|ECON1202|You don’t need ECON1202. Your engineering maths courses cover it.
+note|degree:3764|Students may complete up to a maximum of 60 UOC of any level 1 courses for the Commerce component of the double degree.
+note|degree:3767|Science Electives, up to 36 UOC: any Aviation course, any Biological Science course, any Biological, Earth & Environmental Science course, any Biophysics course, any Climate Science course, any Data Science course, any Geoscience course, any Marine Science course, any Biotechnology & Biomolecular Sciences course, any Biochemistry course, any Biotechnology course, any Microbiology course, any Chemistry course, any Food Technology course, any Materials Science and Engineering course, any Mathematics course, any Anatomy course, any Neuroscience course, any Pathology course, any Pharmacology course, any Physiology course, any Medical Science course, any Psychology course, any Physics course, any Optometry course, any Vision Science course, any Faculty of Science course.
+note|degree:3767|3767 - COMP COURSE RULE: Students may not count 'COMP' courses towards their Science requirements unless they are specified as core courses in their major (i.e. for these students 'COMP' courses will not count as 'Science' courses).
+note|degree:3767|Some courses count towards both halves of this degree: the halves add up to 264 UOC, and the degree is 240 UOC.
+note|degree:3773|Engineering Science Specialisations: The Engineering Science specialisation component requires completion of 96 UOC of Engineering courses, chosen from those listed in the relevant BE (Hons) discipline specialisation. At least 24 UOC of these courses must be from Level 3 or above. For CVENJ1, the Civil Engineering Science specialisation, at least 36 UOC of the courses must be from Level 3 or above.
+note|degree:3773|3773 - Double Counting: Within program 3773 Engineering (Honours)/Engineering Science, 24 UOC are common and therefore count towards both awards.
+note|degree:3773|Some courses count towards both halves of this degree: the halves add up to 264 UOC, and the degree is 240 UOC.
+note|degree:3774|Free electives: 36 UOC. Students must complete 36 UOC of Free Electives. They may select any undergraduate course offered by UNSW Bengaluru, where the enrolment requirements are met.
+note|degree:3774|General Education: 12 UOC. Students must complete 12 UOC of General Education courses. General Education courses for this program are any undergraduate courses offered by UNSW Bengaluru that do not contain the subject areas: WENG, WSCI
+note|degree:3775|Free electives: 36 UOC.
+note|degree:3775|General Education: 12 UOC.
+drop|degree:3776|3775|CVEN2002 CVEN3101 CVEN3401 CVEN3501 DESN1000 ENGG1300 ENGG1811 ENGG2500 MATH2019 MATH1131 MATH1141 MATH1231 MATH1241 PHYS1121 PHYS1131|The Handbook leaves these out of this double degree.
+note|degree:3776|Some courses count towards both halves of this degree: the halves add up to 312 UOC, and the degree is 240 UOC.
+note|degree:3777|Free electives: 36 UOC. Students must take 36 UOC Free Electives. These can include COMP courses and/or non-COMP courses. Students may take additional Cyber Electives to count towards the Free Electives requirement.
+note|degree:3777|General Education: 12 UOC. Students must complete 12 UOC of General Education Courses. Note: MATH and DATA courses do not meet the requirements of General Education for this program.
+note|degree:3778|Optional Minor: Optional minors available include the following. If you complete a minor of 30 UOC, you will also need to take 6 UOC of free electives.
+note|degree:3778|Free Electives: Students take 36 UOC of free electives. These free electives can be used to complete an optional minor.
+note|degree:3778|General Education: 12 UOC. Students must take 12 UOC of any General Education course. NOTE: MATH and DATA courses do not meet the requirements of General Education for this program.
+note|degree:3785|Some courses count towards both halves of this degree: the halves add up to 264 UOC, and the degree is 240 UOC.
+note|degree:3789|Science Electives, up to 36 UOC: any Aviation course, any Biological Science course, any Biological, Earth & Environmental Science course, any Biophysics course, any Climate Science course, any Data Science course, any Geoscience course, any Marine Science course, any Biotechnology & Biomolecular Sciences course, any Biochemistry course, any Biotechnology course, any Microbiology course, any Chemistry course, any Food Technology course, any Materials Science and Engineering course, any Mathematics course, any Anatomy course, any Neuroscience course, any Pathology course, any Pharmacology course, any Physiology course, any Medical Science course, any Psychology course, any Physics course, any Optometry course, any Vision Science course, any Faculty of Science course.
+note|degree:3789|3789 - COMP Course Rule: Students in the Bachelor of Science/Bachelor of Science (Computer Science) dual degree may not count 'COMP' courses towards their Science requirements unless they are specified as core courses in their major (i.e. for these students 'COMP' courses will not count as 'Science' courses).
+note|degree:3961|3961 - Mathematics for Engineers minor: The Mathematics for Engineers minor (MATHB2) is only available in this program. Students must complete 24 units of credit of MATH courses, with at least 12 units of credit at level 2. For the purpose of this minor one of CVEN2002 or CVEN2702 will count as a level 2 Mathematics course where this course is required in the student's chosen Engineering major.

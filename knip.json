@@ -1,0 +1,11 @@
+{
+  "$schema": "https://unpkg.com/knip@6/schema.json",
+  "entry": [
+    "src/ui/main.js",
+    "tools/*.mjs",
+    "tools/handbook/{download,exclusions,translate}.mjs",
+    "tests/**/*.test.js",
+    "e2e/**/*.spec.js"
+  ],
+  "project": ["src/**/*.js", "*.mjs", "tools/**/*.mjs", "tests/**/*.js", "e2e/**/*.js"]
+}

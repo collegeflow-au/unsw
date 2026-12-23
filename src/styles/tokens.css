@@ -1,0 +1,136 @@
+/* Every design value the page may use: colours, type, spacing, sizes, shapes and shadows. The other
+   style files use these by name and never a raw value (Stylelint checks). Where each value comes
+   from is in STYLE.md. Reuse a token before adding one.
+
+   light-dark(a, b): a is the light look, which follows UNSW. b is this project's own dark look,
+   because UNSW's pages don't have one. */
+
+:root {
+  color-scheme: light dark;
+
+  /* ---------- Colours: UNSW ---------- */
+  --colour-yellow: #ffdc00;
+  --colour-black: #181716;
+  --colour-white: #fff;
+  --colour-link: light-dark(#3f61c4, #8ea8ff);
+
+  /* ---------- Colours: myPlan icons and progress bar ---------- */
+  --colour-done: #19c895;
+  --colour-planned: #e7672a; /* the clock and calendar icons */
+  --colour-planned-bar: #fdb838; /* the same thing on the progress bar */
+  --colour-to-do: #f23d3d;
+  --colour-to-do-number: #c4262c; /* darker, so that small numbers stay easy to read */
+  --colour-remaining: light-dark(#e8eaee, #3a3734);
+
+  /* ---------- Colours: surfaces, text and lines ---------- */
+  --colour-text: light-dark(#181716, #f6f5f2);
+  --colour-text-soft: light-dark(#5c5b59, #b5b2ad);
+  --colour-page: light-dark(#fff, #181716);
+  --colour-level-column: light-dark(#f4f4f4, #211f1e);
+  --colour-card: light-dark(#fff, #2d2b29);
+  --colour-line: light-dark(#cfcfcf, #4a4744);
+
+  /* ---------- Colours: arrows ---------- */
+  --colour-arrow: light-dark(#8b8a87, #8f8b86);
+  --colour-arrow-faded: light-dark(#e2e2e2, #35322f);
+  --colour-arrow-same-term: var(--colour-link);
+  /* Alternatives: each course's dotted arrows get one of these, so they can be told apart */
+  --colour-alternative-1: #3f61c4;
+  --colour-alternative-2: #c2410c;
+  --colour-alternative-3: #0f8a5f;
+  --colour-alternative-4: #a21caf;
+  --colour-alternative-5: #b45309;
+  --colour-alternative-6: #0e7490;
+  --colour-alternative-7: #be123c;
+  --colour-alternative-8: #6d28d9;
+
+  /* ---------- Type ---------- */
+  --font-heading: Clancy, Outfit, Arial, sans-serif;
+  --font-body: Roboto, Arial, sans-serif;
+  --font-code: "Roboto Mono", monospace;
+  --font-size-12: 12px;
+  --font-size-13: 13px;
+  --font-size-14: 14px;
+  --font-size-15: 15px;
+  --font-size-16: 16px;
+  --font-size-17: 17px;
+  --font-size-18: 18px;
+  --font-size-23: 23px; /* page title, narrow screens */
+  --font-size-24: 24px;
+  --font-size-26: 26px;
+  --font-size-30: 30px; /* page title */
+  --font-size-icon-number: 12px; /* the units inside an icon */
+  --font-size-icon-number-long: 9.5px; /* three digits */
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-bold: 700;
+  --font-weight-heavy: 800;
+  --line-height-heading: 1.1;
+  --line-height-label: 1.25;
+  --line-height-body: 1.5;
+
+  /* ---------- Spacing ---------- */
+  --space-2: 2px;
+  --space-3: 3px;
+  --space-4: 4px;
+  --space-6: 6px;
+  --space-8: 8px;
+  --space-10: 10px;
+  --space-12: 12px;
+  --space-14: 14px;
+  --space-16: 16px;
+  --space-18: 18px;
+  --space-24: 24px;
+  --space-32: 32px;
+
+  /* ---------- Sizes ---------- */
+  --size-control: 44px; /* buttons and the search box: easy to tap */
+  --size-icon: 24px;
+  --size-card-width: 204px;
+  --size-card-height: 62px;
+  --size-side-panel: 380px;
+  --size-search-results: 420px;
+  --size-degree-box: 460px;
+  --size-major-box: 190px;
+  --size-header-art: 520px;
+  --size-key-sample: 58px; /* the arrows in the key */
+  --size-course-chip: 38px; /* the course buttons in the side panel */
+
+  /* ---------- Shapes ---------- */
+  --radius-none: 0; /* UNSW's buttons and panels are square */
+  --radius-bar: 7px;
+  --radius-pill: 20px;
+  --border-thin: 1px;
+  --border-strong: 3px;
+  --border-accent: 4px; /* the yellow rule under a black heading */
+
+  /* ---------- Boxes on the chart ----------
+     These set the size of each box, so changing one moves the chart. */
+  --card-padding: 10px 8px 10px 44px; /* the wide left side holds the icon */
+  --card-code-line-height: 1.3;
+  --card-tag-gap: 5px;
+  --card-tag-padding: 1px 6px;
+  --list-box-padding: 9px 13px 10px;
+  --list-box-title-line-height: 1.4;
+  --list-box-line-height: 1.55;
+
+  /* ---------- Line thickness on the chart ---------- */
+  --line-card: 1.2px;
+  --line-list-box: 1.3px;
+  --line-arrow: 1.6px;
+  --line-arrow-lit: 2.8px;
+  --line-strong: 3px; /* a marked or selected box, and arrows being pointed at */
+  --line-header-art: 1.3px;
+
+  /* ---------- Layers ---------- */
+  --layer-headings: 1;
+  --layer-cover: 2; /* messages, which hide the chart but not its buttons */
+  --layer-controls: 3;
+  --layer-panel: 4;
+  --layer-search: 9;
+
+  /* ---------- Shadows and fading ---------- */
+  --shadow-floating: 0 8px 28px #0005;
+  --opacity-faded: 0.2;
+  --opacity-header-art: 0.75;
+}

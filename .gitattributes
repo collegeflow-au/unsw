@@ -1,0 +1,8 @@
+# Every text file keeps LF line endings, on Windows too. build.mjs splits the course files on LF, so
+# Windows line endings would end up inside the data.
+* text=auto eol=lf
+
+*.png binary
+
+# The built page: made by build.mjs, collapsed in diffs
+public/index.html linguist-generated

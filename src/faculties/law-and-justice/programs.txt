@@ -1,0 +1,26 @@
+[3422] Criminology & Criminal Justice|BCCJ|96
+core|12|Level 1 Criminology & Criminal Justice Core Courses|CRIM1010 CRIM1011
+core|12|Level 1 Social Science Core Courses|SOSS1000 SOSS1001
+core|18|Level 2 Criminology & Criminal Justice Core Courses|CRIM2020 CRIM2021 CRIM2042|Note: Students enrolled in the double degree Criminology and Criminal Justice/Law (4763) complete LAWS1021 and LAWS1022 and are excluded from CRIM2020 and CRIM2021. Students should enrol in substitute Criminology & Criminal Justice Prescribed electives at Level 2.
+core|12|Level 2 Social Science Core Courses|SOSS2001 SOSS2002
+core|12|Level 3 Criminology & Criminal Justice Core Courses|CRIM3000 CRIM3028
+core|12|Level 3 Social Science Core Courses|SOSS3003 SOSS3822
+elective|18 or more|Criminology & Criminal Justice Prescribed Electives|ARTS2871 CRIM2014 CRIM2031 CRIM2032 CRIM2034 CRIM2037 CRIM2038 CRIM2041 CRIM3011 CRIM3012 CRIM3015 CRIM3017 CRIM3019 CRIM3020 CRIM3022 CRIM3024 CRIM3025 CRIM3030 CRIM3040
+
+[4505] Criminology (Honours)|BCCJ (Hons)|48
+core|18|Core Courses|ARTS4266 ARTS4268|Note: ARTS4268 (12 UOC) is taught as a multi-term course at 6 UOC each term.
+elective|30|Thesis or Project|CRIM4001 CRIM4002 CRIM4003
+
+[4701] Law|LLB|144
+core|96|Core Courses|LAWS1021 LAWS1022 LAWS1052 LAWS1055 LAWS1061 LAWS1091 LAWS1141 LAWS1160 LAWS1230 LAWS2150 LAWS2270 LAWS2351 LAWS2371 LAWS2383|In the first term of enrolment, students must enrol in both LAWS1052 Introducing Law & Justice and LAWS1055 Legal Research & Writing.
+pick|6|Prescribed Theory Electives|LAWS2320 LAWS2326 LAWS2384 LAWS2820
+elective|42|Law Elective Courses|LAWS1213 LAWS1214 LAWS3014 LAWS3017 LAWS3018 LAWS3021 LAWS3022 LAWS3023 LAWS3025 LAWS3028 LAWS3040 LAWS3046 LAWS3047 LAWS3057 LAWS3064 LAWS3065 LAWS3067 LAWS3070 LAWS3072 LAWS3073 LAWS3079 LAWS3080 LAWS3084 LAWS3086 LAWS3087 LAWS3102 LAWS3105 LAWS3110 LAWS3115 LAWS3123 LAWS3125 LAWS3131 LAWS3133 LAWS3135 LAWS3137 LAWS3139 LAWS3144 LAWS3146 LAWS3149 LAWS3150 LAWS3155 LAWS3157 LAWS3159 LAWS3167 LAWS3170 LAWS3181 LAWS3182 LAWS3183 LAWS3185 LAWS3187 LAWS3188 LAWS3192 LAWS3195 LAWS3196 LAWS3208 LAWS3268 LAWS3211 LAWS3216 LAWS3221 LAWS3222 LAWS3231 LAWS3240 LAWS3248 LAWS3250 LAWS3251 LAWS3272 LAWS3276 LAWS3281 LAWS3282 LAWS3292 LAWS3301 LAWS3302 LAWS3303 LAWS3304 LAWS3305 LAWS3314 LAWS3316 LAWS3319 LAWS3327 LAWS3335 LAWS3341 LAWS3345 LAWS3346 LAWS3348 LAWS3354 LAWS3361 LAWS3381 LAWS3382 LAWS3383 LAWS3391 LAWS3392 LAWS3393 LAWS3395 LAWS3396 LAWS3401 LAWS3402 LAWS3412 LAWS3413 LAWS3423 LAWS3427 LAWS3434 LAWS3441 LAWS3442 LAWS3445 LAWS3478 LAWS3480 LAWS3499 LAWS3501 LAWS3510 LAWS3512 LAWS3513 LAWS3524 LAWS3535 LAWS3541 LAWS3549 LAWS3555 LAWS3560 LAWS3589 LAWS3623 LAWS3670 LAWS3671 LAWS3713 LAWS3737 LAWS3751 LAWS3758 LAWS3777 LAWS3812 LAWS3838 LAWS3850 LAWS3851 LAWS3852 LAWS3853 LAWS3854 LAWS3855|Students must complete 42 UOC of Law Electives. Note: With the permission of the Director of Undergraduate Studies and the course teacher, undergraduate students may enrol in one or more Postgraduate courses, in a select list of approved Postgraduate Electives. Not more than half the students' total elective courses may be taken from the postgraduate offerings.
+note|Nura-Gili Pre-Law Program: Indigenous students who have entered the Bachelor of Law program through the Nura Gili Pre-Law program must complete the following two courses (6 UOC) in place of 6 UOC of Law Elective Courses: - LAWS1213 Foundations Enrichment 1 (3 UOC) - LAWS1214 Foundations Enrichment 2 (3 UOC) These courses are not available to other students.
+
+[4702] Law (Honours)|LLB(Hons)|144
+core|96|Core Courses|LAWS1021 LAWS1022 LAWS1052 LAWS1055 LAWS1061 LAWS1075 LAWS1091 LAWS1141 LAWS1150 LAWS1160 LAWS1230 LAWS2150 LAWS2270 LAWS2351 LAWS2371 LAWS2383 LAWS2385
+elective|6 or more|Prescribed Theory Elective|LAWS2320 LAWS2326 LAWS2384 LAWS2820
+pick|6|Law Honours Research Core Courses|LAWS3900 LAWS3901|Students must enrol in LAWS3900 and LAWS3901 Law Honours Research Thesis in consecutive terms, either Term 1 & 2 or Term 2 & 3.
+note|Law Electives, 36 UOC: any Law (LAWS) course.
+note|Law Electives: Students must complete 36 UOC of Law Electives as specified in the Law Elective List in the 4701 LLB program. Note: With the permission of the Director of Undergraduate Studies and the course teacher, undergraduate students may enrol in one or more courses offered in the Master of Laws by Coursework degree. Not more than half the students' total elective courses may be taken from the postgraduate offerings.
+note|Nura-Gili Pre-Law Program: Indigenous students who have entered the Bachelor of Law program through the Nura Gili Pre-Law program must complete the following two courses (6 UOC): - LAWS1213 Foundations Enrichment 1 (3 UOC) - LAWS1214 Foundations Enrichment 2 (3 UOC) These courses are taken in place of 6 UOC of electives and are not available to other students.

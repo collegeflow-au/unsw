@@ -1,0 +1,25 @@
+School of Biotechnology and Biomolecular Sciences|degrees|3053
+School of Materials Science & Engineering|degrees|3131 3133 3134
+School of Psychology|degrees|3435 3632 4518
+Faculty of Science|degrees|3737 3739 3761 3762 3781 3782 3911 3921 3922 3923 3924 3947 3948 3949 3955 3956 3959 3962 3970 3991 4500 7012
+School of Aviation|degrees|3928 3980 3981
+School of Biological, Earth and Environmental Sciences|degrees|3965
+School of Chemistry|degrees|3999
+School of Biological, Earth and Environmental Sciences|majors|ARCYBH BIOSG1 BIOSJ1 BIOSKH BIOSLH BIOSM1 BIOSN1 BIOSO1 BIOSP1 CLIMDH ENVSUH GEOGG1 GEOGTH GEOGV1 GEOLMH GEOLN1 GEOLS1 MSCIJH MSCIK1 MSCIM1
+School of Aviation|majors|AVIAAH
+School of Biotechnology and Biomolecular Sciences|majors|BABSBH BIOCC1 BIOCFH BIOCG1 BIOCGH BIOCH1 BIOCI1 BIOCL1 BIOCM1 BIOTA1 BIOTB1 BIOTBH MICRB1 MICRE1 MICRFH MICRH1
+School of Chemistry|majors|CHEMA1 CHEMB1 CHEMFH CHEMJ1 ENVST1 NANOB1 NANOC1
+Climate Change Research Centre|majors|CLIMB1 CLIME1
+School of Mathematics & Statistics|majors|MATHA1 MATHAH MATHE1 MATHEH MATHG1 MATHJ1 MATHK1 MATHM1 MATHN1 MATHNH MATHO1 MATHP1 MATHPH MATHT1 MATHTH MATHU1 MATHV1
+School of Materials Science & Engineering|majors|MATSB1 MATSCH MATSM1 MATSP1
+School of Physics|majors|PHYSC1 PHYSGH PHYSL1
+School of Psychology|majors|PSYCA1 PSYCAH PSYCD1
+School of Aviation|minors|AVIAC2 AVIAE2 AVIAF2
+School of Biotechnology and Biomolecular Sciences|minors|BIOCD2
+School of Biological, Earth and Environmental Sciences|minors|BIOSD2 BIOSI2 BIOSM2 GEOGH2 GEOGS2 GEOLF2 MSCIH2 MSCIK2
+School of Chemistry|minors|CHEMD2
+Climate Change Research Centre|minors|CLIMA2 CLIMB2
+School of Mathematics & Statistics|minors|MATHB2 MATHC2 MATHD2 MATHG2
+School of Physics|minors|PHYSC2 PHYSI2
+School of Psychology|minors|PSYCM2
+Faculty of Science|minors|SCIFC2

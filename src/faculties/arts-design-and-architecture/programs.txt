@@ -1,0 +1,164 @@
+[3256] Interior Architecture (Honours)|BIA(Hons)|168
+core|48|Level 1 Core Courses|BENV1161 BENV1010 INTA1000 INTA1002 INTA2000 INTA2001 INTA2002 INTA3002
+core|48|Level 2 Core Courses|BENV1012 INTA1003 INTA2003 INTA2004 INTA3000 INTA3003 INTA3004 INTA4000
+core|24|Level 3 Core Courses|INTA4004 INTA5000 INTA6000
+core|24|Level 4 Core Courses|INTA7000 INTA8000
+elective|24|any of the following|FADA6700
+note|Built Environment Electives: Students must take 24 UOC of Built Environment Elective courses. Elective courses offered by the School are generally denoted by a BENV or BEIL prefix. FADA6700 may also also count as a BE elective course for students enrolled in 3256. Any BENV course taken as a core course is excluded and cannot count towards this requirement.
+
+[3261] Architectural Studies|BArchSt|120
+core|48|Level 1 Core Courses|ARCH1000 ARCH1101 ARCH1102 ARCH1105 BENV1161 ARCH1162 BENV1010 BENV1012
+core|36|Level 2 Core Courses|ARCH1201 ARCH1203 ARCH1222 ARCH1261 ARCH2170
+core|36|Level 3 Core Courses|ARCH1302 ARCH1311 ARCH1322 ARCH1331 ARCH1361
+
+[3325] Social Sciences|BSocSci|96
+core|12|Level 1|SOSS1000 SOSS1001
+core|12|Core Courses|ARTS2871 SOSS2001
+pick|6|One of the following|SOSS2822 SOSS2002
+core|18|Level 3|SOSS3006 SOSS3007 SOSS3008
+
+[3332] Construction Management and Property|BCMP|120
+core|48|Level 1 Core Courses|BLDG1011 BLDG1012 BLDG1013 BLDG1014 BLDG1015 BLDG1016 BLDG1022 BLDG1024
+core|36|Level 2 Core Courses|BLDG2011 BLDG2012 BLDG2013 BLDG2021 BLDG2022 BLDG2023
+core|36|Level 3 Core Courses|BLDG3012 BLDG3013 BLDG3014 BLDG3015 BLDG3021 BLDG3022
+
+[3341] Media|BMedia|96
+elective|12|Focus Courses|ARTS1060 ARTS1064 MDIA1003 MDIA1004 MDIA1007
+elective|12|Grounding Courses|MDIA1090 MDIA1091 MDIA1092
+elective|up to 24|Media Studies|ARTS3015 MDIA1090 MDIA1091 MDIA1092 MDIA2091 MDIA2092 MDIA2093 MDIA2095 MDIA2096 MDIA2097 MDIA3090 MDIA3091 MDIA3092 MDIA3093 MDIA3096 MDIA3097
+elective|up to 24|Cinema Studies|ARTS1060 ARTS1062 ARTS2061 ARTS2062 ARTS2063 ARTS2064 ARTS2068 ARTS3015 ARTS3060 ARTS3062 ARTS3063 ARTS3064 ARTS3065 ARTS3066
+elective|up to 24|Communication and Journalism|ARTS3015 MDIA1010 MDIA2094 MDIA1002 MDIA1004 MDIA2002 MDIA2003 MDIA2008 MDIA2009 MDIA3002 MDIA3003 MDIA3010 MDIA3011 MDIA3013 MDIA3014
+elective|up to 24|Public Relations and Advertising|ARTS3015 MDIA1003 MDIA1008 MDIA1010 MDIA2005 MDIA2006 MDIA2007 MDIA2011 MDIA2012 MDIA3000 MDIA3003 MDIA3005 MDIA3008 MDIA3009 MDIA3012 MDIA3014
+elective|up to 24|Screen Production|ARTS1064 ARTS2065 ARTS2066 ARTS2125 ARTS3015 ARTS3061 ARTS3066 ARTS3125 MDIA1005 MDIA1010 MDIA2000 MDIA2010 MDIA2013 MDIA2014 MDIA3004 MDIA3006 MDIA3014 MUSC3805 MUSC3806
+note|Foundation Courses: You must take 24 UOC of Foundation courses, including 12 UOC in Focus Courses and 12 UOC in Grounding Courses.
+note|Expansion Courses: 24 UOC in all, from Media Studies; Cinema Studies; Communication and Journalism; Public Relations and Advertising; Screen Production.
+note|Expansion Courses: You must take 24 UOC from any other specialisation in the BMedia program; including at least 6 UOC at level 2, and 12 UOC at level 3 You must select courses from lists other than your specialisation. You may opt to use this to establish a sub-specialisation in a second focus area, or opt to select courses from multiple lists. Please note: prerequisite rules for courses will apply, which you must take into consideration when planning your course selections. Note: Level 1 course codes start with a 1 (e.g. MDIA1###), Level 2 with a 2 (e.g. MDIA2###) and level 3 with a 3 (e.g. MDIA3###).
+
+[3346] Media (Bengaluru)|BMedia|96
+core|12|Focus Courses|WADA1100 WADA1105
+core|12|Grounding Courses|WADA1102 WADA1103
+core|24|Expansion Courses|WADA2105 WADA2106 WADA3107 WADA3108
+note|Foundation Courses: Students must complete 24 UOC of Foundation courses, including 12 UOC in Focus Courses and 12 UOC in Grounding Courses.
+
+[3362] City Planning (Honours)|BCP (Hons)|168
+core|42|Level 1 Core Courses|PLAN1001 PLAN1002 PLAN1003 PLAN1004 PLAN1005 PLAN1007 PLAN1008
+core|42|Level 2 Core Courses|PLAN2001 PLAN2002 PLAN2003 PLAN2004 PLAN2005 PLAN2006 PLAN2007
+core|30|Level 3 Core Courses|PLAN3006 PLAN3007 PLAN3008 PLAN3009 PLAN3010
+core|36|Level 4 Core Courses|PLAN4002 PLAN4004 PLAN4005
+elective|18|Prescribed Planning Electives|BEIL0011 BENV2938 BENV2942 BENV7811 PLAN2122 PLAN6000 PLAN7156|Note: Only Year 4 students can take BENV7811 and PLAN7156.
+
+[3381] Landscape Architecture (Hons)|BLArch(Hons)|168
+core|48|Level 1 Core Courses|BENV1010 LAND2101 LAND2102 LAND2121 LAND2122 LAND2142 LAND2151 LAND2152
+core|30|Level 2 Core Courses|LAND2201 LAND2202 LAND2251 LAND2271 LAND2272
+core|30|Level 3 Core Courses|LAND2322 LAND2351 LAND2311 LAND2312 LAND2333
+core|36|Level 4 Core Courses|LAND2482 LAND2411 LAND2412 LAND2413 LAND2421
+pick|6|History and Theory|BEIL0005 BEIL0011 BENV2112 BENV2137 BENV2930 PLAN1003 PLAN2122 PLAN6000
+pick|6|Digital Technologies|BENV1012 PLAN2002
+note|Built Environment Electives, 12 UOC: any BENV course, any BEIL course, FADA6700 Work Integrated Learning.
+note|Built Environment Electives: You must take 12 UOC of Built Environment Elective courses. Elective courses offered by the School are generally denoted by a BENV or BEIL prefix. FADA6700 is also a recommended Built Environment elective. The following courses are excluded and cannot count towards this requirement: - any BENV course listed under Prescribed Electives below - any BENV course completed as a Core Course
+note|Prescribed Electives: You must take 6 UOC of History and Theory courses and 6 UOC of Digital Technologies courses, for a total of 12 UOC.
+
+[3409] Arts|BA|96
+elective|up to 12|Prescribed Electives|ARTS2050 FADA6700 HUMS1005 HUMS1006 HUMS2006 HUMS2007|If you do not complete a second Major specialisation, you must complete 12 UOC of additional courses from the above Major or Minor specialisations, or from the following courses.
+note|Minors: You must complete at least one of the following Minor specialisations (36 UOC) or a second Major specialisation listed above (48 UOC). PLEASE NOTE: 1. Your minor must be in a different specialisation area from your major, e.g. you cannot complete a minor in Chinese Studies and a major in Advanced Chinese Studies. 2. The following two minors are not available in the single degree 3409 Bachelor of Arts, but only in the specified double degrees as follows. The Mathematics for Engineers minor is only available in 3961 Engineering (Honours)/Arts and 3732 Engineering Science/Arts. The Legal Studies minor is only available in 4053 Arts/Education (Secondary).
+note|You must complete 96 UOC of the following including two specialisations.
+
+[3417] Language Studies|Dip Lang Studies|48
+
+[3478] Politics, Philosophy and Economics|BPPE|144
+core|30|Level 1 Core Courses|ARTS1362 ARTS1810 ECON1101 ECON1202 PPEC1001
+pick|6|One of the following|ARTS1811 ARTS1846
+pick|6|One of the following|ARTS1360 ARTS1361
+core|36|Level 2 Core Courses|ARTS2383 ARTS2384 ARTS2816 ARTS2852 ECON2403 PPEC2001
+core|18|Level 3 Core Courses|ARTS3377 ARTS3812 PPEC3001
+elective|up to 12|Option 1 (Standard Option with Microeconomics)|ECON2101 ECON3106
+elective|up to 12|Option 2 (Macroeconomics)|ECON1102 ECON2102
+note|Economics Courses: 12 UOC in all, from Option 1 (Standard Option with Microeconomics); Option 2 (Macroeconomics).
+note|Economics Courses: Students must take 12 UOC of courses from either Option 1 or Option 2 below. Note: Students considering an Economics Major are recommended to select Option 2.
+note|Majors: Completion of a specialisation is optional. Students may choose a maximum of one specialisation listed below. Note that courses listed in the specialisation may already have been completed as part of satisfying the core requirements of this program and do not need to be completed twice.
+note|Prescribed Electives: Students taking an optional major are not required to complete any Prescribed Electives. Students not taking an optional major are required to complete 18 UOC of Prescribed Electives from courses offered in the Economics (ECONA1), Philosophy (PHILE1) or Politics and International Relations (POLSG1) majors. ATSI2012 Contemporary Issues in Indigenous Politics or ATSI2014 Indigenous People and Policy may also be taken to meet this requirement. Please view the individual major entries in this Handbook for a list of approved courses.
+note|Free electives: up to 18 UOC. Students taking an optional major are required to complete Free Elective courses for the remaining UOC in their program. Students not taking an optional major are required to complete 18 UOC of Free Electives.
+
+[4033] Social Work (Honours)|BSW (Hons)|168
+core|42|Level 1 Core Courses|ARTS1753 ARTS1870 PSYC1001 SOCW1001 SOCW1004 SOSS1000 SOSS1001
+core|36|Level 2 Core Courses|ARTS2871 SOCW2003 SOCW2006 SOCW2008 SOCW2009 SOCW2100
+core|42|Level 3 Core Courses|SOCW3006 SOCW3009 SOCW3010 SOCW3012 SOCW3013 SOSS3008|Please advise the Work Integrated Learning Unit (ada-wil@unsw.edu.au) if you are enrolling in SOCW3013 and another 6 UOC course concurrently.
+core|42|Level 4 Core Courses|SOCW4003 SOCW4011 SOCW4012 SOCW4013 SOCW4017 SOCW4018
+pick|6|One of the following|SOCW4015 SOCW4016
+
+[4056] Education (Secondary)|BEd (Secondary)|96
+core|18|Level 1 Core Courses|EDST1101 EDST1104 EDST1003
+core|12|Level 2 Core Courses|EDST2009 EDST2002
+core|18|Level 3 Core Courses|EDST4080 EDST4084 EDST6760|To be eligible for EDST6760 Professional Experience 1, students must have completed all prerequisite courses, met participation and enrolment requirements, and demonstrated sufficient subject content knowledge in both teaching specialisations. This typically requires 24 UOC in a relevant minor (12 UOC at Level 1 and 12 UOC at Level 2 or above).
+core|18|Level 4 Core Courses|EDST4096 EDST6765|To be eligible for EDST6765 Professional Experience 2/Internship, students must have completed all prerequisite courses, met participation and enrolment requirements, and demonstrated appropriate subject content knowledge in both teaching specialisations. This typically includes 36 UOC in a relevant major (no more than 12 UOC at Level 1 and at least 12 UOC at Level 3 or above).
+elective|24|Prescribed Education Methods|EDST6700 EDST6701 EDST6702 EDST6704 EDST6705 EDST6706 EDST6711 EDST6714 EDST6715 EDST6716 EDST6717 EDST6718 EDST6719 EDST6722 EDST6723 EDST6725 EDST6726 EDST6727 EDST6728 EDST6730 EDST6731 EDST6732 EDST6734 EDST6735 EDST6736 EDST6741 EDST6744 EDST6745 EDST6746 EDST6747 EDST6748 EDST6749 EDST6752 EDST6753 EDST6755 EDST6756 EDST6757 EDST6758 EDST6771 EDST6772 EDST6775 EDST6776 EDST6777 EDST6778 EDST6920 EDST6921 EDST6922 EDST6923 EDST6924 EDST6925 EDST6926 EDST6927 EDST6788 EDST6789 EDST6790 EDST6791 EDST6792 EDST6793 EDST6950 EDST6951 EDST6952 EDST6953 EDST6954 EDST6955 EDST6956 EDST6957 EDST6958|You must take four single method courses in two areas of specialisation (24 UOC), taking 12 UOC per term.
+pick|6|Prescribed Elective|EDST2032 EDST2044 EDST2070 EDST2094
+note|LANTITE: Successful completion of the NESA Literacy and Numeracy Test for Initial Teacher Education Students (LANTITE) test will be recorded as two zero credit courses, EDST6600 LANTITE (Literacy) and EDST6601 LANTITE (Numeracy) on your academic record. You must attempt LANTITE in your first year of studies and successfully complete it before EDST2002.
+
+[4071] Education (Primary) (Honours)|BEd(Primary)(Hons)|180
+core|36|Education Studies|EDST1101 EDST1104 EDST2009 EDST1003 EDST4080 EDST4084
+core|42|Discipline Studies|EDST1120 EDST1143 EDST1200 EDST1244 EDST1311 EDST2112 EDST4002
+core|54|Curriculum, Assessment and Pedagogy|EDST2386 EDST3179 EDST3182 EDST3200 EDST3221 EDST3283 EDST3284 EDST3380 EDST4185
+core|24|Professional Experience|EDST2002 EDST6760 EDST6765|Please note: Before enrolling in EDST2002 you must successfully complete LANTITE.
+core|24|Research/Thesis Courses|EDST5180 EDST5190 EDST5291|Note: EDST5190 is a 12 UOC course. You will enrol in 6 UOC in two successive terms, with the result for the course reported at the end of the second 6 UOC course.
+
+[4072] Education (Primary)|BEd (Primary)|180
+core|36|Education Studies|EDST1101 EDST1104 EDST2009 EDST1003 EDST4080 EDST4084
+core|42|Discipline Studies|EDST1120 EDST1143 EDST1200 EDST1244 EDST1311 EDST2112 EDST4002
+core|54|Curriculum, Assessment and Pedagogy|EDST2386 EDST3179 EDST3182 EDST3200 EDST3221 EDST3283 EDST3284 EDST3380 EDST4185
+core|24|Professional Experience|EDST2002 EDST6760 EDST6765|Please note: Before enrolling in EDST2002 you must successfully complete LANTITE.
+core|6|Research Course|EDST5180
+elective|up to 12|English Specialisation Courses|EDST4221 EDST4222
+elective|up to 12|Maths Specialisation Courses|EDST2990 EDST4991
+elective|up to 18|Education Electives|EDST2032 EDST2044 EDST2094 EDST4096
+note|Specialisation Courses and Education Electives: 18 UOC in all, from English Specialisation Courses; Maths Specialisation Courses; Education Electives.
+note|Specialisation Courses and Education Electives: You must complete 18 UOC from either Option 1 or Option 2 below. Option 1: You must complete 12 UOC in Specialisation Courses (either 2 x 6 UOC English or 2 x 6 UOC Maths) AND 6 UOC in Education Electives. OR Option 2: You must complete 18 UOC in Education Electives.
+
+[4504] Arts & Social Sciences (Hons)|BASS (Hons)|48
+
+[4508] Music (Honours)|BMus (Hons)|48
+core|18|Core Courses|ARTS4100 ARTS4202|Note: ARTS4202 (12 UOC) is taught as a multi-term course at 6 UOC each term.
+elective|30|Thesis or Project|MUSC4009 MUSC4010 MUSC4011|You must take 30 UOC of the following courses in Research or Creative Practice
+
+[4509] Education (Secondary) (Hons)|BEd (Sec) (Hons)|48
+core|18|Core Courses|EDST4505 EDST4506 EDST4507
+elective|30|Thesis or Project|EDST4501 EDST4502 EDST4503
+
+[4510] Media (Honours)|BMedia (Hons)|48
+
+[4516] Art Theory (Honours)|BAT(Hons)|48
+core|48|Core Courses|ADAD4020 DART4300 DART4301|Students take DART4301 (12 UOC) three times in the program for a total of 36 UOC.
+
+[4521] Architectural Studies (Honours)|BArchSt(Hons)|48
+core|18|Core Courses|ARCH1481 BENV4000
+core|18|Thesis|ARCH1483
+elective|12|Prescribed Electives|ARCH7213 ARCH7214 ARCH7215 ARCH7220 ARCH7304 BENV7811 PLAN7156 UDES0004 UDES0009 SUSD0002 SUSD0003|only one of UDES0004, UDES0009 counts. only one of SUSD0002, SUSD0003 counts.
+
+[4522] Construction Management and Property (Honours)|BCMP(Hons)|48
+
+[4523] Computational Design (Honours)|BCoDe (Hons)|48
+core|18|Core Courses|BENV4000 CODE4100
+core|18|Thesis|CODE4200
+pick|6|One of the following|BEIL6000 BENV7307 BENV7504
+note|Prescribed Electives: 12 UOC, from two choices of 6 UOC. The Handbook lists courses for one of them only.
+
+[4525] Industrial Design (Honours)|BIndDes(Hons)|48
+core|42|Core Courses|IDES4100 IDES4111 IDES4113 IDES4114
+note|Electives, 6 UOC: any course.
+
+[4526] Fine Arts (Honours)|BFA(Hons)|48
+core|48|Core Courses|ADAD4020 DART4101 DART4102 DART4300|Students must take DART4102 Fine Arts Honours Research Project 2 (12 UOC) twice a year for a total of 24 UOC.
+
+[4527] Design (Honours)|BDes(Hons)|48
+core|48|Core Courses|ADAD4020 DDES4101 DDES4102 DDES4200|Students take DDES4102 Design Honours Studio Research Project 2 (12 UOC) twice for a total of 24 UOC.
+
+[4528] Media Arts (Honours)|BMA(Hons)|48
+core|48|Core Courses|ADAD4020 DART4201 DART4202 DART4300|Students must take DART4202 Media Arts Honours Research Project (12 UOC) twice a year for a total of 24 UOC.
+
+[4529] Social Science (Honours)|BSocSci (Hons)|48
+core|18|Core Courses|ARTS4266 ARTS4268|Note: ARTS4268 (12 UOC) is taught as a multi-term course at 6 UOC each term.
+elective|30|Thesis|SOSS4051 SOSS4052 SOSS4053|Students must complete a total of 30 UOC in thesis chosen from a combination of the following.
+
+[4825] Design|BDes|96
+
+[4830] Fine Arts|BFA|96

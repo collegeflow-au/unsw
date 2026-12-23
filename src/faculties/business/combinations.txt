@@ -1,0 +1,138 @@
+swap|degree:3154|ANATA1 BINFE1 BIOPA1 CHEMA1 CLIME1 MATHM1 MATHN1 MATHT1 MATSB1 MICRJ1 PATHA1 PHARA1 PHSLA1 PHYSL1 VISNA1|MATH1141|MATH1151|MATH1151 replaces MATH1141 in your science major.
+swap|degree:3154|BINFE1 CHEMA1 MATHM1 MATHN1 MATHT1 MATSB1 PHYSL1|MATH1241|MATH1251|MATH1251 replaces MATH1241 in your science major.
+swap|degree:3154|ANATA1 BIOCC1 BIOCM1 BIOPA1 BIOSM1 BIOSO1 BIOTA1 CHEMA1 GEOGG1 GEOLS1 MICRB1 MICRJ1 MSCIM1 NEURS1 PATHA1 PHARA1 PHSLA1|MATH1041|ACTL2131 MATH2801 MATH2901|ACTL2131, MATH2801 or MATH2901 replaces MATH1041 in your science major.
+note|degree:3154|MATH1151 and MATH1251 count towards the science side, so take 12 more UOC of Business School electives to reach 96 UOC of business courses. You need more again if you count MATH2901 and MATH2931 towards science.
+note|degree:3154|Students must complete a minimum of 96 UOC of UNSW Business School courses.
+note|degree:3154|No more than 60 UOC in Level 1 courses will be counted towards the Actuarial Studies component of the program.
+note|degree:3154|Students must have completed 24 UOC before taking any Level 2 courses in the 3586 Actuarial Studies program
+note|degree:3154|Students must have completed 48 UOC before taking any Level 3 courses in the 3586 Actuarial Studies program
+note|degree:3155|Completion of an Actuarial Studies and Business Optional Specialisation: Students in Actuarial Studies / Commerce may complete both an Actuarial Studies and Business Optional Major / Minor.
+swap|degree:3155|3502|COMM1100|COMM1900|You take COMM1900 in place of COMM1100.
+drop|degree:3155|3502|COMM1110 COMM1140 COMM1150 COMM1190|You don’t need COMM1100, COMM1110, COMM1140, COMM1150 or COMM1190. Your actuarial courses cover them.
+swap|degree:3155|ECONF1 ECONO1|ECON1202|MATH1151|MATH1151 counts in place of ECON1202 in your major.
+note|degree:3155|Electives: Due to course sharing across the Commerce and Actuarial Studies components, students will meet the disciplinary component requirements of the two awards in less than 192 UOC. Any UOC remaining after completion of the Commerce and Actuarial Studies Requirements can be taken as free electives. Note that, for some majors, additional study of courses above the minimum stipulated for the double degree program may be required.
+note|degree:3155|Maximum Level 1 UOC Students may complete up to a maximum of 72 UOC of any Level 1 courses in the overall double degree.
+note|degree:3155|Students need to ensure that a total of 180 UOC of Business courses have been completed for the Double-Degree.
+note|degree:3155|Students must have completed 24 UOC before taking any Level 2 courses.
+note|degree:3155|Students must have completed 48 UOC before taking any Level 3 courses.
+note|degree:3502|Free electives: up to 36 UOC. The number of free electives will vary depending on whether the Work Integrated Learning course and/or Synthesis requirement is being completed under the major. Students may choose to complete an optional second major/minor using their free electives. Please note: Courses starting with GEN# cannot count towards this requirement.
+note|degree:3502|General Education: 12 UOC. Students must complete 12 UOC of any course not offered by UNSW Business School. The following courses cannot count towards this requirement: - GENL2021 An Introduction to the Australian Legal System - GENL2032 Cyberspace Law 2.0 Students must complete at least 48 UOC before enrolling in General Education courses.
+note|degree:3502|Students must not complete more than 72 UOC of Level 1 courses. All GENXXXXX courses are counted as Level 1 courses for the purposes of this requirement, irrespective of their coded course level. FINS1612, MGMT1002 and COMM1822 completed within a major/minor may count as Level 2 courses for the purpose of not exceeding the level 1 limit within the BCom program.
+swap|degree:3521|3502|COMM1100|COMM1900|You take COMM1900 in place of COMM1100 and COMM1150.
+drop|degree:3521|3502|COMM1110 COMM1150|You don’t need COMM1100, COMM1110 or COMM1150. Your Level 1 economics courses cover them.
+note|degree:3521|Commerce Integrated First Year Courses Satisfy Economics Introductory Business Course Requirement: As students complete a number of Business first year courses in the Bachelor of Commerce program, they will already satisfy the Introductory Business Course requirement below. No additional courses are required to satisfy this rule.
+note|degree:3521|Electives: Due to course sharing across the Commerce and Economics components, students will meet the disciplinary component requirements of the two awards in less than 192 UOC. Any UOC remaining after completion of the Commerce and Economics Requirements are free electives.
+note|degree:3521|Maximum Level 1 UOC Students may complete up to a maximum of 72 UOC of any Level 1 courses in the overall double degree. FINS1612, MGMT1002 and COMM1822 completed within a major/minor may count as level 2 courses for the purpose of not exceeding the level 1 limit within the BCom program.
+note|degree:3521|Students must have completed 24 UOC before taking any Level 2 courses.
+note|degree:3521|Students must have completed 48 UOC before taking any Level 3 courses.
+drop|degree:3523|3502|COMM1110|You don’t need COMM1110. Your science maths courses cover it.
+drop|degree:3523|ECONF1 ECONO1|ECON1202|You don’t need ECON1202. Your science maths courses cover it.
+note|degree:3523|Students may complete up to a maximum of 60 UOC of any level 1 courses for the Commerce component of the double degree. FINS1612, MGMT1002 and COMM1822 completed within a major/minor may count as level 2 courses for the purpose of not exceeding the level 1 limit within the BCom program.
+covers|degree:3529|3502|COMM1110|MATH1041 MATH1231 MATH1241 MATH1251 PSYC1111|You don’t need COMM1110 if your science major has MATH1041, MATH1231, MATH1241, MATH1251 or PSYC1111. Take another Business School elective if you need it to reach 96 UOC of business courses.
+covers|degree:3529|ECONF1 ECONO1|ECON1202|MATH1011 MATH1031 MATH1131 MATH1141 MATH1151|Your science major’s first maths course counts in place of ECON1202. Don’t take ECON1202 as well: take one more elective from the economics major instead.
+note|degree:3529|Students may complete up to a maximum of 60 UOC of any level 1 courses for the Commerce component of the double degree. FINS1612, MGMT1002 and COMM1822 completed within a major/minor may count as level 2 courses for the purpose of not exceeding the level 1 limit within the BCom program.
+note|degree:3543|Free electives: up to 36 UOC. Students may complete up to a maximum of 36 UOC of Free Electives. Students may instead use their Free Electives to complete an optional second major/minor. Note: GEN# courses cannot towards this requirement.
+note|degree:3543|General Education: 12 UOC. Students must complete 12 UOC of General Education. The following courses cannot count towards this requirement: - Courses offered by the UNSW Business School - GENL2021 An Introduction to the Australian Legal System - GENL2032 Cyberspace Law Students must complete 48 UOC before taking any General Education course
+note|degree:3543|Economics Honours: High performing students can complete an additional Honours year. For students considering Honours, it is recommended to take 3202 Mathematical Economics. Please, refer to Economics (Honours) Program for more information.
+note|degree:3543|Students must complete a minimum of 96 UOC of courses from the UNSW Business School.
+note|degree:3543|Students must not complete more than 72 UOC of Level 1 courses. All GENXXXXX courses are counted as Level 1 courses for the purposes of this requirement, irrespective of their coded course level.
+note|degree:3554|Free electives: up to 48 UOC. Students may complete up to a maximum of 48 UOC of Free Electives. These can be any courses offered by any Faculty. Students may instead use their Free Electives to complete an optional second major/minor. Note: GEN# courses cannot towards this requirement.
+note|degree:3554|General Education: 12 UOC. Students must take 12 UOC of General Education. Courses offered by UNSW Business School cannot count towards this requirement. Note: Please be mindful of excluded courses for Commerce (Co-op) students listed below. Students must complete at least 48 UOC before enrolling in General Education courses.
+note|degree:3554|Excluded courses: The following courses are excluded for all Commerce (Co-op) students. CDEV2000 - Creating Your Career: Employability for the Future CDEV3000 - Practice of Work CDEV3001 - WIL Experience Term GENL2021 - Introduction to the Australian Legal System GENL2032 - Cyberspace Law 2.0
+note|degree:3558|Free electives: up to 60 UOC. Students can take up to a maximum of 60 UOC of Free Electives. The number of Free electives will vary depending on the chosen Commerce major and whether the Work Integrated Learning course and/or Synthesis is being completed under the major. Students may choose to complete an optional second major/minor using their free electives. Please note: Courses starting with GEN# cannot count towards this requirement.
+note|degree:3563|Maximum Level 1 UOC: No more than 60 UOC in Level 1 courses will be counted towards the Economics component of the double degree.
+covers|degree:3563|3543|ECON1202|MATH1031 MATH1131 MATH1141 MATH1151|MATH1031, MATH1131, MATH1141 or MATH1151 counts in place of ECON1202.
+covers|degree:3563|3543|ECON1203|MATH1041 MATH2089 MATH2099 MATH2801 MATH2901 ACTL2131|MATH1041, MATH2089, MATH2099, MATH2801, MATH2901 or ACTL2131 counts in place of ECON1203.
+covers|degree:3563 PSYCA1|3543|ECON1203|PSYC2001|PSYC2001 counts in place of ECON1203 when you also major in Psychology.
+note|degree:3563|If your science major has only one maths course, also take a second one, or ECON1202 or ECON1203.
+note|degree:3563|Students must complete a minimum of 96 UOC of courses from the UNSW Business School.
+covers|degree:3564|3543|ECON1202|MATH1141|MATH1141 counts in place of ECON1202.
+covers|degree:3564|3543|ECON1203|MATH1241|MATH1241 counts in place of ECON1203.
+note|degree:3564|MATH1141 and MATH1241 count towards the mathematics side, so take more economics courses to reach at least 78 UOC of them.
+note|degree:3564|Maximum Level 1 UOC: No more than 60 UOC in Level 1 courses will be counted towards the Economics component of the double degree.
+note|degree:3564|Students must complete a minimum of 96 UOC of courses from the UNSW Business School.
+note|degree:3565|General Education: 12 UOC. Please note: Students enrolled in programs within the UNSW Business School cannot take General Education courses offered by the UNSW Business School (i.e. GENC code). Please be mindful of excluded courses for Commerce (Co-op) students as well.
+note|degree:3565|Excluded courses: The following courses are excluded for all Commerce (Co-op) students. CDEV2000 - Creating Your Career: Employability for the Future CDEV3000 - Practice of Work CDEV3001 - WIL Experience Term GENL2021 - Introduction to the Australian Legal System GENL2032 - Cyberspace Law 2.0
+note|degree:3565|Students must have completed 72 UOC before taking any of the following courses. any Level 3 course
+note|degree:3565|Students must have completed 24 UOC before taking any of the following courses. any Level 2 course
+note|degree:3566|Maximum Level 1 UOC: No more than 60 UOC in Level 1 courses will be counted towards the Economics component of the double degree.
+covers|degree:3566|3543|ECON1202|MATH1031 MATH1131 MATH1141|MATH1031, MATH1131 or MATH1141 counts in place of ECON1202. You get no credit for taking ECON1202 as well.
+covers|degree:3566|3543|ECON1203|MATH1041 MATH1231 MATH1241|MATH1041, MATH1231 or MATH1241 counts in place of ECON1203. You get no credit for taking ECON1203 as well.
+covers|degree:3566 PSYCA1|3543|ECON1203|PSYC2001|PSYC2001 counts in place of ECON1203 when you also major in Psychology.
+note|degree:3566|If your science major has only one maths course, also take ECON1202 or ECON1203. These count towards the economics side only, and can’t replace a maths course on the science side.
+note|degree:3566|Students must complete a minimum of 96 UOC of courses from the UNSW Business School.
+note|degree:3573|Students may complete up to a maximum of 60 UOC of any level 1 courses for the Commerce component of the double degree.
+note|degree:3574|Maximum Level 1 UOC: No more than 60 UOC in Level 1 courses will be counted towards the Economics component of the double degree.
+note|degree:3574|Students must complete a minimum of 96 UOC of courses from the UNSW Business School.
+note|degree:3584|Course Sharing with Commerce Majors and Information Systems Business Core Course Requirement: * Students in this degree combination, do not need to complete the Information Systems Business Core Course requirement as the Bachelor of Commerce Integrated First Year requirements will satisfy the two program rules. * Students may be required to take free electives to ensure a total of 192 UoC is completed to meet minimum program award.
+note|degree:3584|Electives: Due to course sharing across the Commerce and Information System components, students will meet the disciplinary component requirements of the two awards in less than 192 UOC. Once requirements for the Commerce and Information Systems programs have been met, students need to take free electives to ensure a total of 192 UOC is completed for the Double-Degree.
+note|degree:3584|Maximum Level 1 UOC Students may complete up to a maximum of 72 UOC of any Level 1 courses in the overall double degree. FINS1612, MGMT1002 and COMM1822 completed within a major/minor may count as level 2 courses for the purpose of not exceeding the level 1 limit within the BCom program.
+note|degree:3584|Some courses count towards both halves of this degree: the halves add up to 216 UOC, and the degree is 192 UOC.
+note|degree:3586|Free electives: 36 UOC. These courses can be any courses offered by the UNSW Business School or not offered by the UNSW Business School, but cannot start with GEN#. Please be mindful of the Level 1 limit when selecting Free Electives. Students are recommended to select a Work-Integrated Learning course as a Free Elective to help students pursue a career after graduation, as well as a host of global, mentoring and networking opportunities, e.g. COMM2244, COMM3020, COMM2222, COMM2233.
+note|degree:3586|General Education: 12 UOC. Students must complete 12 UOC of any course not offered by UNSW Business School. The following courses cannot count towards this requirement: - GENL2021 An Introduction to the Australian Legal System - GENL2032 Cyberspace Law 2.0
+note|degree:3586|Students must complete a minimum of 96 UOC of UNSW Business School courses.
+note|degree:3586|Students must not complete more than 72 UOC of Level 1 courses. All GENXXXXX courses are counted as Level 1 courses for the purposes of this requirement, irrespective of their coded course level.
+note|degree:3586|Students must have completed 24 UOC before taking any Level 2 courses.
+note|degree:3586|Students must have completed 48 UOC before taking any Level 3 courses.
+note|degree:3587|Free electives: up to 24 UOC.
+note|degree:3587|Optional Major or Minor: Students may use their free electives to complete an optional major/minor. Note that completion of one of the following majors or minors within the degree may result in more UOC required for degree completion. A maximum of one major or minor can be chosen from the list below. A Major in UNSW Business School is a sequence of at least 48 UOC in a single discipline or area of study. A Major in the School of Mathematics and Statistics comprises of at least 60 UOC. For the purposes of completing a Major in the School of Mathematics and Statistics, Students may treat: - MATH1151 as equivalent to MATH1141 - MATH1251 as equivalent to MATH1241
+note|degree:3587|Free electives: Note: ACLT3143 Artificial Intelligence and Deep Learning Models for Actuarial Applications is a recommended elective.
+note|degree:3587|General Education: 12 UOC. Students must complete 12 UOC of any course not offered by UNSW Business School. The following courses cannot count towards this requirement: - CDEV2000 Creating Your Career: Employability for the Future - CDEV3000 Practice of Work - CDEV3001 WIL Experience Term - GENL2021 An Introduction to the Australian Legal System - GENL2032 Cyberspace Law 2.0 Students must complete at least 48 UOC before enrolling in General Education courses.
+note|degree:3587|Maximum Level 1 UOC: Students may take a maximum of 84 UOC of Level 1 courses, including any GEN# courses (irrespective of their level).
+note|degree:3587|Level 2 and 3 Maturity Requirements: Students must have completed 24 UOC before enrolling in Level 2 courses. Students must have completed 48 UOC before enrolling in Level 3 courses.
+note|degree:3588|Completion of an Actuarial Studies and Business Optional Specialisation: Students in Actuarial Studies / Economics may complete both an Actuarial Studies and Business Optional Major / Minor.
+note|degree:3588|Actuarial Studies First Year Courses Satisfy Economics Introductory Business Course Requirement: As students complete a number of Business first year courses in the Actuarial Studies program, they will already satisfy the Introductory Business Course requirement below. No additional courses are required to satisfy this rule.
+note|degree:3588|3588 - Economics Major Requirements: For each economics major, students must complete an additional four economics courses, including at least three (3) level 3 courses (numbered 3XXX). If a student chooses to complete a second Economics major, and the Majors have courses in common outside the core courses, the common courses can only be counted towards one major.
+note|degree:3588|Electives: Where students complete the requirements of the Actuarial Studies and Economics components in less than 192 UOC due to courses shared across the rules, students must take electives to ensure a total of 192 UOC is completed.
+note|degree:3588|No more than 72 UOC of Level 1 courses can be taken as part of this Double-Degree.
+note|degree:3588|Students must have completed 24 UOC before taking any Level 2 courses.
+note|degree:3588|Students must have completed 48 UOC before taking any Level 3 courses.
+swap|degree:3589|MATHA1 MATHP1 MATHU1|MATH1141|MATH1151|MATH1151 replaces MATH1141 in your mathematics major.
+swap|degree:3589|MATHA1 MATHP1 MATHU1|MATH1241|MATH1251|MATH1251 replaces MATH1241 in your mathematics major.
+note|degree:3589|MATH1151 and MATH1251 count towards the science side, so take 12 more UOC of Business School electives to reach 96 UOC of business courses. You need more again if you count MATH2901 and MATH2931 towards science.
+note|degree:3589|Students must complete a minimum of 96 UOC of UNSW Business School courses.
+note|degree:3589|No more than 60 UOC in Level 1 courses will be counted towards the 3586 Actuarial Studies component of the Double-Degree.
+note|degree:3589|Students must have completed 24 UOC before taking any Level 2 courses as part of the 3586 Actuarial Studies program.
+note|degree:3589|Students must have completed 48 UOC before taking any Level 3 courses as part of the Actuarial Studies program.
+covers|degree:3593|3502|COMM1110|MATH1031 MATH1041 MATH1131 MATH1141|You don’t need COMM1110 if your science major has MATH1031, MATH1041, MATH1131 or MATH1141. Take another Business School elective if you need it to reach 96 UOC of business courses.
+note|degree:3593|Students may complete up to a maximum of 60 UOC of any level 1 courses for the Commerce component of the double degree.
+note|degree:3597|Students may complete up to a maximum of 60 UOC of any level 1 courses for the Commerce component of the double degree. FINS1612, MGMT1002 and COMM1822 completed within a major/minor may count as level 2 courses for the purpose of not exceeding the level 1 limit within the BCom program.
+note|degree:3598|Students may complete up to a maximum of 60 UOC of any level 1 courses for the Commerce component of the double degree.
+note|degree:3599|Students may complete up to a maximum of 60 UOC of any level 1 courses for the Commerce component of the double degree. FINS1612, MGMT1002 and COMM1822 completed within a major/minor may count as level 2 courses for the purpose of not exceeding the level 1 limit within the BCom program.
+note|degree:3671|Completion of an Actuarial Studies and Business Optional Specialisation: Students in Actuarial Studies / Information Systems may complete both an Actuarial Studies and Business Optional Major / Minor.
+drop|degree:3671|3979|COMM1100 COMM1110 COMM1190|You don’t need COMM1100, COMM1110 or COMM1190. Your first-year economics and maths courses cover them.
+swap|degree:3671|3979|COMM1140|COMM1240|COMM1240 counts in place of COMM1140 on the information systems side.
+drop|degree:3671|3979|COMM1120|COMM1180 counts towards both sides of the degree.
+note|degree:3671|Electives: Due to course sharing across the Actuarial Studies and Information Systems components, students will meet the disciplinary component requirements of the two awards in less than 192 UOC. Once the requirements for the Actuarial Studies and Information Systems programs have been met, students need to take free electives (including Business School electives) to ensure a total of 192 UOC is completed for the Double-Degree.
+note|degree:3671|No more than 72 UOC of level 1 courses may be taken in this Double-Degree program.
+note|degree:3671|Students must have completed 24 UOC before taking any Level 2 courses.
+note|degree:3671|Students must have completed 48 UOC before taking any Level 3 courses.
+note|degree:3671|Some courses count towards both halves of this degree: the halves add up to 216 UOC, and the degree is 192 UOC.
+covers|degree:3673|3543|ECON1202|MATH1131 MATH1141|MATH1131 or MATH1141 counts in place of ECON1202.
+covers|degree:3673|3543|ECON1203|MATH1231 MATH1241|MATH1231 or MATH1241 counts in place of ECON1203.
+note|degree:3673|The two maths courses count towards one side only. If they count towards computer science, take two more economics electives. If they count towards economics, take two more computer science electives.
+note|degree:3673|Maximum Level 1 UOC: No more than 60 UOC in Level 1 courses will be counted towards the Economics component of the double degree
+note|degree:3673|Students must complete a minimum of 96 UOC of courses from the UNSW Business School.
+swap|degree:3674|COMPA1 COMPD1 COMPI1 COMPJ1 COMPN1 COMPS1 COMPY1|MATH1141|MATH1151|MATH1151 replaces MATH1131 or MATH1141 in your computer science major.
+swap|degree:3674|COMPA1 COMPD1 COMPI1 COMPJ1 COMPN1 COMPS1 COMPY1|MATH1241|MATH1251|MATH1251 replaces MATH1231 or MATH1241 in your computer science major.
+drop|degree:3674|COMPA1 COMPD1 COMPI1 COMPJ1 COMPN1 COMPS1 COMPY1|MATH1131 MATH1231|
+note|degree:3674|MATH1151 and MATH1251 count towards the computer science side, so take 12 more UOC of Business School electives to reach 96 UOC of business courses.
+note|degree:3674|Students must complete a minimum of 96 UOC of UNSW Business School courses.
+note|degree:3674|No more than 60 UOC in Level 1 courses will be counted towards the 3586 Actuarial Studies component of the double-degree.
+note|degree:3674|Students must have completed 24 UOC before taking any Level 2 courses in the 3586 Actuarial Studies program.
+note|degree:3674|Students must have completed 48 UOC before taking any Level 3 courses in the 3586 Actuarial Studies program.
+covers|degree:3784|ECONF1 ECONO1|ECON1202|MATH1011 MATH1031 MATH1131 MATH1141 MATH1151|Your computer science maths course counts in place of ECON1202. Don’t take ECON1202 as well: take one more elective from the commerce major instead.
+covers|degree:3784|INFSA1|INFS1603|COMP3311|If you take COMP3311 for computer science, don’t take INFS1603. Take one more elective from the Information Systems major instead.
+note|degree:3784|Students may complete up to a maximum of 60 UOC of any level 1 courses for the Commerce component of the double degree.
+note|degree:3795|Some courses count towards both halves of this degree: the halves add up to 216 UOC, and the degree is 192 UOC.
+drop|degree:3835|3981|MATH1041|Don’t take MATH1041. COMM1110 on the commerce side covers it.
+covers|degree:3835|ECONF1 ECONO1|ECON1202|MATH1031|MATH1031 on the aviation side counts in place of ECON1202. Take one more elective from the commerce major instead.
+note|degree:3835|Students may complete up to a maximum of 60 UOC of any level 1 courses for the Commerce component of the double degree. FINS1612, MGMT1002 and COMM1822 completed within a major/minor may count as level 2 courses for the purpose of not exceeding the level 1 limit within the BCom program.
+note|degree:3964|General Education: 12 UOC. Students must take 12 UOC of any General Education course, which do not include courses listed under 'Excluded General Education Courses'.
+note|degree:3964|Excluded General Education Courses: Students enrolled in programs within the UNSW Business School cannot take any course offered by the Business School in fulfillment of their General Education requirements. The following courses are also excluded as General Education options for students in UNSW Business School programs: any General Education course offered by UNSW Business School GENL2021 - Introduction to the Australian Legal System GENL2032 - Cyberspace Law 2.0 CDEV2000 - Creating Your Career: Employability for the Future CDEV3000 - Practice of Work
+note|degree:3979|Optional Minor: Students may complete an optional minor using Free Elective and General Education UOC. Please refer to the Free Elective and General Education requirements below.
+note|degree:3979|Free electives: 12 UOC. Students must complete 12 UOC of Free Electives. These can be any courses offered by any Faculty. Students may instead use their Free Electives to complete an optional minor. Note: GEN# courses cannot towards this requirement.
+note|degree:3979|General Education: 12 UOC. Students must complete 12 UOC of General Education. The following courses cannot count towards this requirement: - Courses offered by the UNSW Business School - GENL2021 An Introduction to the Australian Legal System - GENL2032 Cyberspace Law
+note|degree:3979|Students must not complete more than 72 UOC of Level 1 courses. All GENXXXXX courses are counted as Level 1 courses for the purposes of this requirement, irrespective of their coded course level.
+note|degree:3979|Students must have completed 24 UOC before taking any Level 2 courses.
+note|degree:3979|Students must have completed 48 UOC before taking any Level 3 courses.

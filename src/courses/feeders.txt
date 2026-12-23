@@ -1,0 +1,65 @@
+MATH1151|Mathematics for Actuarial Studies and Finance 1A|1|
+MATH1251|Mathematics for Actuarial Studies and Finance 1B|2|Prerequisite: MATH1151.
+MATH2018|Engineering Mathematics 2D|123|Prerequisite: MATH1231 or MATH1241 or MATH1251 or DPST1014
+MATH2019|Engineering Mathematics 2E|1|Prerequisite: MATH1231 or MATH1241 or MATH1251 or DPST1014
+MATH2099|Mathematics 2B|2|Prerequisite: MATH1231 or MATH1241 or MATH1251 or DPST1014
+PPEC1001|Introduction to Politics, Philosophy and Economics|1|Prerequisite: Enrolment in a Politics, Philosophy and Economics program
+PPEC2001|Philosophy and the Market|3|Prerequisite: 24 units of credit overall, including PPEC1001, and enrolment in a Politics, Philosophy and Economics program
+PPEC3001|PPE Capstone: Facing Contemporary Challenges|3|Prerequisite: 72 units of credit overall, including PPEC2001, and enrolment in a Politics, Philosophy and Economics program
+MATH1011|Fundamentals of Mathematics|13|Not enrolled in 3991 Medical Science
+MATH1099|Advanced Mathematics IT Placement 1 (Co-op)|3|Co-Op Scholar enrolled in 3956 or 3959|12
+MATH2991|Data and Algorithms in Trading|3|Prerequisite: MATH1231 or MATH1241 or MATH1251
+MATH3002|Mathematics/Statistics Project|S123|Prerequisite: 12 units of credit in Level 2 Maths courses.|12
+MATH3231|Prediction and Inverse Modelling|1|Prerequisites: 12 units of credit in Level 2 Maths courses including (MATH2501 or MATH2601) and (MATH2801 or MATH2901) or (both MATH2019/MATH2018 and MATH2089) or (both MATH2069 and MATH2099) or equivalent.
+MATH3599|Mathematics, Statistics and Data Science Work Placement 1|S123|Prerequisite: Enrolled in a Science program (single or dual) and majoring in a MATH major or specialisation OR enrolled in the 3959 Data Science and Decisions Program. Must pass Preparation for WIL modules prior to enrolment. Placement must be related to the student’s major or specialisation, and approved by MATH prior to enrolment. Pre-requisite: 48 units of credit and a minimum 65 WAM. This course cannot be taken during an Honours year.
+MATH3699|Mathematics, Statistics and Data Science Work Placement 2|S123|Must complete MATH3599 as a co-requisite or pre-requisite. This course cannot be taken during an Honours year.
+MATH3965|Discrete Time Financial Modelling|1|Prerequisite: (MATH2501 or MATH2601) and (MATH2801 or MATH2901)
+PSYC1111|Measuring Mind and Behaviour|3|
+PSYC2001|Research Methods 2|1|Prerequisite: PSYC1001 and PSYC1011 and PSYC1111
+PSYC1001|Psychology 1A|12|
+PSYC1011|Psychology 1B|23|
+COMP1010|The Art of Computing||
+LAWJ2000|Governance for Responsible AI|3|Students must have completed 72UOC. Students must have completed ARTS2115 Philosophy of AI and INFS2604 AI Fluency
+ARTS2115|Philosophy of Artificial Intelligence|12|At least 24 UOC completed
+COMP3411|Artificial Intelligence|13|Prerequisite: COMP2521 or COMP1927
+DDES1050|Interaction Design for AI|3|
+ENGG1811|Computing for Engineers|123|Prerequisite: Enrolment in a non-CSE major (no BINF, COMP, or SENG)
+COMP3311|Database Systems|12|Prerequisite: COMP2521 or COMP1927
+COMP1337|Foundations of Cyber Security|1|Prerequisite: Enrolment in 3777 Bachelor of Cyber Security
+COMP2511|Software Design and Architecture|123|Prerequisite: COMP1531 and (COMP2521 or COMP1927)
+COMP2521|Data Structures and Algorithms|S123|Prerequisite: COMP1511 or DPST1091 or COMP1917 or COMP1921
+COMP1531|Software Engineering Fundamentals|123|Prerequisite: COMP1511 or DPST1091 or COMP1917 or COMP1921
+COMP1511|Programming Fundamentals|123|
+BEES2041|Data Analysis for Life and Earth Sciences|1|
+LAWS1052|Introducing Law and Justice|1|This course is strictly for students undertaking Law programs only. Corequisite: LAWS1055. Students must be enrolled in LAWS1052 and LAWS1055 in the same term.
+LAWS1055|Legal Research and Writing|1|Corequisite: LAWS1052. Students must be enrolled in LAWS1052 and LAWS1055 in the same term.|0
+LAWS3751|Taxation Law|1|Prerequisite: Completion of 78 UOC in LAWS courses. Exclusion: TABL2751
+MARK3096|Artificial Intelligence for Modern Marketing|13|
+MARK3202|Industry Placement 2|12|Prerequisite: MARK2101 and enrolled in plan MARKB13554
+MARK3303|Industry Placement 3|23|Prerequisite: MARK2101 and enrolled in plan MARKB13554
+MARK4210|Business Research Methods in Marketing|2|Prerequisite: Admission to Honours in Marketing.
+MARK4211|Research Seminar in Marketing|1|Prerequisite: Admission to Honours in Marketing.
+MARK4212|Quantitative Methods and Models in Marketing|3|Prerequisite: Admission to Honours in Marketing.
+MARK4214|Seminar in Consumer Behaviour|1|
+MARK4300|Thesis (Marketing) A|1|
+MARK4301|Thesis (Marketing) B|2|
+MARK4302|Thesis (Marketing) C|3||12
+MGMT4101|Contemporary Research Topic||@B
+MGMT4104|Contemporary Research Topic||@R
+MGMT4500|Research Thesis A in International Business||@B|12
+MGMT4501|Research Thesis B in International Business||@B|12
+MGMT4738|Thesis (Human Resource Management)||@R|12
+MGMT4739|Thesis B (Human Resource Management)||@R|12
+TABL4600|Thesis A|1|
+TABL4601|Thesis B|2|
+TABL4602|Thesis C|3||12
+TABL4722|Special Topic in Taxation|123|Prerequisite: LEGT2751 or TABL2751 or LAWS3751
+TABL5805|Research Methods in Taxation and Business Law||Restricted to students enrolled in Program 9245, 9255, 9257 or Stream TABLBS9250, TABLDS9250, TABLAH4501
+TABL5810|Dissertation Proposal||
+RISK3003|Risk Decision Analytics||Prerequisite: (COMM1140 or COMM1240 or ACCT1501) and (ECON1203 or COMM1190 or MATH1231 or MATH1241 or MATH1251 or RISK2001)
+MGMT3001|Business and Corporate Strategy|13|Prerequisite: MGMT1001 or COMM1100 or COMM1120 or COMM1170 or 12 UOC in Business courses including DPBS equivalent courses
+MGMT3110|Integrative Seminar in Global Business|3|MGMT2102 and completion of 72 UOC (if you are enrolled the Commerce International [program 3558], completion of the Commerce Overseas Program (Exchange) is also required)
+MGMT3730|Human Capital Analytics|1|Prerequisite: MGMT2718 OR MGMT2001 OR MGMT2102 OR any Business Analytics Modelling I course (ECON2206, ECON2209 or RISK2002)
+TABL2741|Business Entities|12|Prerequisite: Not enrolled in Law single and dual programs, and completion of LEGT1710 or TABL1710 or TABL2710 or (COMM1100 and COMM1150) or COMM1900
+TABL2751|Introduction to Tax Law|23|Prerequisite: TABL1710 or TABL2710 or LAWS1052 or JURD7152 or (COMM1100 and COMM1150) or COMM1900. Excluded: LAWS3147, LAWS3751
+TABL3033|UNSW Tax and Business Advisory Clinic|123|Prerequisite: (COMM1140 or COMM1240 or COMM1150 or TABL2751) AND (COMM1999 for BCom students or Career Accelerator Essentials for non-BCom students) AND completion of 84 UOC AND 65+ WAM AND Good Academic Standing. Note: This course is by application only.

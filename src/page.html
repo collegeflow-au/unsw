@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>CollegeFlow: course prerequisites by degree and major</title>
+    <meta
+      name="description"
+      content="Interactive map of UNSW 2027 undergraduate course prerequisites. Choose any UNSW Sydney degree or double degree, with its majors and minors, and see the courses they list in Level 1, 2 and 3 columns with arrows for what each one needs. Click a course for its prerequisites, and mark courses completed, taking now or planned. Also called a prerequisite map, course tree or degree planner."
+    />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@700;800&family=Roboto:wght@400;500;700&family=Roboto+Mono:wght@500;700&display=swap"
+    />
+    <!-- build: styles -->
+  </head>
+  <body>
+    <header class="page-header">
+      <svg
+        id="header-art"
+        class="page-header__art"
+        viewBox="0 0 520 130"
+        preserveAspectRatio="xMaxYMid slice"
+        aria-hidden="true"
+      ></svg>
+      <div class="page-header__top">
+        <h1 class="page-header__title">Course prerequisites</h1>
+        <div class="search degree-picker">
+          <input
+            id="degree-input"
+            class="search__input"
+            type="search"
+            autocomplete="off"
+            placeholder="Choose your degree"
+            aria-label="Choose your degree"
+          />
+          <div id="degree-results" class="search__results degree-picker__results"></div>
+          <div id="degree-chosen" class="chosen chosen--degree" hidden>
+            <span id="degree-name" class="chosen__name"></span>
+            <button id="degree-clear" class="chosen__clear" aria-label="Choose another degree">
+              ×
+            </button>
+          </div>
+        </div>
+        <div class="search">
+          <input
+            id="search-input"
+            class="search__input"
+            type="search"
+            autocomplete="off"
+            placeholder="Find a course"
+            aria-label="Find a course"
+          />
+          <div id="search-results" class="search__results"></div>
+        </div>
+      </div>
+      <div
+        id="major-row"
+        class="major-row"
+        role="group"
+        aria-label="Majors and minors"
+        hidden
+      ></div>
+    </header>
+
+    <main class="page-main">
+      <div id="chart-stage" class="chart-stage">
+        <div id="level-headings" class="level-headings"></div>
+        <div id="chart" class="chart"></div>
+        <div id="chart-message" class="chart-message">Drawing the chart</div>
+        <div class="chart-foot">
+          <div id="chain-notice" class="chain-notice" hidden>
+            <span id="chain-notice-text"></span>
+            <button id="leave-chain" class="chain-notice__button">Back to all</button>
+          </div>
+          <div id="chart-controls" class="chart-controls">
+            <button id="zoom-out" class="chart-controls__button" aria-label="Zoom out">−</button>
+            <button id="zoom-in" class="chart-controls__button" aria-label="Zoom in">+</button>
+            <button id="zoom-fit" class="chart-controls__button">Fit</button>
+            <button id="show-connected" class="chart-controls__button" aria-pressed="false">
+              All connected courses
+            </button>
+            <button id="show-honours" class="chart-controls__button" aria-pressed="false">
+              Honours year
+            </button>
+            <button id="show-alternatives" class="chart-controls__button" aria-pressed="false">
+              All alternative arrows
+            </button>
+            <button id="reset-boxes" class="chart-controls__button">Reset boxes</button>
+            <button id="copy-mermaid" class="chart-controls__button">Copy Mermaid code</button>
+            <button id="dark-mode" class="chart-controls__button" aria-pressed="false">
+              Dark mode
+            </button>
+            <button id="show-key" class="chart-controls__button chart-controls__button--phone-only">
+              Key
+            </button>
+          </div>
+        </div>
+      </div>
+      <aside id="side-panel" class="side-panel" tabindex="0" aria-label="Details"></aside>
+    </main>
+
+    <!-- build: data -->
+    <script src="https://cdn.jsdelivr.net/npm/mermaid@11.4.1/dist/mermaid.min.js"></script>
+    <!-- build: scripts -->
+  </body>
+</html>

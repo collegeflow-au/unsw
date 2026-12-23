@@ -1,0 +1,16 @@
+School of Chemical Engineering|degrees|3061
+School of Civil and Environmental Engineering|degrees|3635 3775
+Faculty of Engineering|degrees|3706 3707 3732 3733 3734 3738 3764 3767 3768 3773 3776 3783 3785 3789 3792 3793 3961
+School of Electrical Engineering & Telecommunications|degrees|3736
+School of Computer Science and Engineering|degrees|3774 3777 3778 3779 4515
+School of Mechanical and Manufacturing Engineering|majors|AEROAH AEROD1 ENGGF1 ENGGFH MANFBH MECHAH MECHD1 MECHE1 MTRNBH MTRNJ1
+School of Computer Science and Engineering|majors|BINFAH BINFBH BINFC1 BINFD1 BINFE1 COMPA1 COMPAH COMPBH COMPCH COMPD1 COMPF1 COMPI1 COMPIH COMPJ1 COMPN1 COMPS1 COMPTH COMPY1 COMPYH COMPZ1 SENGAH SENGD1 WENGA1 WENGB1
+School of Biomedical Engineering|majors|BIOMM1 BIOMMH
+School of Chemical Engineering|majors|CEICAH CEICD1 CEICDH CEICM1 ENGGC1 ENGGD1 FOODB1 FOODH1 FOODJH FOODKH
+School of Civil and Environmental Engineering|majors|CVENAH CVENBH CVENJ1 CVENK1 GMATDH GMATF1
+School of Electrical Engineering & Telecommunications|majors|ELECAH ELECC1 ELECCH ELECF1 TELEAH TELEE1
+School of Minerals & Energy Resources Engineering|majors|MEREA1 MEREAH MINEAH MINEC1
+School of Photovoltaic and Renewable Engineering|majors|SOLAAH SOLABH SOLAC1 SOLAD1
+Faculty of Engineering|minors|ENGGA2
+School of Mechanical and Manufacturing Engineering|minors|ENGGF2
+School of Chemical Engineering|minors|FOODA2
