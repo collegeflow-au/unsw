@@ -27,38 +27,39 @@ src/courses, conditions.txt ...  ->  build.mjs  ->  public/index.html
 
 ## The rules: `src/logic/`
 
-| File                   | Its job                                                                               |
-| ---------------------- | ------------------------------------------------------------------------------------- |
-| `conditions.js`        | Reads our notation and plain Handbook wording. Only the build uses it                 |
-| `degree-files.js`      | Reads the files in `src/degrees/`, and adds majors from the faculty files. Build only |
-| `expressions.js`       | Questions about a condition: its courses, its units, how far your marks meet it       |
-| `levels.js`            | Which level a course is in                                                            |
-| `moved-boxes.js`       | How far a visitor moved each box, and the name it is remembered by                    |
-| `degree-search.js`     | Finds degrees by name, number or major, and the majors and minors that can be added   |
-| `major-choice.js`      | How many majors and minors a degree allows, their honours years, and what is missing  |
-| `major-fit.js`         | Whether the chosen majors fit the degree together, and which courses clash            |
-| `faculties.js`         | Which faculty a degree and a course belong to                                         |
-| `requirements.js`      | What the chosen degree and majors list, with the tags and notes that go with it       |
-| `combination-rules.js` | UNSW's rules for combining majors and degrees, applied to those lists                 |
-| `stand-ins.js`         | Courses that count in place of others, and what that adds to an entry condition       |
-| `choice-boxes.js`      | The choices in a minor as one box each, and how many of them have been made           |
-| `minor-fit.js`         | How well a minor fits: what already counts, what can count twice, what is left        |
-| `study-plan.js`        | The fewest courses that meet the degree and majors, and the elective room they leave  |
-| `course-assignment.js` | Fills lists of requirements with courses, each course once                            |
-| `cheapest-flow.js`     | The method behind it: the cheapest way to send an amount along limited edges          |
-| `catalogue.js`         | The course data, with the links between courses in both directions                    |
-| `contents.js`          | Chooses the courses, "Any 1 of" boxes and arrows for a view                           |
-| `mermaid-source.js`    | Writes the Mermaid code, for drawing and for "Copy Mermaid code"                      |
-| `layout/layout.js`     | Puts the layout steps together, and spaces the columns                                |
-| `layout/columns.js`    | Which column each box goes in                                                         |
-| `layout/stops.js`      | Gives long arrows a stop in each column they pass                                     |
-| `layout/order.js`      | The order in each column, chosen so that few arrows cross                             |
-| `layout/heights.js`    | The height of each box, so that arrows run straight                                   |
-| `arrows/nets.js`       | Groups each course's arrows into a trunk that splits near its targets, and routes it  |
-| `arrows/routes.js`     | Finds a simple route, and smooths steps out of it                                     |
-| `arrows/obstacles.js`  | Keeps arrows from running behind boxes                                                |
-| `arrows/backwards.js`  | Arrows to a course in the same column or an earlier one                               |
-| `arrows/curves.js`     | The shape of the curves                                                               |
+| File                       | Its job                                                                               |
+| -------------------------- | ------------------------------------------------------------------------------------- |
+| `conditions.js`            | Reads our notation and plain Handbook wording. Only the build uses it                 |
+| `degree-files.js`          | Reads the files in `src/degrees/`, and adds majors from the faculty files. Build only |
+| `expressions.js`           | Questions about a condition: its courses, its units, how far your marks meet it       |
+| `levels.js`                | Which level a course is in                                                            |
+| `moved-boxes.js`           | How far a visitor moved each box, and the name it is remembered by                    |
+| `degree-search.js`         | Finds degrees by name, number or major, and the majors and minors that can be added   |
+| `major-choice.js`          | How many majors and minors a degree allows, their honours years, and what is missing  |
+| `major-fit.js`             | Whether the chosen majors fit the degree together, and which courses clash            |
+| `faculties.js`             | Which faculty a degree and a course belong to                                         |
+| `requirements.js`          | What the chosen degree and majors list, with the tags and notes that go with it       |
+| `combination-rules.js`     | UNSW's rules for combining majors and degrees, applied to those lists                 |
+| `stand-ins.js`             | Courses that count in place of others, and what that adds to an entry condition       |
+| `choice-boxes.js`          | The choices in a minor as one box each, and how many of them have been made           |
+| `minor-fit.js`             | How well a minor fits: what already counts, what can count twice, what is left        |
+| `study-plan.js`            | The fewest courses that meet the degree and majors, and the elective room they leave  |
+| `course-assignment.js`     | Fills lists of requirements with courses, each course once                            |
+| `cheapest-flow.js`         | The method behind it: the cheapest way to send an amount along limited edges          |
+| `catalogue.js`             | The course data, with the links between courses in both directions                    |
+| `contents.js`              | Chooses the courses, "Any 1 of" boxes and arrows for a view                           |
+| `mermaid-source.js`        | Writes the Mermaid code, for drawing and for "Copy Mermaid code"                      |
+| `layout/layout.js`         | Puts the layout steps together, and spaces the columns                                |
+| `layout/columns.js`        | Which column each box goes in                                                         |
+| `layout/stops.js`          | Gives long arrows a stop in each column they pass                                     |
+| `layout/order.js`          | The order in each column, chosen so that few arrows cross                             |
+| `layout/heights.js`        | The height of each box, so that arrows run straight                                   |
+| `arrows/nets.js`           | Groups each course's arrows into a trunk that splits near its targets, and routes it  |
+| `arrows/routes.js`         | Finds a simple route, and smooths steps out of it                                     |
+| `arrows/obstacles.js`      | Keeps arrows from running behind boxes                                                |
+| `arrows/backwards.js`      | Arrows to a course in the same column or an earlier one                               |
+| `arrows/curves.js`         | The shape of the curves                                                               |
+| `arrows/arrows-between.js` | The arrows that link a set of courses to each other                                   |
 
 A condition is a small tree. `(ECON1101|COMM1100)&"Program 3478"` becomes
 `{ all: [{ any: ["ECON1101", "COMM1100"] }, { condition: "Program 3478" }] }`.
@@ -171,22 +172,24 @@ words. When UNSW changes the words, the reading no longer applies and the item i
 
 ## The tests
 
-| Where                         | What it checks                                                          |
-| ----------------------------- | ----------------------------------------------------------------------- |
-| `tests/data.test.js`          | The course files, and that `public/index.html` is up to date            |
-| `tests/style.test.js`         | The values taken from UNSW                                              |
-| `tests/degree-files.test.js`  | Reading the degree files, and that each degree, major and minor adds up |
-| `tests/conditions.test.js`    | Reading conditions, and what marks meet                                 |
-| `tests/requirements.test.js`  | Limits on majors, combination rules, and finding degrees and majors     |
-| `tests/every-faculty.test.js` | That every faculty's degrees are there, with the rules of their own     |
-| `tests/minors.test.js`        | The rules of each minor, and that every one can be completed everywhere |
-| `tests/moved-boxes.test.js`   | Remembering how far each box was moved                                  |
-| `tests/contents.test.js`      | Which courses, boxes and arrows a view shows                            |
-| `tests/drawing.test.js`       | The layout and arrow rules, on small charts                             |
-| `tests/handbook-*.test.js`    | The scripts that read the Handbook, and the files they write            |
-| `e2e/chart.spec.js`           | The real page against the design decisions, for a range of degrees      |
-| `e2e/minors.spec.js`          | Choosing a minor, and courses from its boxes                            |
-| `e2e/saving.spec.js`          | What a visitor finds again after a reload                               |
-| `e2e/phones.spec.js`          | The buttons on a phone, and faults of iPhones or older browsers only    |
-| `e2e/accessibility.spec.js`   | Automatic accessibility checks                                          |
-| `e2e/drawing.spec.js`         | That a change moved nothing (`drawing:record`, then `drawing:compare`)  |
+| Where                          | What it checks                                                          |
+| ------------------------------ | ----------------------------------------------------------------------- |
+| `tests/data.test.js`           | The course files, and that `public/index.html` is up to date            |
+| `tests/style.test.js`          | The values taken from UNSW                                              |
+| `tests/degree-files.test.js`   | Reading the degree files, and that each degree, major and minor adds up |
+| `tests/conditions.test.js`     | Reading conditions, and what marks meet                                 |
+| `tests/requirements.test.js`   | Limits on majors, combination rules, and finding degrees and majors     |
+| `tests/every-faculty.test.js`  | That every faculty's degrees are there, with the rules of their own     |
+| `tests/minors.test.js`         | The rules of each minor, and that every one can be completed everywhere |
+| `tests/moved-boxes.test.js`    | Remembering how far each box was moved                                  |
+| `tests/contents.test.js`       | Which courses, boxes and arrows a view shows                            |
+| `tests/arrows-between.test.js` | Which arrows link the marked courses                                    |
+| `tests/drawing.test.js`        | The layout and arrow rules, on small charts                             |
+| `tests/handbook-*.test.js`     | The scripts that read the Handbook, and the files they write            |
+| `e2e/chart.spec.js`            | The real page against the design decisions, for a range of degrees      |
+| `e2e/planned.spec.js`          | Fading all but the marked courses, and the arrows between them          |
+| `e2e/minors.spec.js`           | Choosing a minor, and courses from its boxes                            |
+| `e2e/saving.spec.js`           | What a visitor finds again after a reload                               |
+| `e2e/phones.spec.js`           | The buttons on a phone, and faults of iPhones or older browsers only    |
+| `e2e/accessibility.spec.js`    | Automatic accessibility checks                                          |
+| `e2e/drawing.spec.js`          | That a change moved nothing (`drawing:record`, then `drawing:compare`)  |

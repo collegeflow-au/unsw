@@ -12,10 +12,11 @@ export const view = {
   chain: null, // the course whose chain is shown on its own, if any
   showsHonours: false,
   showsAllAlternatives: false,
+  showsPlanned: false, // fades every course without a mark
 };
 
 // What a visitor sets with a button, and finds again when they come back.
-const SETTINGS = ["showsConnected", "showsHonours", "showsAllAlternatives"];
+const SETTINGS = ["showsConnected", "showsHonours", "showsAllAlternatives", "showsPlanned"];
 
 let requirements = NOTHING_CHOSEN;
 

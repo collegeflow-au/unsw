@@ -562,6 +562,14 @@ summary::-webkit-details-marker {
   color: var(--colour-black);
 }
 
+/* Shown when "Planned courses" is on and there are none */
+.planned-notice {
+  margin: 0;
+  padding: var(--space-10) var(--space-12);
+  background: var(--colour-yellow);
+  color: var(--colour-black);
+}
+
 .chain-notice__button {
   border: 0;
   background: none;
@@ -589,7 +597,8 @@ summary::-webkit-details-marker {
     inset: auto 0 var(--space-6);
   }
 
-  .chain-notice {
+  .chain-notice,
+  .planned-notice {
     margin: 0 var(--space-12);
   }
 
@@ -870,13 +879,14 @@ summary::-webkit-details-marker {
   stroke: var(--colour-text) !important;
 }
 
-/* While a course is selected, only it and the boxes its arrows touch stay bright. */
-.chart--selecting .chart-box:not(.chart-box--lit) {
+/* While a course is selected, only it and the boxes its arrows touch stay bright. With "Planned courses"
+   on, only the marked courses and the lists that link them do. */
+.chart--focused .chart-box:not(.chart-box--lit) {
   opacity: var(--opacity-faded);
 }
 
 /* Even faded, a chart full of yellow tags would draw the eye away from the lit boxes. */
-.chart--selecting .chart-box:not(.chart-box--lit) .course-card__tag {
+.chart--focused .chart-box:not(.chart-box--lit) .course-card__tag {
   background: none;
 }
 /* The arrows on the chart. !important is needed because Mermaid puts its own styles inside each
@@ -924,12 +934,13 @@ summary::-webkit-details-marker {
   stroke-width: var(--line-strong) !important;
 }
 
-/* While a course is selected, only its own arrows stay bright. */
-.chart--selecting .chart-arrow--lit {
+/* While a course is selected, only its own arrows stay bright. With "Planned courses" on, only those
+   between marked courses do. */
+.chart--focused .chart-arrow--lit {
   stroke-width: var(--line-arrow-lit) !important;
 }
 
-.chart--selecting .chart-arrow--lit:not(.chart-arrow--same-term, .chart-arrow--alternative) {
+.chart--focused .chart-arrow--lit:not(.chart-arrow--same-term, .chart-arrow--alternative) {
   stroke: var(--colour-text) !important;
 }
 
@@ -940,7 +951,7 @@ summary::-webkit-details-marker {
   stroke: var(--own-colour) !important;
 }
 
-.chart--selecting .chart-arrow:not(.chart-arrow--lit) {
+.chart--focused .chart-arrow:not(.chart-arrow--lit) {
   marker-end: none !important;
   stroke: var(--colour-arrow-faded) !important;
 }
@@ -1390,6 +1401,9 @@ summary::-webkit-details-marker {
             <span id="chain-notice-text"></span>
             <button id="leave-chain" class="chain-notice__button">Back to all</button>
           </div>
+          <p id="planned-notice" class="planned-notice" role="status" hidden>
+            None of the courses here have a mark yet. Click one to mark it as planned.
+          </p>
           <div id="chart-controls" class="chart-controls">
             <!-- First, so that it leads the row on a phone. Wider screens don't have it. -->
             <button id="show-key" class="chart-controls__button chart-controls__button--phone-only">
@@ -1417,6 +1431,9 @@ summary::-webkit-details-marker {
             </button>
             <button id="show-honours" class="chart-controls__button" aria-pressed="false">
               Honours year
+            </button>
+            <button id="show-planned" class="chart-controls__button" aria-pressed="false">
+              Planned courses
             </button>
             <button
               id="show-alternatives"
@@ -6820,10 +6837,11 @@ const view = {
   chain: null, // the course whose chain is shown on its own, if any
   showsHonours: false,
   showsAllAlternatives: false,
+  showsPlanned: false, // fades every course without a mark
 };
 
 // What a visitor sets with a button, and finds again when they come back.
-const SETTINGS = ["showsConnected", "showsHonours", "showsAllAlternatives"];
+const SETTINGS = ["showsConnected", "showsHonours", "showsAllAlternatives", "showsPlanned"];
 
 let requirements = NOTHING_CHOSEN;
 
@@ -7466,6 +7484,24 @@ function setUpDegreePicker(onChoose) {
   });
 }
 
+// Finds the arrows that link a set of courses to each other, for showing a visitor's own courses apart
+// from the rest.
+
+// An arrow counts when it runs from one of the courses to another, either straight or through a list
+// box such as "Any 1 of". `isCourse` tells a course from a list box.
+function findArrowsBetween(courses, arrows, isCourse) {
+  const isChosen = (id) => courses.has(id);
+  const intoLists = arrows.filter(({ from, to }) => isChosen(from) && !isCourse(to));
+  const outOfLists = arrows.filter(({ from, to }) => !isCourse(from) && isChosen(to));
+  const filled = new Set(intoLists.map(({ to }) => to));
+  const needed = new Set(outOfLists.map(({ from }) => from));
+  return [
+    ...arrows.filter(({ from, to }) => isChosen(from) && isChosen(to)),
+    ...intoLists.filter(({ to }) => needed.has(to)),
+    ...outOfLists.filter(({ from }) => filled.has(from)),
+  ];
+}
+
 // The status icons, after myPlan's: green tick completed, orange clock taking now, orange calendar
 // planned, empty red box still to do, red number for units needed first, red ! for another
 // condition. Their colours are in src/styles/icon.css.
@@ -7505,8 +7541,8 @@ function iconFor(code) {
   return units ? unitsIcon(units) : ICONS.condition;
 }
 
-// How the boxes and arrows look for the visitor's marks, the selected course, and the course being
-// pointed at.
+// How the boxes and arrows look for the visitor's marks, the selected course, "Planned courses", and the
+// course being pointed at.
 
 // Every place a course is named inside an "Any 1 of" box.
 const mentionsOf = (code) => byId("chart").querySelectorAll(`[data-course="${code}"]`);
@@ -7538,11 +7574,34 @@ function arrowsOf(code) {
   return found;
 }
 
+// Every course with a mark counts, because completed ones are part of the plan too.
+const plannedOnChart = () =>
+  new Set([...chart.boxes.keys()].filter((id) => !isChoiceBox(id) && markOn(id)));
+
+function lightArrows(arrows) {
+  for (const { from, to, element } of arrows) {
+    element.classList.add("chart-arrow--lit");
+    element.parentNode.appendChild(element); // drawn over the faded ones
+    for (const id of [from, to]) chart.boxes.get(id).element.classList.add("chart-box--lit");
+  }
+}
+
+function showPlanned() {
+  const planned = plannedOnChart();
+  byId("planned-notice").hidden = planned.size > 0 || !chart.boxes.size;
+  if (!planned.size) return; // fading everything would look like a fault
+  byId("chart").classList.add("chart--focused");
+  for (const code of planned) chart.boxes.get(code).element.classList.add("chart-box--lit");
+  lightArrows(findArrowsBetween(planned, chart.arrows, (id) => chart.boxes.get(id).isCourse));
+}
+
+// Fades all but the selected course and its arrows. With none selected, "Planned courses" does the
+// same for the visitor's own courses.
 function showSelection() {
   const { selected } = view;
   const root = byId("chart");
   const isOnChart = chart.boxes.has(selected);
-  root.classList.toggle("chart--selecting", isOnChart);
+  root.classList.toggle("chart--focused", isOnChart);
   root.classList.toggle("chart--all-alternatives", showsAlternatives());
   for (const name of [
     "chart-box--lit",
@@ -7551,13 +7610,13 @@ function showSelection() {
     "list-box__course--selected",
   ])
     toggleClass(root.querySelectorAll(`.${name}`), name, false);
-  if (!isOnChart) return;
-
-  for (const { from, to, element } of arrowsOf(selected)) {
-    element.classList.add("chart-arrow--lit");
-    element.parentNode.appendChild(element); // drawn over the faded ones
-    for (const id of [from, to]) chart.boxes.get(id).element.classList.add("chart-box--lit");
+  byId("planned-notice").hidden = true;
+  if (!isOnChart) {
+    if (view.showsPlanned) showPlanned();
+    return;
   }
+
+  lightArrows(arrowsOf(selected));
   chart.boxes.get(selected).element.classList.add("chart-box--lit", "chart-box--selected");
   toggleClass(mentionsOf(selected), "list-box__course--selected", true);
 }
@@ -8237,7 +8296,7 @@ const KEY = [
   ],
   [
     '<i class="key__line key__line--alternative"></i>',
-    "Runs from a course to a list that includes it. Shown when you point at or click a course",
+    "Runs from a course to a list that includes it. Shown when you point at or click a course, and between your own courses with “Planned courses” on",
   ],
   ['<i class="key__line key__line--same-term"></i>', "Can be taken in the same term"],
 ];
@@ -8262,7 +8321,7 @@ function writeGuide() {
 <h2 class="side-panel__title">How to read it</h2>
 <p>Arrows run from a course to every course that needs it. Click a box for its prerequisites and to mark where you’re up to.</p>
 ${writeKey()}
-<p class="side-panel__note">Drag the background to move around, scroll or pinch to zoom, and drag a box to move it. Point at a course to see its arrows, including the ones for alternatives<span class="side-panel__wide-only">, or turn on “All alternative arrows” to see every one</span>.</p>
+<p class="side-panel__note">Drag the background to move around, scroll or pinch to zoom, and drag a box to move it. Point at a course to see its arrows, including the ones for alternatives<span class="side-panel__wide-only">, or turn on “All alternative arrows” to see every one</span>. “Planned courses” fades everything except the courses you have marked, and shows the arrows between them.</p>
 ${chosenDegree() ? "" : writeProgressAlone()}
 ${writeCoverage()}`;
 }
@@ -8297,6 +8356,7 @@ function renderSwitches() {
   byId("show-honours").setAttribute("aria-pressed", view.showsHonours);
   // Only some degrees have an honours year. A chain can lead to honours courses in any subject.
   byId("show-honours").hidden = !view.chain && !currentRequirements().honours.length;
+  byId("show-planned").setAttribute("aria-pressed", view.showsPlanned);
   byId("show-alternatives").setAttribute("aria-pressed", view.showsAllAlternatives);
 }
 
@@ -8331,6 +8391,7 @@ async function redraw({ keepsPlace = false } = {}) {
     const name = nameChart();
     if (!contents.courses.length) {
       clearChart();
+      showSelection();
       showMessage(
         view.degree
           ? "Choose a major above to see its courses."
@@ -8470,6 +8531,15 @@ function toggleSwitch(name) {
   rememberView();
   renderSwitches();
   redraw({ keepsPlace: true });
+}
+
+// Nothing on the chart moves, so it isn't drawn again. A selected course would hide the change.
+function togglePlanned() {
+  view.showsPlanned = !view.showsPlanned;
+  rememberView();
+  renderSwitches();
+  if (view.showsPlanned) clearSelection();
+  else showSelection();
 }
 
 const keepMovedBoxes = () => saveMoves(chart.name, measureMoves(chart.boxes));
@@ -8714,6 +8784,7 @@ function connectControls() {
   onClick("zoom-fit", fitWholeChart);
   onClick("show-connected", () => toggleSwitch("showsConnected"));
   onClick("show-honours", () => toggleSwitch("showsHonours"));
+  onClick("show-planned", togglePlanned);
   onClick("show-alternatives", () => toggleSwitch("showsAllAlternatives"));
   onClick("reset-boxes", resetBoxes);
   onClick("copy-mermaid", copyMermaidCode);

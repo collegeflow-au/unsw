@@ -13,6 +13,7 @@ import {
   showChain,
   showMessage,
   toggleMajor,
+  togglePlanned,
   toggleSwitch,
 } from "./actions.js";
 import { fitWholeChart, zoomBy } from "./camera.js";
@@ -70,6 +71,7 @@ function connectControls() {
   onClick("zoom-fit", fitWholeChart);
   onClick("show-connected", () => toggleSwitch("showsConnected"));
   onClick("show-honours", () => toggleSwitch("showsHonours"));
+  onClick("show-planned", togglePlanned);
   onClick("show-alternatives", () => toggleSwitch("showsAllAlternatives"));
   onClick("reset-boxes", resetBoxes);
   onClick("copy-mermaid", copyMermaidCode);

@@ -43,12 +43,13 @@
   stroke-width: var(--line-strong) !important;
 }
 
-/* While a course is selected, only its own arrows stay bright. */
-.chart--selecting .chart-arrow--lit {
+/* While a course is selected, only its own arrows stay bright. With "Planned courses" on, only those
+   between marked courses do. */
+.chart--focused .chart-arrow--lit {
   stroke-width: var(--line-arrow-lit) !important;
 }
 
-.chart--selecting .chart-arrow--lit:not(.chart-arrow--same-term, .chart-arrow--alternative) {
+.chart--focused .chart-arrow--lit:not(.chart-arrow--same-term, .chart-arrow--alternative) {
   stroke: var(--colour-text) !important;
 }
 
@@ -59,7 +60,7 @@
   stroke: var(--own-colour) !important;
 }
 
-.chart--selecting .chart-arrow:not(.chart-arrow--lit) {
+.chart--focused .chart-arrow:not(.chart-arrow--lit) {
   marker-end: none !important;
   stroke: var(--colour-arrow-faded) !important;
 }

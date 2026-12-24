@@ -69,12 +69,13 @@
   stroke: var(--colour-text) !important;
 }
 
-/* While a course is selected, only it and the boxes its arrows touch stay bright. */
-.chart--selecting .chart-box:not(.chart-box--lit) {
+/* While a course is selected, only it and the boxes its arrows touch stay bright. With "Planned courses"
+   on, only the marked courses and the lists that link them do. */
+.chart--focused .chart-box:not(.chart-box--lit) {
   opacity: var(--opacity-faded);
 }
 
 /* Even faded, a chart full of yellow tags would draw the eye away from the lit boxes. */
-.chart--selecting .chart-box:not(.chart-box--lit) .course-card__tag {
+.chart--focused .chart-box:not(.chart-box--lit) .course-card__tag {
   background: none;
 }

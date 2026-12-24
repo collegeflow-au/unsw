@@ -135,18 +135,54 @@ export function readDrawing(page) {
       .map(([left, width]) => [left, left + width])
       .sort((a, b) => a[0] - b[0]);
 
+    const places = Object.entries(boxes);
     const arrows = {};
     const behind = new Set();
     const STEP = 3; // how far apart the points checked along each arrow are
+    // Points along an arrow, never further apart than STEP. Worked out here because the browser's own
+    // getPointAtLength is slow enough on the largest charts to run a test out of time.
+    function pointsAlong(description) {
+      const points = [];
+      let start = null;
+      for (const [, command, numbers] of description.matchAll(/([A-Z])([^A-Z]*)/g)) {
+        const values = numbers.match(/-?[\d.]+(?:e-?\d+)?/g).map(Number);
+        if (values.length !== { M: 2, L: 2, C: 6 }[command])
+          throw new Error(`An arrow has a step this can't follow: ${command}${numbers}`);
+        const end = values.slice(-2);
+        if (command !== "M") {
+          // A straight line is a curve whose handles are at its ends.
+          const handles = command === "C" ? [values.slice(0, 2), values.slice(2, 4)] : [start, end];
+          const corners = [start, ...handles, end];
+          const sides = [0, 1, 2].map((side) =>
+            Math.hypot(...[0, 1].map((axis) => corners[side + 1][axis] - corners[side][axis])),
+          );
+          // A curve never moves faster than three times its longest side.
+          const count = Math.max(1, Math.ceil((3 * Math.max(...sides)) / STEP));
+          for (let index = 0; index <= count; index += 1) {
+            const after = index / count;
+            const before = 1 - after;
+            const shares = [
+              before ** 3,
+              3 * before ** 2 * after,
+              3 * before * after ** 2,
+              after ** 3,
+            ];
+            const along = (axis) =>
+              shares.reduce((sum, share, corner) => sum + share * corners[corner][axis], 0);
+            points.push([along(0), along(1)]);
+          }
+        }
+        start = end;
+      }
+      return points;
+    }
     const EDGE = 1; // touching a box's border by a hair isn't running behind it
     for (const path of document.querySelectorAll("#chart path.flowchart-link")) {
       const name = path.id.replace(/^.*?L_/, "").replace(/_\d+$/, "");
       arrows[name] = path.getAttribute("d");
       if (getComputedStyle(path).display === "none") continue;
-      const length = path.getTotalLength();
-      for (let at = 0; at <= length; at += STEP) {
-        const { x, y } = path.getPointAtLength(at);
-        for (const [id, [left, top, right, bottom]] of Object.entries(boxes))
+      for (const [x, y] of pointsAlong(arrows[name])) {
+        for (const [id, [left, top, right, bottom]] of places)
           if (x > left + EDGE && x < right - EDGE && y > top + EDGE && y < bottom - EDGE)
             behind.add(`${name.replace("_", " to ")} runs behind ${id}`);
       }

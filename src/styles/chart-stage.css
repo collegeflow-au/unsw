@@ -112,6 +112,14 @@
   color: var(--colour-black);
 }
 
+/* Shown when "Planned courses" is on and there are none */
+.planned-notice {
+  margin: 0;
+  padding: var(--space-10) var(--space-12);
+  background: var(--colour-yellow);
+  color: var(--colour-black);
+}
+
 .chain-notice__button {
   border: 0;
   background: none;
@@ -139,7 +147,8 @@
     inset: auto 0 var(--space-6);
   }
 
-  .chain-notice {
+  .chain-notice,
+  .planned-notice {
     margin: 0 var(--space-12);
   }
 

@@ -52,6 +52,7 @@ export async function redraw({ keepsPlace = false } = {}) {
     const name = nameChart();
     if (!contents.courses.length) {
       clearChart();
+      showSelection();
       showMessage(
         view.degree
           ? "Choose a major above to see its courses."
@@ -191,6 +192,15 @@ export function toggleSwitch(name) {
   rememberView();
   renderSwitches();
   redraw({ keepsPlace: true });
+}
+
+// Nothing on the chart moves, so it isn't drawn again. A selected course would hide the change.
+export function togglePlanned() {
+  view.showsPlanned = !view.showsPlanned;
+  rememberView();
+  renderSwitches();
+  if (view.showsPlanned) clearSelection();
+  else showSelection();
 }
 
 export const keepMovedBoxes = () => saveMoves(chart.name, measureMoves(chart.boxes));

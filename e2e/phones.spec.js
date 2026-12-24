@@ -49,7 +49,14 @@ test("a phone has one row of buttons, which scrolls sideways", async ({ page }) 
   await page.setViewportSize({ width: 390, height: 760 });
   await openView(page, { degree: "3053", majors: [] });
   const buttons = page.locator("#chart-controls button:visible");
-  const SHOWN = ["Key", "All connected courses", "Honours year", "Reset boxes", "Dark mode"];
+  const SHOWN = [
+    "Key",
+    "All connected courses",
+    "Honours year",
+    "Planned courses",
+    "Reset boxes",
+    "Dark mode",
+  ];
   await expect(buttons).toHaveText(SHOWN);
   const tops = await buttons.evaluateAll((all) => all.map((one) => one.getBoundingClientRect().y));
   expect(new Set(tops).size, "rows of buttons").toBe(1);

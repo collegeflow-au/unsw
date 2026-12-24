@@ -17,8 +17,9 @@ Read this with README.md before changing anything. It covers what was decided an
 - UNSW yellow #FFDC00, black #181716 and white. Outfit stands in for UNSW's Clancy font. No logo.
 - Alternatives are listed inside an "Any 1 of" box, not drawn as many dashed arrows.
 - Arrows are smooth curves that don't run behind boxes. A big group travels as one trunk and splits near its targets. A later batch continues from the first split.
-- Dotted arrows show only when you point at or click a course, and are plain direct curves. "All alternative arrows" shows every one.
-- On a phone the buttons under the chart are one row that scrolls sideways, without a visible scrollbar: "Key" first, then "All connected courses", "Honours year", "Reset boxes" and "Dark mode". Zooming is by pinching. The zoom buttons, "All alternative arrows" and "Copy Mermaid code" are only on wider screens.
+- Dotted arrows show only when you point at or click a course, and are plain direct curves. "All alternative arrows" shows every one, and "Planned courses" shows those between marked courses.
+- "Planned courses" fades every course except the marked ones (planned, taking now and completed), and shows all the arrows between them, dotted ones included. A list box stays bright when it links two marked courses. Nothing moves. Clicking a course shows that course's own arrows until it is closed.
+- On a phone the buttons under the chart are one row that scrolls sideways, without a visible scrollbar: "Key" first, then "All connected courses", "Honours year", "Planned courses", "Reset boxes" and "Dark mode". Zooming is by pinching. The zoom buttons, "All alternative arrows" and "Copy Mermaid code" are only on wider screens.
 - Degrees are chosen in a search box, by name or by number. The chosen one shows in the box with its number and a ×. Clicking the × keeps the chart until another degree is chosen.
 - Majors are chosen the same way: each half of the degree has its own search box, and the chosen ones line up beside "Economics majors:" with a × each. This × takes the major off at once. There are no counts such as "0 of 2".
 - An honours year has its own search box after the majors. A major brings the honours year of the same name, and takes it away again, unless another was chosen.
@@ -39,6 +40,7 @@ Read this with README.md before changing anything. It covers what was decided an
 
 - Dragged boxes are remembered separately for each combination of degree, majors and buttons, so a box moved on one chart isn't moved on another.
 - What is saved stays in one browser on one device.
+- "Planned courses" only shows marked courses that are on the chart. One marked from the search, and not in the degree or majors, isn't added.
 - Courses that exclude each other aren't drawn. They only count when working out how a minor fits.
 - "All connected courses" shows every course that leads into a listed one, but "Counts towards entry to" in a course's details only knows the 2,613 courses on the page.
 - Left out: UNSW Canberra, UNSW Bengaluru, UNSW College, preparation programs, Science International (7012), and four programs that exist only as half of a double degree. `src/degrees/left-out.txt` says why for each. The Italian and Indonesian minors are left out because their courses are taken at the University of Sydney.

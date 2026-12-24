@@ -1,5 +1,6 @@
-// How the boxes and arrows look for the visitor's marks, the selected course, and the course being
-// pointed at.
+// How the boxes and arrows look for the visitor's marks, the selected course, "Planned courses", and the
+// course being pointed at.
+import { findArrowsBetween } from "../logic/arrows/arrows-between.js";
 import { isChoiceBox } from "../logic/catalogue.js";
 import { chart } from "./chart.js";
 import { byId, toggleClass } from "./dom.js";
@@ -37,11 +38,34 @@ function arrowsOf(code) {
   return found;
 }
 
+// Every course with a mark counts, because completed ones are part of the plan too.
+const plannedOnChart = () =>
+  new Set([...chart.boxes.keys()].filter((id) => !isChoiceBox(id) && markOn(id)));
+
+function lightArrows(arrows) {
+  for (const { from, to, element } of arrows) {
+    element.classList.add("chart-arrow--lit");
+    element.parentNode.appendChild(element); // drawn over the faded ones
+    for (const id of [from, to]) chart.boxes.get(id).element.classList.add("chart-box--lit");
+  }
+}
+
+function showPlanned() {
+  const planned = plannedOnChart();
+  byId("planned-notice").hidden = planned.size > 0 || !chart.boxes.size;
+  if (!planned.size) return; // fading everything would look like a fault
+  byId("chart").classList.add("chart--focused");
+  for (const code of planned) chart.boxes.get(code).element.classList.add("chart-box--lit");
+  lightArrows(findArrowsBetween(planned, chart.arrows, (id) => chart.boxes.get(id).isCourse));
+}
+
+// Fades all but the selected course and its arrows. With none selected, "Planned courses" does the
+// same for the visitor's own courses.
 export function showSelection() {
   const { selected } = view;
   const root = byId("chart");
   const isOnChart = chart.boxes.has(selected);
-  root.classList.toggle("chart--selecting", isOnChart);
+  root.classList.toggle("chart--focused", isOnChart);
   root.classList.toggle("chart--all-alternatives", showsAlternatives());
   for (const name of [
     "chart-box--lit",
@@ -50,13 +74,13 @@ export function showSelection() {
     "list-box__course--selected",
   ])
     toggleClass(root.querySelectorAll(`.${name}`), name, false);
-  if (!isOnChart) return;
-
-  for (const { from, to, element } of arrowsOf(selected)) {
-    element.classList.add("chart-arrow--lit");
-    element.parentNode.appendChild(element); // drawn over the faded ones
-    for (const id of [from, to]) chart.boxes.get(id).element.classList.add("chart-box--lit");
+  byId("planned-notice").hidden = true;
+  if (!isOnChart) {
+    if (view.showsPlanned) showPlanned();
+    return;
   }
+
+  lightArrows(arrowsOf(selected));
   chart.boxes.get(selected).element.classList.add("chart-box--lit", "chart-box--selected");
   toggleClass(mentionsOf(selected), "list-box__course--selected", true);
 }

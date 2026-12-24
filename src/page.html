@@ -73,6 +73,9 @@
             <span id="chain-notice-text"></span>
             <button id="leave-chain" class="chain-notice__button">Back to all</button>
           </div>
+          <p id="planned-notice" class="planned-notice" role="status" hidden>
+            None of the courses here have a mark yet. Click one to mark it as planned.
+          </p>
           <div id="chart-controls" class="chart-controls">
             <!-- First, so that it leads the row on a phone. Wider screens don't have it. -->
             <button id="show-key" class="chart-controls__button chart-controls__button--phone-only">
@@ -100,6 +103,9 @@
             </button>
             <button id="show-honours" class="chart-controls__button" aria-pressed="false">
               Honours year
+            </button>
+            <button id="show-planned" class="chart-controls__button" aria-pressed="false">
+              Planned courses
             </button>
             <button
               id="show-alternatives"
