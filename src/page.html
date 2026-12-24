@@ -74,25 +74,49 @@
             <button id="leave-chain" class="chain-notice__button">Back to all</button>
           </div>
           <div id="chart-controls" class="chart-controls">
-            <button id="zoom-out" class="chart-controls__button" aria-label="Zoom out">−</button>
-            <button id="zoom-in" class="chart-controls__button" aria-label="Zoom in">+</button>
-            <button id="zoom-fit" class="chart-controls__button">Fit</button>
+            <!-- First, so that it leads the row on a phone. Wider screens don't have it. -->
+            <button id="show-key" class="chart-controls__button chart-controls__button--phone-only">
+              Key
+            </button>
+            <button
+              id="zoom-out"
+              class="chart-controls__button chart-controls__button--wide-only"
+              aria-label="Zoom out"
+            >
+              −
+            </button>
+            <button
+              id="zoom-in"
+              class="chart-controls__button chart-controls__button--wide-only"
+              aria-label="Zoom in"
+            >
+              +
+            </button>
+            <button id="zoom-fit" class="chart-controls__button chart-controls__button--wide-only">
+              Fit
+            </button>
             <button id="show-connected" class="chart-controls__button" aria-pressed="false">
               All connected courses
             </button>
             <button id="show-honours" class="chart-controls__button" aria-pressed="false">
               Honours year
             </button>
-            <button id="show-alternatives" class="chart-controls__button" aria-pressed="false">
+            <button
+              id="show-alternatives"
+              class="chart-controls__button chart-controls__button--wide-only"
+              aria-pressed="false"
+            >
               All alternative arrows
             </button>
             <button id="reset-boxes" class="chart-controls__button">Reset boxes</button>
-            <button id="copy-mermaid" class="chart-controls__button">Copy Mermaid code</button>
+            <button
+              id="copy-mermaid"
+              class="chart-controls__button chart-controls__button--wide-only"
+            >
+              Copy Mermaid code
+            </button>
             <button id="dark-mode" class="chart-controls__button" aria-pressed="false">
               Dark mode
-            </button>
-            <button id="show-key" class="chart-controls__button chart-controls__button--phone-only">
-              Key
             </button>
           </div>
         </div>

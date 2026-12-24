@@ -1,4 +1,4 @@
-// Faults that only show on some phones, checked through what causes them.
+// The page on a phone, and faults that only show on some phones, checked through their causes.
 import { test, expect } from "./fixtures.js";
 import { chooseDegree, openPage, openView } from "./chart.js";
 
@@ -43,4 +43,28 @@ test("the boxes can be read in a browser without light-dark()", async ({ page })
   await expect(card.locator("> rect")).toHaveCSS("fill", "rgb(255, 255, 255)");
   await expect(card.locator(".course-card")).toHaveCSS("color", "rgb(24, 23, 22)");
   await expect(page.locator("#dark-mode")).toBeHidden();
+});
+
+test("a phone has one row of buttons, which scrolls sideways", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 760 });
+  await openView(page, { degree: "3053", majors: [] });
+  const buttons = page.locator("#chart-controls button:visible");
+  const SHOWN = ["Key", "All connected courses", "Honours year", "Reset boxes", "Dark mode"];
+  await expect(buttons).toHaveText(SHOWN);
+  const tops = await buttons.evaluateAll((all) => all.map((one) => one.getBoundingClientRect().y));
+  expect(new Set(tops).size, "rows of buttons").toBe(1);
+
+  const before = await page.locator("#chart").getAttribute("style");
+  await page.locator("#dark-mode").click(); // scrolls the row until the button is in sight
+  expect(await page.locator("#chart-controls").evaluate((row) => row.scrollLeft)).toBeGreaterThan(
+    0,
+  );
+  expect(await page.locator("#chart").getAttribute("style"), "the chart stays put").toBe(before);
+
+  // One that was left on can still be turned off.
+  await page.setViewportSize({ width: 1200, height: 760 });
+  await page.locator("#show-alternatives").click();
+  await page.setViewportSize({ width: 390, height: 760 });
+  await page.locator("#show-alternatives").click();
+  await expect(buttons).toHaveText(SHOWN);
 });

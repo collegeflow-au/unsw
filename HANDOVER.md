@@ -18,6 +18,7 @@ Read this with README.md before changing anything. It covers what was decided an
 - Alternatives are listed inside an "Any 1 of" box, not drawn as many dashed arrows.
 - Arrows are smooth curves that don't run behind boxes. A big group travels as one trunk and splits near its targets. A later batch continues from the first split.
 - Dotted arrows show only when you point at or click a course, and are plain direct curves. "All alternative arrows" shows every one.
+- On a phone the buttons under the chart are one row that scrolls sideways, without a visible scrollbar: "Key" first, then "All connected courses", "Honours year", "Reset boxes" and "Dark mode". Zooming is by pinching. The zoom buttons, "All alternative arrows" and "Copy Mermaid code" are only on wider screens.
 - Degrees are chosen in a search box, by name or by number. The chosen one shows in the box with its number and a ×. Clicking the × keeps the chart until another degree is chosen.
 - Majors are chosen the same way: each half of the degree has its own search box, and the chosen ones line up beside "Economics majors:" with a × each. This × takes the major off at once. There are no counts such as "0 of 2".
 - An honours year has its own search box after the majors. A major brings the honours year of the same name, and takes it away again, unless another was chosen.

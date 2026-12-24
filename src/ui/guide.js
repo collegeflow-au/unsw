@@ -52,7 +52,7 @@ export function writeGuide() {
 <h2 class="side-panel__title">How to read it</h2>
 <p>Arrows run from a course to every course that needs it. Click a box for its prerequisites and to mark where you’re up to.</p>
 ${writeKey()}
-<p class="side-panel__note">Drag the background to move around, scroll or pinch to zoom, and drag a box to move it. Point at a course to see its arrows, including the ones for alternatives, or turn on “All alternative arrows” to see every one.</p>
+<p class="side-panel__note">Drag the background to move around, scroll or pinch to zoom, and drag a box to move it. Point at a course to see its arrows, including the ones for alternatives<span class="side-panel__wide-only">, or turn on “All alternative arrows” to see every one</span>.</p>
 ${chosenDegree() ? "" : writeProgressAlone()}
 ${writeCoverage()}`;
 }

@@ -187,6 +187,6 @@ words. When UNSW changes the words, the reading no longer applies and the item i
 | `e2e/chart.spec.js`           | The real page against the design decisions, for a range of degrees      |
 | `e2e/minors.spec.js`          | Choosing a minor, and courses from its boxes                            |
 | `e2e/saving.spec.js`          | What a visitor finds again after a reload                               |
-| `e2e/phones.spec.js`          | Faults that only show on iPhones or in older browsers                   |
+| `e2e/phones.spec.js`          | The buttons on a phone, and faults of iPhones or older browsers only    |
 | `e2e/accessibility.spec.js`   | Automatic accessibility checks                                          |
 | `e2e/drawing.spec.js`         | That a change moved nothing (`drawing:record`, then `drawing:compare`)  |
