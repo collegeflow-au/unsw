@@ -4,7 +4,15 @@ import { collectContents } from "../logic/contents.js";
 import { writeForCopying } from "../logic/mermaid-source.js";
 import { addHonoursYear, keepAllowedMajors, startingMajors } from "../logic/major-choice.js";
 import { measureMoves } from "../logic/moved-boxes.js";
-import { applyCamera, centreOn, fitReadably, fitWholeChart, panBy } from "./camera.js";
+import {
+  applyCamera,
+  bringClearOfEdge,
+  centreOn,
+  stageEdge,
+  fitReadably,
+  fitWholeChart,
+  panBy,
+} from "./camera.js";
 import { askMermaid, chart, clearChart, placeDrawing } from "./chart.js";
 import { byId } from "./dom.js";
 import { renderDegree } from "./degree-picker.js";
@@ -13,7 +21,7 @@ import { chooseLook } from "./look.js";
 import { renderMajors } from "./major-row.js";
 import { catalogue, degreeData } from "./page-data.js";
 import { markOn, replaceMarks, saveMark, saveMoves, savedMoves } from "./saved-marks.js";
-import { openSidePanel, renderSidePanel } from "./side-panel.js";
+import { closeSidePanel, isSidePanelOpen, openSidePanel, renderSidePanel } from "./side-panel.js";
 import { renderSwitches } from "./switches.js";
 import {
   changeChoice,
@@ -86,10 +94,13 @@ function showFromStart() {
   if (view.selected) centreOn(view.selected);
 }
 
-// Opens a course's details. The chart stays as it is, even if the course isn't on it.
+// Opens a course's details. The chart stays as it is, even if the course isn't on it, unless the panel
+// was hidden and would open over the course.
 export function selectCourse(code, { centres = false } = {}) {
   view.selected = code;
+  const edge = stageEdge();
   openSidePanel();
+  if (stageEdge() < edge) bringClearOfEdge(code);
   showSelection();
   renderSidePanel();
   if (centres) centreOn(code);
@@ -210,6 +221,14 @@ export function togglePlanned() {
   renderSwitches();
   if (view.showsPlanned) clearSelection();
   else showSelection();
+}
+
+// Hides the side panel to give the chart its room, or brings it back. The chart stays where it is.
+export function togglePanel() {
+  view.hidesPanel = isSidePanelOpen();
+  rememberView();
+  if (view.hidesPanel) closeSidePanel();
+  else openSidePanel();
 }
 
 export const keepMovedBoxes = () => saveMoves(chart.name, measureMoves(chart.boxes));

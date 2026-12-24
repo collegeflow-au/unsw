@@ -28,6 +28,7 @@ Read this with README.md before changing anything. It covers what was decided an
 - When the chosen majors come to more UOC than the degree, or need two courses that give no credit together, the side panel says so. They can still be chosen.
 - The degree's own compulsory courses always show with the majors'.
 - The side panel starts with the degree and the progress bar. What the bar counts shows below it when the "i" is clicked.
+- A yellow button after myPlan's, three lines and an arrow, hides the side panel and brings it back. It is at the chart's right edge, level with the headings, and the page remembers the choice. While the panel is hidden, clicking a course opens it until the course is let go. A phone doesn't have the button: its panel has "Close", and "Key" opens it.
 - What each part asks for is set out like the Handbook's "Double Degree Structure": programs, majors and lists that fold inside each other.
 - The majors row scrolls without a visible scrollbar.
 - The chart shows only what the degree and majors list, until "All connected courses" is on.

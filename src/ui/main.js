@@ -14,6 +14,7 @@ import {
   showChain,
   showMessage,
   toggleMajor,
+  togglePanel,
   togglePlanned,
   toggleSwitch,
 } from "./actions.js";
@@ -32,12 +33,11 @@ import { isOpenOption } from "./minor-box.js";
 import { catalogue } from "./page-data.js";
 import { setUpPlanTransfer } from "./plan-transfer.js";
 import { loadLook, loadMarks } from "./saved-marks.js";
-import { closeSidePanel, openSidePanel, renderSidePanel } from "./side-panel.js";
+import { closeSidePanel, openSidePanel, renderSidePanel, setUpSidePanel } from "./side-panel.js";
 import { renderSwitches } from "./switches.js";
 import { restoreView, view } from "./view.js";
 
 const ZOOM_STEP = 1.3;
-const NARROW_SCREEN = "(max-width: 820px)"; // as in side-panel.css
 
 const onClick = (id, action) => byId(id).addEventListener("click", () => action());
 
@@ -77,6 +77,7 @@ function connectControls() {
   onClick("show-planned", togglePlanned);
   onClick("reset-boxes", resetBoxes);
   onClick("copy-mermaid", copyMermaidCode);
+  onClick("toggle-panel", togglePanel);
   onClick("dark-mode", switchLook);
   onClick("show-key", () => {
     clearSelection();
@@ -112,7 +113,7 @@ async function start() {
   renderMajors();
   renderSwitches();
   renderSidePanel();
-  if (matchMedia(NARROW_SCREEN).matches) closeSidePanel();
+  setUpSidePanel();
   if (!window.mermaid) {
     showMessage("The Mermaid library did not load. Check your connection and reload.");
     return;

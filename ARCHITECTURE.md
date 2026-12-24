@@ -79,7 +79,7 @@ A condition is a small tree. `(ECON1101|COMM1100)&"Program 3478"` becomes
 | `highlight.js`      | How boxes and arrows look when marked, selected or pointed at                           |
 | `camera.js`         | Zoom and position                                                                       |
 | `gestures.js`       | Mouse, touch and keyboard on the chart                                                  |
-| `side-panel.js`     | The panel, which shows one of the next two                                              |
+| `side-panel.js`     | The panel, which shows one of the next two, and whether it is open                      |
 | `guide.js`          | The degree, "How to read it", and what's covered                                        |
 | `course-details.js` | One course: marks, conditions, Handbook wording, what it leads to                       |
 | `degree-picker.js`  | The degree box in the header: the search, and the chosen degree with its ×              |
@@ -197,6 +197,7 @@ words. When UNSW changes the words, the reading no longer applies and the item i
 | `e2e/planned.spec.js`          | Fading all but the marked courses, and the arrows between them          |
 | `e2e/minors.spec.js`           | Choosing a minor, and courses from its boxes                            |
 | `e2e/saving.spec.js`           | What a visitor finds again after a reload                               |
+| `e2e/side-panel.spec.js`       | Hiding the side panel and bringing it back                              |
 | `e2e/plan-link.spec.js`        | Taking a plan to another device, and the "i" beside the button          |
 | `e2e/phones.spec.js`           | The buttons on a phone, and faults of iPhones or older browsers only    |
 | `e2e/accessibility.spec.js`    | Automatic accessibility checks                                          |

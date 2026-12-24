@@ -61,7 +61,7 @@ summary::-webkit-details-marker {
 
 .page-main {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) var(--size-side-panel);
+  grid-template-columns: minmax(0, 1fr) auto; /* the side panel, when it is open */
   min-height: 0;
 }
 

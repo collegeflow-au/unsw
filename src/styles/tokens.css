@@ -125,6 +125,7 @@
   --line-arrow-lit: 2.8px;
   --line-strong: 3px; /* a marked or selected box, and arrows being pointed at */
   --line-header-art: 1.3px;
+  --line-panel-toggle: 2.4px;
 
   /* ---------- Layers ---------- */
   --layer-headings: 1;

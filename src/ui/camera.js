@@ -7,6 +7,7 @@ const LARGEST = 3;
 const READABLE = 0.5; // the smallest size the chart opens at
 const HEADING_HEIGHT = 44;
 const HEADING_INSET = 14;
+const EDGE_GAP = 12;
 const SPACE_ABOVE = 44; // above the first box, as in logic/layout/layout.js
 
 const camera = { x: 0, y: 0, scale: 1 };
@@ -60,6 +61,17 @@ export function centreOn(id) {
   camera.x = width / 2 - box.x * camera.scale;
   camera.y = height / 2 - box.y * camera.scale;
   applyCamera();
+}
+
+// The right edge of the chart's area on the screen.
+export const stageEdge = () => measureStage().right;
+
+// Moves the chart left, if it has to, until a box is clear of that edge.
+export function bringClearOfEdge(id) {
+  const box = chart.boxes.get(id);
+  if (!box) return;
+  const past = box.element.getBoundingClientRect().right + EDGE_GAP - stageEdge();
+  if (past > 0) panBy(-past, 0);
 }
 
 export function panBy(across, down) {

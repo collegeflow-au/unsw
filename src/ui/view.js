@@ -12,9 +12,11 @@ export const view = {
   chain: null, // the course whose chain is shown on its own, if any
   showsHonours: false,
   showsPlanned: false, // fades every course without a mark
+  hidesPanel: false, // the side panel, on a screen wide enough to have it beside the chart
 };
 
-// What a visitor sets with a button, and finds again when they come back.
+// What a visitor sets with a button, and finds again when they come back. "Copy my plan" takes these
+// along. It leaves hidesPanel out, because that suits a screen and not a plan.
 const SETTINGS = ["showsConnected", "showsHonours", "showsPlanned"];
 
 let requirements = NOTHING_CHOSEN;
@@ -34,7 +36,12 @@ export const titleOf = (major) => degreeData.majors[major].title;
 export const currentSettings = () => Object.fromEntries(SETTINGS.map((name) => [name, view[name]]));
 
 export const rememberView = () =>
-  saveView({ degree: view.degree, majors: view.majors, ...currentSettings() });
+  saveView({
+    degree: view.degree,
+    majors: view.majors,
+    ...currentSettings(),
+    hidesPanel: view.hidesPanel,
+  });
 
 // The degree and majors of a saved view or of a link, without any that the data doesn't have or that
 // can't be chosen together.
@@ -52,7 +59,8 @@ export function keepKnownChoice({ degree: code, majors }) {
 // data no longer has.
 export function restoreView() {
   const saved = savedView();
-  for (const name of SETTINGS) if (typeof saved[name] === "boolean") view[name] = saved[name];
+  for (const name of [...SETTINGS, "hidesPanel"])
+    if (typeof saved[name] === "boolean") view[name] = saved[name];
   changeChoice(keepKnownChoice(saved));
 }
 

@@ -141,6 +141,7 @@
   --line-arrow-lit: 2.8px;
   --line-strong: 3px; /* a marked or selected box, and arrows being pointed at */
   --line-header-art: 1.3px;
+  --line-panel-toggle: 2.4px;
 
   /* ---------- Layers ---------- */
   --layer-headings: 1;
@@ -237,7 +238,7 @@ summary::-webkit-details-marker {
 
 .page-main {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) var(--size-side-panel);
+  grid-template-columns: minmax(0, 1fr) auto; /* the side panel, when it is open */
   min-height: 0;
 }
 
@@ -967,9 +968,47 @@ summary::-webkit-details-marker {
 /* The panel beside the chart, and the parts that both the guide and a course's details use. */
 
 .side-panel {
+  width: var(--size-side-panel);
   padding: var(--space-18) var(--space-16);
   overflow: auto;
   border-left: var(--border-thin) solid var(--colour-line);
+}
+
+.side-panel--closed {
+  display: none;
+}
+
+/* The yellow button that hides the panel and brings it back, after myPlan's menu button. It is at the
+   chart's right edge, level with the headings, so it stays in sight when the panel is hidden. */
+.panel-toggle {
+  position: absolute;
+  z-index: var(--layer-controls);
+  top: 0;
+  right: 0;
+  height: var(--size-control);
+  padding: 0 var(--space-10);
+  border: 0;
+  background: var(--colour-yellow);
+  color: var(--colour-black);
+}
+
+.panel-toggle:focus-visible {
+  outline-offset: calc(-1 * var(--border-strong)); /* the chart's edge would cut it off */
+}
+
+.panel-toggle__icon {
+  display: block;
+  height: var(--size-icon);
+  fill: none;
+  stroke: currentcolor;
+  stroke-width: var(--line-panel-toggle);
+}
+
+/* The arrow points the way the panel will go. */
+.panel-toggle[aria-expanded="false"] .panel-toggle__arrow {
+  transform: scaleX(-1);
+  transform-box: fill-box;
+  transform-origin: center;
 }
 
 .side-panel p {
@@ -1036,19 +1075,21 @@ summary::-webkit-details-marker {
   display: none;
 }
 
-/* On a phone the panel slides over the bottom of the chart. main.js uses the same width. */
+/* On a phone the panel slides over the bottom of the chart. side-panel.js uses the same width. Its own "Close"
+   and the "Key" button do there what the yellow button does on wider screens. */
 @media (max-width: 820px) {
   .side-panel {
     position: absolute;
     z-index: var(--layer-panel);
     inset: auto 0 0;
+    width: auto;
     max-height: 62%;
     border: 0;
     border-top: var(--border-accent) solid var(--colour-yellow);
     background: var(--colour-page);
   }
 
-  .side-panel--closed {
+  .panel-toggle {
     display: none;
   }
 
@@ -1579,6 +1620,18 @@ summary::-webkit-details-marker {
             </button>
           </div>
         </div>
+        <button
+          id="toggle-panel"
+          class="panel-toggle"
+          aria-label="Side panel"
+          aria-expanded="true"
+          aria-controls="side-panel"
+        >
+          <svg class="panel-toggle__icon" viewBox="0 0 40 24" aria-hidden="true">
+            <path class="panel-toggle__arrow" d="M5 7.5l4.5 4.5L5 16.5" />
+            <path d="M17 5.5h21M17 12h21M17 18.5h21" />
+          </svg>
+        </button>
       </div>
       <aside id="side-panel" class="side-panel" tabindex="0" aria-label="Details"></aside>
     </main>
@@ -6979,9 +7032,11 @@ const view = {
   chain: null, // the course whose chain is shown on its own, if any
   showsHonours: false,
   showsPlanned: false, // fades every course without a mark
+  hidesPanel: false, // the side panel, on a screen wide enough to have it beside the chart
 };
 
-// What a visitor sets with a button, and finds again when they come back.
+// What a visitor sets with a button, and finds again when they come back. "Copy my plan" takes these
+// along. It leaves hidesPanel out, because that suits a screen and not a plan.
 const SETTINGS = ["showsConnected", "showsHonours", "showsPlanned"];
 
 let requirements = NOTHING_CHOSEN;
@@ -7001,7 +7056,12 @@ const titleOf = (major) => degreeData.majors[major].title;
 const currentSettings = () => Object.fromEntries(SETTINGS.map((name) => [name, view[name]]));
 
 const rememberView = () =>
-  saveView({ degree: view.degree, majors: view.majors, ...currentSettings() });
+  saveView({
+    degree: view.degree,
+    majors: view.majors,
+    ...currentSettings(),
+    hidesPanel: view.hidesPanel,
+  });
 
 // The degree and majors of a saved view or of a link, without any that the data doesn't have or that
 // can't be chosen together.
@@ -7019,7 +7079,8 @@ function keepKnownChoice({ degree: code, majors }) {
 // data no longer has.
 function restoreView() {
   const saved = savedView();
-  for (const name of SETTINGS) if (typeof saved[name] === "boolean") view[name] = saved[name];
+  for (const name of [...SETTINGS, "hidesPanel"])
+    if (typeof saved[name] === "boolean") view[name] = saved[name];
   changeChoice(keepKnownChoice(saved));
 }
 
@@ -7374,6 +7435,7 @@ const LARGEST = 3;
 const READABLE = 0.5; // the smallest size the chart opens at
 const HEADING_HEIGHT = 44;
 const HEADING_INSET = 14;
+const EDGE_GAP = 12;
 const SPACE_ABOVE = 44; // above the first box, as in logic/layout/layout.js
 
 const camera = { x: 0, y: 0, scale: 1 };
@@ -7427,6 +7489,17 @@ function centreOn(id) {
   camera.x = width / 2 - box.x * camera.scale;
   camera.y = height / 2 - box.y * camera.scale;
   applyCamera();
+}
+
+// The right edge of the chart's area on the screen.
+const stageEdge = () => measureStage().right;
+
+// Moves the chart left, if it has to, until a box is clear of that edge.
+function bringClearOfEdge(id) {
+  const box = chart.boxes.get(id);
+  if (!box) return;
+  const past = box.element.getBoundingClientRect().right + EDGE_GAP - stageEdge();
+  if (past > 0) panBy(-past, 0);
 }
 
 function panBy(across, down) {
@@ -8501,9 +8574,12 @@ ${chosenDegree() ? "" : writeProgressAlone()}
 ${writeCoverage()}`;
 }
 
-// The panel beside the chart. On a phone it slides over the bottom of the chart and can be closed.
+// The panel beside the chart. The yellow button hides it and brings it back.
+// On a phone it slides over the bottom of the chart and has its own "Close".
 
 const CLOSE_BUTTON = '<button id="close-panel" class="side-panel__close">Close</button>';
+
+const narrowScreen = matchMedia("(max-width: 820px)"); // as in side-panel.css
 
 let shownCourse = null;
 
@@ -8515,14 +8591,32 @@ function renderSidePanel() {
   shownCourse = selected;
   panel.innerHTML = CLOSE_BUTTON + (selected ? writeCourseDetails(selected) : writeGuide());
   panel.scrollTop = scroll;
+  // A course opens a hidden panel only for as long as it is selected.
+  if (view.hidesPanel && !selected && !narrowScreen.matches) closeSidePanel();
 
   byId("chain-notice").hidden = !chain;
   byId("chain-notice-text").textContent = chain ? `Only the ${chain} chain` : "";
   byId("leave-chain").textContent = view.degree ? "Back to all" : "Clear";
 }
 
-const openSidePanel = () => byId("side-panel").classList.remove("side-panel--closed");
-const closeSidePanel = () => byId("side-panel").classList.add("side-panel--closed");
+const isSidePanelOpen = () => !byId("side-panel").classList.contains("side-panel--closed");
+
+function setOpen(isOpen) {
+  byId("side-panel").classList.toggle("side-panel--closed", !isOpen);
+  byId("toggle-panel").setAttribute("aria-expanded", isOpen);
+  byId("toggle-panel").title = isOpen ? "Hide the side panel" : "Show the side panel";
+}
+
+const openSidePanel = () => setOpen(true);
+const closeSidePanel = () => setOpen(false);
+
+// A phone starts with the panel closed, and a wider screen as the visitor left it. Turning a phone or
+// tablet can change one into the other.
+function setUpSidePanel() {
+  const start = () => setOpen(Boolean(view.selected) || !(narrowScreen.matches || view.hidesPanel));
+  narrowScreen.addEventListener("change", start);
+  start();
+}
 
 // The buttons under the chart that stay on or off.
 
@@ -8598,10 +8692,13 @@ function showFromStart() {
   if (view.selected) centreOn(view.selected);
 }
 
-// Opens a course's details. The chart stays as it is, even if the course isn't on it.
+// Opens a course's details. The chart stays as it is, even if the course isn't on it, unless the panel
+// was hidden and would open over the course.
 function selectCourse(code, { centres = false } = {}) {
   view.selected = code;
+  const edge = stageEdge();
   openSidePanel();
+  if (stageEdge() < edge) bringClearOfEdge(code);
   showSelection();
   renderSidePanel();
   if (centres) centreOn(code);
@@ -8722,6 +8819,14 @@ function togglePlanned() {
   renderSwitches();
   if (view.showsPlanned) clearSelection();
   else showSelection();
+}
+
+// Hides the side panel to give the chart its room, or brings it back. The chart stays where it is.
+function togglePanel() {
+  view.hidesPanel = isSidePanelOpen();
+  rememberView();
+  if (view.hidesPanel) closeSidePanel();
+  else openSidePanel();
 }
 
 const keepMovedBoxes = () => saveMoves(chart.name, measureMoves(chart.boxes));
@@ -9242,7 +9347,6 @@ function setUpPlanTransfer(onOpen) {
 // Starts the page: connects every button to its action, then draws the chart.
 
 const ZOOM_STEP = 1.3;
-const NARROW_SCREEN = "(max-width: 820px)"; // as in side-panel.css
 
 const onClick = (id, action) => byId(id).addEventListener("click", () => action());
 
@@ -9282,6 +9386,7 @@ function connectControls() {
   onClick("show-planned", togglePlanned);
   onClick("reset-boxes", resetBoxes);
   onClick("copy-mermaid", copyMermaidCode);
+  onClick("toggle-panel", togglePanel);
   onClick("dark-mode", switchLook);
   onClick("show-key", () => {
     clearSelection();
@@ -9317,7 +9422,7 @@ async function start() {
   renderMajors();
   renderSwitches();
   renderSidePanel();
-  if (matchMedia(NARROW_SCREEN).matches) closeSidePanel();
+  setUpSidePanel();
   if (!window.mermaid) {
     showMessage("The Mermaid library did not load. Check your connection and reload.");
     return;
