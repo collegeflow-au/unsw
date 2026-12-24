@@ -63,6 +63,13 @@ export function saveMark(code, mark) {
   writeSaved(STORAGE_NAME, saved);
 }
 
+// Puts other marks in the place of all of these.
+export function replaceMarks(replacement) {
+  for (const code of Object.keys(marks)) delete marks[code];
+  Object.assign(marks, replacement);
+  writeSaved(STORAGE_NAME, marks);
+}
+
 // The view is { degree, majors, showsConnected, ... }: see view.js, which checks what comes back.
 export const savedView = () => readSaved(VIEW_STORAGE_NAME) ?? {};
 export const saveView = (chosen) => writeSaved(VIEW_STORAGE_NAME, chosen);

@@ -110,7 +110,7 @@ To prove a change moved nothing on the chart, run `npm run drawing:record` befor
 
 ## What is saved
 
-Everything is kept in each visitor's own browser (`localStorage`), so it doesn't follow them to another device. Only `src/ui/saved-marks.js` reads and writes it.
+Everything is kept in each visitor's own browser (`localStorage`), so it doesn't follow them to another device unless they take it there with "Copy my plan", which puts everything but the moved boxes in a link. The plan is in the part of the address after the `#`, which browsers don't send to any server. Only `src/ui/saved-marks.js` reads and writes it.
 
 | Name           | What it holds                                                                                                           |
 | -------------- | ----------------------------------------------------------------------------------------------------------------------- |

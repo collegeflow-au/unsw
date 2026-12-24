@@ -54,6 +54,8 @@ test("a phone has one row of buttons, which scrolls sideways", async ({ page }) 
     "All connected courses",
     "Honours year",
     "Planned courses",
+    "Copy my plan",
+    "i",
     "Reset boxes",
     "Dark mode",
   ];

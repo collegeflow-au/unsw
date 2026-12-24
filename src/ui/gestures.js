@@ -69,7 +69,7 @@ export function setUpGestures({ onPick, onDrop }) {
 
   stage.addEventListener("wheel", zoomWithWheel, { passive: false });
   stage.addEventListener("pointerdown", (event) => {
-    if (event.target.closest("button, #chart-controls")) return;
+    if (event.target.closest("button, #chart-controls, #plan-info")) return;
     pointers.set(event.pointerId, { x: event.clientX, y: event.clientY });
     if (pointers.size === 1) {
       travelled = 0;

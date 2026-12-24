@@ -28,7 +28,7 @@ export function writeProgress() {
 ${total ? writeBar(units, total) : ""}
 <details class="progress__about" ${writeFoldAttributes("progress")}>
 <summary class="progress__count">${units.completed} UOC completed, ${units.planned} UOC planned or being taken${total ? `, out of ${total}` : ""}<span class="progress__info" title="What this counts">i</span></summary>
-<p class="side-panel__note">Counts only courses you mark on this chart. myPlan holds your official progress. Your marks, degree, majors, settings and moved boxes are kept in this browser, and nowhere else.</p>
+<p class="side-panel__note">Counts only courses you mark on this chart. myPlan holds your official progress. Your marks, degree, majors, settings and moved boxes are kept in this browser, and nowhere else. To take them to another browser or device, use “Copy my plan” under the chart, which puts all but the moved boxes in a link.</p>
 </details>
 ${problem ? `<p class="side-panel__notice">${problem}</p>` : ""}
 </div>`;

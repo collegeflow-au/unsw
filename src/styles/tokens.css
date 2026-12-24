@@ -93,6 +93,8 @@
   --size-degree-box: 460px;
   --size-major-box: 190px;
   --size-header-art: 520px;
+  --size-dialog: 520px;
+  --size-info-bubble: 360px;
   --size-key-sample: 58px; /* the arrows in the key */
   --size-course-chip: 38px; /* the course buttons in the side panel */
 
@@ -132,6 +134,7 @@
 
   /* ---------- Shadows and fading ---------- */
   --shadow-floating: 0 8px 28px #0005;
+  --colour-backdrop: #0008; /* over the page while a box asks something */
   --opacity-faded: 0.2;
   --opacity-header-art: 0.75;
 }

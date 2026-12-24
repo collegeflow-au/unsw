@@ -7,6 +7,7 @@ import {
   findCourse,
   keepMovedBoxes,
   markSelected,
+  openPlan,
   redraw,
   resetBoxes,
   selectCourse,
@@ -28,6 +29,7 @@ import { setUpLook, switchLook } from "./look.js";
 import { renderMajors, setUpMajorRow } from "./major-row.js";
 import { isOpenOption } from "./minor-box.js";
 import { catalogue } from "./page-data.js";
+import { setUpPlanTransfer } from "./plan-transfer.js";
 import { loadLook, loadMarks } from "./saved-marks.js";
 import { closeSidePanel, openSidePanel, renderSidePanel } from "./side-panel.js";
 import { renderSwitches } from "./switches.js";
@@ -117,6 +119,7 @@ async function start() {
   await loadFonts();
   setUpMermaid();
   redraw();
+  setUpPlanTransfer(openPlan);
 }
 
 start();

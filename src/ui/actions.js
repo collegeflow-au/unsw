@@ -9,9 +9,10 @@ import { askMermaid, chart, clearChart, placeDrawing } from "./chart.js";
 import { byId } from "./dom.js";
 import { renderDegree } from "./degree-picker.js";
 import { paintMarks, showSelection } from "./highlight.js";
+import { chooseLook } from "./look.js";
 import { renderMajors } from "./major-row.js";
 import { catalogue, degreeData } from "./page-data.js";
-import { markOn, saveMark, saveMoves, savedMoves } from "./saved-marks.js";
+import { markOn, replaceMarks, saveMark, saveMoves, savedMoves } from "./saved-marks.js";
 import { openSidePanel, renderSidePanel } from "./side-panel.js";
 import { renderSwitches } from "./switches.js";
 import {
@@ -169,6 +170,14 @@ export function chooseDegree(degree) {
     showChoice({ degree, majors: startingMajors(degreeData.degrees[degree]) });
     byId("major-row").scrollLeft = 0;
   }
+  renderDegree();
+}
+
+// Puts a plan from a link in the place of this one: see plan-transfer.js.
+export function openPlan({ degree, majors, settings, look, marks }) {
+  replaceMarks(marks);
+  if (look) chooseLook(look);
+  showChoice({ ...settings, degree, majors });
   renderDegree();
 }
 

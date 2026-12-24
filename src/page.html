@@ -76,6 +76,18 @@
           <p id="planned-notice" class="planned-notice" role="status" hidden>
             None of the courses here have a mark yet. Click one to mark it as planned.
           </p>
+          <div id="plan-info" class="info-bubble" hidden>
+            <p>
+              Makes a link that holds your degree, majors, minors, marked courses and display
+              settings. Open it on another device, or paste it into another browser’s address bar,
+              and your plan appears there.
+            </p>
+            <p>
+              Boxes you moved aren’t included. Later changes aren’t either, so copy a new link after
+              them.
+            </p>
+            <p>Anyone with the link can see your plan.</p>
+          </div>
           <div id="chart-controls" class="chart-controls">
             <!-- First, so that it leads the row on a phone. Wider screens don't have it. -->
             <button id="show-key" class="chart-controls__button chart-controls__button--phone-only">
@@ -114,6 +126,18 @@
             >
               All alternative arrows
             </button>
+            <span class="button-with-info">
+              <button id="copy-plan" class="chart-controls__button">Copy my plan</button>
+              <button
+                id="show-plan-info"
+                class="button-with-info__info"
+                aria-label="How “Copy my plan” works"
+                aria-expanded="false"
+                aria-controls="plan-info"
+              >
+                <span class="button-with-info__sign" aria-hidden="true">i</span>
+              </button>
+            </span>
             <button id="reset-boxes" class="chart-controls__button">Reset boxes</button>
             <button
               id="copy-mermaid"
@@ -129,6 +153,16 @@
       </div>
       <aside id="side-panel" class="side-panel" tabindex="0" aria-label="Details"></aside>
     </main>
+
+    <dialog id="plan-dialog" class="plan-dialog" aria-labelledby="plan-dialog-title">
+      <h2 id="plan-dialog-title" class="plan-dialog__title"></h2>
+      <input id="plan-link" class="plan-dialog__link" readonly aria-label="Link to your plan" />
+      <div id="plan-dialog-text" class="plan-dialog__text"></div>
+      <div class="plan-dialog__buttons">
+        <button id="plan-dialog-close"></button>
+        <button id="plan-dialog-answer" class="plan-dialog__answer"></button>
+      </div>
+    </dialog>
 
     <!-- build: data -->
     <script src="https://cdn.jsdelivr.net/npm/mermaid@11.4.1/dist/mermaid.min.js"></script>

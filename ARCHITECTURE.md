@@ -37,6 +37,7 @@ src/courses, conditions.txt ...  ->  build.mjs  ->  public/index.html
 | `degree-search.js`         | Finds degrees by name, number or major, and the majors and minors that can be added   |
 | `major-choice.js`          | How many majors and minors a degree allows, their honours years, and what is missing  |
 | `major-fit.js`             | Whether the chosen majors fit the degree together, and which courses clash            |
+| `plan-link.js`             | Writes a plan as the end of a web address, and reads it back                          |
 | `faculties.js`             | Which faculty a degree and a course belong to                                         |
 | `requirements.js`          | What the chosen degree and majors list, with the tags and notes that go with it       |
 | `combination-rules.js`     | UNSW's rules for combining majors and degrees, applied to those lists                 |
@@ -95,6 +96,9 @@ A condition is a small tree. `(ECON1101|COMM1100)&"Program 3478"` becomes
 | `course-chip.js`    | A course's code, name and mark, as a chip or as a row of a list                         |
 | `look.js`           | The light and dark looks                                                                |
 | `icons.js`          | The myPlan-style icons                                                                  |
+| `plan-transfer.js`  | "Copy my plan", and opening the link it makes                                           |
+| `plan-dialog.js`    | The box over the page about a plan's link                                               |
+| `info-bubble.js`    | The bubble that the "i" beside "Copy my plan" opens                                     |
 | `header-art.js`     | The thin shapes in the header                                                           |
 | `dom.js`            | Small helpers                                                                           |
 
@@ -184,12 +188,14 @@ words. When UNSW changes the words, the reading no longer applies and the item i
 | `tests/moved-boxes.test.js`    | Remembering how far each box was moved                                  |
 | `tests/contents.test.js`       | Which courses, boxes and arrows a view shows                            |
 | `tests/arrows-between.test.js` | Which arrows link the marked courses                                    |
+| `tests/plan-link.test.js`      | Writing and reading a plan's link, broken and made-up ones too          |
 | `tests/drawing.test.js`        | The layout and arrow rules, on small charts                             |
 | `tests/handbook-*.test.js`     | The scripts that read the Handbook, and the files they write            |
 | `e2e/chart.spec.js`            | The real page against the design decisions, for a range of degrees      |
 | `e2e/planned.spec.js`          | Fading all but the marked courses, and the arrows between them          |
 | `e2e/minors.spec.js`           | Choosing a minor, and courses from its boxes                            |
 | `e2e/saving.spec.js`           | What a visitor finds again after a reload                               |
+| `e2e/plan-link.spec.js`        | Taking a plan to another device, and the "i" beside the button          |
 | `e2e/phones.spec.js`           | The buttons on a phone, and faults of iPhones or older browsers only    |
 | `e2e/accessibility.spec.js`    | Automatic accessibility checks                                          |
 | `e2e/drawing.spec.js`          | That a change moved nothing (`drawing:record`, then `drawing:compare`)  |

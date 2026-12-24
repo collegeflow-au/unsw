@@ -19,7 +19,8 @@ Read this with README.md before changing anything. It covers what was decided an
 - Arrows are smooth curves that don't run behind boxes. A big group travels as one trunk and splits near its targets. A later batch continues from the first split.
 - Dotted arrows show only when you point at or click a course, and are plain direct curves. "All alternative arrows" shows every one, and "Planned courses" shows those between marked courses.
 - "Planned courses" fades every course except the marked ones (planned, taking now and completed), and shows all the arrows between them, dotted ones included. A list box stays bright when it links two marked courses. Nothing moves. Clicking a course shows that course's own arrows until it is closed.
-- On a phone the buttons under the chart are one row that scrolls sideways, without a visible scrollbar: "Key" first, then "All connected courses", "Honours year", "Planned courses", "Reset boxes" and "Dark mode". Zooming is by pinching. The zoom buttons, "All alternative arrows" and "Copy Mermaid code" are only on wider screens.
+- On a phone the buttons under the chart are one row that scrolls sideways, without a visible scrollbar: "Key" first, then "All connected courses", "Honours year", "Planned courses", "Copy my plan" with its "i", "Reset boxes" and "Dark mode". Zooming is by pinching. The zoom buttons, "All alternative arrows" and "Copy Mermaid code" are only on wider screens.
+- "Copy my plan" copies a link with the degree, majors, minors, marks and display settings in it. Opening the link brings the plan in, and asks first if that browser already has a different one. Boxes that were moved are left out, to keep the link short. The "i" on the right of the button opens a bubble that says how it works, and that anyone with the link can see the plan.
 - Degrees are chosen in a search box, by name or by number. The chosen one shows in the box with its number and a ×. Clicking the × keeps the chart until another degree is chosen.
 - Majors are chosen the same way: each half of the degree has its own search box, and the chosen ones line up beside "Economics majors:" with a × each. This × takes the major off at once. There are no counts such as "0 of 2".
 - An honours year has its own search box after the majors. A major brings the honours year of the same name, and takes it away again, unless another was chosen.
@@ -39,7 +40,8 @@ Read this with README.md before changing anything. It covers what was decided an
 ## Known limits
 
 - Dragged boxes are remembered separately for each combination of degree, majors and buttons, so a box moved on one chart isn't moved on another.
-- What is saved stays in one browser on one device.
+- What is saved stays in one browser on one device, until it is taken to another with "Copy my plan". The two don't stay in step after that.
+- A plan's link starts with a version number. Links live on in people's messages, so when what a link holds has to change, give the new form a new number and go on reading the old one. Courses that a later Handbook no longer has are left out when a link is opened, and named.
 - "Planned courses" only shows marked courses that are on the chart. One marked from the search, and not in the degree or majors, isn't added.
 - Courses that exclude each other aren't drawn. They only count when working out how a minor fits.
 - "All connected courses" shows every course that leads into a listed one, but "Counts towards entry to" in a course's details only knows the 2,613 courses on the page.
@@ -85,5 +87,5 @@ These come from `src/faculties/`. Everything else the scripts couldn't read was 
 ## Ideas not done
 
 - A domain of its own.
-- Save to a file, or a link to share a chart.
+- Save a plan to a file.
 - Sync marks between devices, which needs accounts and a database.

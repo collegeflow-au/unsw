@@ -13,10 +13,13 @@ function applyLook() {
   byId("dark-mode").setAttribute("aria-pressed", look === "dark");
 }
 
-export function switchLook() {
-  saveLook(currentLook() === "dark" ? "light" : "dark");
+// "light" or "dark".
+export function chooseLook(look) {
+  saveLook(look);
   applyLook();
 }
+
+export const switchLook = () => chooseLook(currentLook() === "dark" ? "light" : "dark");
 
 export function setUpLook() {
   deviceLook.addEventListener("change", applyLook);

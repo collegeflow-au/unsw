@@ -32,9 +32,21 @@ export function changeChoice(changes) {
 
 export const titleOf = (major) => degreeData.majors[major].title;
 
-export function rememberView() {
-  const settings = Object.fromEntries(SETTINGS.map((name) => [name, view[name]]));
-  saveView({ degree: view.degree, majors: view.majors, ...settings });
+export const currentSettings = () => Object.fromEntries(SETTINGS.map((name) => [name, view[name]]));
+
+export const rememberView = () =>
+  saveView({ degree: view.degree, majors: view.majors, ...currentSettings() });
+
+// The degree and majors of a saved view or of a link, without any that the data doesn't have or that
+// can't be chosen together.
+export function keepKnownChoice({ degree: code, majors }) {
+  const degree = degreeData.degrees[code];
+  if (!degree) return { degree: null, majors: [] };
+  const wanted = Array.isArray(majors) ? majors : [];
+  return {
+    degree: code,
+    majors: addHonoursYear(degree, keepAllowedMajors(degree, wanted), titleOf),
+  };
 }
 
 // Goes back to the degree, majors and settings of the last visit, leaving out anything that the
@@ -42,11 +54,7 @@ export function rememberView() {
 export function restoreView() {
   const saved = savedView();
   for (const name of SETTINGS) if (typeof saved[name] === "boolean") view[name] = saved[name];
-  const degree = degreeData.degrees[saved.degree];
-  if (!degree) return;
-  const wanted = Array.isArray(saved.majors) ? saved.majors : [];
-  const majors = addHonoursYear(degree, keepAllowedMajors(degree, wanted), titleOf);
-  changeChoice({ degree: saved.degree, majors });
+  changeChoice(keepKnownChoice(saved));
 }
 
 const isHonours = (code) =>
