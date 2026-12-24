@@ -44,7 +44,7 @@ test("the degree, majors and settings are still there after a reload", async ({ 
   await addMajor(page, "ECONV1");
   await addMajor(page, "ECONT1");
   await press(page, "#show-honours");
-  await press(page, "#show-alternatives");
+  await press(page, "#show-planned");
   const count = await page.locator("#chart g.node").count();
 
   await reload(page);
@@ -54,12 +54,28 @@ test("the degree, majors and settings are still there after a reload", async ({ 
   expect((await chosenMajors(page)).sort()).toEqual(["ECONT1", "ECONV1", "PHYSC1", "PHYSGH"]);
   expect(await isOn(page, "#show-connected")).toBe("false");
   expect(await isOn(page, "#show-honours")).toBe("true");
-  expect(await isOn(page, "#show-alternatives")).toBe("true");
+  expect(await isOn(page, "#show-planned")).toBe("true");
   await expect(page.locator("#chart g.node")).toHaveCount(count);
 
   await press(page, "#show-connected");
   await reload(page);
   expect(await isOn(page, "#show-connected")).toBe("true");
+});
+
+test('a visitor who left "All alternative arrows" on gets the usual chart back', async ({
+  page,
+}) => {
+  await page.addInitScript(() =>
+    localStorage.setItem(
+      "prereq-view",
+      JSON.stringify({ degree: "3543", majors: ["FINSA1"], showsAllAlternatives: true }),
+    ),
+  );
+  await page.goto("/");
+  await drawn(page);
+  const dotted = page.locator("#chart .chart-arrow--alternative");
+  expect(await dotted.count()).toBeGreaterThan(0);
+  await expect(dotted.filter({ visible: true })).toHaveCount(0);
 });
 
 test("moved boxes stay where they were put, on that chart only, until they are reset", async ({

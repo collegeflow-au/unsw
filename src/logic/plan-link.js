@@ -10,11 +10,11 @@
 // differently, needs a new number here and a way to go on reading the old one.
 const LINK_VERSION = "1";
 
-// The names in a link, kept apart from the names in the code so that those can change.
+// The names in a link, kept apart from the names in the code so that those can change. The first links
+// could also say "alternatives", for a button that is gone. Don't use that word for anything else.
 const LINK_SETTINGS = {
   showsConnected: "connected",
   showsHonours: "honours",
-  showsAllAlternatives: "alternatives",
   showsPlanned: "planned",
 };
 const LINK_MARKS = { done: "done", now: "now", plan: "next" };

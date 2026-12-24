@@ -7,9 +7,9 @@ import { describeFit, sortByFit } from "./minor-fits.js";
 import { byId, escapeHtml } from "./dom.js";
 import { degreeData } from "./page-data.js";
 import { setUpSearchBox } from "./search-box.js";
+import { scrollWithWheel } from "./row-scroll.js";
 import { chosenDegree, view } from "./view.js";
 
-const LINE_HEIGHT = 32; // for mice that report scrolling in lines
 const SCREEN_EDGE = 8; // how close to the side of the screen a list may come
 
 const addable = (program, kind, query = "") =>
@@ -105,17 +105,6 @@ function removeMajor(code) {
   byId("major-row").querySelector(`[data-program="${program}"][data-kind="${kind}"]`)?.focus();
 }
 
-// The row has no scrollbar, so an ordinary mouse wheel moves it sideways.
-function scrollWithWheel(event) {
-  const row = byId("major-row");
-  const fits = row.scrollWidth <= row.clientWidth;
-  const isSideways = Math.abs(event.deltaX) > Math.abs(event.deltaY);
-  const isOnList = event.target.closest(".search__results");
-  if (event.ctrlKey || fits || isSideways || isOnList) return;
-  event.preventDefault();
-  row.scrollLeft += event.deltaMode ? event.deltaY * LINE_HEIGHT : event.deltaY;
-}
-
 // `toggle` adds a major, or takes off one that is chosen.
 export function setUpMajorRow(toggle) {
   onToggle = toggle;
@@ -123,7 +112,10 @@ export function setUpMajorRow(toggle) {
   row.addEventListener("click", ({ target }) => {
     if (target.dataset.major) removeMajor(target.dataset.major);
   });
-  row.addEventListener("wheel", scrollWithWheel, { passive: false });
+  const scrollRow = (event) => {
+    if (!event.target.closest(".search__results")) scrollWithWheel(event);
+  };
+  row.addEventListener("wheel", scrollRow, { passive: false });
   row.addEventListener("scroll", placeResults);
   addEventListener("resize", placeResults);
 }

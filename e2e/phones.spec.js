@@ -69,11 +69,4 @@ test("a phone has one row of buttons, which scrolls sideways", async ({ page }) 
     0,
   );
   expect(await page.locator("#chart").getAttribute("style"), "the chart stays put").toBe(before);
-
-  // One that was left on can still be turned off.
-  await page.setViewportSize({ width: 1200, height: 760 });
-  await page.locator("#show-alternatives").click();
-  await page.setViewportSize({ width: 390, height: 760 });
-  await page.locator("#show-alternatives").click();
-  await expect(buttons).toHaveText(SHOWN);
 });

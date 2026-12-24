@@ -302,8 +302,13 @@ test("alternatives are listed in a box, and their dotted arrows show only when a
   expect(await shown()).toBeGreaterThan(0);
   expect(await shown()).toBeLessThan(total);
 
-  await press(page, "#show-alternatives");
-  expect(await shown()).toBe(await page.locator("#chart .chart-arrow--alternative").count());
+  // A course's own chain shows every one.
+  await page.locator("#search-input").fill("FINS3616");
+  await page.locator("#search-input").press("Enter");
+  await press(page, "#show-chain");
+  const inChain = await page.locator("#chart .chart-arrow--alternative").count();
+  expect(inChain).toBeGreaterThan(0);
+  expect(await shown()).toBe(inChain);
 });
 
 test("marks show the myPlan colours and survive a reload, under the same storage name", async ({
@@ -334,7 +339,7 @@ test("the level headings stay over their levels when the chart is redrawn in pla
   page,
 }) => {
   await openChart(page);
-  for (const button of ["#show-alternatives", "#reset-boxes", "#show-connected"]) {
+  for (const button of ["#reset-boxes", "#show-connected"]) {
     await press(page, button);
     const headings = await page.locator("#level-headings > div").all();
     const levels = await page.locator("#chart .chart__level").all();
@@ -444,4 +449,39 @@ test("every course that can replace another has its tag, and joins the choice of
   await expect(panel).toContainText(
     "You already have to take MATH1241, which counts in place of ECON1203 too.",
   );
+});
+
+test("the buttons are one row, which a wheel scrolls when they don't fit", async ({ page }) => {
+  await page.setViewportSize({ width: 1100, height: 800 });
+  await openView(page, { degree: "3053", majors: [] });
+  const row = page.locator("#chart-controls");
+  const scrolled = () => row.evaluate((element) => element.scrollLeft);
+  const zoom = () => page.locator("#chart").getAttribute("style");
+  const tops = await row
+    .locator("button:visible")
+    .evaluateAll((all) => all.map((one) => one.getBoundingClientRect().y));
+  expect(new Set(tops).size, "rows of buttons").toBe(1);
+  await expect(row).toHaveClass("chart-controls chart-controls--more-right");
+
+  const before = await zoom();
+  await row.hover();
+  await page.mouse.wheel(0, 100);
+  await expect.poll(scrolled).toBeGreaterThan(0);
+  await expect(row).toHaveClass(/--more-left/);
+  await page.mouse.wheel(0, 2000);
+  await expect(row).toHaveClass("chart-controls chart-controls--more-left");
+  expect(await zoom(), "the chart stays put").toBe(before);
+
+  // The keyboard reaches every button, and brings it into sight.
+  await page.locator("#zoom-out").focus();
+  await expect.poll(scrolled).toBeLessThan(50);
+  await page.locator("#dark-mode").focus();
+  await expect(page.locator("#dark-mode")).toBeInViewport({ ratio: 1 });
+
+  // With room for all of them, the wheel zooms as it does on the rest of the chart.
+  await page.setViewportSize({ width: 1900, height: 800 });
+  await expect(row).toHaveClass("chart-controls");
+  await row.hover();
+  await page.mouse.wheel(0, 100);
+  await expect.poll(zoom).not.toBe(before);
 });

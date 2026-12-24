@@ -112,6 +112,7 @@
   --size-dialog: 520px;
   --size-info-bubble: 360px;
   --size-key-sample: 58px; /* the arrows in the key */
+  --size-row-fade: 40px; /* at an end of the row of buttons that has more */
   --size-course-chip: 38px; /* the course buttons in the side panel */
 
   /* ---------- Shapes ---------- */
@@ -524,11 +525,11 @@ summary::-webkit-details-marker {
 }
 
 /* What floats over the bottom of the chart. Only its buttons can be clicked: a drag that starts
-   between them still moves the chart. */
+   beside them still moves the chart. */
 .chart-foot {
   position: absolute;
   z-index: var(--layer-controls);
-  inset: auto 12px 12px;
+  inset: auto 0 var(--space-6);
   display: grid;
   gap: var(--space-12);
   justify-items: start;
@@ -540,13 +541,47 @@ summary::-webkit-details-marker {
   pointer-events: auto;
 }
 
+/* One row that scrolls sideways when it doesn't fit. */
 .chart-controls {
+  --fade-left: 0px;
+  --fade-right: 0px;
+
   display: flex;
-  flex-wrap: wrap;
   gap: var(--space-6);
+  max-width: 100%;
+  padding: var(--space-6) var(--space-12); /* room for the outline of a focused button */
+  overflow-x: auto;
+  overscroll-behavior-x: contain; /* a swipe past the end doesn't leave the page */
+  cursor: auto;
+  mask-image: linear-gradient(
+    to right,
+    transparent,
+    currentcolor var(--fade-left),
+    currentcolor calc(100% - var(--fade-right)),
+    transparent
+  );
+  pointer-events: auto;
+  scroll-padding: 0 var(--size-row-fade); /* a focused button stops clear of the fading */
+  scrollbar-width: none;
+  touch-action: pan-x;
+}
+
+/* Safari before version 18.2 */
+.chart-controls::-webkit-scrollbar {
+  display: none;
+}
+
+/* The row fades out at an end that has more: see src/ui/controls-row.js. */
+.chart-controls--more-left {
+  --fade-left: var(--size-row-fade);
+}
+
+.chart-controls--more-right {
+  --fade-right: var(--size-row-fade);
 }
 
 .chart-controls__button {
+  flex: none;
   min-width: var(--size-control);
   font-size: var(--font-size-15);
 }
@@ -560,6 +595,7 @@ summary::-webkit-details-marker {
   display: flex;
   gap: var(--space-10);
   align-items: center;
+  margin: 0 var(--space-12);
   padding-left: var(--space-12);
   background: var(--colour-yellow);
   color: var(--colour-black);
@@ -567,7 +603,7 @@ summary::-webkit-details-marker {
 
 /* Shown when "Planned courses" is on and there are none */
 .planned-notice {
-  margin: 0;
+  margin: 0 var(--space-12);
   padding: var(--space-10) var(--space-12);
   background: var(--colour-yellow);
   color: var(--colour-black);
@@ -593,39 +629,9 @@ summary::-webkit-details-marker {
   }
 }
 
-/* On a phone the buttons are one row that scrolls sideways. Fingers zoom, so it has only the buttons
-   that nothing else does. */
+/* Fingers zoom, so a phone has only the buttons that nothing else does. */
 @media (max-width: 820px) {
-  .chart-foot {
-    inset: auto 0 var(--space-6);
-  }
-
-  .chain-notice,
-  .planned-notice {
-    margin: 0 var(--space-12);
-  }
-
-  .chart-controls {
-    flex-wrap: nowrap;
-    max-width: 100%;
-    padding: var(--space-6) var(--space-12); /* room for the outline of a focused button */
-    overflow-x: auto;
-    pointer-events: auto;
-    scrollbar-width: none;
-    touch-action: pan-x;
-  }
-
-  /* Safari before version 18.2 */
-  .chart-controls::-webkit-scrollbar {
-    display: none;
-  }
-
-  .chart-controls__button {
-    flex: none;
-  }
-
-  /* One that is on stays until it is turned off, as when a wide screen was made narrow. */
-  .chart-controls__button--wide-only:not([aria-pressed="true"]) {
+  .chart-controls__button--wide-only {
     display: none;
   }
 }
@@ -1042,8 +1048,7 @@ summary::-webkit-details-marker {
     background: var(--colour-page);
   }
 
-  .side-panel--closed,
-  .side-panel__wide-only {
+  .side-panel--closed {
     display: none;
   }
 
@@ -1377,7 +1382,8 @@ summary::-webkit-details-marker {
 
 .info-bubble {
   position: relative; /* info-bubble.js sets how far from the left */
-  width: min(var(--size-info-bubble), 100%);
+  width: min(var(--size-info-bubble), 100% - 2 * var(--space-12));
+  margin: 0 var(--space-12);
   padding: var(--space-6) var(--space-16);
   border: var(--border-thin) solid var(--colour-text);
   background: var(--colour-page);
@@ -1389,14 +1395,6 @@ summary::-webkit-details-marker {
 
 .info-bubble p {
   margin: var(--space-10) 0;
-}
-
-/* On a phone the row of buttons reaches the sides of the screen, but the bubble keeps off them. */
-@media (max-width: 820px) {
-  .info-bubble {
-    width: min(var(--size-info-bubble), 100% - 2 * var(--space-12));
-    margin: 0 var(--space-12);
-  }
 }
 /* The box about a plan's link: see src/ui/plan-dialog.js. */
 
@@ -1556,13 +1554,6 @@ summary::-webkit-details-marker {
             </button>
             <button id="show-planned" class="chart-controls__button" aria-pressed="false">
               Planned courses
-            </button>
-            <button
-              id="show-alternatives"
-              class="chart-controls__button chart-controls__button--wide-only"
-              aria-pressed="false"
-            >
-              All alternative arrows
             </button>
             <span class="button-with-info">
               <button id="copy-plan" class="chart-controls__button">Copy my plan</button>
@@ -6987,12 +6978,11 @@ const view = {
   selected: null, // the course whose details are open
   chain: null, // the course whose chain is shown on its own, if any
   showsHonours: false,
-  showsAllAlternatives: false,
   showsPlanned: false, // fades every course without a mark
 };
 
 // What a visitor sets with a button, and finds again when they come back.
-const SETTINGS = ["showsConnected", "showsHonours", "showsAllAlternatives", "showsPlanned"];
+const SETTINGS = ["showsConnected", "showsHonours", "showsPlanned"];
 
 let requirements = NOTHING_CHOSEN;
 
@@ -7045,19 +7035,14 @@ function nameChart() {
   const showsHonours = view.showsHonours && (chain || requirements.honours.length);
   const parts = chain
     ? ["chain", chain]
-    : [
-        degree,
-        ...majors.filter((code) => !isHonours(code)),
-        view.showsConnected && "connected",
-        view.showsAllAlternatives && "alternatives",
-      ];
+    : [degree, ...majors.filter((code) => !isHonours(code)), view.showsConnected && "connected"];
   return [...parts, showsHonours && "honours"].filter(Boolean).join(" ");
 }
 
 const chosenDegree = () => degreeData.degrees[view.degree];
 
-// A chain always shows its alternatives: there are few enough of them to follow.
-const showsAlternatives = () => view.showsAllAlternatives || Boolean(view.chain);
+// Only a chain shows all its dotted arrows: there are few enough of them to follow.
+const showsAlternatives = () => Boolean(view.chain);
 
 // How well each minor fits what the visitor has chosen, worked out once for each choice of degree,
 // majors and marks, and put in a few words for the lists of minors.
@@ -7815,11 +7800,24 @@ function setUpLook() {
   applyLook();
 }
 
+// Lets an ordinary mouse wheel, which only turns up and down, scroll a row sideways. The rows have no
+// scrollbar to drag. Trackpads and tilting wheels already scroll them.
+const LINE_HEIGHT = 32; // for mice that report scrolling in lines
+
+// Listens for "wheel" on the row. A pinch on a trackpad arrives as Ctrl + wheel, and is left alone.
+function scrollWithWheel(event) {
+  const row = event.currentTarget;
+  const fits = row.scrollWidth <= row.clientWidth;
+  const isSideways = Math.abs(event.deltaX) > Math.abs(event.deltaY);
+  if (event.ctrlKey || fits || isSideways) return;
+  event.preventDefault();
+  row.scrollLeft += event.deltaMode ? event.deltaY * LINE_HEIGHT : event.deltaY;
+}
+
 // The row under the title, where majors are chosen. Each half of the degree has the majors chosen in
 // it, each with a small x, then a search box for as long as another one can be added. Its minors come
 // next, in the same way.
 
-const LINE_HEIGHT = 32; // for mice that report scrolling in lines
 const SCREEN_EDGE = 8; // how close to the side of the screen a list may come
 
 const addable = (program, kind, query = "") =>
@@ -7915,17 +7913,6 @@ function removeMajor(code) {
   byId("major-row").querySelector(`[data-program="${program}"][data-kind="${kind}"]`)?.focus();
 }
 
-// The row has no scrollbar, so an ordinary mouse wheel moves it sideways.
-function scrollWithWheel(event) {
-  const row = byId("major-row");
-  const fits = row.scrollWidth <= row.clientWidth;
-  const isSideways = Math.abs(event.deltaX) > Math.abs(event.deltaY);
-  const isOnList = event.target.closest(".search__results");
-  if (event.ctrlKey || fits || isSideways || isOnList) return;
-  event.preventDefault();
-  row.scrollLeft += event.deltaMode ? event.deltaY * LINE_HEIGHT : event.deltaY;
-}
-
 // `toggle` adds a major, or takes off one that is chosen.
 function setUpMajorRow(toggle) {
   onToggle = toggle;
@@ -7933,7 +7920,10 @@ function setUpMajorRow(toggle) {
   row.addEventListener("click", ({ target }) => {
     if (target.dataset.major) removeMajor(target.dataset.major);
   });
-  row.addEventListener("wheel", scrollWithWheel, { passive: false });
+  const scrollRow = (event) => {
+    if (!event.target.closest(".search__results")) scrollWithWheel(event);
+  };
+  row.addEventListener("wheel", scrollRow, { passive: false });
   row.addEventListener("scroll", placeResults);
   addEventListener("resize", placeResults);
 }
@@ -8506,7 +8496,7 @@ function writeGuide() {
 <h2 class="side-panel__title">How to read it</h2>
 <p>Arrows run from a course to every course that needs it. Click a box for its prerequisites and to mark where you’re up to.</p>
 ${writeKey()}
-<p class="side-panel__note">Drag the background to move around, scroll or pinch to zoom, and drag a box to move it. Point at a course to see its arrows, including the ones for alternatives<span class="side-panel__wide-only">, or turn on “All alternative arrows” to see every one</span>. “Planned courses” fades everything except the courses you have marked, and shows the arrows between them.</p>
+<p class="side-panel__note">Drag the background to move around, scroll or pinch to zoom, and drag a box to move it. Point at a course to see its arrows, including the ones for alternatives. “Planned courses” fades everything except the courses you have marked, and shows the arrows between them.</p>
 ${chosenDegree() ? "" : writeProgressAlone()}
 ${writeCoverage()}`;
 }
@@ -8542,7 +8532,6 @@ function renderSwitches() {
   // Only some degrees have an honours year. A chain can lead to honours courses in any subject.
   byId("show-honours").hidden = !view.chain && !currentRequirements().honours.length;
   byId("show-planned").setAttribute("aria-pressed", view.showsPlanned);
-  byId("show-alternatives").setAttribute("aria-pressed", view.showsAllAlternatives);
 }
 
 // Everything a visitor can do that changes the view. Each action updates `view` or the saved marks,
@@ -8718,7 +8707,7 @@ function toggleMajor(code) {
   showChoice({ majors: keepAllowedMajors(degree, addHonoursYear(degree, kept, titleOf)) });
 }
 
-// `name` is "showsConnected", "showsHonours" or "showsAllAlternatives".
+// `name` is "showsConnected" or "showsHonours".
 function toggleSwitch(name) {
   view[name] = !view[name];
   rememberView();
@@ -8761,6 +8750,36 @@ async function copyMermaidCode() {
     button.textContent = "Copy was blocked";
   }
   setTimeout(() => (button.textContent = "Copy Mermaid code"), 1800);
+}
+
+// The row of buttons under the chart, which scrolls sideways when it doesn't fit.
+
+const SLACK = 1; // a zoomed page can stop a fraction of a pixel short of the end
+
+// The row has no scrollbar, so it fades out at an end that has more.
+function showWhereMoreIs() {
+  const row = byId("chart-controls");
+  const hiddenRight = row.scrollWidth - row.clientWidth - row.scrollLeft;
+  row.classList.toggle("chart-controls--more-left", row.scrollLeft > SLACK);
+  row.classList.toggle("chart-controls--more-right", hiddenRight > SLACK);
+}
+
+// The row is part of the chart's area, where a wheel zooms. It still does when every button fits, and
+// so does a pinch on a trackpad, which arrives as Ctrl + wheel.
+function scrollOrZoom(event) {
+  const row = event.currentTarget;
+  if (event.ctrlKey || row.scrollWidth <= row.clientWidth) return;
+  event.stopPropagation();
+  scrollWithWheel(event);
+}
+
+function setUpControlsRow() {
+  const row = byId("chart-controls");
+  row.addEventListener("wheel", scrollOrZoom, { passive: false });
+  row.addEventListener("scroll", showWhereMoreIs);
+  // The buttons are watched too, because "Honours year" comes and goes.
+  const watcher = new ResizeObserver(showWhereMoreIs);
+  for (const element of [row, ...row.children]) watcher.observe(element);
 }
 
 // "Find a course": finds any course in the data, on the chart or not.
@@ -8926,11 +8945,11 @@ function drawHeaderArt() {
 // differently, needs a new number here and a way to go on reading the old one.
 const LINK_VERSION = "1";
 
-// The names in a link, kept apart from the names in the code so that those can change.
+// The names in a link, kept apart from the names in the code so that those can change. The first links
+// could also say "alternatives", for a button that is gone. Don't use that word for anything else.
 const LINK_SETTINGS = {
   showsConnected: "connected",
   showsHonours: "honours",
-  showsAllAlternatives: "alternatives",
   showsPlanned: "planned",
 };
 const LINK_MARKS = { done: "done", now: "now", plan: "next" };
@@ -9017,8 +9036,8 @@ function readPlan(ending) {
 
 // The bubble that the "i" beside "Copy my plan" opens, which says how the link works.
 
-// The bubble is above the row of buttons, not in it: on a phone the row scrolls sideways, and would
-// cut it off. So its place over the "i" is worked out here.
+// The bubble is above the row of buttons, not in it: the row scrolls sideways, and would cut it
+// off. So its place over the "i" is worked out here.
 function placeBubble() {
   const bubble = byId("plan-info");
   if (bubble.hidden) return;
@@ -9261,7 +9280,6 @@ function connectControls() {
   onClick("show-connected", () => toggleSwitch("showsConnected"));
   onClick("show-honours", () => toggleSwitch("showsHonours"));
   onClick("show-planned", togglePlanned);
-  onClick("show-alternatives", () => toggleSwitch("showsAllAlternatives"));
   onClick("reset-boxes", resetBoxes);
   onClick("copy-mermaid", copyMermaidCode);
   onClick("dark-mode", switchLook);
@@ -9272,6 +9290,7 @@ function connectControls() {
   byId("side-panel").addEventListener("click", pressInSidePanel);
   // "toggle" doesn't bubble, so it is caught on its way down.
   byId("side-panel").addEventListener("toggle", rememberFold, true);
+  setUpControlsRow();
   setUpGestures({ onPick: pickOnChart, onDrop: keepMovedBoxes });
 }
 

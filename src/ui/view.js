@@ -11,12 +11,11 @@ export const view = {
   selected: null, // the course whose details are open
   chain: null, // the course whose chain is shown on its own, if any
   showsHonours: false,
-  showsAllAlternatives: false,
   showsPlanned: false, // fades every course without a mark
 };
 
 // What a visitor sets with a button, and finds again when they come back.
-const SETTINGS = ["showsConnected", "showsHonours", "showsAllAlternatives", "showsPlanned"];
+const SETTINGS = ["showsConnected", "showsHonours", "showsPlanned"];
 
 let requirements = NOTHING_CHOSEN;
 
@@ -69,16 +68,11 @@ export function nameChart() {
   const showsHonours = view.showsHonours && (chain || requirements.honours.length);
   const parts = chain
     ? ["chain", chain]
-    : [
-        degree,
-        ...majors.filter((code) => !isHonours(code)),
-        view.showsConnected && "connected",
-        view.showsAllAlternatives && "alternatives",
-      ];
+    : [degree, ...majors.filter((code) => !isHonours(code)), view.showsConnected && "connected"];
   return [...parts, showsHonours && "honours"].filter(Boolean).join(" ");
 }
 
 export const chosenDegree = () => degreeData.degrees[view.degree];
 
-// A chain always shows its alternatives: there are few enough of them to follow.
-export const showsAlternatives = () => view.showsAllAlternatives || Boolean(view.chain);
+// Only a chain shows all its dotted arrows: there are few enough of them to follow.
+export const showsAlternatives = () => Boolean(view.chain);

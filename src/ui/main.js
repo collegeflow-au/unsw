@@ -19,6 +19,7 @@ import {
 } from "./actions.js";
 import { fitWholeChart, zoomBy } from "./camera.js";
 import { setUpMermaid } from "./chart.js";
+import { setUpControlsRow } from "./controls-row.js";
 import { setUpCourseSearch } from "./course-search.js";
 import { renderDegree, setUpDegreePicker } from "./degree-picker.js";
 import { byId } from "./dom.js";
@@ -74,7 +75,6 @@ function connectControls() {
   onClick("show-connected", () => toggleSwitch("showsConnected"));
   onClick("show-honours", () => toggleSwitch("showsHonours"));
   onClick("show-planned", togglePlanned);
-  onClick("show-alternatives", () => toggleSwitch("showsAllAlternatives"));
   onClick("reset-boxes", resetBoxes);
   onClick("copy-mermaid", copyMermaidCode);
   onClick("dark-mode", switchLook);
@@ -85,6 +85,7 @@ function connectControls() {
   byId("side-panel").addEventListener("click", pressInSidePanel);
   // "toggle" doesn't bubble, so it is caught on its way down.
   byId("side-panel").addEventListener("toggle", rememberFold, true);
+  setUpControlsRow();
   setUpGestures({ onPick: pickOnChart, onDrop: keepMovedBoxes });
 }
 

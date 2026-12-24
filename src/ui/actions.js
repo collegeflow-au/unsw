@@ -195,7 +195,7 @@ export function toggleMajor(code) {
   showChoice({ majors: keepAllowedMajors(degree, addHonoursYear(degree, kept, titleOf)) });
 }
 
-// `name` is "showsConnected", "showsHonours" or "showsAllAlternatives".
+// `name` is "showsConnected" or "showsHonours".
 export function toggleSwitch(name) {
   view[name] = !view[name];
   rememberView();

@@ -88,6 +88,8 @@ A condition is a small tree. `(ECON1101|COMM1100)&"Program 3478"` becomes
 | `minor-fits.js`     | How each minor fits what is chosen, worked out once, and in a few words                 |
 | `minor-box.js`      | What a minor's box says, and which of its options a click can choose                    |
 | `switches.js`       | Shows which buttons under the chart are on, and when "Honours year" is offered          |
+| `controls-row.js`   | The row of buttons under the chart: scrolling it, and showing when there is more        |
+| `row-scroll.js`     | Lets a mouse wheel scroll a row sideways                                                |
 | `degree-details.js` | The degree in the side panel: combination rules, and what each part asks for            |
 | `progress.js`       | The progress bar and its count                                                          |
 | `fold.js`           | Remembers which folding parts of the side panel are open                                |

@@ -1,8 +1,8 @@
 // The bubble that the "i" beside "Copy my plan" opens, which says how the link works.
 import { byId } from "./dom.js";
 
-// The bubble is above the row of buttons, not in it: on a phone the row scrolls sideways, and would
-// cut it off. So its place over the "i" is worked out here.
+// The bubble is above the row of buttons, not in it: the row scrolls sideways, and would cut it
+// off. So its place over the "i" is worked out here.
 function placeBubble() {
   const bubble = byId("plan-info");
   if (bubble.hidden) return;

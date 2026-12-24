@@ -6,7 +6,6 @@ import { readPlan, writePlan } from "../src/logic/plan-link.js";
 const OFF = {
   showsConnected: false,
   showsHonours: false,
-  showsAllAlternatives: false,
   showsPlanned: false,
 };
 const PLAN = {
@@ -32,6 +31,11 @@ test("a link gives back the plan it was made from", () => {
   assert.deepEqual(readPlan(LINK), { plan: PLAN });
   const bare = { degree: null, majors: [], settings: OFF, look: null, marks: {} };
   assert.deepEqual(readPlan(writePlan(bare)), { plan: bare });
+});
+
+test('links from when there was an "All alternative arrows" button still open', () => {
+  const older = LINK.replace("show=honours", "show=honours.alternatives");
+  assert.deepEqual(readPlan(older), { plan: PLAN });
 });
 
 test("a link that lost its end is noticed, wherever it was cut", () => {

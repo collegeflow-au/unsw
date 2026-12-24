@@ -82,8 +82,7 @@
     background: var(--colour-page);
   }
 
-  .side-panel--closed,
-  .side-panel__wide-only {
+  .side-panel--closed {
     display: none;
   }
 

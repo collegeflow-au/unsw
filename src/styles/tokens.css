@@ -96,6 +96,7 @@
   --size-dialog: 520px;
   --size-info-bubble: 360px;
   --size-key-sample: 58px; /* the arrows in the key */
+  --size-row-fade: 40px; /* at an end of the row of buttons that has more */
   --size-course-chip: 38px; /* the course buttons in the side panel */
 
   /* ---------- Shapes ---------- */
