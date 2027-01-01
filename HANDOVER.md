@@ -39,6 +39,9 @@ Read this with README.md before changing anything. It covers what was decided an
 - UNSW's rules for double majors and double degrees show as tags on courses, and in the side panel.
 - Every course that UNSW lets stand in for another has an "In place of" tag, not only the one the major asks for. Where the replaced course is a prerequisite, its stand-ins join the "Any 1 of" box. One that the later course's own page doesn't list says "(ask)" there, because the Handbook doesn't say it opens that course. It isn't added where a course you have to take opens it already.
 
+- The logo is "CF" with a gleam: the C runs into the top of the F, and the F's tail is a down arrow. It is cream on lilac as the icon for tabs and phone home screens, and lilac in the top left of the first-visit page. The files are in `icons/`.
+- The front page (collegeflow-au.github.io) is where a first-time visitor chooses their university, and UNSW's chart is at /unsw/. Only UNSW can be chosen; Macquarie and the University of Sydney say "Coming soon", and no logos are used. Someone with anything saved, or opening a plan's link, isn't asked. Someone going straight to /unsw/ isn't asked. The "UNSW" link beside the title goes back to the front page.
+
 ## Known limits
 
 - Dragged boxes are remembered separately for each combination of degree, majors and buttons, so a box moved on one chart isn't moved on another.

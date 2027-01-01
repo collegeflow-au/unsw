@@ -1,5 +1,6 @@
 # Made by build.mjs
 public/
+home/
 
 # A piece of page text, copied into the page exactly as written
 src/text/

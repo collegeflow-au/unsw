@@ -117,6 +117,7 @@ Everything is kept in each visitor's own browser (`localStorage`), so it doesn't
 | `prereq-marks` | The courses marked completed, taking now or planned, including those chosen from a minor                                |
 | `prereq-view`  | The degree, the majors, the minors and the buttons that are on                                                          |
 | `prereq-moves` | How far each dragged box is from its usual place, kept apart for each combination of degree, majors, minors and buttons |
+| `prereq-uni`   | The university chosen on the first visit                                                                                |
 | `prereq-look`  | Light or dark, once chosen                                                                                              |
 
 Renaming one of these, or changing the shape of what it holds, loses what visitors have saved there.

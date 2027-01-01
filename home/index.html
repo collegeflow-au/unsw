@@ -1,0 +1,442 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>CollegeFlow</title>
+    <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <link rel="manifest" href="site.webmanifest" />
+    <meta property="og:title" content="CollegeFlow: choose your university" />
+    <meta
+      name="description"
+      content="CollegeFlow: interactive maps of university course prerequisites. Choose your university. A free study aid, not an official page of any university."
+    />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&display=swap"
+    />
+    <style>
+/* Every design value the page may use: colours, type, spacing, sizes, shapes and shadows. The other
+   style files use these by name and never a raw value (Stylelint checks). Where each value comes
+   from is in STYLE.md. Reuse a token before adding one.
+
+   light-dark(a, b): a is the light look, which follows UNSW. b is this project's own dark look,
+   because UNSW's pages don't have one. */
+
+:root {
+  color-scheme: light dark;
+
+  /* ---------- Colours: UNSW ---------- */
+  --colour-yellow: #ffdc00;
+  --colour-black: #181716;
+  --colour-white: #fff;
+  --colour-link: light-dark(#3f61c4, #8ea8ff);
+
+  /* ---------- CollegeFlow's own look ---------- */
+  --colour-brand-page: light-dark(#f6e9d7, #1f1611);
+  --colour-brand-panel: light-dark(#fdf6ea, #2a1f18);
+  --colour-brand-sweep: light-dark(#f0dfc6, #19110d); /* the shadow across the page */
+  --colour-brand-text: light-dark(#4a3424, #f6e9d7);
+  --colour-brand-line: light-dark(#eadfcd, #3d2f25);
+  --colour-brand-accent: #b795e4;
+  --colour-brand-accent-hover: #a583d6;
+  --colour-brand-on-accent: #2e1d12;
+  --colour-brand-shine: #c6a9ec; /* the gleam on the lilac logo */
+  --colour-brand-tag: light-dark(#e9dcf7, #534157);
+  --colour-brand-tag-text: light-dark(#4b2f74, #e9dcf7);
+  --colour-brand-neutral: light-dark(#e4e1dd, #3b3531);
+  --colour-brand-neutral-text: light-dark(#5f5a55, #cfc6bd);
+  --font-brand: Outfit, Arial, sans-serif;
+  --font-weight-semibold: 600;
+  --letter-spacing-brand: 0.02em;
+  --radius-brand: 8px;
+  --radius-brand-large: 12px;
+  --shadow-brand: 0 1px 2px light-dark(#4a34242e, #0006);
+
+  /* ---------- Colours: myPlan icons and progress bar ---------- */
+  --colour-done: #19c895;
+  --colour-planned: #e7672a; /* the clock and calendar icons */
+  --colour-planned-bar: #fdb838; /* the same thing on the progress bar */
+  --colour-to-do: #f23d3d;
+  --colour-to-do-number: #c4262c; /* darker, so that small numbers stay easy to read */
+  --colour-remaining: light-dark(#e8eaee, #3a3734);
+
+  /* ---------- Colours: surfaces, text and lines ---------- */
+  --colour-text: light-dark(#181716, #f6f5f2);
+  --colour-text-soft: light-dark(#5c5b59, #b5b2ad);
+  --colour-page: light-dark(#fff, #181716);
+  --colour-level-column: light-dark(#f4f4f4, #211f1e);
+  --colour-card: light-dark(#fff, #2d2b29);
+  --colour-line: light-dark(#cfcfcf, #4a4744);
+
+  /* ---------- Colours: arrows ---------- */
+  --colour-arrow: light-dark(#8b8a87, #8f8b86);
+  --colour-arrow-faded: light-dark(#e2e2e2, #35322f);
+  --colour-arrow-same-term: var(--colour-link);
+  /* Alternatives: each course's dotted arrows get one of these, so they can be told apart */
+  --colour-alternative-1: #3f61c4;
+  --colour-alternative-2: #c2410c;
+  --colour-alternative-3: #0f8a5f;
+  --colour-alternative-4: #a21caf;
+  --colour-alternative-5: #b45309;
+  --colour-alternative-6: #0e7490;
+  --colour-alternative-7: #be123c;
+  --colour-alternative-8: #6d28d9;
+
+  /* ---------- Type ---------- */
+  --font-heading: Clancy, Outfit, Arial, sans-serif;
+  --font-body: Roboto, Arial, sans-serif;
+  --font-code: "Roboto Mono", monospace;
+  --font-size-12: 12px;
+  --font-size-13: 13px;
+  --font-size-14: 14px;
+  --font-size-15: 15px;
+  --font-size-16: 16px;
+  --font-size-17: 17px;
+  --font-size-18: 18px;
+  --font-size-23: 23px; /* page title, narrow screens */
+  --font-size-24: 24px;
+  --font-size-26: 26px;
+  --font-size-30: 30px; /* page title */
+  --font-size-32: 32px; /* the first-visit page's heading */
+  --font-size-icon-number: 12px; /* the units inside an icon */
+  --font-size-icon-number-long: 9.5px; /* three digits */
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-bold: 700;
+  --font-weight-heavy: 800;
+  --line-height-heading: 1.1;
+  --line-height-label: 1.25;
+  --line-height-body: 1.5;
+
+  /* ---------- Spacing ---------- */
+  --space-2: 2px;
+  --space-3: 3px;
+  --space-4: 4px;
+  --space-6: 6px;
+  --space-8: 8px;
+  --space-10: 10px;
+  --space-12: 12px;
+  --space-14: 14px;
+  --space-16: 16px;
+  --space-18: 18px;
+  --space-24: 24px;
+  --space-32: 32px;
+
+  /* ---------- Sizes ---------- */
+  --size-control: 44px; /* buttons and the search box: easy to tap */
+  --size-icon: 24px;
+  --size-mark: 88px; /* the CF logo */
+  --size-card-width: 204px;
+  --size-card-height: 62px;
+  --size-side-panel: 380px;
+  --size-search-results: 420px;
+  --size-degree-box: 460px;
+  --size-major-box: 190px;
+  --size-header-art: 520px;
+  --size-dialog: 520px;
+  --size-info-bubble: 360px;
+  --size-key-sample: 58px; /* the arrows in the key */
+  --size-row-fade: 40px; /* at an end of the row of buttons that has more */
+  --size-course-chip: 38px; /* the course buttons in the side panel */
+
+  /* ---------- Shapes ---------- */
+  --radius-none: 0; /* UNSW's buttons and panels are square */
+  --radius-bar: 7px;
+  --radius-pill: 20px;
+  --border-thin: 1px;
+  --border-strong: 3px;
+  --border-focus: 2px; /* CollegeFlow's own focus ring */
+  --border-accent: 4px; /* the yellow rule under a black heading */
+
+  /* ---------- Boxes on the chart ----------
+     These set the size of each box, so changing one moves the chart. */
+  --card-padding: 10px 8px 10px 44px; /* the wide left side holds the icon */
+  --card-icon-margin: 2px 8px 0 -32px; /* pulls the icon into that side, so it takes no room */
+  --card-code-line-height: 1.3;
+  --card-tag-gap: 5px;
+  --card-tag-padding: 1px 6px;
+  --list-box-padding: 9px 13px 10px;
+  --list-box-title-line-height: 1.4;
+  --list-box-line-height: 1.55;
+
+  /* ---------- Line thickness on the chart ---------- */
+  --line-card: 1.2px;
+  --line-list-box: 1.3px;
+  --line-arrow: 1.6px;
+  --line-arrow-lit: 2.8px;
+  --line-strong: 3px; /* a marked or selected box, and arrows being pointed at */
+  --line-header-art: 1.3px;
+  --line-panel-toggle: 2.4px;
+
+  /* ---------- Layers ---------- */
+  --layer-headings: 1;
+  --layer-cover: 2; /* messages, which hide the chart but not its buttons */
+  --layer-controls: 3;
+  --layer-panel: 4;
+  --layer-search: 9;
+
+  /* ---------- Shadows and fading ---------- */
+  --shadow-floating: 0 8px 28px #0005;
+  --colour-backdrop: #0008; /* over the page while a box asks something */
+  --opacity-faded: 0.2;
+  --opacity-header-art: 0.75;
+}
+
+/* Browsers from before 2024 don't know light-dark(), and would draw dark text on dark boxes. They get
+   the light look only. */
+@supports not (color: light-dark(#fff, #000)) {
+  :root {
+    color-scheme: light !important; /* over the choice that src/ui/look.js makes */
+
+    --colour-link: #3f61c4;
+    --colour-remaining: #e8eaee;
+    --colour-text: #181716;
+    --colour-text-soft: #5c5b59;
+    --colour-page: #fff;
+    --colour-level-column: #f4f4f4;
+    --colour-card: #fff;
+    --colour-line: #cfcfcf;
+    --colour-arrow: #8b8a87;
+    --colour-arrow-faded: #e2e2e2;
+    --colour-brand-page: #f6e9d7;
+    --colour-brand-panel: #fdf6ea;
+    --colour-brand-sweep: #f0dfc6;
+    --colour-brand-text: #4a3424;
+    --colour-brand-line: #eadfcd;
+    --colour-brand-tag: #e9dcf7;
+    --colour-brand-tag-text: #4b2f74;
+    --colour-brand-neutral: #e4e1dd;
+    --colour-brand-neutral-text: #5f5a55;
+    --shadow-brand: 0 1px 2px #4a34242e;
+  }
+}
+
+/* The front page, which asks for a visitor's university: see src/home/. It fills the window, in CollegeFlow's own look rather than a university's. */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+.uni-choice {
+  display: grid;
+  justify-items: center;
+  min-height: 100vh;
+  padding: var(--space-24);
+  /* One flat shadow across the corner, as behind the logo on the app's icon. */
+  background: linear-gradient(to bottom right, transparent 60%, var(--colour-brand-sweep) 60%)
+    var(--colour-brand-page);
+  color: var(--colour-brand-text);
+  font: var(--font-size-16) / var(--line-height-body) var(--font-brand);
+  letter-spacing: var(--letter-spacing-brand);
+}
+
+/* The logo in the top left corner. The numbers are in the drawing's own units. */
+.uni-choice__mark {
+  position: absolute;
+  top: var(--space-16);
+  left: var(--space-16);
+  width: var(--size-mark);
+}
+
+.uni-choice__mark-shape {
+  fill: none;
+  stroke: var(--colour-white);
+  stroke-width: 62;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.uni-choice__mark-head {
+  fill: var(--colour-white);
+  stroke-width: 26;
+}
+
+.uni-choice__mark-fill {
+  fill: var(--colour-brand-accent);
+}
+
+.uni-choice__mark-shade {
+  fill: var(--colour-brand-accent-hover);
+}
+
+.uni-choice__mark-gleam {
+  fill: none;
+  stroke: var(--colour-brand-shine);
+  stroke-width: 16;
+  stroke-linecap: round;
+}
+
+.uni-choice__content {
+  width: min(var(--size-dialog), 100%);
+  margin: auto 0;
+}
+
+.uni-choice__brand {
+  display: inline-block;
+  margin: 0 0 var(--space-16);
+  padding: var(--space-4) var(--space-12);
+  border-radius: var(--radius-pill);
+  background: var(--colour-brand-tag);
+  color: var(--colour-brand-tag-text);
+  font-weight: var(--font-weight-semibold);
+}
+
+.uni-choice__title {
+  margin: 0 0 var(--space-18);
+  font-size: var(--font-size-32);
+  font-weight: var(--font-weight-bold);
+  line-height: var(--line-height-heading);
+}
+
+.uni-choice__list {
+  display: grid;
+  gap: var(--space-10);
+}
+
+.uni-choice__uni {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4) var(--space-12);
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--space-16);
+  border: 0;
+  border-radius: var(--radius-brand);
+  background: var(--colour-brand-accent);
+  box-shadow: var(--shadow-brand);
+  color: var(--colour-brand-on-accent);
+  font-size: var(--font-size-17);
+  font-weight: var(--font-weight-bold);
+  text-align: left;
+}
+
+.uni-choice__uni:hover {
+  background: var(--colour-brand-accent-hover);
+  color: var(--colour-brand-on-accent);
+}
+
+.uni-choice__uni:active {
+  transform: translateY(var(--border-thin));
+}
+
+.uni-choice__uni:focus-visible {
+  outline: var(--border-focus) solid var(--colour-brand-accent);
+}
+
+.uni-choice__uni:disabled {
+  border: var(--border-thin) solid var(--colour-brand-line);
+  background: var(--colour-brand-panel);
+  color: var(--colour-brand-text);
+  cursor: default;
+  transform: none;
+}
+
+.uni-choice__soon {
+  padding: var(--space-2) var(--space-10);
+  border-radius: var(--radius-pill);
+  background: var(--colour-brand-neutral);
+  color: var(--colour-brand-neutral-text);
+  font-size: var(--font-size-13);
+  font-weight: var(--font-weight-regular);
+}
+
+.uni-choice__note {
+  margin: var(--space-18) 0 0;
+  font-size: var(--font-size-14);
+}
+</style>
+  </head>
+  <body>
+    <main class="uni-choice">
+      <svg class="uni-choice__mark" viewBox="74 134 360 320" aria-hidden="true">
+        <mask id="uni-mark-shape" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512">
+          <g class="uni-choice__mark-shape">
+            <path d="M400 168H192A88 88 0 0 0 192 344" />
+            <path d="M300 168V356M300 254H372" />
+            <path class="uni-choice__mark-head" d="M256 360H344L300 414Z" />
+          </g>
+        </mask>
+        <g mask="url(#uni-mark-shape)">
+          <path class="uni-choice__mark-fill" d="M0 0H512V512H0Z" />
+          <path class="uni-choice__mark-shade" d="M0 360L512 190V512H0Z" />
+        </g>
+        <path
+          class="uni-choice__mark-gleam"
+          d="M122 235A72 72 0 0 1 172 183M216 155H262M287 196V224M118 268h.1M292 155h.1"
+        />
+      </svg>
+      <div class="uni-choice__content">
+        <p class="uni-choice__brand">CollegeFlow</p>
+        <h1 class="uni-choice__title">Choose your university</h1>
+        <!-- Live universities first, then the rest, each group from A to Z. -->
+        <div class="uni-choice__list">
+          <button id="uni-unsw" class="uni-choice__uni">
+            <span class="uni-choice__name">UNSW Sydney</span>
+          </button>
+          <button class="uni-choice__uni" disabled>
+            <span class="uni-choice__name">Macquarie University</span>
+            <span class="uni-choice__soon">Coming soon</span>
+          </button>
+          <button class="uni-choice__uni" disabled>
+            <span class="uni-choice__name">University of Sydney</span>
+            <span class="uni-choice__soon">Coming soon</span>
+          </button>
+        </div>
+        <p class="uni-choice__note">
+          A free study aid, not an official page of any university. Your data isn’t saved anywhere
+          but on your own device and browser.
+        </p>
+      </div>
+    </main>
+    <script type="module">
+// The university a visitor chose. The front page and the charts share one web address, so they share
+// what the browser keeps: anything saved by a chart also shows that the visitor has been before.
+const UNI_NAME = "prereq-uni";
+const CHART_NAMES = ["prereq-marks", "prereq-view", "prereq-moves", "prereq-look"];
+
+// True when storage is blocked: the front page then asks every time, as it can't remember.
+function isNewVisitor() {
+  try {
+    return [UNI_NAME, ...CHART_NAMES].every((name) => localStorage.getItem(name) === null);
+  } catch {
+    return true;
+  }
+}
+
+function saveUni(chosen) {
+  try {
+    localStorage.setItem(UNI_NAME, chosen);
+  } catch {
+    // Storage is blocked: the page asks again next time.
+  }
+}
+
+// The front page of CollegeFlow, where a first-time visitor chooses their university. Someone who has
+// been before goes straight on, unless they came to change it (the address then ends in ?choose).
+
+const CHART = "unsw/";
+const isChoosing = new URLSearchParams(location.search).has("choose");
+// A plan's link that ends up here is passed on to the chart, which reads it.
+const hasPlan = location.hash.startsWith("#plan=");
+
+if (hasPlan || (!isChoosing && !isNewVisitor())) location.replace(CHART + location.hash);
+
+document.getElementById("uni-unsw").addEventListener("click", () => {
+  saveUni("unsw");
+  location.assign(CHART);
+});
+</script>
+  </body>
+</html>

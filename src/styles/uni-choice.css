@@ -1,0 +1,142 @@
+/* The front page, which asks for a visitor's university: see src/home/. It fills the window, in CollegeFlow's own look rather than a university's. */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+.uni-choice {
+  display: grid;
+  justify-items: center;
+  min-height: 100vh;
+  padding: var(--space-24);
+  /* One flat shadow across the corner, as behind the logo on the app's icon. */
+  background: linear-gradient(to bottom right, transparent 60%, var(--colour-brand-sweep) 60%)
+    var(--colour-brand-page);
+  color: var(--colour-brand-text);
+  font: var(--font-size-16) / var(--line-height-body) var(--font-brand);
+  letter-spacing: var(--letter-spacing-brand);
+}
+
+/* The logo in the top left corner. The numbers are in the drawing's own units. */
+.uni-choice__mark {
+  position: absolute;
+  top: var(--space-16);
+  left: var(--space-16);
+  width: var(--size-mark);
+}
+
+.uni-choice__mark-shape {
+  fill: none;
+  stroke: var(--colour-white);
+  stroke-width: 62;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.uni-choice__mark-head {
+  fill: var(--colour-white);
+  stroke-width: 26;
+}
+
+.uni-choice__mark-fill {
+  fill: var(--colour-brand-accent);
+}
+
+.uni-choice__mark-shade {
+  fill: var(--colour-brand-accent-hover);
+}
+
+.uni-choice__mark-gleam {
+  fill: none;
+  stroke: var(--colour-brand-shine);
+  stroke-width: 16;
+  stroke-linecap: round;
+}
+
+.uni-choice__content {
+  width: min(var(--size-dialog), 100%);
+  margin: auto 0;
+}
+
+.uni-choice__brand {
+  display: inline-block;
+  margin: 0 0 var(--space-16);
+  padding: var(--space-4) var(--space-12);
+  border-radius: var(--radius-pill);
+  background: var(--colour-brand-tag);
+  color: var(--colour-brand-tag-text);
+  font-weight: var(--font-weight-semibold);
+}
+
+.uni-choice__title {
+  margin: 0 0 var(--space-18);
+  font-size: var(--font-size-32);
+  font-weight: var(--font-weight-bold);
+  line-height: var(--line-height-heading);
+}
+
+.uni-choice__list {
+  display: grid;
+  gap: var(--space-10);
+}
+
+.uni-choice__uni {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4) var(--space-12);
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--space-16);
+  border: 0;
+  border-radius: var(--radius-brand);
+  background: var(--colour-brand-accent);
+  box-shadow: var(--shadow-brand);
+  color: var(--colour-brand-on-accent);
+  font-size: var(--font-size-17);
+  font-weight: var(--font-weight-bold);
+  text-align: left;
+}
+
+.uni-choice__uni:hover {
+  background: var(--colour-brand-accent-hover);
+  color: var(--colour-brand-on-accent);
+}
+
+.uni-choice__uni:active {
+  transform: translateY(var(--border-thin));
+}
+
+.uni-choice__uni:focus-visible {
+  outline: var(--border-focus) solid var(--colour-brand-accent);
+}
+
+.uni-choice__uni:disabled {
+  border: var(--border-thin) solid var(--colour-brand-line);
+  background: var(--colour-brand-panel);
+  color: var(--colour-brand-text);
+  cursor: default;
+  transform: none;
+}
+
+.uni-choice__soon {
+  padding: var(--space-2) var(--space-10);
+  border-radius: var(--radius-pill);
+  background: var(--colour-brand-neutral);
+  color: var(--colour-brand-neutral-text);
+  font-size: var(--font-size-13);
+  font-weight: var(--font-weight-regular);
+}
+
+.uni-choice__note {
+  margin: var(--space-18) 0 0;
+  font-size: var(--font-size-14);
+}

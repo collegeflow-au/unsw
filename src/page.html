@@ -3,6 +3,10 @@
   <head>
     <meta charset="utf-8" />
     <title>CollegeFlow</title>
+    <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <link rel="manifest" href="site.webmanifest" />
     <meta property="og:title" content="CollegeFlow: course prerequisites by degree and major" />
     <meta
       name="description"
@@ -25,7 +29,12 @@
         aria-hidden="true"
       ></svg>
       <div class="page-header__top">
-        <h1 class="page-header__title">Course prerequisites</h1>
+        <div class="page-header__name">
+          <h1 class="page-header__title">Course prerequisites</h1>
+          <a class="page-header__uni" href="../?choose" aria-label="UNSW: change university">
+            UNSW ▾
+          </a>
+        </div>
         <div class="search degree-picker">
           <input
             id="degree-input"

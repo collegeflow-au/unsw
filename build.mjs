@@ -1,11 +1,13 @@
 // Makes public/index.html, the whole site in one file, from the text files, styles and scripts in
 // src/. Needs nothing installed. Run with: npm run build (or node build.mjs)
-import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { cpSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { Script } from "node:vm";
 import { readData } from "./tools/read-data.mjs";
 
 const SOURCE = new URL("./src/", import.meta.url);
 const OUTPUT = new URL("./public/", import.meta.url);
+const HOME = new URL("./home/", import.meta.url);
+const ICONS = new URL("./icons/", import.meta.url);
 
 const read = (path) => readFileSync(new URL(path, SOURCE), "utf8");
 // ---------- The page ----------
@@ -65,6 +67,20 @@ const { courses, degreeData } = data;
 const page = buildPage(data);
 mkdirSync(OUTPUT, { recursive: true });
 writeFileSync(new URL("index.html", OUTPUT), page);
+// The icons for the browser's tab and a phone's home screen can't be inside the page.
+cpSync(ICONS, OUTPUT, { recursive: true });
+
+// The front page, where a visitor chooses their university, is a site of its own one level up.
+const front = {
+  styles: `<style>\n${[read("styles/tokens.css"), read("styles/uni-choice.css")].join("\n").trim()}\n</style>`,
+  scripts: `<script type="module">\n${joinScripts("home/main.js")}\n</script>`,
+};
+mkdirSync(HOME, { recursive: true });
+writeFileSync(
+  new URL("index.html", HOME),
+  read("home/page.html").replace(/<!-- build: (\w+) -->/g, (_, name) => front[name]),
+);
+cpSync(ICONS, HOME, { recursive: true });
 
 console.log(
   `${Object.keys(courses).length} courses and ${Object.keys(degreeData.degrees).length} degrees`,
@@ -73,4 +89,4 @@ if (unknownCodes.length)
   console.log(`src/degrees/ uses codes that aren't in our data: ${unknownCodes.join(" ")}`);
 if (unreadable.length)
   console.log(`These conditions need a line in src/conditions.txt:\n${unreadable.join("\n")}`);
-console.log("Wrote public/index.html");
+console.log("Wrote public/index.html and home/index.html");

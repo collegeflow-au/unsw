@@ -18,6 +18,10 @@ src/courses, conditions.txt ...  ->  build.mjs  ->  public/index.html
 
 ## Where things go
 
+- **`src/home/`: the front page**, where a visitor chooses their university. It is built into
+  `home/`, which is published one level above the UNSW chart (`public/`).
+- **`icons/`: the logo**, as the icons for a tab and a phone's home screen. The build copies them
+  beside `public/index.html`.
 - **`src/logic/`: the rules.** Plain functions that take data and give back an answer. They never
   touch the page, storage or network, so `tests/` can try them without a browser.
 - **`src/ui/`: the page.** Everything that reads or changes what is on screen.
@@ -198,6 +202,7 @@ words. When UNSW changes the words, the reading no longer applies and the item i
 | `e2e/minors.spec.js`           | Choosing a minor, and courses from its boxes                            |
 | `e2e/saving.spec.js`           | What a visitor finds again after a reload                               |
 | `e2e/side-panel.spec.js`       | Hiding the side panel and bringing it back                              |
+| `e2e/uni-choice.spec.js`       | The front page: choosing a university, and who goes straight on         |
 | `e2e/plan-link.spec.js`        | Taking a plan to another device, and the "i" beside the button          |
 | `e2e/phones.spec.js`           | The buttons on a phone, and faults of iPhones or older browsers only    |
 | `e2e/accessibility.spec.js`    | Automatic accessibility checks                                          |

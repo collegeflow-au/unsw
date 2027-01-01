@@ -31,6 +31,12 @@ The PDF belongs to UNSW, so it isn't kept in this repository.
 | Table and section headings | Black on yellow                                    | White on black with a yellow rule        |
 | Header                     | Yellow, with thin white nested shapes on the right | Same idea, without the crest or wordmark |
 
+## CollegeFlow's own look
+
+The first-visit page belongs to CollegeFlow, not to a university: cream and brown with a lilac
+accent, cocoa in the dark look, Outfit, and rounded corners (the owner's choice, 1 January 2027). The
+tokens are the ones with `brand` in the name.
+
 ## Rules
 
 - UNSW's crest, wordmark and logo are never used, and Clancy is never copied into the project.

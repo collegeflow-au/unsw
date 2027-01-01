@@ -14,6 +14,27 @@
   --colour-white: #fff;
   --colour-link: light-dark(#3f61c4, #8ea8ff);
 
+  /* ---------- CollegeFlow's own look ---------- */
+  --colour-brand-page: light-dark(#f6e9d7, #1f1611);
+  --colour-brand-panel: light-dark(#fdf6ea, #2a1f18);
+  --colour-brand-sweep: light-dark(#f0dfc6, #19110d); /* the shadow across the page */
+  --colour-brand-text: light-dark(#4a3424, #f6e9d7);
+  --colour-brand-line: light-dark(#eadfcd, #3d2f25);
+  --colour-brand-accent: #b795e4;
+  --colour-brand-accent-hover: #a583d6;
+  --colour-brand-on-accent: #2e1d12;
+  --colour-brand-shine: #c6a9ec; /* the gleam on the lilac logo */
+  --colour-brand-tag: light-dark(#e9dcf7, #534157);
+  --colour-brand-tag-text: light-dark(#4b2f74, #e9dcf7);
+  --colour-brand-neutral: light-dark(#e4e1dd, #3b3531);
+  --colour-brand-neutral-text: light-dark(#5f5a55, #cfc6bd);
+  --font-brand: Outfit, Arial, sans-serif;
+  --font-weight-semibold: 600;
+  --letter-spacing-brand: 0.02em;
+  --radius-brand: 8px;
+  --radius-brand-large: 12px;
+  --shadow-brand: 0 1px 2px light-dark(#4a34242e, #0006);
+
   /* ---------- Colours: myPlan icons and progress bar ---------- */
   --colour-done: #19c895;
   --colour-planned: #e7672a; /* the clock and calendar icons */
@@ -59,6 +80,7 @@
   --font-size-24: 24px;
   --font-size-26: 26px;
   --font-size-30: 30px; /* page title */
+  --font-size-32: 32px; /* the first-visit page's heading */
   --font-size-icon-number: 12px; /* the units inside an icon */
   --font-size-icon-number-long: 9.5px; /* three digits */
   --font-weight-regular: 400;
@@ -86,6 +108,7 @@
   /* ---------- Sizes ---------- */
   --size-control: 44px; /* buttons and the search box: easy to tap */
   --size-icon: 24px;
+  --size-mark: 88px; /* the CF logo */
   --size-card-width: 204px;
   --size-card-height: 62px;
   --size-side-panel: 380px;
@@ -105,6 +128,7 @@
   --radius-pill: 20px;
   --border-thin: 1px;
   --border-strong: 3px;
+  --border-focus: 2px; /* CollegeFlow's own focus ring */
   --border-accent: 4px; /* the yellow rule under a black heading */
 
   /* ---------- Boxes on the chart ----------
@@ -157,5 +181,15 @@
     --colour-line: #cfcfcf;
     --colour-arrow: #8b8a87;
     --colour-arrow-faded: #e2e2e2;
+    --colour-brand-page: #f6e9d7;
+    --colour-brand-panel: #fdf6ea;
+    --colour-brand-sweep: #f0dfc6;
+    --colour-brand-text: #4a3424;
+    --colour-brand-line: #eadfcd;
+    --colour-brand-tag: #e9dcf7;
+    --colour-brand-tag-text: #4b2f74;
+    --colour-brand-neutral: #e4e1dd;
+    --colour-brand-neutral-text: #5f5a55;
+    --shadow-brand: 0 1px 2px #4a34242e;
   }
 }

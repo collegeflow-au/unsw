@@ -48,13 +48,17 @@ test("the data files use LF line endings", () => {
 test("the build reads every condition and degree, and public/index.html is up to date", () => {
   const copy = mkdtempSync(join(tmpdir(), "prerequisite-chart-"));
   try {
-    for (const part of ["build.mjs", "src", "tools", "package.json"])
+    for (const part of ["build.mjs", "src", "icons", "tools", "package.json"])
       cpSync(join(ROOT, part), join(copy, part), { recursive: true });
     const said = execFileSync(process.execPath, ["build.mjs"], { cwd: copy, encoding: "utf8" });
     assert.doesNotMatch(said, /need a line in|aren't in our data/, said);
     assert.ok(
       readFileSync(join(copy, "public/index.html"), "utf8") === read("public/index.html"),
       "public/index.html is out of date: run `npm run build`",
+    );
+    assert.ok(
+      readFileSync(join(copy, "home/index.html"), "utf8") === read("home/index.html"),
+      "home/index.html is out of date: run `npm run build`",
     );
   } finally {
     rmSync(copy, { recursive: true, force: true });

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>CollegeFlow</title>
+    <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <link rel="manifest" href="site.webmanifest" />
+    <meta property="og:title" content="CollegeFlow: choose your university" />
+    <meta
+      name="description"
+      content="CollegeFlow: interactive maps of university course prerequisites. Choose your university. A free study aid, not an official page of any university."
+    />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&display=swap"
+    />
+    <!-- build: styles -->
+  </head>
+  <body>
+    <main class="uni-choice">
+      <svg class="uni-choice__mark" viewBox="74 134 360 320" aria-hidden="true">
+        <mask id="uni-mark-shape" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512">
+          <g class="uni-choice__mark-shape">
+            <path d="M400 168H192A88 88 0 0 0 192 344" />
+            <path d="M300 168V356M300 254H372" />
+            <path class="uni-choice__mark-head" d="M256 360H344L300 414Z" />
+          </g>
+        </mask>
+        <g mask="url(#uni-mark-shape)">
+          <path class="uni-choice__mark-fill" d="M0 0H512V512H0Z" />
+          <path class="uni-choice__mark-shade" d="M0 360L512 190V512H0Z" />
+        </g>
+        <path
+          class="uni-choice__mark-gleam"
+          d="M122 235A72 72 0 0 1 172 183M216 155H262M287 196V224M118 268h.1M292 155h.1"
+        />
+      </svg>
+      <div class="uni-choice__content">
+        <p class="uni-choice__brand">CollegeFlow</p>
+        <h1 class="uni-choice__title">Choose your university</h1>
+        <!-- Live universities first, then the rest, each group from A to Z. -->
+        <div class="uni-choice__list">
+          <button id="uni-unsw" class="uni-choice__uni">
+            <span class="uni-choice__name">UNSW Sydney</span>
+          </button>
+          <button class="uni-choice__uni" disabled>
+            <span class="uni-choice__name">Macquarie University</span>
+            <span class="uni-choice__soon">Coming soon</span>
+          </button>
+          <button class="uni-choice__uni" disabled>
+            <span class="uni-choice__name">University of Sydney</span>
+            <span class="uni-choice__soon">Coming soon</span>
+          </button>
+        </div>
+        <p class="uni-choice__note">
+          A free study aid, not an official page of any university. Your data isn’t saved anywhere
+          but on your own device and browser.
+        </p>
+      </div>
+    </main>
+    <!-- build: scripts -->
+  </body>
+</html>

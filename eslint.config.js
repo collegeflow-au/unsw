@@ -14,7 +14,7 @@ const STORAGE = ["localStorage", "sessionStorage"];
 const USE_SAVED_MARKS = "Only src/ui/saved-marks.js may touch saved marks. Use its functions.";
 
 export default [
-  { ignores: ["public/"] },
+  { ignores: ["public/", "home/"] },
   js.configs.recommended,
 
   // Code that runs in the browser
@@ -68,7 +68,8 @@ export default [
   // place and can't lose anyone's marks by accident.
   {
     files: ["src/**/*.js"],
-    ignores: ["src/ui/saved-marks.js"],
+    // The front page has none of the chart's code, so what it keeps has a file of its own.
+    ignores: ["src/ui/saved-marks.js", "src/home/saved-uni.js"],
     rules: {
       "no-restricted-globals": [
         "error",
