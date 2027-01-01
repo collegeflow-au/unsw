@@ -1,5 +1,10 @@
 /* The front page, which asks for a visitor's university: see src/home/. It fills the window, in CollegeFlow's own look rather than a university's. */
 
+/* Light only, even on a device set to dark: the owner's choice for this page. */
+:root {
+  color-scheme: light;
+}
+
 * {
   box-sizing: border-box;
 }

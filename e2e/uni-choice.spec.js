@@ -34,6 +34,12 @@ test("a new visitor chooses UNSW once, and can come back to choose again", async
   await expect(title(page)).toBeVisible();
 });
 
+test("the front page stays light on a device set to dark", async ({ page }) => {
+  await page.emulateMedia({ colorScheme: "dark" });
+  await page.goto("/site/");
+  await expect(page.locator("main")).toHaveCSS("color", "rgb(74, 52, 36)");
+});
+
 test("a visitor with saved marks from before goes straight on, and keeps them", async ({
   page,
 }) => {
